@@ -33,19 +33,19 @@ one on the day you act on it.
 | What to build first | The kernel and its conformance tests, then a **vertical slice: Windows, Mac and a web build on itch.io**, playable by 2 to 4 people on one machine or against computer Houses, with the real board geometry and the Sprint mode (section 6). |
 | Price | **Free.** No ads, no purchases, no tracking, no accounts. The stores still charge fees and none is recouped (section 4.7). |
 | Repository | `amado2k5/islam-museum-islam-o-polee`, **created private on 20 December 2026** with a README only; working copy on the microSD. Rules data stays in the museum repository (section 8). |
-| Biggest non-technical risk | **Who publishes.** The museum has no legal entity yet (`GOVERNANCE.md`). Xbox asks for a legally registered business name; Apple's organisation account asks for a legal entity and a D-U-N-S number; Steam, Apple, Google, Nintendo and Microsoft allow an individual (section 5). |
+| Who publishes | **The founder, as a person, with personal store accounts** (decided 21 December 2026; no company or not-for-profit for now). That reaches every store on the list **except PlayStation and Xbox**, whose forms ask for a registered company (section 5.2). |
 | Second risk | The name "Islam-o-polee" next to Hasbro's Monopoly on every store (section 4.8). |
-| Time and money, **estimates** | Slice in 6 to 9 weeks; PC release in 4 to 5 months; phones in 5 to 6; consoles in 7 to 12. Verified fees in the first year: **US$224** for PC and phones, about **US$2,534** once consoles need Unity Pro; console hardware, legal advice, online-service overage and agent spend are not priced (section 7). |
+| Time and money, **estimates** | Slice in 6 to 9 weeks; PC release in 4 to 5 months; phones in 5 to 6; consoles in 7 to 12. Verified fees in the first year: **US$324** for PC and phones (US$224 without Epic), about **US$2,634** once a Nintendo build needs Unity Pro; console hardware, legal advice, online-service overage and agent spend are not priced (section 7). |
 
 ### Decisions I need from the founder
 
 1. ~~Approve the engine~~ **Decided, 20 December 2026: Unity 6 with C#** (founder, in chat). The Godot spike of section 3.4 is not needed unless Unity's terms change.
-2. **Who is the publisher** on each store: the founder personally, or the not-for-profit he intends to incorporate. **Recommended: incorporate first and register every store as the organisation** (section 5.2).
+2. ~~Who is the publisher~~ **Decided, 21 December 2026: the founder, under personal accounts** (founder, in chat). PlayStation and Xbox are parked (section 5.2).
 3. **Who pays for a free game**: the stores' fees and the console licence (section 7.1) come from somewhere, and a free game that becomes popular can run up
    online-service costs. Approve a rule that online play switches itself off, and offline play stays, if a service's free allowance is exceeded (section 2.6).
 4. Whether the digital game shows the honorific after "the Prophet" as the museum's pages do (section 4.5).
 5. Whether the new repository stays private until the slice exists, or opens at once like the museum's code (section 8).
-6. The **status of the PlayStation and Xbox registrations** that Muse is handling. I have not touched them and I do not know their state.
+6. **PlayStation and Xbox.** Both sign-up forms ask for a registered company, so the registrations given to Muse should stop. Leave the two consoles out, or look for a publishing partner that already has the accounts (section 5.2)?
 7. Whether the museum or its founder has received **more than US$200,000 in funding or revenue**: if so Unity Pro is required from the first day, not only for consoles (section 3.2).
 8. Whether the game carries any "support the museum" link. Default proposed: **none in the game**, only the "Read more" links to museum records; each store's rules about links and donations differ and are unverified.
 
@@ -291,8 +291,8 @@ $200K in funding or annual revenue" (Unity's pricing page). Whether a grant or p
 - The founder prefers open source and accepts a later console date: run a **four-week Godot spike** (kernel is already
   engine-neutral, so the spike costs only the table and a 2-player flow) and compare on the same checklist. Choose Godot only if
   its console release has happened by then and a licensed developer can show a PS5 or Xbox build.
-- Console platform holders refuse Unity Personal-grade builds or require something unforeseen: confirm during the Xbox and
-  PlayStation onboarding that Muse is doing.
+- Console platform holders refuse Unity Personal-grade builds or require something unforeseen: confirm during the console
+  onboarding (Nintendo, since section 5.2 parks PlayStation and Xbox).
 
 ### 3.5 Build and CI pipeline
 
@@ -467,26 +467,46 @@ final publish).
 | **Windows direct download** | A zip or installer on itch.io or the museum's page. Code signing so that Windows does not warn: **unverified** (certificate cost, service, process not researched) | Unverified | None | Identity for any signing service |
 | **Mac direct download** | Apple's documentation: software outside the Mac App Store needs a **Developer ID signature and notarization**, which need a paid Apple Developer Program membership (via search) | The same US$99 a year as the App Store | Notarization runs in minutes to hours (not read) | The same Apple enrolment |
 | **Steam** (Windows, Mac, Linux, Steam Deck) | Steamworks; onboarding with legal name, bank and tax paperwork; an individual may onboard as a sole proprietorship; bank account name must match; no advertising-based apps; Content Survey includes AI disclosure | **US$100 per product**, not recouped for a free game | **21 days** from paying the fee to release; a public "coming soon" page **at least two weeks**; Valve review **1 to 5 days**; bank, tax and identity paperwork 15 to 30 days; tax verification up to 30 days | Identity, bank, tax, payment, the two agreements, Publish. Start the paperwork early |
-| **Epic Games Store** | Self-service, "open to all developers and publishers"; IARC ratings in the Epic Developer Portal; works with Unity | No fee found on the page | Not stated on the page | Account, agreements, publish |
+| **Epic Games Store** | Self-service, "open to all developers and publishers"; IARC ratings in the Epic Developer Portal; works with Unity | **US$100 per product** submission fee (onboarding page, read 21 December 2026) | Not stated on the page | Account, agreements, publish |
 | **Microsoft Store (Windows, Xbox PC)** | Partner Center, **Individual or Company** account; a change from Individual to Company is **not supported**: a new account is needed | **No registration fee** for either type (new onboarding) | Not read | Identity verification; choose the type with care |
 | **Google Play** | Play Console; developer identity verification; a payments profile is linked at account creation (Google's pages); **a personal account created after 13 November 2023 must run a closed test with at least 12 testers opted in continuously for 14 days** before production, and verify an Android device; an organisation account has no such requirement (the page names only personal accounts) | **US$25 once** | Not read for review; the test takes 14+ days | Identity, payment, terms; recruit 12 testers if personal |
 | **Android outside Play** | Android developer verification **starts 30 September 2026** for participating stores in Brazil, Indonesia, Singapore and Thailand; global in 2027 | Per Google's FAQ (not read) | | Register via Android Developer Console if distributing the APK elsewhere |
 | **Apple App Store (iPhone, iPad, Mac)** | Apple Developer Program; **Individual** (legal name shown as seller) or **Organization** (legal entity, D-U-N-S number, public website, legal authority; no DBAs). A free app needs no Paid Apps Agreement; age rating by Apple's own questionnaire | **US$99 a year**; fee waiver for a nonprofit organisation that meets requirements | App Review: "at least 50% ... in less than 24 hours and 90% in less than 48 hours" | Apple Account with 2FA, identity, payment, terms, Submit |
 | **Amazon Appstore (Fire TV, Fire tablets)** | Free developer account; an APK or Android App Bundle (a Unity Android build); a physical-device test is expected; for **Fire OS 16** devices `targetSdkVersion` must be 36; Fire TV apps must be navigable with the D-pad. Amazon ended the Appstore for non-Amazon Android phones on 20 August 2025 and kept it for Fire TV and Fire tablets (February 2025 notice; later state not re-confirmed) | Registration free (Amazon pages, via search) | Not read | Developer account, terms, submit; he needs a Fire TV or Fire tablet to test |
-| **Xbox (ID@Xbox)** | Microsoft account that is not a company account; Partner Dashboard; **"legally registered business name with suffix"**; D-U-N-S speeds verification; mutual NDA; Partner Center enrolment and verification (email, employment, business, identity); then the ID@Xbox application with an approved game concept; two agreements; dev kits; retail consoles can serve as dev kits (XRAD) | Xbox docs (via a search summary, to re-read when you apply): no fee to apply, certify, publish or update; "a small one-time development cost for Partner Center access may apply" | Concept review "typically 10 to 15 business days, up to 3 weeks" (summary of Xbox docs); NDA up to 3 business days; 24 hours to process | **Muse is registering** (status to ask); a legal entity is needed on this page |
-| **PlayStation (Partners)** | Public page offers Game Developer and Game Publisher partnerships and "Self-Publish on PlayStation Store ... you own the IP and pick the release date" | **Unverified** (partner area) | **Unverified** | **Muse is registering** (status to ask) |
+| **Xbox (ID@Xbox)** | **Not open to a personal account, as far as the public pages show** (section 5.2). Onboarding asks for a "legally registered business name with suffix" and verification asks for business registration evidence; the up-front concept approval step was removed on 2 December 2026, the identity and legal checks were not | Xbox docs (via a search summary, 20 December): no fee to apply, certify, publish or update | Account verification, then certification | Nothing now: **parked** |
+| **PlayStation (Partners)** | **Not open to a personal account**: the registration form's first question is "Where is your company or institution registered?" (read 21 December 2026) | **Unverified** (partner area) | **Unverified** | Nothing now: **parked** |
 | **Nintendo (Switch and Switch 2)** | Developer Portal; **individuals may register**; minors may not; no company or business address needed; Switch access needs a separate application; Nintendo age rating (IARC free for digital-only); publishing agreement; Nintendo review | Registering and tools free; **development hardware cost is inside the portal (unverified)** | Not stated publicly | Register, apply for Switch access, agreements |
 | **Other stores ("anywhere")** | Samsung Galaxy Store, Huawei AppGallery, GOG, Linux downloads, a web build on `games.islam.museum`: **not researched** | Unverified | | Decide after the main list |
 
-### 5.2 The publisher question (decision 2)
+### 5.2 The publisher: the founder, under personal accounts (decided 21 December 2026)
 
-Who is named on each store. Facts read on 20 December 2026; "via search" means a search summary of the official page, to re-read when you act.
+The founder will not incorporate, or set up a not-for-profit, for now, and asked to go ahead as a person if the stores allow it.
+**Most do. PlayStation and Xbox do not.** Read on 21 December 2026 from each store's own pages unless marked.
 
-**What each store allows** (from 5.1): an individual may publish on itch.io, Steam (as a sole proprietorship), Apple, Google Play (personal account, with the
-12-tester test), Nintendo and the Microsoft Store; **Xbox needs a "legally registered business name"**; Apple's fee waiver needs a legal entity with nonprofit status and
-is refused to "an individual, sole proprietor, or single-person business", to anyone who has signed the Paid Applications Agreement and to anyone who sells digital
-goods in an app, which **a free game satisfies**. An individual's legal name is shown as the seller name on Apple (Apple's enrolment page); a Google organisation
-account is not subject to the closed-test rule, which the page applies to personal accounts.
+| Store | As a person | Cost | What the public sees, and what to know first |
+| --- | --- | --- | --- |
+| itch.io | Yes (the account exists) | Free | A chosen account name |
+| Steam | **Yes**: give the company form "Sole Proprietorship" and the legal first and last name as the company name | US$100 per product | Bank account in the same name, identity and tax paperwork (up to 30 days), 21-day wait, two weeks of "coming soon". Public fields not checked |
+| Microsoft Store (Windows) | **Yes**, "Individual" account | Free | The account type can never be changed to Company. Public fields not checked |
+| Epic Games Store | **Yes**, with a "Personal" tax profile (that option via search) | US$100 per product | You create a Dev Portal "organisation" that you own; trader and tax checks take up to two weeks |
+| Apple (iPhone, iPad, Mac, and notarized Mac downloads) | **Yes**, "Individual" | US$99 a year, no waiver | **Legal name shown as the seller.** In the EU, a hobbyist with no intention of commercialising may declare "not a trader" and then gives no contact details |
+| Google Play | **Yes**, personal account | US$25 once | **Legal name, country and developer email are shown**; the full address too if the app earns money. Closed test with 12 testers for 14 days first |
+| Amazon Appstore (Fire) | **Yes**, "sole proprietorship developer" | Free (via search) | Government photo ID. Public fields not checked |
+| Nintendo | **Yes**: "for anyone interested"; no business address needed | Registration free; hardware cost is inside the portal; **Unity Pro, US$2,310 a year** | Switch access is a separate application; its approval time is not published |
+| Xbox | **No**, as far as the public pages show | | Onboarding asks for a legally registered business name; one developer reported on 12 December 2026 the error "Partner Center account must be an organization" (a user's post, unanswered when read) |
+| PlayStation | **No** | | The form asks where "your company or institution" is registered. Secondary sites mention sole traders in Europe; unverified, and a sole proprietorship is itself a business registration |
+
+**What follows.**
+
+1. **Publish as a person on every store above that says yes.** Open each account only when there is a build for it: annual and per-product fees
+   start on the day of payment, and the longest known waits (Steam, Google's test) fit inside the build. itch.io is the only store the slice needs.
+2. **PlayStation and Xbox are parked, not refused.** Nothing is applied for, and the registrations given to Muse should stop, since neither form can be
+   completed truthfully without a company. Two ways back, neither researched: a **publishing partner** that already holds the console accounts and
+   publishes under a written licence, or registering a business later. Whether the web build plays in the Xbox's own browser is **untested**.
+3. **Keep money out of the game.** No purchases, ads or donation link: income can turn an account into a "trader" account and put an address on the store page.
+4. **The rights stay with the founder.** A store contract makes the publisher warrant that it owns or may use everything in the game (name, logo, artwork,
+   rulebook text, code, music).
+5. **The founder does the account steps:** sign-in, identity documents, tax, bank, payment, agreements and the publish button. An agent prepares the forms' text.
 
 **Can a store account be moved later?**
 
@@ -499,7 +519,7 @@ account is not subject to the closed-test rule, which the page applies to person
 | Xbox | No individual route; the entity must exist first |
 | Nintendo, PlayStation, Amazon | Unverified |
 
-**What incorporating costs and takes** (official pages; amounts in Canadian dollars):
+**Not taken: incorporating.** Kept in case it is revisited. What it costs and takes (official pages, 20 December; amounts in Canadian dollars):
 
 | Step | Fee and time | Source |
 | --- | --- | --- |
@@ -510,41 +530,18 @@ account is not subject to the closed-test rule, which the page applies to person
 | Name | A NUANS name search report is needed for a federal filing (via search); cost unverified. `GOVERNANCE.md`: no entity name may be used before the entity exists | |
 | Lawyer, accountant, bank account | **Unverified**: get quotes. Steam wants a bank account in the signing name even for a free game | |
 
-**Two things only a lawyer settles.** (1) Whether a federal or an Ontario corporation fits the museum, how it is governed, and whether it should later seek charity
-status, which is a different and slower route and is what Apple's phrase "nonprofit status recognised by a relevant authority" may mean in Canada: **whether a
-not-for-profit corporation qualifies for Apple's waiver is unverified**, and the cost of being refused is only US$99 a year. (2) The **rights**: the game's name, logo,
-artwork, rulebook text and code are credited "© 2026 islam.museum" and the founder's; a store contract makes the publisher warrant that it owns or may use everything
-in the game, so the founder should license or assign them to the entity in writing.
-
-**Recommendation: incorporate first, then register every store as the organisation.**
-
-1. The entity is needed by Phase 3 at the latest (Steam's paperwork), the fees are small (CA$155 to CA$300 plus advice) and the founder already intends it (`GOVERNANCE.md`).
-2. It avoids the two awkward cases: the Microsoft Store (no change of account type, no documented app transfer) and Xbox (impossible without it).
-3. It keeps a personal legal name off the public store pages and keeps Apple's fee waiver available.
-4. Nothing is lost by starting now: until the slice is built (6 to 9 weeks, estimate) the only store involved is itch.io, which the founder's own account covers.
-
-**If the entity is late:** Steam, Apple and Google can each start as the individual and move later by the tools above; the Microsoft Store and Xbox wait; the plan does
-not create those two accounts before the entity exists.
-
-**Money:** a free game receives none, which removes the worry about an individual collecting income meant for education. It does not remove the need for a named
-publisher, an identity check and, on Steam, bank and tax paperwork. A funding source for the entity's costs is decision 3.
-
-**Not done and not to be done by an agent:** choosing the name, filing, paying, signing, opening the bank account, appointing directors. I am not a lawyer or an
-accountant. **What I can prepare on request:** a one-page brief for the lawyer or accountant (the facts above, the list of what the game contains and who made it,
-what each store asks for), a draft of the wording that says who publishes, and the onboarding fields of each store in one checklist.
+If it is revisited, a lawyer decides the form (federal or Ontario), and the founder licenses or assigns the game's rights to the new entity in writing.
 
 ### 5.3 Order of applying
 
 1. **Now, free:** the itch.io page for the slice (Windows, Mac, web), private until the founder publishes.
-2. **During Phase 2:** decide the publisher. If the entity is delayed, Steam may still go first as an individual, but a change of publisher later
-   is a headache: ask Valve before relying on it (unverified).
+2. **Each account when its build is near**, opened by the founder as a person (section 5.2).
 3. **Phase 2 to 3:** Steam paperwork (the longest wait), then the Steam "coming soon" page as soon as there is a trailer. Windows and Mac
    downloads on itch.io and the museum's page, signed and notarized.
 4. **Phase 3:** Microsoft Store and Epic.
 5. **Phase 4:** Google Play (start the 14-day closed test the day the first Android build exists, if the account is personal), then Apple (iPhone, iPad, Mac App
    Store), then Amazon (Fire tablets first, then Fire TV, which needs the remote layout).
-6. **From the slice onward:** the console concept applications (Xbox concept needs a game concept and a trailer; Nintendo Switch access).
-   Muse continues PlayStation and Xbox registration; the plan waits for their status before it does anything on those two.
+6. **From the slice onward:** Nintendo registration (free), then the Switch access application. PlayStation and Xbox are parked (section 5.2).
 7. Re-check each fee, threshold and review time on the day.
 
 ## 6. Phases, the first slice and what to build first
@@ -559,7 +556,7 @@ rules). Calendar time includes founder reviews.
 | **2. Vertical slice** | Unity project; 3D table from the geometry file; pawns, dice, chits, cards drawn from data; camera; mouse, touch and controller focus; **2 to 6 seats on one machine with up to four controllers bound to seats, shared controllers, privacy screen**; computer Houses; **Sprint mode, all six Houses, all 72 Chronicle cards, Quests and Luminaries**; no Pacts or trading, no teams, Classroom or solo; save and resume; museum music; Windows, Mac and web builds on a private itch.io page | Ten computer-only games finish without a rule error in the build; a human game of Sprint finishes on each of the three builds; four people play one table on one machine; the founder plays it; frame time and memory measured on the lowest target device | 3 to 5 weeks |
 | **3. Full PC game** | All modes; Pacts and trading; tutorial built from the 14 scenes of the how-to-play film; rules reader; options; accessibility pass; Steam page; signed and notarized downloads | A person who has never seen the game finishes the tutorial; accessibility checks pass | 4 to 6 weeks |
 | **4. Phones, tablets and Amazon** | Touch layout, iOS, iPadOS, Android and Fire OS builds, Fire TV remote layout, store art and text, privacy forms, Google closed test, App Review | Real-device play on at least one phone and one tablet of each family, and on a Fire TV | 4 to 6 weeks |
-| **5. Consoles** | Xbox, Nintendo, PlayStation: port, controller, platform save and sign-in, **several controllers per console**, certification | Each platform's certification | 6 to 12 weeks each, **mostly waiting**; the lengths are unverified |
+| **5. Consoles** | Nintendo (Xbox and PlayStation parked, section 5.2): port, controller, platform save and sign-in, **several controllers per console**, certification | Each platform's certification | 6 to 12 weeks each, **mostly waiting**; the lengths are unverified |
 | **6. Online** | Transport per platform behind the host seat; invitations through the platform's friends; no chat; cost caps; subscription rules | Separate founder decision, a privacy review, and the console makers' online rules read | 4 to 8 weeks after the platforms' rules are known (estimate) |
 
 **What to build first, in order.** (1) The `board-geometry.json` exporter and the rules-pack builder in the museum repository.
@@ -585,15 +582,15 @@ Verified fees only (20 December 2026), before console hardware, a lawyer and any
 | Steam | US$100 per product, **not recouped** | Phase 3 |
 | Apple Developer Program (also covers Mac notarization) | US$99 a year (waiver possible for a qualifying nonprofit) | Phase 3 and 4 |
 | Google Play | US$25 once | Phase 4 |
-| Amazon Appstore developer account, Microsoft Store, Epic Games Store, Nintendo registration | no fee found | Phases 3 to 5 |
-| Xbox (ID@Xbox) | no fee to apply or certify per Xbox docs (to re-read); possible small Partner Center cost | Phase 5 |
-| PlayStation | unverified | Phase 5 |
+| Amazon Appstore developer account, Microsoft Store, Nintendo registration | no fee found | Phases 3 to 5 |
+| Epic Games Store | US$100 per product (read 21 December 2026) | Phase 3 |
+| Xbox and PlayStation | not applied for: no personal route (section 5.2) | |
 | Online services (Phase 6) | Unity Relay: free for the first 50 average concurrent users, then US$0.16 per additional; other platforms unverified | Phase 6 |
-| **Sum of the verified fees, first year, PC and phones only** | **US$224** (Apple 99 + Google 25 + Steam 100; Unity Personal) | |
-| **Sum of the verified fees, first year, with consoles** | **about US$2,534** (the above + Unity Pro 2,310) | |
+| **Sum of the verified fees, first year, PC and phones only** | **US$324** (Apple 99 + Google 25 + Steam 100 + Epic 100; Unity Personal) | |
+| **Sum of the verified fees, first year, with Nintendo** | **about US$2,634** (the above + Unity Pro 2,310) | |
 
-Not priced, because I could not verify them: a Switch dev kit and PlayStation fees; code signing for Windows; the trademark clearance and legal advice;
-the not-for-profit's incorporation; Apple, Android and Fire test devices; online-service use beyond the free allowance; agent and compute spend (track it
+Not priced, because I could not verify them: a Switch dev kit; code signing for Windows; the trademark clearance and legal advice;
+ Apple, Android and Fire test devices; online-service use beyond the free allowance; agent and compute spend (track it
 per phase from the first day and report it to the founder at each gate); any paid assets (none planned: art, music and models are the museum's own).
 
 ### 7.2 Calendar (estimate, counted from the founder's go)
@@ -605,7 +602,7 @@ rather than work. Each estimate assumes the founder answers decisions within a f
 
 | Risk | Why it matters | Mitigation |
 | --- | --- | --- |
-| **No legal entity** | Xbox needs one; income and the "supports education" claim need one | Decide before Phase 3; ask a lawyer |
+| **No company** (the founder publishes as a person) | PlayStation and Xbox are out of reach; the founder's legal name is public on Apple and Google; a free game has no organisation behind it | Publish everywhere else; no money in the game; revisit partners or a business later (5.2) |
 | **Name** | Hasbro's rights; store complaints | Clearance and a fallback title before the first submission (4.8) |
 | **Rules drift between print and digital** | Two versions of "the game" | One data source; conformance suite; printed rules win |
 | **No person has played the game yet** (`PROJECT-STATE.md`) | The digital slice is the first time many people could | Playtest the slice with real people before any store; do not claim a playtest that did not happen |
@@ -671,11 +668,12 @@ docs/            decisions (ADR), run logs, the plan's phase gates
 ## 9. Questions to put to the founder in chat
 
 The eight decisions of section 0, plus: which phone, tablet, Fire TV or Fire tablet and controllers can he lend for tests? Does he want an itch.io
-page title and cover for the slice (the page stays a draft until he publishes it)? When Muse has the PlayStation and Xbox registrations, what names
-and entity types were used, so the plan matches them?
+page title and cover for the slice (the page stays a draft until he publishes it)?
 
 ## 10. Not verified, to do at the time
 
+- What Steam, Epic, Microsoft, Amazon and Nintendo show publicly for a personal account.
+- Whether Xbox or PlayStation has any route for a person that its public pages do not show (neither company was asked), and whether the web build plays in the Xbox's browser.
 - PlayStation Partners: fees, entry rules, rating route, review times, content rules (partner area).
 - Xbox and Nintendo content and religious-content rules; certification times; Nintendo development-hardware cost.
 - Steam and Microsoft Store commission rates; Google Play fee tiers beyond the page text; the standard Apple rate above US$1M.
@@ -723,37 +721,44 @@ Apple Developer Program fee waiver and App transfer criteria. Search summaries o
 Steamworks "Transferring Applications"; Microsoft Q&A threads on moving apps between accounts; Dun & Bradstreet Canada's D-U-N-S pages;
 Corporations Canada's glossary and by-law builder on directors.
 
+Publisher as a person, read 21 December 2026: `docs.xbox.com/home/onboarding` (modified 18 December) and `/publishing/game-publishing/overview`;
+`news.xbox.com/en-us/2026/12/02/making-easier-build-and-ship-games-xbox/`; a Microsoft Q&A user post on error 1003 (`learn.microsoft.com/en-us/answers/questions/6100997`);
+`register.playstation.net`; `developer.nintendo.com/faq`; `partner.steamgames.com/doc/gettingstarted/onboarding`; Play Console Help 13628312; Apple's App Store
+Connect help on EU trader requirements; `developer.amazon.com/docs/app-submission/identity-verification`; `dev.epicgames.com/docs/epic-games-store/get-started/get-started-steps/onboarding`.
+
 ## 12. Where we stopped on 20 December 2026, and how to resume
 
-The founder stopped the work here, to resume later. **Nothing is built, bought, signed in to or published; no store, engine or company account was
+The founder stopped the work on 20 December, to resume later, and settled the publisher on 21 December. **Nothing is built, bought, signed in to or published; no store, engine or company account was
 created by this work; nothing was done on the PlayStation or Xbox registrations.**
 
-### Choices made (the founder, in chat, 20 December 2026)
+### Choices made (the founder, in chat, 20 and 21 December 2026)
 
 | Choice | Decision |
 | --- | --- |
 | The game | A 3D digital edition of the printed Islam-o-polee |
 | Price | **Free** |
 | Engine | **Unity 6 with C#** (approved) |
-| Where | itch.io, Steam, PlayStation, Xbox, Nintendo, Apple (iPhone, iPad, Mac), Google Play, Amazon (Fire TV and Fire tablets), Windows and Mac downloads, and anywhere else |
+| Where | itch.io, Steam, Nintendo, Apple (iPhone, iPad, Mac), Google Play, Amazon (Fire TV and Fire tablets), Microsoft Store and Epic, Windows and Mac downloads, and anywhere else. PlayStation and Xbox parked |
+| Publisher | The founder, under personal accounts; no company or not-for-profit for now |
 | Players | 2 to 6 seats against computer Houses, several controllers on one console, and online |
 | Hosting | The founder hosts nothing; the design must still allow hosting |
 | Repository | `amado2k5/islam-museum-islam-o-polee`, private, working copy on the microSD |
 
 ### Still open (with the recommendation where there is one)
 
-1. **Publisher:** recommended to incorporate first and register every store as the organisation (section 5.2). **Not yet decided.**
+1. **PlayStation and Xbox:** leave them out, or research a publishing partner (section 5.2).
 2. Who pays the stores' fees, the Unity Pro licence and any online-service overage for a free game.
 3. Whether the game shows the honorific after "the Prophet".
 4. Whether the game repository becomes public.
-5. The state of the PlayStation and Xbox registrations Muse is handling.
-6. Whether the museum or founder has more than US$200,000 in funding or revenue (Unity Pro threshold).
-7. Whether the game carries a support link.
+5. Whether the museum or founder has more than US$200,000 in funding or revenue (Unity Pro threshold).
+6. Whether the game carries a support link (recommended: none, section 5.2).
 
 ### What to do first on resuming
 
+Since 21 December 2026 the build work is assigned to Devin and ChatGPT (`coordination/PROTOCOL.md` and issues in the game repository); do not start it twice.
+
 1. Read this section and section 0, then `boardgame/PROJECT-STATE.md`.
-2. Ask the founder for the publisher decision and the Muse registration status.
+2. Ask the founder about PlayStation and Xbox; nothing else waits on the publisher.
 3. If more than a few weeks have passed, re-read the fees, thresholds, review times, console rules and Godot's console status (sections 3 and 5).
 4. Start Phase 0 (section 6): the `board-geometry.json` exporter and the rules-pack builder in `boardgame/`; instrument the simulator to write traces;
    then the C# kernel in the game repository. None of this needs money or a sign-in.
