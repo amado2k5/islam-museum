@@ -532,6 +532,36 @@ The founder will not incorporate, or set up a not-for-profit, for now, and asked
 
 If it is revisited, a lawyer decides the form (federal or Ontario), and the founder licenses or assigns the game's rights to the new entity in writing.
 
+#### Console publishing partners (read 21 December 2026; nobody was contacted)
+
+A partner holds the console accounts, submits the build and is normally the name on the store (inference from how publishing works; confirm in the agreement).
+
+| Company | What its own page says | Terms shown | How to approach |
+| --- | --- | --- | --- |
+| Axyos Games (`axyosgames.com/porting-publishing-terms/`) | Ports and publishes indie games on PlayStation, Xbox and Switch; Unity and Unreal; looks for games with "clear commercial potential" | **60% base share to the developer, no upfront cost and no recoup; console rights only, the developer keeps the IP**; 3 to 6 months from handover | Submission form. The terms page describes its release experience on PC, VR and mobile and calls consoles its "primary focus"; its console record was not checked |
+| Ratalaika Games (`ratalaikagames.com/contact.php`) | Ports and publishes on all consoles | None shown | Email with a build |
+| eastasiasoft (`eastasiasoft.com/publish/`) | Publisher since 2007, over 200 titles; porting, submissions, localisation; strong in Asia and Japan | "Fair & competitive", no figure | Pitch form, which asks whether funding is needed |
+| Sometimes You (`sometimesyou.com/consoles/porting.html`) | Has ported and published games to PlayStation 4 and 5, Xbox and Switch | None shown | Not stated on the page |
+| indie.io (`indie.io/publishing`) | All three consoles, porting through Redhaven | "We earn when your game earns", no recoup; applying is free | Form |
+| QUByte Interactive (`qubyteinteractive.com`) | Porting, and a publishing branch for consoles | None shown | Contact form |
+
+No publisher of Islamic-culture or religious games for these consoles was found in one search (not proof that none exists).
+
+**The catch.** Every offer with terms is a **revenue share, and a free game has no revenue to share**. A partner would have to be paid a fee (no price found anywhere) or
+the console edition would have to be sold, which breaks "free", puts money in the founder's name and reopens point 3 above. Whether any of them would take a free game
+is **unknown until one is asked**. A partner also needs a licence over the name and artwork for the consoles, a content review of a religious-culture game, and a finished
+build to judge.
+
+**Recommendation: ship without PlayStation and Xbox.** Keep Nintendo, which takes a person. Once the PC build exists and people have played it, send one short, free
+enquiry to two or three of these (the founder sends it), asking only: would you publish a free game, at what fee, and what rights do you need? Do not design the game
+around consoles in the meantime beyond what controller play already requires.
+
+**The browser is not a substitute yet.** Unity's manual lists desktop and mobile browsers as supported for web builds, and names no console browser (via search). Whether the web
+build plays with a controller in the Xbox's browser is **untested**; it can only be settled on a console.
+
+Also read: the Microsoft Store shows the chosen **publisher display name** to customers (Microsoft's onboarding page, via search), and places hobby developers, whose
+publishing is not part of a trade or profession, in the Individual account.
+
 ### 5.3 Order of applying
 
 1. **Now, free:** the itch.io page for the slice (Windows, Mac, web), private until the founder publishes.
