@@ -214,3 +214,4 @@ the time of writing; live counts are always in `docs/coverage.md` and
 `api/v1/meta/coverage.json`.
 
 - [111. The board game: Islam-o-polee](111-board-game-islam-o-polee.md): the printed game, its state at The Game Crafter, and the printed addresses that never change.
+- [112. Islam-o-polee as a 3D digital game: analysis and plan](112-islam-o-polee-3d-digital-game-plan.md): the rules engine, the engine choice (Unity 6), the store-by-store plan, the first vertical slice and the separate game repository (a plan; nothing built or published).
