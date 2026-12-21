@@ -41,6 +41,8 @@ import FestivityFront from "./FestivityFront.astro";
 import DiveFront from "./DiveFront.astro";
 import UniversityFront from "./UniversityFront.astro";
 import SchoolFront from "./SchoolFront.astro";
+import TheoryFront from "./TheoryFront.astro";
+import { THEORY_IS_LIVE } from "../lib/theory";
 import { festRegistry, festPath } from "../../../scripts/festivities";
 const { lang, path } = Astro.props as { lang: Lang; path: string };
 // The "Dive in" banner (DiveFront) is shown only once DIVE's own host answers. DIVE is deployed apart from the
@@ -182,6 +184,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <div class="wrap">
         {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
         {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
+        {THEORY_IS_LIVE && <TheoryFront lang={lang} />}
       </div>
     </MuseumScene>
     <MuseumScene {lang} id="museum-today" label={T.nav.today} next="museum-time-browser" nextLabel={T.time_browser.x_name}>

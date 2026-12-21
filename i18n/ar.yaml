@@ -6,6 +6,7 @@ switch_to: English
 nav:
   university: التعليم الإسلامي المفتوح
   school: المدرسة
+  theory: النظرية
   wings_menu: الأجنحة
   explore_menu: استكشف
   more: المزيد
@@ -12103,6 +12104,15 @@ school:
   lede: "تتبّع خيطًا، ووازن ما تجده، واختبر أفكارك في الدراسات الإسلامية والقرآن والحديث والتاريخ الإسلامي واللغة العربية. المقررات باللغة الإنجليزية."
   go: "اكتشف المدرسة"
   note: "مدرسة مفتوحة من islam.museum، تُبنى مستقلةً عن المتحف. فيها مقررات للصفوف من الأول إلى الثاني عشر، بالإنجليزية، كتبها الذكاء الاصطناعي ولم يراجعها معلّم ولا عالم. لا تمنح شهادة ولا درجات مدرسية، ولا تطلب حسابًا."
+
+# The "Theory of Islam" banner on the landing page (TheoryFront.astro) and nothing else. The theory is a site of its
+# own (theory.islam.museum), in English only.
+theory:
+  eyebrow: "مجانًا · للجميع · خريطة تستكشفها بنفسك"
+  title: "نظرية الإسلام"
+  lede: "إحدى وثمانون فكرة مترابطة، تبدأ بما لا يقوم على شيء قبله وتنتهي بما يقوم على كل ما سبقه. شاهد الخريطة وهي تنمو، وتوقّف حيث تشاء، وانظر علامَ تقوم كل فكرة."
+  go: "استكشف النظرية"
+  note: "مشروع من islam.museum، أعدّته نماذج الذكاء الاصطناعي من المصادر، ولم يراجعه عالم. يبيّن كيف تقوم أجزاء الإسلام بعضها على بعض، ولا يحكم على صدق الدين، ولا يصدر أحكامًا شرعية."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

@@ -6,6 +6,7 @@ switch_to: العربية
 nav:
   university: Open Islamic Education
   school: School
+  theory: Theory
   wings_menu: Wings
   explore_menu: Explore
   more: More
@@ -13405,6 +13406,15 @@ school:
   lede: "Follow a clue, weigh what you find and test your ideas in Islamic Studies, Qur'an, Hadith, Islamic History and Arabic. The courses are in English."
   go: "Explore the school"
   note: "An open school from islam.museum, built apart from the museum. Courses for Grades 1 to 12, in English, written by AI and checked by no teacher or scholar. It awards no certificate or school credit and asks for no account."
+
+# The "Theory of Islam" banner on the landing page (TheoryFront.astro) and nothing else. The theory is a site of its
+# own (theory.islam.museum), in English only.
+theory:
+  eyebrow: "Free · Open to everyone · A map you can explore"
+  title: "The Theory of Islam"
+  lede: "Eighty-one connected ideas, from what rests on nothing to what rests on everything before it. Watch the map grow, stop anywhere, and see what each idea rests on."
+  go: "Explore the theory"
+  note: "A project of islam.museum, made by AI models from the sources; no scholar has reviewed it. It shows how the parts of Islam rest on one another. It does not judge whether the religion is true, and it gives no religious rulings."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

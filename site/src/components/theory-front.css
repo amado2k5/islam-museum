@@ -1,0 +1,45 @@
+/* "The Theory of Islam": the third full-width banner on the landing page, right below the school's (TheoryFront.astro).
+   Written into the landing page only, never into the shared stylesheet, which is inlined into every page. It keeps the
+   measures of the other two banners (width, height, radius, type scale, the pill). Its ground is the deep blue of the
+   theory's own site in both themes, since the map is drawn in light. */
+.thf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.thf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, #0f3446, #071b27 70%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.thf-scene { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%; }
+[dir="rtl"] .thf-scene { transform: scaleX(-1); }
+.thf-lines { opacity: .5; transition: opacity .45s; }
+.thf-bark { opacity: .85; transition: opacity .45s; }
+.thf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 52%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.thf-eyebrow { color: #e3bd68; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .thf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.thf-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .thf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.thf-lede { max-width: 32rem; color: #d3dfe2; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .thf-lede { font-family: var(--ar-body); line-height: 1.7; }
+.thf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #e3bd68; border-radius: 999px; background: #e3bd68; color: #10222b; font-size: 1.08rem; font-weight: 600; }
+.thf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.thf-box:hover, .thf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .16), 0 28px 54px -24px rgba(10, 37, 51, .7); }
+.thf-box:hover .thf-lines, .thf-box:focus-visible .thf-lines { opacity: .95; }
+.thf-box:hover .thf-bark, .thf-box:focus-visible .thf-bark { opacity: 1; }
+.thf-box:hover .thf-go, .thf-box:focus-visible .thf-go { background: #fff3d6; }
+.thf-box:hover .thf-go .flip, .thf-box:focus-visible .thf-go .flip { translate: 5px 0; }
+[dir="rtl"] .thf-box:hover .thf-go .flip, [dir="rtl"] .thf-box:focus-visible .thf-go .flip { translate: -5px 0; }
+.thf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.thf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the map below them, at one height, so a longer translation makes the box
+     taller and never runs into the picture. */
+  .thf { width: auto; margin: 1.4rem 0 0; }
+  .thf-box { min-height: 0; border-radius: 14px; }
+  .thf-scene { inset: auto 0 0; height: 170px; }
+  .thf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 186px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .thf-box, .thf-lines, .thf-bark, .thf-go .flip { transition: none; }
+  .thf-box:hover, .thf-box:focus-visible { transform: none; }
+  .thf-box:hover .thf-go .flip, .thf-box:focus-visible .thf-go .flip, [dir="rtl"] .thf-box:hover .thf-go .flip, [dir="rtl"] .thf-box:focus-visible .thf-go .flip { translate: none; }
+}
+html[data-motion="reduce"] :is(.thf-box, .thf-lines, .thf-bark, .thf-go .flip) { transition: none; }
+html[data-motion="reduce"] .thf-box:hover, html[data-motion="reduce"] .thf-box:focus-visible { transform: none; }
+html[data-motion="reduce"] .thf-box:hover .thf-go .flip, html[data-motion="reduce"] .thf-box:focus-visible .thf-go .flip { translate: none; }
+@media (forced-colors: active) { .thf-box { border: 1px solid CanvasText; } .thf-scene { display: none; } .thf-go { border-color: LinkText; } }
+@media print { .thf { display: none; } }
