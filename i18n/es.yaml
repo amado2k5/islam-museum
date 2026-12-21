@@ -6,6 +6,7 @@ switch_to: العربية
 nav:
   university: Educación islámica abierta
   school: Escuela
+  theory: Teoría
   wings_menu: Alas
   explore_menu: Explorar
   more: Más
@@ -13821,6 +13822,15 @@ school:
   lede: "Sigue una pista, sopesa lo que encuentras y pon a prueba tus ideas en Estudios Islámicos, Corán, Hadiz, Historia Islámica y Árabe. Los cursos están en inglés."
   go: "Explorar la escuela"
   note: "Una escuela abierta de islam.museum, construida aparte del museo. Hay cursos de 1.º a 12.º grado, en inglés, escritos por una IA y que ningún docente ni especialista ha comprobado. No otorga certificados ni créditos escolares y no pide ninguna cuenta."
+
+# The "Theory of Islam" banner on the landing page (TheoryFront.astro) and nothing else. The theory is a site of its
+# own (theory.islam.museum), in English only.
+theory:
+  eyebrow: "Gratis · Abierta a todos · Un mapa para explorar"
+  title: "La teoría del islam"
+  lede: "Ochenta y una ideas conectadas, desde la que no se apoya en nada hasta la que se apoya en todas las anteriores. Mira crecer el mapa, detente donde quieras y descubre en qué se apoya cada idea. Por ahora, el sitio está en inglés y en árabe."
+  go: "Explorar la teoría"
+  note: "Un proyecto de islam.museum, hecho por modelos de IA a partir de las fuentes; ningún especialista lo ha revisado. Muestra cómo las partes del islam se apoyan unas en otras. No juzga si la religión es verdadera ni emite dictámenes religiosos."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
