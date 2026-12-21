@@ -140,7 +140,11 @@ resume.** Nothing is built, bought, signed in to or published.
 - **Repository:** `amado2k5/islam-museum-islam-o-polee` (private, README only), working copy
   `/Volumes/exmicroSD/islam-museum-workspaces/islam-museum-islam-o-polee`. This folder stays the single source of the
   rules data, the rulebook and the simulator.
-- **Open:** PlayStation and Xbox (leave out, or find a publishing partner), who pays the fees, the honorific, repository
+- **Decided, 21 December 2026:** launch without PlayStation and Xbox.
+- **Decided, 21 December 2026:** publish **only where it costs nothing**: web, Windows, Mac and Linux on itch.io, the Microsoft
+  Store, Amazon (Fire) and Samsung Galaxy Store. Steam, Epic, Apple, Google Play and Nintendo are out (plan section 5.0,
+  which overrides the platform list above).
+- **Open:** who pays the fees, the honorific, repository
   visibility, the Unity US$200,000 threshold, a support link.
 - **Next:** the board-geometry exporter and rules-pack builder here, simulator traces, then the C# rules kernel.
   Since 21 December 2026 the build work is assigned to Devin and ChatGPT (`coordination/PROTOCOL.md` and issues in the game repository); do not start it twice.
