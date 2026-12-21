@@ -17,6 +17,7 @@ export const COURSE_BOOKS = {
     title: 'ARB102 Arabic II — Complete course',
     author: 'Ahmed Abdel Aal',
     lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb102-arabic-ii-complete-course/ebook/product-v8ewpd2.html'],
       ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb102-arabic-ii-complete-course/paperback/product-95rwwe4.html'],
     ],
   },
