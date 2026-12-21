@@ -57,18 +57,18 @@ steps:
       - type: source
         ref: "h:bukhari-6061"
         teach: |
-          A report in Sahih al-Bukhari (number 6061), narrated by Abu Bakrah, speaks of praising a man too much: you have cut your friend's neck. If you must praise, and see that he is so, say you think he is so, for no one can declare anyone pure before Allah.
+          A report in Sahih al-Bukhari (number 6061), narrated by Abu Bakrah, reports Prophet Muhammad speaking to a man who praised another — he said the speaker had cut his friend's neck. This is the same report as Bukhari 2662, which does not say the praise was too much. If you must praise, and see that he is so, say you think he is so, for no one can declare anyone pure before Allah.
       - type: text
         text: |
-          Look at what happens in each. In 6062, Abu Bakr speaks about his own wrapper, and Prophet Muhammad answers him to his face with a good word about him: he is not one who does it out of pride. In 6061 the concern is praise that goes too far. The two reports do not describe the same act. Whether and how they fit is what commentators explain.
+          Look at what happens in each. In 6062, Abu Bakr speaks about his own wrapper, and Prophet Muhammad answers him to his face with a good word about him: he is not one who does it out of pride. In 6061 a man praised another and was warned (the same report as 2662); whether excess is the concern is what commentators discuss. The two reports do not describe the same act. Whether and how they fit is what commentators explain.
       - type: text
         text: |
-          Huda's report does not remove Tariq's warning. It shows that a kind word spoken to someone is not the same thing as praise that goes too far. A careful reader can hold both reports at once and say what each one is about. Deciding how they fit in general is a further step, and the next lesson looks at what commentators say.
+          Huda's report does not remove Tariq's warning. It shows that a kind word spoken to someone is not the same thing as the praise warned about in 6061. A careful reader can hold both reports at once and say what each one is about. Deciding how they fit in general is a further step, and the next lesson looks at what commentators say.
       - type: example
         title: A worked example
         setup: "Compare two features of each report."
         moves:
-          - { label: Who started it, text: "In 6062, Abu Bakr spoke about his wrapper. In 6061, the report is about praising a man too much." }
+          - { label: Who started it, text: "In 6062, Abu Bakr spoke about his wrapper. In 6061, a man praised another (the same report as 2662)." }
           - { label: What was said, text: "6062 answers one point about one man. 6061 warns about excess." }
 
   - id: try
@@ -141,7 +141,7 @@ steps:
 
 recall:
   - { id: hd-g11.u6.l22.r1, q: "What did Prophet Muhammad say to Abu Bakr in report 6062?", a: "That he was not one of those who drag garments out of pride." }
-  - { id: hd-g11.u6.l22.r2, q: "Why is it too quick to say 6062 and 6061 clash?", a: "They speak of different acts: answering one man about his wrapper, and praising a man too much." }
+  - { id: hd-g11.u6.l22.r2, q: "Why is it too quick to say 6062 and 6061 clash?", a: "They speak of different acts: answering one man about his wrapper, and a man praising another, warned in 6061 (the same report as 2662)." }
 
 paper:
   title: Without a screen

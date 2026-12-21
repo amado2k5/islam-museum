@@ -92,7 +92,7 @@ steps:
               id: loose
               prompt: Which sentence stays truthful about the frame?
               options:
-                - { id: unknown, text: "\"I do not know whether it was loose before.\"", correct: true, feedback: "Yes. It marks the limit of what he knows." }
+                - { id: unknown, text: "\"It must have been loose, or it would not have broken.\"", correct: true, feedback: "Yes. It marks the limit of what he knows." }
                 - { id: loose, text: "\"It was probably loose anyway.\"", feedback: "This helps his friend with something he has not seen." }
               unsure: "Did Tariq check the frame before it broke?"
               hint: "Ask what Tariq saw with his own eyes."

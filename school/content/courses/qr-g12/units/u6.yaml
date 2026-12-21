@@ -109,7 +109,7 @@ investigation:
             prompt: "Another one. A reader asks why your page does not call one side mistaken. Which reply is best?"
             options:
               - { id: not, text: "What I read does not show that either is mistaken.", correct: true, feedback: "Yes. A verdict would need support you do not have." }
-              - { id: rude, text: "Because no view about any verse can ever be mistaken.", feedback: "Some views can be mistaken. You have not shown it for these." }
+              - { id: rude, text: "Because no view can be mistaken.", feedback: "Some views can be mistaken. You have not shown it for these." }
               - { id: fear, text: "Because taking a position is always impolite in study.", feedback: "Positions can be stated politely. The question is what supports them." }
   product: "About 120 words on the good tree, with names, one explained reason and one open point."
   self_check:
@@ -208,7 +208,7 @@ checks:
         options:
           - { id: own, text: "Each holder would recognise their view.", correct: true, feedback: "Yes. That is the test." }
           - { id: equal, text: "Both get exactly the same number of words.", feedback: "Equal length can still misstate a view." }
-          - { id: none, text: "It mentions no names and no preferences.", feedback: "Names and preferences help a reader check." }
+          - { id: none, text: "It names nobody.", feedback: "Names and preferences help a reader check." }
         unsure: "Think of reading it as the other side."
         hint: "Ask who should be able to agree with the description."
       - id: qr-g12.u6.cb.3

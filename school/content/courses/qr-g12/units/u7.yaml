@@ -95,7 +95,7 @@ investigation:
             options:
               - { id: heard, text: "Note that the friend heard it, not that it was right.", correct: true, feedback: "Yes. It records who listened and does not claim a judgement the friend may not be able to make." }
               - { id: sign, text: "Accept the signature as proof that every entry is correct.", feedback: "A friend's liking or signature is not a qualified check." }
-              - { id: forbid, text: "Never let anyone but a teacher hear any of his practice.", feedback: "A friend may listen; the record only has to say what that means." }
+              - { id: forbid, text: "Let only a teacher hear his practice.", feedback: "A friend may listen; the record only has to say what that means." }
   product: "A rewritten entry, a three-week plan with review days and one question for a teacher."
   self_check:
     - "My rewritten line claims only what happened."
@@ -117,7 +117,7 @@ checks:
         options:
           - { id: five, text: "Passage, date, practised, noticed, who listened.", correct: true, feedback: "Yes. These let a later reader see what happened." }
           - { id: mark, text: "Passage, date, practised, a friend's verdict, signature.", feedback: "A verdict and a signature do not record what was noticed, and may claim a judgement nobody can make." }
-          - { id: copy, text: "Passage, date, practised, noticed, how good it was.", feedback: "It drops who listened and adds a judgement the page cannot support." }
+          - { id: copy, text: "Passage, date, practised, noticed, quality.", feedback: "It drops who listened and adds a judgement the page cannot support." }
         unsure: "What would you want to know a month later?"
         hint: "Look for the list that records events."
       - id: qr-g12.u7.ca.2
@@ -206,7 +206,7 @@ checks:
         prompt: "Which statement keeps to what this verse says?"
         options:
           - { id: ask, text: "Ask those of the Remembrance if you do not know.", correct: true, feedback: "Yes. Using it for finding a teacher is a further step." }
-          - { id: recite, text: "Recite only before a teacher who has been trained.", feedback: "The verse does not mention reciting or training." }
+          - { id: recite, text: "Recite only before a trained teacher.", feedback: "The verse does not mention reciting or training." }
           - { id: pay, text: "Ask a qualified teacher about anything you do not know.", feedback: "That is a wider use; the words name the followers of the Remembrance." }
         unsure: "Who does the verse tell hearers to ask?"
         hint: "Keep to the words of the verse."

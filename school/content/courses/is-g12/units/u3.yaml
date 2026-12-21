@@ -10,7 +10,7 @@ likely_error: "Thinking a verse gives a scientific fact about pollution or settl
 repair: "Say what the verse says. Then say what evidence and whose expertise a practical question also needs, and mark your own step as yours."
 summary_points:
   - "Qur'an 55:7-9 speaks of keeping the measure, and 7:31 of eating and drinking without being prodigal. Applying them to the environment is your own step."
-  - "The report in Sahih al-Bukhari 2363 speaks of reward for every living creature. A kind act toward an animal should also be safe."
+  - "In Sahih al-Bukhari 2363, narrated by Abu Hurayrah, a man gave water to a thirsty dog, and Prophet Muhammad said there is reward for every living creature. A kind act toward an animal should also be safe."
   - "A motive to care is not evidence about a cause. Trace a claim to its origin."
   - "A small change needs a count before, one change, the same count after and a stated limit."
 key_visual: is-g12-u3-three-layers
@@ -118,7 +118,7 @@ checks:
         kind: recall
         rationale: "Recall of the report of the thirsty dog, from lesson 10."
         type: choice
-        prompt: "In the report in Sahih al-Bukhari (number 2363), what did Prophet Muhammad say when asked about caring for animals?"
+        prompt: "In the report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, what did Prophet Muhammad say when asked about caring for animals?"
         options:
           - { id: every, text: "There is a reward for every living creature.", correct: true, feedback: "Yes. This answers the question about animals." }
           - { id: thirst, text: "There is a reward only for giving water to dogs.", feedback: "The reply speaks of every living creature." }

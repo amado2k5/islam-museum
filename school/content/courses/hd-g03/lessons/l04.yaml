@@ -140,7 +140,7 @@ steps:
         text: It is a person.
         feedback: Look again. It is not a name.
     retry:
-      prompt: A card says Umar told Sahih al-Bukhari report 1. Who is the narrator?
+      prompt: A card says umar is the narrator of report 1 in Sahih al-Bukhari. Who is the narrator?
       options:
       - id: umar
         text: Umar

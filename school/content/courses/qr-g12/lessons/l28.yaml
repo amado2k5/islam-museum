@@ -30,7 +30,7 @@ steps:
         prompt: Whom should Sami ask to check his recitation?
         options:
           - { id: teacher, text: "The class teacher, after checking with his aunt.", correct: true, feedback: "Yes. A trusted adult knows the teacher, the class is open to others, and the teacher can judge." }
-          - { id: friend, text: "The friend, who has heard him often and is honest.", feedback: "An honest friend can encourage, but may not be able to judge correctness." }
+          - { id: friend, text: "The friend, who is honest.", feedback: "An honest friend can encourage, but may not be able to judge correctness." }
           - { id: online, text: "The stranger, who offers the most personal attention.", feedback: "Sami does not know this person, and private contact with a stranger is not safe." }
         unsure: "Two questions help: can this person judge, and is this a safe way to meet?"
         hint: "Weigh both skill and safety."
@@ -119,7 +119,7 @@ steps:
           prompt: Why is that the best step?
           options:
             - { id: heard, text: "The teacher heard her and knows what was meant.", correct: true, feedback: "Yes. That is the knowledge she lacks." }
-            - { id: polite, text: "A question shows the teacher that she is polite.", feedback: "It may, but the reason is to find out what to change." }
+            - { id: polite, text: "It shows she is polite.", feedback: "It may, but the reason is to find out what to change." }
             - { id: blame, text: "Any mistake will then be the teacher's to answer for.", feedback: "Asking is not about moving blame. Practice is still hers." }
         unsure: "Who in this story knows what 'verse 2' was about?"
         hint: "Ask who heard the recitation."

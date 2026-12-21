@@ -277,10 +277,10 @@ checks:
         correct: true
         feedback: Yes. Each name has its own job.
       - id: swap1
-        text: 'Speaker: al-Bukhari. Narrator: Abu Hurayrah. Collector: Prophet Muhammad.'
+        text: 'Speaker: al-Bukhari. Narrator: Abu Hurayrah. Collector: Jarir ibn Abdullah.'
         feedback: The speaker and collector are swapped.
       - id: swap2
-        text: 'Speaker: Abu Hurayrah. Narrator: Prophet Muhammad. Collector: al-Bukhari.'
+        text: 'Speaker: Abu Hurayrah. Narrator: Jarir ibn Abdullah. Collector: al-Bukhari.'
         feedback: The speaker and narrator are swapped.
       unsure: Ask who taught, who passed it on and who made the book.
       hint: Check each job one at a time.

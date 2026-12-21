@@ -31,7 +31,7 @@ steps:
         options:
           - { id: fix, text: "Correct the card and note what she changed and why.", correct: true, feedback: "Yes. The reader gets the truth, and she keeps a record of what she learned." }
           - { id: leave, text: "Leave it, because a finished piece should not be reopened.", feedback: "The mistake would still mislead a reader." }
-          - { id: all, text: "Throw the pathway away and begin again on a new theme.", feedback: "One card needs repair. The rest of the work still stands." }
+          - { id: all, text: "Throw it away and start again.", feedback: "One card needs repair. The rest of the work still stands." }
         unsure: "Who might be misled by that card?"
         hint: "Think about what the next reader will believe."
 
@@ -117,13 +117,13 @@ steps:
         prompt: "After a friend's comment, Anas changes the order of two stops. What should he record?"
         options:
           - { id: both, text: "The new order, the reason, and that a friend raised it.", correct: true, feedback: "Yes. It records the change honestly, including where the idea came from." }
-          - { id: mine, text: "The new order, written as if he had planned it that way.", feedback: "That hides the help and the change." }
+          - { id: mine, text: "The new order, as if planned that way.", feedback: "That hides the help and the change." }
           - { id: only, text: "Only the friend's comment, leaving the old order in place.", feedback: "He did change the order, so the record should say so." }
         reason:
           prompt: Why record it this way?
           options:
             - { id: trace, text: "A reader can see how and why the work developed.", correct: true, feedback: "Yes. It is also fair to the friend." }
-            - { id: long, text: "A longer record is always a better piece of work.", feedback: "Length is not the aim." }
+            - { id: long, text: "Longer is always better.", feedback: "Length is not the aim." }
             - { id: blame, text: "The friend then answers for any fault in the order.", feedback: "Anas chose to make the change. It is his work." }
         unsure: "What happened, step by step?"
         hint: "Ask who suggested, who decided and why."

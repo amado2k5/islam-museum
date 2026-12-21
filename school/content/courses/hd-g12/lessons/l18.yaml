@@ -65,7 +65,7 @@ steps:
         setup: "Amira writes what she can and cannot say about 2318."
         moves:
           - { label: Seen, text: "No Companion is named in this chain." }
-          - { label: Stated, text: "Ahmad Shakir's recorded remark mentions other supports." }
+          - { label: Stated, text: "Al-Albani's recorded label is sound; no reason for it is given in what I read." }
           - { label: Not known, text: "Why Zubayr Ali Zai calls it weak is not given in what I read." }
 
   - id: try
@@ -83,8 +83,8 @@ steps:
           - { id: one, text: "Al-Tirmidhi knows 2317 from Abu Salamah only by this route.", category: given, feedback: "This is his own remark." }
           - { id: comp, text: "The chain of 2318 names no Companion.", category: given, feedback: "The report's chain as cited stops with a later man." }
           - { id: why, text: "Zubayr Ali Zai calls 2318 weak because no Companion is named.", category: guess, feedback: "It may sound likely, but the record gives the label and not this reason." }
-          - { id: supp, text: "Ahmad Shakir calls 2318 sound because of other supports.", category: given, feedback: "His recorded label means sound through other supports; what they are and how he weighed them was not read." }
-          - { id: same, text: "Al-Albani had the same reason as Ahmad Shakir.", category: guess, feedback: "The same label does not show the same reason." }
+          - { id: supp, text: "Al-Albani calls 2318 sound, as recorded in the dataset.", category: given, feedback: "The label is recorded there; his reasons were not read." }
+          - { id: same, text: "Al-Albani called 2318 sound because no Companion is named.", category: guess, feedback: "The record gives his label, not this reason." }
         hint: "Ask: was this written down, or did someone fill a gap?"
 
   - id: repair

@@ -31,7 +31,7 @@ investigation:
           id: cards
           prompt: Open each card and note the narrator.
           clues:
-            - { id: a, label: Muslim 2024 and 2025, reveal: "Prophet Muhammad warned against drinking while standing (reports from Anas ibn Malik and Abu Said al-Khudri)." }
+            - { id: a, label: Muslim 2024 and 2025, reveal: "Prophet Muhammad forbade drinking while standing (reports from Anas ibn Malik and Abu Said al-Khudri)." }
             - { id: b, label: Bukhari 1637, reveal: "Ibn Abbas gave Prophet Muhammad Zamzam water and he drank it standing. Asim, who passes the report on, adds that Ikrimah swore Prophet Muhammad was on a camel that day." }
             - { id: c, label: Bukhari 5615, reveal: "Ali drank standing, said some people dislike this, and said he had seen Prophet Muhammad do as he had done." }
         - type: sort
@@ -160,7 +160,7 @@ checks:
         kind: recall
         rationale: "Recall of the warning reports."
         type: choice
-        prompt: "Which pair of reports warns against drinking while standing?"
+        prompt: "Which pair of reports forbids drinking while standing?"
         options:
           - { id: m, text: "Sahih Muslim 2024 and 2025.", correct: true, feedback: "Yes." }
           - { id: b, text: "Sahih al-Bukhari 1637 and 5615.", feedback: "These two speak of drinking while standing." }

@@ -45,7 +45,7 @@ investigation:
           options:
             - { id: mine, text: "Two verses I chose on the theme of speech", correct: true, feedback: "Yes. It owns the choice and gives the size of the page." }
             - { id: main, text: "The Qur'an's main verses on the theme of speech", feedback: "Nothing on the page shows which verses are main ones." }
-            - { id: all, text: "All that believers need to know about speech", feedback: "Two verses cannot support a claim this large." }
+            - { id: all, text: "All believers need on speech", feedback: "Two verses cannot support a claim this large." }
           unsure: "How many verses did he put down, and who picked them?"
           hint: "Compare each heading with what is actually on the page."
     - id: around
@@ -77,14 +77,14 @@ investigation:
           options:
             - { id: need, text: "Ibn Kathir and al-Qurtubi: do not raise the voice beyond need.", correct: true, feedback: "Yes. Both are named and the limit, beyond need, is kept." }
             - { id: never, text: "All scholars teach that a raised voice is always wrong for anyone.", feedback: "This keeps the unsupported agreement and drops the words beyond need." }
-            - { id: mine, text: "The verse shows that I should never raise my voice, as I see it.", feedback: "It turns a named explanation into a personal rule and states it too strongly." }
+            - { id: mine, text: "I should never raise my voice, as I see it.", feedback: "It turns a named explanation into a personal rule and states it too strongly." }
           unsure: "Who said what, and how far does it reach?"
           hint: "Check the names and the strength of each claim."
           retry:
             prompt: "Another one. A line says, \"Commentators agree that 33:70 is about truthful speech alone.\" Ma'arif says the key word joins truth, accuracy, seriousness and softness. What is fair?"
             options:
               - { id: name, text: "Ma'arif reads the word as joining several qualities, truth among them.", correct: true, feedback: "Yes. It names the reader and keeps the breadth of the explanation." }
-              - { id: keep, text: "Keep it, since truth is one of the qualities that the reading includes.", feedback: "Including truth is not the same as being about truth alone." }
+              - { id: keep, text: "Keep it unchanged, since truth alone is the whole meaning.", feedback: "Including truth is not the same as being about truth alone." }
               - { id: drop, text: "Say the verse has no settled meaning, so nothing can be reported.", feedback: "A named explanation can be reported without settling everything." }
         - type: teachback
           id: rewrite-page
@@ -116,7 +116,7 @@ checks:
         options:
           - { id: tsc, text: "Translation, selection and context.", correct: true, feedback: "Yes. Each points to something a reader can check." }
           - { id: agl, text: "Age, grammar and length of the passage.", feedback: "These were not the three limits of the lesson." }
-          - { id: mmf, text: "Memory, mood and favourite passages.", feedback: "A reader's feelings may matter, but these were not the limits named." }
+          - { id: mmf, text: "Memory, mood, favourites.", feedback: "A reader's feelings may matter, but these were not the limits named." }
         unsure: "Think about the language, the choosing and the surroundings."
         hint: "Ask what stands between your page and everything the text says."
       - id: qr-g12.u1.ca.2
@@ -165,7 +165,7 @@ checks:
         options:
           - { id: who, text: "Who chose the verses and the heading, and on what rule?", correct: true, feedback: "Yes. It brings the hidden choice into view." }
           - { id: size, text: "Why are the verses printed in such small letters on the leaflet?", feedback: "Print size says nothing about who chose." }
-          - { id: order, text: "Why did the leaflet not print the verses in number order?", feedback: "Order is a smaller matter than who selected and why." }
+          - { id: order, text: "Why not print them in number order?", feedback: "Order is a smaller matter than who selected and why." }
         unsure: "Something is presented as given. What has been left unsaid?"
         hint: "Look behind the heading."
   b:
@@ -233,7 +233,7 @@ checks:
         prompt: "A friend shows a list titled \"Seven verses that define patience in Islam\". What is the most useful reply?"
         options:
           - { id: ask, text: "Say it is a chosen list, and ask by what rule it was made.", correct: true, feedback: "Yes. It welcomes the list and tests what it claims." }
-          - { id: accept, text: "Accept it, because seven verses are enough to define a word.", feedback: "No number of chosen verses defines a word on its own." }
+          - { id: accept, text: "Accept it: seven verses define a word.", feedback: "No number of chosen verses defines a word on its own." }
           - { id: reject, text: "Reject it, because no theme can ever be studied in the Qur'an.", feedback: "Themes can be studied if the study says what it is." }
         unsure: "Is the word define a claim that the verses themselves make?"
         hint: "Look at what the title claims and who could have made it."

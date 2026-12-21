@@ -136,7 +136,7 @@ steps:
             - { id: wait, text: "Say nothing, since the cat is not yours to think about.", feedback: "A short message costs little and may matter." }
 
 recall:
-  - { id: is-g12.u3.l10.r1, q: "In the report in Sahih al-Bukhari (number 2363), what did Prophet Muhammad say when asked about reward in caring for animals?", a: "That there is a reward for every living creature." }
+  - { id: is-g12.u3.l10.r1, q: "In the report in Sahih al-Bukhari (number 2363), narrated by Abu Hurayrah, what did Prophet Muhammad say when asked about reward in caring for animals?", a: "That there is a reward for every living creature." }
   - { id: is-g12.u3.l10.r2, q: "What does Qur'an 6:38 call the animals and birds?", a: "Peoples like you, who will be gathered to their Lord." }
 
 paper:

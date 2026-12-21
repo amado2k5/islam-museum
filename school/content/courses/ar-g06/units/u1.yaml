@@ -173,7 +173,7 @@ checks:
         type: choice
         prompt: "A new card says {w:nazara}, he looked. A friend reads it from the left and says ra, za, na. What is the careful reply?"
         options:
-          - { id: right, text: "\"Start at the right. The first sound is na, then za, then ra.\"", correct: true, feedback: "Yes. The first letter of an Arabic word is at the right." }
+          - { id: right, text: "\"Start at the right. The first sound is na, then ẓa, then ra.\"", correct: true, feedback: "Yes. The first letter of an Arabic word is at the right." }
           - { id: left, text: "\"You are right. Arabic words are read from the left, like English ones.\"", feedback: "Arabic runs the other way. Which end holds the first letter?" }
           - { id: marks, text: "\"The order is fine. Only the small marks are read from the right.\"", feedback: "The marks belong to their letters, and the letters themselves run from the right." }
         unsure: "Which end of an Arabic word comes first?"

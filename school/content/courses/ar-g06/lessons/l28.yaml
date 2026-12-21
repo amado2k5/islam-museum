@@ -109,7 +109,7 @@ steps:
         evidence: independent
         prompt: How should the label be changed?
         options:
-          - { id: split, text: "Say it is a clay lamp, and say separately that 67:5 uses a form of the same word.", correct: true, feedback: "Yes. The first sentence is about the object. The second is about the word. The verse speaks of lamps in the world's heaven." }
+          - { id: split, text: "Say it is a clay lamp in our museum, and say separately that Qur’an 67:5 uses a form of the same word for the lamps of the world’s heaven; our lamp is not one of those lamps.", correct: true, feedback: "Yes. The first sentence is about the object. The second is about the word. The verse speaks of lamps in the world's heaven." }
           - { id: keep, text: "Keep it, because miṣbāḥun and bi-maṣābīḥa are forms of one word for a lamp.", feedback: "The words are linked, but the verse places its lamps in the world's heaven. A clay lamp on a table is not one of them." }
           - { id: drop, text: "Remove the word miṣbāḥun, because it may only be used when reading the Qur'an.", feedback: "Nothing shows that. miṣbāḥun is an ordinary word for a lamp, and a label may use it." }
         unsure: "Read the teaching note on 67:5 again. Where are its lamps?"

@@ -42,10 +42,10 @@ steps:
         text: |
           The museum's short record of the Shaykh Lutfallah Mosque says Shah Abbas had it built in Isfahan and gives the year 1619. It is small, has a dome and no minaret, and the colours of the dome change with the daylight. A tunnel-like entrance leads the visitor from the square to the space under the dome.
 
-          The record says it was a private royal prayer hall and not a *congregational mosque*. It also says historians regard it as the most delicate Safavid architecture, but it does not name those historians. The record is a draft, and its only source is Wikidata, an open database that anyone can edit.
+          The record says it was a private royal prayer hall and not a *congregational mosque*. It also says historians regard it as the most delicate Safavid architecture, but it does not name those historians. The record is attributed here, and its only source is Wikidata, an open database that anyone can edit.
       - type: text
         text: |
-          Archnet, an online archive of architecture, puts the mosque at the centre of the east side of the square. It says the mosque was built in 1617-18 and was named in 1622 after Shaykh Lutfallah, a scholar. Its page names no architect.
+          Archnet, an online archive of architecture, puts the mosque at the centre of the east side of the square. It says the mosque was built in 1617-18 and was named in 1622 after Shaykh Lutfallah, a scholar. Its inscriptions name the architect Muhammad Riza ibn Husayn Banna Isfahani, and the calligrapher Ali Riza Abbasi (with Baqir Banna also named for inscription work). Keep the roles apart — architect, calligrapher and patron are not the same job.
       - type: gloss
         term: congregational
       - type: gloss
@@ -54,7 +54,7 @@ steps:
         text: |
           A second record gives a different date. The museum's page on Isfahan, citing the Encyclopaedia of Islam, says this mosque was begun in 1603. The two need not clash: 1619 may mark a later point, such as completion. But the short record does not say what its year marks, so that is a guess.
 
-          The museum's short record is an example of incomplete documentation: it names no architect and no craftworker, and it does not say what its year marks. That is a *gap*. It is not a feature of the mosque, and not proof that nobody signed the work.
+          The museum's short record is an example of incomplete documentation: it does not name the architect or calligraphers whom the inscriptions name, and it does not say what its year marks. That is a *gap*. It is not a feature of the mosque, and not proof that nobody signed the work.
       - type: source
         ref: "q:17:36"
         teach_heading: A habit for claims
@@ -93,7 +93,7 @@ steps:
           - { id: minaret, text: "The mosque has no minaret.", category: said, feedback: "The short record says so." }
           - { id: private, text: "It was a private royal prayer hall.", category: said, feedback: "The short record says so. It is a report from a weak source, and you can say that." }
           - { id: why, text: "The exact reason no minaret was built.", category: not, feedback: "The private use may be related, but no record used here states the reason." }
-          - { id: arch, text: "The name of its architect.", category: not, feedback: "The pages used here name none." }
+          - { id: arch, text: "The names of the tile makers who laid every tile.", category: not, feedback: "The pages used here name none." }
           - { id: begun, text: "One record says it was begun in 1603.", category: said, feedback: "This is reported, with its source." }
           - { id: side, text: "It stands on the east side of the square.", category: said, feedback: "Archnet reports this. The museum's short record does not say." }
         hint: "Look for the sentence in the reading that says it. If you find none, it is not settled here."

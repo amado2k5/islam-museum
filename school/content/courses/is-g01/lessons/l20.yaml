@@ -47,7 +47,7 @@ steps:
     minutes: 2
     blocks:
       - type: story
-        text: Each card is only a reminder. The bubble reminds us of shahada. The mat reminds us of salah. The jar reminds us of zakat. The sunset reminds us of fasting. The bag reminds us of Hajj.
+        text: Each card is only a reminder. The bubble reminds us of shahada. The mat reminds us of salah. The jar reminds us of zakat. The dates and cup remind us of fasting. They are the meal at sunset. That meal ends the fast. The bag reminds us of Hajj.
       - type: gloss
         term: reminder
       - type: source
@@ -88,7 +88,7 @@ steps:
       - type: choice
         id: own
         evidence: independent
-        prompt: The sunset card reminds us of what?
+        prompt: The dates-and-cup card reminds us of what?
         options:
           - id: fasting-in-ramadan
             text: Fasting in Ramadan
@@ -114,7 +114,7 @@ steps:
               feedback: The jar reminds us of zakat.
             - id: fasting
               text: Fasting
-              feedback: The sunset card reminds us of fasting.
+              feedback: The dates-and-cup card reminds us of fasting.
   - id: my-work
     title: My work
     minutes: 1

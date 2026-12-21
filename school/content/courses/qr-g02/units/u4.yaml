@@ -135,7 +135,7 @@ checks:
     - id: qr-g02.u4.ca.4
       goal: qr-g02.u4.o4
       kind: apply
-      rationale: Checks follow the numbered words of verse one.
+      rationale: Checks follow the words of verse one from right to left.
       type: choice
       prompt: You feel unsure in the morning. What helps?
       options:
@@ -220,7 +220,7 @@ checks:
     - id: qr-g02.u4.cb.4
       goal: qr-g02.u4.o4
       kind: apply
-      rationale: Checks follow the numbered words of verse one.
+      rationale: Checks follow the words of verse one from right to left.
       type: choice
       prompt: A road is near. What is safe?
       options:

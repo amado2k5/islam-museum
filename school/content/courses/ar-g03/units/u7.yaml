@@ -213,7 +213,7 @@ checks:
       rationale: Matching huwa to He in a second verse.
       show: q:67:14
       type: choice
-      prompt: "The verse is about Allah. Its Arabic has {w:huwa}. Find the second He. Which English word matches huwa?"
+      prompt: "The verse is about Allah. Its Arabic has {w:huwa}. Find huwa in the Arabic. In the English meaning, which word matches huwa? (It is the He in “And He is the Subtile, the Aware.”)"
       options:
       - id: a
         text: "He"
