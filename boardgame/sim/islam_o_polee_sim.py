@@ -578,6 +578,9 @@ class Game:
         price = self.charter_price(p, cid, discount) if force_price is None else force_price
         if p.coins < price:
             return False
+        cap = self.eco.get("city_cap_by_era")
+        if self.era >= 1 and cap and cid in self.R.cities and len(p.cities) >= cap[self.era - 1]:
+            return False
         p.coins -= price
         self.owner[cid] = p
         if cid in self.R.harbours:
@@ -659,6 +662,9 @@ class Game:
         if p.style == "novice" and self.rng.random() < 0.3:
             self.log_command(p, "build-decision", accepted=False, city=best[0], tier=best[1], price=best[2], reason="novice-pass")
             return False
+        if p.coins < best[2]:
+            self.log_command(p, "build-decision", accepted=False, city=best[0], tier=best[1], price=best[2], reason="cannot-pay")
+            return False
         self.log_command(p, "build-decision", accepted=True, city=best[0], tier=best[1], price=best[2])
         self.do_build(p, *best)
         if self.built_this_turn is not None:
@@ -683,8 +689,12 @@ class Game:
         if best is None or best_v < 0.55 / p.w["w_lum"]:
             self.log_command(p, "host-decision", accepted=False)
             return False
-        self.log_command(p, "host-decision", accepted=True, luminary=best["id"], price=self.lum_price(p, best, discount))
-        p.coins -= self.lum_price(p, best, discount)
+        price = self.lum_price(p, best, discount)
+        if p.coins < price:
+            self.log_command(p, "host-decision", accepted=False, luminary=best["id"], price=price, reason="cannot-pay")
+            return False
+        self.log_command(p, "host-decision", accepted=True, luminary=best["id"], price=price)
+        p.coins -= price
         self.display.remove(best)
         if self.ldeck:
             self.display.append(self.ldeck.pop())
@@ -714,13 +724,21 @@ class Game:
         c -= p.k.get("relief_discount", 0)
         return max(0, c)
 
+    def wants_rebuild(self, p, cid, cost):
+        return p.coins >= cost
+
     def rebuild_own(self, p):
         for cid in sorted([c for c in p.cities if c in self.stricken] + [h for h in p.harbours if h in self.stricken]):
             cost = 0 if p.k.get("own_rebuild_free") else self.rebuild_cost_owner(p)
-            if p.coins >= cost:
-                p.coins -= cost
-                self.stricken.discard(cid)
-                self.events["rebuilt_own"] += 1
+            if p.coins < cost:
+                continue
+            accepted = self.wants_rebuild(p, cid, cost)
+            self.log_command(p, "rebuild-decision", city=cid, cost=cost, accepted=accepted)
+            if not accepted:
+                continue
+            p.coins -= cost
+            self.stricken.discard(cid)
+            self.events["rebuilt_own"] += 1
 
     def give_relief(self, p, rebate=0):
         """p rebuilds one stricken city of another player and takes a Relief card."""
@@ -785,6 +803,9 @@ class Game:
             return sum(1 for c in p.cities if self.R.cities[c]["region"] in regs)
         raise ValueError(what)
 
+    def wants_truce(self, p, cid):
+        return True
+
     def immune(self, p, kind):
         return kind in ("plague", "famine") and (p.k.get("plague_immune") or self.has(p, "plague_immune"))
 
@@ -821,9 +842,12 @@ class Game:
                         continue
                     self.events["strikes_aimed"] += 1
                     if o.truce > 0:
-                        o.truce -= 1
-                        self.events["strikes_averted"] += 1
-                        continue
+                        use_truce = self.wants_truce(o, cid)
+                        self.log_command(o, "truce-decision", city=cid, accepted=use_truce)
+                        if use_truce:
+                            o.truce -= 1
+                            self.events["strikes_averted"] += 1
+                            continue
                     self.stricken.add(cid)
                     self.events["cities_stricken"] += 1
                     if (lose_all or cid in lose_some) and o.cities.get(cid, 0) > 0:
@@ -1096,7 +1120,7 @@ class Game:
                         for q in order[1:]:
                             price = self.charter_price(q, sid)
                             # the others may charter at the full price
-                            if q.coins - price >= q.w["reserve"] + 2 and self.decide_charter(q, sid, price, "arrival-pass-on"):
+                            if q.coins >= price and self.decide_charter(q, sid, price, "arrival-pass-on"):
                                 self.charter(q, sid)
                                 self.events["charter_passed_on"] += 1
                                 break
@@ -1297,9 +1321,9 @@ class Game:
         if self.trace:
             self.trace.state(0, self.state_hash())
         for era in range(1, 7):
+            self.dawn(era)
             if era > 1 and eco.get("rotate_first"):
                 start = self.last_player().seat
-            self.dawn(era)
             cards = list(R.by_era[era])
             self.rng.shuffle(cards)
             cards = cards[:per_era]
@@ -1341,6 +1365,12 @@ class Game:
             totals.append((q.legacy, wings, q.coins))
         best = max(totals)
         winners = [i for i, t in enumerate(totals) if t == best]
+        if self.solo and self.curator is not None:
+            best_legacy = max(t[0] for t in totals)
+            if self.curator.legacy > best_legacy:
+                winners = [self.curator.seat]
+            elif self.curator.legacy == best_legacy:
+                winners = winners + [self.curator.seat]
         return winners, totals
 
 

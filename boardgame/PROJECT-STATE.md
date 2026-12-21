@@ -146,6 +146,11 @@ resume.** Nothing is built, bought, signed in to or published.
   which overrides the platform list above).
 - **Open:** who pays the fees, the honorific, repository
   visibility, the Unity US$200,000 threshold, a support link.
+- **Simulator correction, 21 December 2026:** the C# port's conformance work found six places where the Python
+  simulator had drifted from the printed rulebook (the Dawn leader, passed charters, the era I one-city limit, Truce
+  as a choice, owner rebuilds as a choice and the solo Curator's ability to win). The printed rulebook stayed the
+  authority; `sim/islam_o_polee_sim.py` was corrected and `sim/results/balance-v0.5.0.json` was regenerated from
+  10,000 games per configuration.
 - **Next:** the board-geometry exporter and rules-pack builder here, simulator traces, then the C# rules kernel.
   Since 21 December 2026 the build work is assigned to Devin and ChatGPT (`coordination/PROTOCOL.md` and issues in the game repository); do not start it twice.
 
