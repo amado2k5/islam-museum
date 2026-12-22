@@ -94,3 +94,5 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
 @media (max-width: 30rem) { .box button span { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden; } .box button { padding: 0 1rem; } }
 @media (forced-colors: active) { .from, .lead, .box { border: 1px solid CanvasText; } mark { background: Mark; color: MarkText; } }
 @media print { .top, .ask, .more, .chips { display: none; } }
+.report { margin-top: 2.2rem; font-size: .92rem; color: var(--muted); max-width: 62ch; }
+.report a { display: block; font-weight: 600; margin-bottom: .2rem; }

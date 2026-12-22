@@ -35,7 +35,7 @@ export const IMMUTABLE = "public, max-age=31536000, immutable";
 export const securityHeaders = (noindex) => ({
   "content-security-policy": "default-src 'none'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; base-uri 'none'; form-action 'none'; frame-ancestors 'none'",
   "referrer-policy": "no-referrer", "x-content-type-options": "nosniff", "cross-origin-opener-policy": "same-origin",
-  "permissions-policy": "camera=(), microphone=(), geolocation=()", ...(noindex ? { "x-robots-tag": "noindex, nofollow" } : {}),
+  "permissions-policy": "camera=(), microphone=(), geolocation=()", "x-robots-tag": noindex ? "noindex, nofollow" : "index, follow, max-snippet:-1, max-image-preview:large, max-video-preview:-1",
 });
 
 /** The pointer, or null for anything that is not a well-formed one: a damaged file can never name an object. */

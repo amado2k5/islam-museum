@@ -44,7 +44,7 @@ binding = "ASK_BUCKET"
 bucket_name = "islam-museum-uat"
 
 [env.uat.vars]
-ROBOTS = "noindex"
+ROBOTS = "allow"
 
 [[env.uat.ratelimits]]
 name = "MCP_LIMIT"

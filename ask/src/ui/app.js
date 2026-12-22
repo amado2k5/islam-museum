@@ -29,7 +29,11 @@ function passage(p, lead) {
   return el("article", { class: lead ? "lead" : "also" }, p.asks && el("p", { class: "asks" }, p.asks), body, source(p.card), cites(p.cites));
 }
 const chip = (q) => el("button", { type: "button", class: "chip", on: () => go(q) }, q);
-const TITLE = { high: "Answer", good: "Answer", partial: "The closest passages found", none: "The museum does not have an answer to this" };
+const TITLE = { high: "Answer", good: "Answer", partial: "The closest passages found", parts: "No single page answers all of this. These cover its parts", none: "The museum does not have an answer to this" };
+
+/** A new GitHub issue, filled in. Nothing is sent until the reader opens it and presses GitHub's own button. */
+const report = (q = "", r) => `https://github.com/amado2k5/islam-museum/issues/new?${new URLSearchParams({ title: q ? `Ask: ${q}` : "Ask islam.museum: ", body: `${q ? `**Question:** ${q}\n**Page:** https://ask.islam.museum/#${new URLSearchParams({ q })}\n**It showed:** ${TITLE[r.confidence]}${r.passages[0] ? `, first ${r.passages[0].card.url}` : ""}\n\n` : ""}**What is wrong, or missing?**\n\n\n**Screenshot (optional):** paste it here, or drag the picture into this box.\n` })}`;
+const reportLine = (q, r) => el("p", { class: "report" }, el("a", { href: report(q, r), target: "_blank", rel: "noopener" }, "Report a problem with this answer"), " Opens GitHub with your question filled in. You need a free account, and the report is public. You can add a screenshot there.");
 
 function draw(r) {
   const box = $("answer"), kids = [];
@@ -53,6 +57,7 @@ function draw(r) {
     if (r.notes.includes("others") && alt.length) kids.push(el("h3", {}, "Did you mean someone else?"), el("ul", { class: "cards" }, ...alt.map((c) => el("li", {}, source(c)))));
   }
   if (r.followups.length) kids.push(el("h3", {}, "Ask next"), el("div", { class: "chips" }, ...r.followups.map(chip)));
+  kids.push(reportLine(r.question, r));
   box.replaceChildren(...kids);
 }
 

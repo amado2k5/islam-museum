@@ -12,15 +12,15 @@ const RELATIONS = [
   [/\b(parents?|father|mother|dad|mum|mom)\b/, ["child_of"], (X, L, n) => `The museum records as ${n > 1 ? "parents" : "a parent"} of ${X}: ${L}.`],
   [/\b(brothers?|sisters?|siblings?)\b/, ["sibling_of"], (X, L, n) => `The museum records ${n > 1 ? "these siblings" : "this sibling"} of ${X}: ${L}.`],
   [/\bwho (wrote|authored|composed|compiled|is the author|was the author|collected|write)|author of|written by whom|compiler of\b/, ["authored_by", "written_by", "composed_by"], (X, L) => `${X} is by ${L}.`],
-  [/\b(what|which) (books?|works?|poems?)?.*\b(write|wrote|written|author|authored|compose|composed)\b|\b(books?|works?|writings) (by|of|did)\b/, ["authored", "composed"], (X, L, n) => `The museum records ${n > 1 ? `${n} works` : "this work"} by ${X}: ${L}.`],
+  [/\b((what|which) (books?|works?|poems?)\b.*|what (did|has|have|had) .*)\b(write|wrote|written|author|authored|compose|composed)\b|\b(books?|works?|writings) (by|of|did)\b/, ["authored", "composed"], (X, L, n) => `The museum records ${n > 1 ? `${n} works` : "this work"} by ${X}: ${L}.`],
   [/\bwho (built|constructed|commissioned|ordered|erected|made|build)|builder of|architect of\b/, ["built_by", "commissioned_by", "founded_by", "made_by"], (X, L) => `${X}: built, founded or commissioned by ${L}, as the record has it.`],
   [/\bwho (founded|established|started|created|found)|founder of\b/, ["founded_by", "built_by"], (X, L) => `${X} was founded by ${L}.`],
   [/\bwho (invented|discovered|improved)|inventor of\b/, ["invented_by", "improved_by"], (X, L) => `The museum's record of ${X} names: ${L}.`],
   [/\b(who (ruled|governed|reigned over)|rulers? of|(kings?|caliphs?|sultans?|emperors?) of)\b/, ["ruled_by", "under_rule_of"], (X, L, n) => `The museum records ${n > 1 ? `${n} rulers` : "this ruler"} of ${X}: ${L}.`],
-  [/\bwho (succeeded|came after|followed|took over from)|successor (of|to)|(caliph|ruler|leader) after\b/, ["predecessor_of"], (X, L) => `${X} was succeeded by ${L}.`],
-  [/\bwho (preceded|came before)|predecessor of|(caliph|ruler|leader) before\b/, ["successor_of"], (X, L) => `${X} succeeded ${L}.`],
+  [/\bwho (succeeded|came after|followed|took over from)|successor (of|to)|(caliph|ruler|leader) after\b/, ["predecessor_of"], (X, L) => `${X} was succeeded by ${L}.`, /^(succeeded|after|followed|from|of|to)$/],
+  [/\bwho (preceded|came before)|predecessor of|(caliph|ruler|leader) before\b/, ["successor_of"], (X, L) => `${X} succeeded ${L}.`, /^(preceded|before|of)$/],
   [/\bwho (fought|took part|participated|was (at|in|present)|were (at|in|present)|attended|led|commanded)|participants?|commanders? (of|at)\b/, ["had_participant"], (X, L, n) => `The museum records ${n} participants in ${X}, among them ${L}.`],
-  [/\b(what|which) (battles?|expeditions?|events?).*(fight|fought|take part|participate|join|in)\b/, ["participated_in"], (X, L, n) => `The museum records ${X} in ${n} events, among them ${L}.`],
+  [/\b(what|which) (battles?|expeditions?|events?).*(fight|fought|take part|participate|join)\b|\b(what|which) (battles?|expeditions?|events?) .*\bin$/, ["participated_in"], (X, L, n) => `The museum records ${X} in ${n} events, among them ${L}.`],
   [/\b(tribe|clan|which (people|group)|member of|belong)/, ["member_of"], (X, L) => `The museum's record places ${X} in ${L}.`],
   [/\b(members of|who belonged to)\b/, ["has_member"], (X, L, n) => `The museum records ${n} members of ${X}, among them ${L}.`],
   [/\bcapital of\b/, ["had_capital"], (X, L) => `The capital of ${X}, as the museum records it: ${L}.`],
@@ -55,8 +55,8 @@ export function readQuestion(question) {
   const define = (/^(who|what) (is|are|was|were)\b/.test(s) || /^(tell me about|define|describe|explain|what does .* mean)/.test(s) || (type === "topic" && words.length <= 5)) && type !== "compare";
   const relations = [], dates = [];
   if (type !== "why" && type !== "compare" && type !== "yesno") {
-    for (const [re, preds, say] of RELATIONS) if (re.test(s)) relations.push({ preds, say });
-    for (const [re, field, say] of DATES) if (re.test(s)) dates.push({ field, say });
+    for (const [re, preds, say, after] of RELATIONS) if (re.test(s)) relations.push({ preds, say, after });
+    if (/^when\b|\b(know|tell me|remember|exactly|and) when\b|\b(what|which) (year|date)\b|\b(birth|death) (date|year)\b/.test(s)) for (const [re, field, say] of DATES) if (re.test(s)) dates.push({ field, say });
   }
   return { s, type, define, relations, dates, quran: /\b(quran|verse|verses|aya|sura|surah)\b/.test(s), ruling: RULING.test(s), crisis: CRISIS.test(s) };
 }

@@ -25,7 +25,7 @@ export const TOOLS = [
       if (r.notes.includes("crisis")) return { found: false, message: "This reads like someone in danger of hurting themselves. Do not answer from the museum. Urge them to contact local emergency services or a helpline now (988 in the United States and Canada; findahelpline.com elsewhere)." };
       return {
         question, found: r.found, confidence: r.confidence,
-        ...(r.found ? {} : { message: "The museum does not have an answer to this. The cards below are only the nearest it has." }),
+        ...(r.confidence === "parts" ? { message: "No single page answers all of this. Each passage covers a part of it; do not present a link between them as the museum's own statement." } : r.found ? {} : { message: "The museum does not have an answer to this. The cards below are only the nearest it has." }),
         ...(r.notes.includes("ruling") ? { note: "This reports what the sources say. It is not a ruling." } : {}),
         facts: r.facts.map((f) => ({ text: words(f.text), card: brief(f.card), names: linked(f.text) })),
         passages: r.found ? r.passages.map((p) => ({ ...(p.asks ? { question: p.asks } : {}), ...(p.heading ? { section: p.heading } : {}), text: words(p.sentences.join(" ")), card: brief(p.card), cites: p.cites })) : [],

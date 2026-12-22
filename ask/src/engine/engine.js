@@ -14,9 +14,9 @@ const SAME = [["pray", "prayer", "salah"], ["fast", "fasting", "sawm"], ["pilgri
   ["god", "allah"], ["angel", "gabriel", "jibril"], ["jesus", "isa"], ["moses", "musa"], ["abraham", "ibrahim"], ["noah", "nuh"], ["david", "dawud"], ["solomon", "sulayman"], ["joseph", "yusuf"], ["mary", "maryam"], ["jonah", "yunus"], ["ishmael", "ismail"], ["isaac", "ishaq"], ["jacob", "yaqub"], ["john", "yahya"], ["job", "ayyub"], ["lot", "lut"], ["aaron", "harun"],
   ["veil", "headscarf", "hijab"], ["interest", "riba"], ["charm", "amulet"], ["alcohol", "wine", "drink", "khamr"], ["pork", "pig", "swine"], ["predestination", "fate", "destiny", "qadar"], ["patience", "sabr"], ["repentance", "repent", "tawba"], ["supplication", "dua"], ["migration", "hijra"], ["divorce", "talaq"], ["faith", "belief", "iman"], ["pillar", "arkan"], ["law", "sharia", "fiqh"], ["school", "madhhab"], ["companion", "sahaba"], ["night journey", "isra", "miraj"], ["convert", "revert"], ["mosque", "masjid"], ["doctor", "physician", "medicine"], ["scholar", "scientist"], ["star", "astronomy"], ["call", "adhan"], ["washing", "wudu"], ["burial", "funeral", "janaza"], ["judgement", "resurrection", "qiyama"], ["died", "death"], ["created", "creation"], 
   ["taught", "teach", "teacher", "studied", "student"], ["wrote", "write", "written", "author"], ["built", "build", "builder"], ["fought", "fight", "battle"], ["buried", "tomb", "grave"], ["ruled", "ruler", "reign"], ["conquered", "conquest"], ["founded", "founder", "established"], ["killed", "murdered", "assassinated", "stabbed"], ["born", "birth"], ["compiled", "collected"], ["travelled", "travel", "traveller", "voyage"], ["fell", "fall"], ["translated", "translation", "translator"],
-  ["haram", "forbidden", "prohibited", "unlawful"], ["halal", "lawful", "permissible", "permitted", "allowed"], ["music", "singing", "instruments"], ["invented", "invention", "inventor"], ["interest", "usury", "riba"], ["direction", "qibla"]];
+  ["haram", "forbidden", "prohibited", "unlawful"], ["halal", "lawful", "permissible", "permitted", "allowed"], ["music", "singing", "instruments"], ["invented", "invention", "inventor"], ["interest", "usury", "riba"], ["direction", "qibla"], ["custom", "customary", "urf"], ["center", "centre"], ["traveler", "traveller"], ["patronage", "patron"], ["maritime", "sea"], ["decline", "fall"], ["eligible", "entitled", "deserving"], ["mortgage", "financing"], ["printing", "press"], ["craftsmanship", "craftsmen"], ["ablution", "wudu"], ["endowment", "waqf"], ["algebra", "jabr"], ["clerical", "clergy", "ulama"], ["cartography", "map"], ["brotherhood", "tariqa"], ["fourth", "4th"], ["fifth", "5th"], ["sixth", "6th"], ["seventh", "7th"], ["eighth", "8th"], ["ninth", "9th"], ["tenth", "10th"], ["eleventh", "11th"], ["twelfth", "12th"], ["thirteenth", "13th"], ["fourteenth", "14th"], ["fifteenth", "15th"], ["sixteenth", "16th"], ["seventeenth", "17th"], ["eighteenth", "18th"], ["nineteenth", "19th"], ["twentieth", "20th"]];
 /** Words that shape a question more than they name its subject: they count for less. */
-const LIGHT = new Set(terms("difference differ happen haram halal forbidden permissible allowed many main famous important significance islam muslim muslims islamic contribute known world become really believe significant called first last history"));
+const LIGHT = new Set(terms("difference differ happen haram halal forbidden permissible allowed many main famous important significance islam muslim muslims islamic contribute known world become really believe significant called first last history arabic term name famously famed traditional"));
 const same = new Map();
 for (const g of SAME) for (const a of g) for (const b of g) if (a !== b) { const k = terms(a), v = terms(b); if (k.length === 1) { const l = same.get(k[0]) ?? new Set(); for (const t of v) if (t !== k[0]) l.add(t); same.set(k[0], l); } }
 
@@ -55,7 +55,17 @@ export function createEngine({ json, bytes, limits = {} }) {
     return { found: found.sort((x, y) => x.at - y.at), w };
   }
 
+  /** A question and, when it asks two things at once ("What is zakat and who receives it?") and no page answers both, each half. */
   async function ask(question) {
+    const whole = await one(question), two = String(question).match(/^(.+?),? and ((?:who|what|why|how|where|when)\b.+)$/i);
+    if (!two || ["high", "good"].includes(whole.confidence) || whole.notes.includes("crisis")) return whole;
+    const a = await one(two[1]); if (!a.found || a.confidence === "parts") return whole;
+    const it = plain(a.cards.find((c) => c.picked)?.label ?? ""), b = await one(it ? two[2].replace(/\b(it|them|they)\b/i, it).replace(/\b(its|their)\b/i, `${it}'s`) : two[2]);
+    const seen = new Set(), passages = []; for (let i = 0; i < 3; i++) for (const p of [a.passages[i], b.found ? b.passages[i] : undefined]) if (p && !seen.has(p.sentences[0])) { seen.add(p.sentences[0]); passages.push(p); }
+    return { ...a, question, confidence: "partial", facts: [...a.facts, ...b.facts].slice(0, 2), passages };
+  }
+
+  async function one(question) {
     const { ix, centres } = await open(), D = ix.dim;
     const q = readQuestion(question), ws = words(question), every = [...new Set(terms(question))], own = every.length > 1 ? every.filter((t) => t !== "happen") : every;
     const empty = { question, found: false, confidence: "none", facts: [], passages: [], cards: [], followups: [], notes: [], unknown: [] };
@@ -67,6 +77,8 @@ export function createEngine({ json, bytes, limits = {} }) {
     for (const t of own) for (const x of same.get(t) ?? []) if (!weight.has(x)) weight.set(x, 0.45);
     const shards = new Map(); for (const t of weight.keys()) { const s = hash(t) % ix.terms; (shards.get(s) ?? shards.set(s, new Set()).get(s)).add(t); }
     const T = new Map();
+    // someone who writes capitals writes them on names: a small word beside them is not a person or a place
+    const raw = String(question).split(/\s+/), low = raw.slice(1).some((x) => /^[^a-z]*[A-Z]/.test(x)) ? new Set(raw.filter((x) => /^[^A-Za-z]*[a-z]/.test(x)).flatMap(words)) : new Set();
     const [{ found, w }] = await Promise.all([link(ws, ix), ...[...shards].map(async ([s, want]) => { for (const [t, v] of readTerms(await bytes(`terms/${s}.bin`), want, D)) T.set(t, v); })]);
     const idf = (t) => { const e = T.get(t); return Math.log(1 + (ix.passages - (e?.df ?? 0) + 0.5) / ((e?.df ?? 0) + 0.5)) * (LIGHT.has(t) && own.length > 1 ? 0.5 : 1); };
     // "Taylor Swift" is not the museum's Frederick Taylor: a name with a rare word beside it that the card does not have
@@ -95,6 +107,8 @@ export function createEngine({ json, bytes, limits = {} }) {
     const text = async (i) => { const s = Math.floor(i / ix.perText); if (!textShard.has(s)) textShard.set(s, json(`text/${s}.json`)); return (await textShard.get(s))[i % ix.perText]; };
     const subjects = [];
     await Promise.all(found.map(async (f, fi) => { const cs = await Promise.all(f.cards.slice(0, 6).map(async ([d, s]) => ({ d, s, card: await card(d) }))); f.options = cs; subjects[fi] = f; }));
+    const NAMES = new Set(["person", "place", "work", "event", "polity", "job", "group", "exhibit", "building"]);
+    for (const f of subjects) if (f.n === 1 && low.has(w[f.at])) f.options = f.options.filter((o) => o.s >= 38 || !(NAMES.has(o.card.c) || f.fuzzy));
     for (const f of subjects) { f.options = f.options.filter((o) => o.s >= 38 || !f.beside.some((t) => !terms(o.card.l).includes(t))); f.best = pick(f, q); }
     const named = new Set(subjects.map((f) => f.best?.d).filter((x) => x !== undefined));
     const exact = new Set(subjects.filter((f) => f.best?.s >= 38).map((f) => f.best.d)); // a name readers use for just this card
@@ -103,8 +117,10 @@ export function createEngine({ json, bytes, limits = {} }) {
     const cand = await Promise.all([...want].map(async (i) => { const c = await text(i); return { i, ...c, card: await card(c.d) }; }));
 
     // ---- rank
-    const relational = q.relations.length > 0 || q.dates.length > 0, about = relational ? 1.9 : 1; // "who taught X", "when did X": the passage must be about X
+    const relational = own.length < 7 && (q.relations.length > 0 || q.dates.length > 0), about = relational ? 1.9 : 1; // "who taught X", "when did X": the passage must be about X
     const total = own.reduce((s, t) => s + idf(t), 0) || 1;
+    // a name that is a small part of a long question pulls less: "Which traveller crossed Egypt and India?" is not about Egypt
+    const pull = new Map(); for (const f of subjects) if (f.best) { const ts = [...new Set(terms(w.slice(f.at, f.at + f.n).join(" ")))], share = ts.reduce((s, t) => s + idf(t), 0) / total; pull.set(f.best.d, Math.max(pull.get(f.best.d) ?? 0, relational ? 1 : q.define ? Math.min(1, 3 * share) * (f === subjects.find((x) => x.best) ? 1 : 0.6) : (f.best.card.c === "person" && !f.fuzzy && ts.some((t) => idf(t) > 7.5)) ? 1 : Math.min(1, 2.5 * share))); }
     for (const c of cand) {
       const bodyT = terms(plain(c.t)), titleT = new Set(terms(c.card.l)), qT = new Set(c.q ? terms(c.q) : c.card.c === "question" ? titleT : []);
       const all = new Set([...bodyT, ...titleT, ...qT, ...terms(c.h)]);
@@ -125,12 +141,19 @@ export function createEngine({ json, bytes, limits = {} }) {
       c.early = c.i >= c.card.a && c.card.s === "m" ? 0.22 / (1 + (c.i - c.card.a) / 2) : 0;
       const isNamed = named.has(c.d), mentions = !isNamed && [...named].some((d) => { const id = subjects.find((f) => f.best?.d === d)?.best.card.id; return id && c.t.includes(`[[${id}|`); });
       c.tight = tight / own.length;
-      c.score = 1.0 * c.cover + 0.45 * inBody + 0.55 * (cos.get(c.i) ?? 0.3) + 1.25 * c.asked ** 1.5 + 0.3 * c.tight + about * (isNamed ? (q.define ? 0.75 : 0.35) : mentions ? 0.15 : 0) + 0.4 * c.title
+      c.score = 1.0 * c.cover + 0.45 * inBody + 0.55 * (cos.get(c.i) ?? 0.3) + 1.25 * c.asked ** 1.5 + 0.3 * c.tight + about * (isNamed ? pull.get(c.d) * (q.define ? 0.75 : 0.35) : mentions ? 0.15 : 0) + 0.4 * c.title
         + (opens && c.card.c === "question" ? 0.5 * c.asked : 0) + (relational && isNamed && opens ? 0.45 : 0) - (relational && !isNamed && !mentions && named.size ? 0.45 : 0)
-        + (isNamed && q.define && opens && exact.has(c.d) ? 0.45 : 0)
-        + (isNamed && q.define && (c.k === "summary" || c.i <= c.card.a + 1) ? 0.55 : 0)
+        + (isNamed && q.define && opens && exact.has(c.d) ? 0.45 * pull.get(c.d) : 0)
+        + (isNamed && q.define && (c.k === "summary" || c.i <= c.card.a + 1) ? 0.55 * pull.get(c.d) : 0)
         + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : 0) + (c.card.r === "draft" ? -0.05 : 0)
         + c.early + (CUES[q.type]?.test(c.t) ? 0.12 : 0) + (c.k === "qa" && plain(c.t).length < 25 ? -0.15 : 0) + (c.k === "view" ? -0.2 : 0);
+    }
+    // a long description is rarely met in one passage: what the card's passages say of it together counts too
+    const whole = new Map();
+    if (own.length >= 7) {
+      const say = new Map(); for (const c of cand) { const s = say.get(c.d) ?? say.set(c.d, new Set([...terms(c.card.l)])).get(c.d); for (const t of terms(plain(c.t))) s.add(t); }
+      for (const [d, s] of say) whole.set(d, own.reduce((n, t) => n + (s.has(t) || [...(same.get(t) ?? [])].some((x) => s.has(x)) ? idf(t) : 0), 0) / total);
+      for (const c of cand) c.score += 0.6 * whole.get(c.d);
     }
     cand.sort((a, b) => b.score - a.score || a.i - b.i);
 
@@ -143,21 +166,37 @@ export function createEngine({ json, bytes, limits = {} }) {
       const names = ([n, list], k) => { const l = list.slice(0, k).map(([id, l]) => (id ? `[[${id}|${l}]]` : l)); return (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0]) + (n > l.length ? ` (${l.length} of ${n} shown)` : ""); };
       if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: `${r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); continue; }
       for (const dt of q.dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
-      if (!q.dates.length) for (const r of q.relations) { for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: r.say(X, names(c.f[p], 8), c.f[p][0]), card: c }); if (facts.length) break; }
+      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: r.say(X, names(c.f[p], 8), c.f[p][0]), card: c }); if (facts.length) break; }
     }
 
     // ---- is it an answer?
     const top = cand[0], weightiest = own.reduce((a, t) => (idf(t) > idf(a) ? t : a), own[0]), rare = own.filter((t) => (idf(t) > 7.5 || (t === weightiest && idf(t) > 5)) && !linkedWords.has(t) && ![...(same.get(t) ?? [])].some((x) => T.has(x))), missing = rare.filter((t) => top && !new Set([...terms(plain(top.t)), ...terms(top.card.l), ...terms(top.q ?? ""), ...terms(top.h)]).has(t));
     const strongNamed = top && named.has(top.d) && q.define;
     const c0 = (c) => c.tight > 0.99; // every word of the question within a few words of each other
+    const lost = missing.reduce((s, t) => s + idf(t), 0) / total;
     let confidence = "none";
     if (facts.length || (top && (top.asked > 0.72 || (strongNamed && top.cover > 0.8)) && !unknown.length && !missing.length)) confidence = "high";
     else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d))) confidence = "good";
-    else if (top && top.cover > 0.55 && top.score > 1.3 && !missing.length && unknown.length < own.length / 2) confidence = "partial";
+    else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > 1.3 && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
+    // a long question no page answers whole: the pages that together speak of the most of it, and only if that is most of it
+    let line = cand;
+    if (confidence === "none" && own.length >= 5 && top) {
+      const left = new Set(own), chosen = [], sets = cand.slice(0, 40).map((c) => ({ c, set: new Set([...terms(plain(c.t)), ...terms(c.card.l)]) }));
+      const speaks = (x, t) => x.set.has(t) || [...(same.get(t) ?? [])].some((y) => x.set.has(y)), add = (x) => { chosen.push(x.c); for (const t of [...left]) if (speaks(x, t)) left.delete(t); };
+      if (named.has(top.d)) add(sets[0]); // the card the question names, when it is also the best found
+      while (chosen.length < 5) {
+        let b, g = 0; for (const x of sets) { if (chosen.some((y) => y.d === x.c.d)) continue; const v = [...left].reduce((s, t) => s + (speaks(x, t) ? idf(t) : 0), 0) / total * (0.6 + 0.4 * Math.min(1, x.c.score / top.score)); if (v > g) { g = v; b = x; } }
+        if (!b || g < 0.07) break; add(b);
+      }
+      const covered = 1 - [...left].reduce((s, t) => s + idf(t), 0) / total;
+      const known = [...new Map(subjects.filter((f) => f.best && !f.fuzzy).map((f) => [f.best.d, f.best.card])).values()]; // names of the museum in the question
+      if (covered > 0.62 && chosen.length > 1 && (known.length > 1 || (known.length === 1 && !["place", "person"].includes(known[0].c)))) { confidence = "parts"; line = chosen; }
+    }
+    if (confidence === "none" && top && whole.get(top.d) > 0.58 && !unknown.length) confidence = "partial";
     const passages = [], perCard = new Map(), seen = [];
-    for (const c of cand) {
+    for (const c of line) {
       if (passages.length >= 6) break;
-      if (passages.length && c.score < top.score * 0.6) break;
+      if (line === cand && passages.length && c.score < top.score * 0.6) break;
       if ((perCard.get(c.d) ?? 0) >= (passages.length ? 1 : 2)) continue;
       const set = new Set(terms(plain(c.t))); if (seen.some((s) => { let n = 0; for (const t of set) if (s.has(t)) n++; return n / Math.max(1, Math.min(set.size, s.size)) > 0.75; })) continue;
       seen.push(set); perCard.set(c.d, (perCard.get(c.d) ?? 0) + 1);

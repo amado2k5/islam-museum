@@ -64,7 +64,7 @@ test("paths lead to the live release, a named release, or nowhere", () => {
   assert.equal(parseChannel(JSON.stringify({ format: CHANNEL_FORMAT, version: 1, current: "../../x", previous: null })), null);
 });
 test("the host serves pages fresh, release files for good, and every answer with its headers", async () => {
-  const b = live(), home = await ask(b, "/"); assert.equal(home.status, 200); assert.equal(home.headers.get("cache-control"), "no-cache"); assert.match(home.headers.get("content-security-policy"), /default-src 'none'/); assert.equal(home.headers.get("x-robots-tag"), null);
+  const b = live(), home = await ask(b, "/"); assert.equal(home.status, 200); assert.equal(home.headers.get("cache-control"), "no-cache"); assert.match(home.headers.get("content-security-policy"), /default-src 'none'/); assert.match(home.headers.get("x-robots-tag"), /^index, follow/);
   assert.equal((await ask(b, "/", { headers: { "if-none-match": home.headers.get("etag") } })).status, 304);
   const js = await ask(b, `/r/${R1}/app.js`); assert.match(js.headers.get("cache-control"), /immutable/); assert.match(js.headers.get("content-type"), /javascript/);
   assert.equal((await ask(b, "/nowhere")).status, 404); assert.equal((await ask(b, "/", { method: "POST" })).status, 405);
@@ -94,5 +94,5 @@ test("the host keeps nothing about anybody and calls nobody", () => {
   const code = ["index.js", "mcp.js", "route.js"].map((f) => readFileSync(new URL(`../src/${f}`, import.meta.url), "utf8").replace(/^\s*\/\/.*$/gm, "")).join("\n");
   for (const banned of [/console\./, /set-cookie|["']cookie["']/i, /cf-connecting-ip|x-forwarded-for|get\(["'](user-agent|referer)/i, /(await|return|=)\s*fetch\(/, /request\.cf/, /env\.AI\b/]) assert.doesNotMatch(code, banned);
   const config = readFileSync(new URL("../wrangler.production.toml", import.meta.url), "utf8"); assert.equal((config.match(/enabled = false/g) ?? []).length, 2);
-  const [prod, uat] = config.split("[env.uat]"); assert.match(prod, /pattern = "ask\.islam\.museum"/); assert.match(uat, /pattern = "uat-ask\.islam\.museum"/); assert.match(uat, /bucket_name = "islam-museum-uat"/); assert.match(uat, /ROBOTS = "noindex"/); assert.doesNotMatch(uat, /bucket_name = "islam-museum-search"/);
+  const [prod, uat] = config.split("[env.uat]"); assert.match(prod, /pattern = "ask\.islam\.museum"/); assert.match(uat, /pattern = "uat-ask\.islam\.museum"/); assert.match(uat, /bucket_name = "islam-museum-uat"/); assert.equal((config.match(/ROBOTS = "allow"/g) ?? []).length, 2, "both hosts are open to crawlers"); assert.doesNotMatch(uat, /bucket_name = "islam-museum-search"/);
 });
