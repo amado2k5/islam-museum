@@ -15,6 +15,7 @@ import { createRequire } from "node:module";
 import { readBigJson } from "../../scripts/lib/graph-file.mjs";
 import { LANGS, PACKS } from "../src/engine/lang/index.js";
 import { plain } from "../src/engine/text.js";
+import { answerless } from "./answers.mjs";
 import { factDate } from "./dates.mjs";
 import { skipHeadings } from "./headings.mjs";
 
@@ -130,6 +131,7 @@ const inbound = new Map(); // how often the museum's own prose links to a card: 
 for (const n of graph.nodes) for (const s of n.prose?.en?.sections ?? []) for (const m of s.markdown.matchAll(/\[\[([a-z]+\/[a-z0-9-]+)/g)) { const id = canon(m[1]); inbound.set(id, (inbound.get(id) ?? 0) + 1); }
 
 if (!EN) SKIP_HERE = skipHeadings(graph.nodes, LANG, SKIP_HEADING);
+const unanswered = (n) => n.data.kind === "fatwa" && answerless(plain([n.summary?.en ?? "", ...(n.prose?.en?.sections ?? []).map((s) => s.markdown)].join("\n").replace(CITE, "")));
 const nodeDoc = new Map();
 for (const n of graph.nodes) {
   if (n.stub || NO_CARD.has(n.class)) continue;
@@ -158,7 +160,7 @@ for (const n of graph.nodes) {
     pop: Math.round((n.degree ?? 0) + 3 * (inbound.get(n.id) ?? 0) + (n.data.importance === 1 ? 400 : n.data.importance === 2 ? 120 : 0)),
     ...(Object.keys(dates).length ? { dt: dates } : {}), ...(fact ? { f: fact } : {}), ...(EN ? {} : { en: enName(n), ...(year(n.data.died) ? { yd: year(n.data.died) } : {}) }), ...(names.size ? { n: [...names] } : {}),
     ...(n.data.gender === "female" ? { g: "f" } : {}), ...((n.data.story_roles ?? []).some((r) => r?.role === "prophet-figure") && n.id !== "person/muhammad" ? { op: 1 } : {}),
-    ...(n.data.kind ? { kd: String(n.data.kind) } : {}),
+    ...(n.data.kind ? { kd: String(n.data.kind) } : {}), ...(unanswered(n) ? { x: 1 } : {}),
   });
   nodeDoc.set(n.id, di);
   const known = (id) => isCard(id);
