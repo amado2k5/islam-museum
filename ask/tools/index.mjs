@@ -224,7 +224,7 @@ if (!isMainThread) {
   nshards.forEach((s, i) => put("names", `${i}.json`, JSON.stringify(s)));
   const first = new Int32Array(docs.length).fill(-1), last = new Int32Array(docs.length).fill(-1); for (let i = 0; i < N; i++) { const d = chunks[i].d; if (first[d] < 0) first[d] = i; last[d] = i; }
   for (let i = 0; i < docs.length; i += PER_CARD) put("cards", `${i / PER_CARD}.json`, JSON.stringify(docs.slice(i, i + PER_CARD).map(({ n, ...d }, k) => ({ ...d, a: first[i + k], b: last[i + k] }))));
-  const texts = {}; for (const d of docs) if (d.a >= 0) texts[d.s] = (texts[d.s] ?? 0) + 1; // the cards of each site that have a text in this language
+  const texts = {}; docs.forEach((d, i) => { if (first[i] >= 0) texts[d.s] = (texts[d.s] ?? 0) + 1; }); // the cards of each site that have a text in this language
   put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: D, ...(meaning ? { meaning: placed } : {}), scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
   log(`${files} files, ${(bytes / 1e6).toFixed(0)} MB; ${nameMap.size} names`);
   // a look at what the vectors learned

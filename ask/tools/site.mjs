@@ -38,7 +38,7 @@ export function pageOf(template, lang, { release, figures }) {
   return template.replace(/\{\{([a-z0-9_]+)\}\}/g, (_, k) => { if (values[k] === undefined) throw new Error(`index.html asks for {{${k}}}, which ${lang}.js does not have`); return values[k]; });
 }
 /** How much is searched in a language: only cards with a text in it are counted. */
-const figuresOf = (ix, lang) => { const n = (x) => (x ?? 0).toLocaleString({ ar: "en-US", ur: "en-US", en: "en-US" }[lang] ?? lang), c = ix.texts; return TEXT[lang].figures({ p: n(ix.passages), m: n(c.m), u: n(c.u), s: n(c.s), t: n(c.t) }); };
+export const figuresOf = (ix, lang) => { const n = (x) => { if (!(x > 0)) throw new Error(`the ${lang} index does not say how much it holds: ${JSON.stringify(ix.texts)}`); return x.toLocaleString({ ar: "en-US", ur: "en-US", en: "en-US" }[lang] ?? lang); }, c = ix.texts ?? {}; return TEXT[lang].figures({ p: n(ix.passages), m: n(c.m), u: n(c.u), s: lang === "en" ? n(c.s) : "", t: n(c.t) }); };
 
 export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
   const ui = join(ASK, "src", "ui"), template = readFileSync(join(ui, "index.html"), "utf8"), figures = {};
