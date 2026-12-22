@@ -9,7 +9,7 @@ name: Deploy Ask
 # islam-museum-ask or islam-museum-ask-uat. The first release of an environment also creates the Custom Domain with
 # its DNS record and certificate. Runbook: docs/engineering/113-ask-islam-museum.md.
 #
-# A release is about 12,000 R2 writes. "check" writes nothing: start with it.
+# A release in seven languages is about 66,000 R2 writes. "check" writes nothing: start with it.
 on:
   workflow_dispatch:
     inputs:
