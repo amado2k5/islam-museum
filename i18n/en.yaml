@@ -13416,6 +13416,14 @@ theory:
   go: "Explore the theory"
   note: "A project of islam.museum, made by AI models from the sources; no scholar has reviewed it. It shows how the parts of Islam rest on one another. It does not judge whether the religion is true, and it gives no religious rulings."
 
+# The "Ask islam.museum" banner on the landing page (AskFront.astro) and nothing else. The host answers in English only.
+ask_front:
+  eyebrow: "Free · Every answer with its source"
+  title: "Ask islam.museum"
+  lede: "Ask a question in English and read the answer in the museum’s own words, with the page it comes from. It searches the museum, the university and the school together."
+  go: "Ask a question"
+  note: "In English. It finds passages and writes nothing itself: no AI runs when you ask. The pages were prepared with the help of AI, and most have not been read by a scholar. It gives no religious rulings."
+
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.

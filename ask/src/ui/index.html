@@ -1,0 +1,70 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ask islam.museum</title>
+<meta name="description" content="Ask a question about Islam in plain English. The answer is a passage from islam.museum, its open university or its school, with the page it comes from. No AI writes it.">
+<link rel="canonical" href="https://ask.islam.museum/">
+<meta property="og:title" content="Ask islam.museum">
+<meta property="og:description" content="Ask in plain English. Every answer is a passage from the museum, the university or the school, with its page and its sources.">
+<meta property="og:type" content="website">
+<meta property="og:url" content="https://ask.islam.museum/">
+<meta property="og:image" content="https://islam.museum/brand/og-image.jpg">
+<meta name="theme-color" content="#0a2533">
+<link rel="icon" href="{{base}}logo.svg" type="image/svg+xml">
+<link rel="preload" href="{{base}}fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="{{base}}style.css">
+<script type="module" src="{{base}}app.js"></script>
+</head>
+<body>
+<a class="skip" href="#q">Skip to the question box</a>
+<header class="top">
+  <a class="brand" href="https://islam.museum/en/"><img src="{{base}}logo.svg" alt="" width="34" height="34"><span>islam.museum</span></a>
+  <nav aria-label="The three sites">
+    <a href="https://islam.museum/en/">Museum</a><a href="https://university.islam.museum/en/">University</a><a href="https://school.islam.museum/en/">School</a>
+  </nav>
+</header>
+<main id="main">
+  <section class="ask" aria-labelledby="h">
+    <h1 id="h">Ask anything about Islam</h1>
+    <p class="lede">Every answer is a passage from the museum, its university or its school, with the page it comes from.</p>
+    <form id="form" role="search">
+      <label class="sr" for="q">Your question, in English</label>
+      <div class="box">
+        <input id="q" name="q" type="text" maxlength="300" autocomplete="off" autocapitalize="sentences" enterkeyhint="search" spellcheck="true" placeholder="Type your question">
+        <button type="submit"><span>Ask</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+      </div>
+    </form>
+    <noscript><p class="plain">Finding answers happens in your browser and needs JavaScript. Without it, <a href="https://islam.museum/en/browse/">browse the museum</a>.</p></noscript>
+    <div id="examples" class="examples" hidden>
+      <div class="exhead"><h2>Try one of these</h2><button id="pause" type="button" aria-pressed="false">Pause the movement</button></div>
+      <div class="rows" id="rows"></div>
+    </div>
+  </section>
+  <p id="status" class="sr" role="status"></p>
+  <section id="answer" class="answer" tabindex="-1" aria-label="Answer" hidden></section>
+  <section class="more" id="about" aria-labelledby="how">
+    <h2 id="how">How it answers</h2>
+    <div class="cols">
+      <p><strong>It finds; it does not write.</strong> The words you read are the museum’s own, copied exactly. No AI model runs when you ask, so nothing is made up on the spot.</p>
+      <p><strong>Your question stays with you.</strong> The search runs in your browser. The site sends you parts of its index and never receives your question.</p>
+      <p><strong>It can say no.</strong> When the three sites hold no answer, it says so and shows the closest cards. It gives no religious rulings.</p>
+    </div>
+    <p class="figures" id="figures">{{figures}} The pages were written with the help of AI from cited sources, and most have not been read by a scholar, so check the sources before relying on an answer.</p>
+  </section>
+  <section class="more" id="connect" aria-labelledby="con">
+    <h2 id="con">Use it inside your AI assistant</h2>
+    <p>The same answers are open to any assistant that speaks MCP, the common way to give an assistant a tool. It is free, with no account and no key. Give the assistant this address:</p>
+    <div class="addr"><code id="mcp">https://ask.islam.museum/mcp</code><button type="button" id="copy">Copy</button></div>
+    <dl class="steps">
+      <div><dt>Claude</dt><dd>Connectors, then Add, then Add custom connector. Paste the address and choose No sign-in.</dd></div>
+      <div><dt>ChatGPT</dt><dd>On the web: Plugins, the plus button, then Add custom MCP server. Paste the address, choose No authentication, create it and install it.</dd></div>
+      <div><dt>Devin</dt><dd>Customize, then MCPs, the plus button, then New MCP. Choose HTTP and paste the address.</dd></div>
+    </dl>
+    <p class="small">An assistant writes its own reply from what it finds here, and it does send us the question it asks. We keep no record of it.</p>
+  </section>
+</main>
+<footer><p>Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, data CC0, code MIT. <a href="https://islam.museum/en/about/">About the museum</a> · <a href="https://github.com/amado2k5/islam-museum">Source code</a></p></footer>
+</body>
+</html>

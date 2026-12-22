@@ -1,0 +1,42 @@
+/* "Ask islam.museum": the full-width banner right below the theory's on the landing page (AskFront.astro). Written into the
+   landing page only, never into the shared stylesheet, which is inlined into every page. It keeps the measures of the
+   banners above it (width, height, radius, type scale, the pill). */
+.akf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.akf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, #164a5a, #0a2533 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.akf-scene { position: absolute; inset: 0; z-index: -2; display: block; width: 100%; height: 100%; }
+[dir="rtl"] .akf-scene { transform: scaleX(-1); }
+.akf-lit { opacity: .92; transition: opacity .45s; }
+.akf-box:hover .akf-lit, .akf-box:focus-visible .akf-lit { opacity: 1; }
+.akf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 52%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.akf-eyebrow { color: #e3bd68; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .akf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.akf-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .akf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.akf-lede { max-width: 32rem; color: #d3dfe2; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .akf-lede { font-family: var(--ar-body); line-height: 1.7; }
+.akf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #e3bd68; border-radius: 999px; background: #e3bd68; color: #10222b; font-size: 1.08rem; font-weight: 600; }
+.akf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.akf-box:hover, .akf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .16), 0 28px 54px -24px rgba(10, 37, 51, .7); }
+.akf-box:hover .akf-go, .akf-box:focus-visible .akf-go { background: #fff3d6; }
+.akf-box:hover .akf-go .flip, .akf-box:focus-visible .akf-go .flip { translate: 5px 0; }
+[dir="rtl"] .akf-box:hover .akf-go .flip, [dir="rtl"] .akf-box:focus-visible .akf-go .flip { translate: -5px 0; }
+.akf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.akf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the map below them, at one height, so a longer translation makes the box
+     taller and never runs into the picture. */
+  .akf { width: auto; margin: 1.4rem 0 0; }
+  .akf-box { min-height: 0; border-radius: 14px; }
+  .akf-scene { inset: auto 0 0; height: 170px; }
+  .akf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 186px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .akf-box, .akf-lit, .akf-go .flip { transition: none; }
+  .akf-box:hover, .akf-box:focus-visible { transform: none; }
+  .akf-box:hover .akf-go .flip, .akf-box:focus-visible .akf-go .flip, [dir="rtl"] .akf-box:hover .akf-go .flip, [dir="rtl"] .akf-box:focus-visible .akf-go .flip { translate: none; }
+}
+html[data-motion="reduce"] :is(.akf-box, .akf-lit, .akf-go .flip) { transition: none; }
+html[data-motion="reduce"] .akf-box:hover, html[data-motion="reduce"] .akf-box:focus-visible { transform: none; }
+html[data-motion="reduce"] .akf-box:hover .akf-go .flip, html[data-motion="reduce"] .akf-box:focus-visible .akf-go .flip { translate: none; }
+@media (forced-colors: active) { .akf-box { border: 1px solid CanvasText; } .akf-scene { display: none; } .akf-go { border-color: LinkText; } }
+@media print { .akf { display: none; } }

@@ -12114,6 +12114,14 @@ theory:
   go: "استكشف النظرية"
   note: "مشروع من islam.museum، أعدّته نماذج الذكاء الاصطناعي من المصادر، ولم يراجعه عالم. يبيّن كيف تقوم أجزاء الإسلام بعضها على بعض، ولا يحكم على صدق الدين، ولا يصدر أحكامًا شرعية."
 
+# The "Ask islam.museum" banner on the landing page (AskFront.astro) and nothing else. The host answers in English only.
+ask_front:
+  eyebrow: "مجانًا · كل جواب مع مصدره"
+  title: "اسأل islam.museum"
+  lede: "اكتب سؤالك بالإنجليزية واقرأ الجواب بكلمات المتحف نفسها، مع الصفحة التي جاء منها. يبحث في المتحف والجامعة والمدرسة معًا."
+  go: "اطرح سؤالًا"
+  note: "بالإنجليزية. يعثر على المقاطع ولا يكتب شيئًا من عنده، فلا يعمل أي ذكاء اصطناعي حين تسأل. أُعدّت الصفحات بمساعدة الذكاء الاصطناعي، ولم يقرأ عالمٌ أكثرها. ولا يصدر أحكامًا شرعية."
+
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.

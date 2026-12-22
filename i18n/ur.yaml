@@ -12796,6 +12796,14 @@ theory:
   go: "نظریہ دیکھیں"
   note: "islam.museum کا ایک منصوبہ، جسے مصنوعی ذہانت کے ماڈلز نے مآخذ سے تیار کیا ہے اور کسی عالم نے نہیں جانچا۔ یہ دکھاتا ہے کہ اسلام کے حصے ایک دوسرے پر کیسے قائم ہیں۔ یہ دین کے سچ ہونے کا فیصلہ نہیں کرتا اور کوئی شرعی حکم نہیں دیتا۔"
 
+# The "Ask islam.museum" banner on the landing page (AskFront.astro) and nothing else. The host answers in English only.
+ask_front:
+  eyebrow: "مفت · ہر جواب اپنے ماخذ کے ساتھ"
+  title: "islam.museum سے پوچھیں"
+  lede: "انگریزی میں سوال پوچھیں اور جواب میوزیم کے اپنے الفاظ میں پڑھیں، اُس صفحے کے ساتھ جہاں سے وہ لیا گیا ہے۔ یہ میوزیم، یونیورسٹی اور اسکول تینوں میں ایک ساتھ تلاش کرتا ہے۔"
+  go: "سوال پوچھیں"
+  note: "انگریزی میں۔ یہ عبارتیں تلاش کرتا ہے، خود کچھ نہیں لکھتا: سوال پوچھتے وقت کوئی مصنوعی ذہانت نہیں چلتی۔ صفحات مصنوعی ذہانت کی مدد سے تیار ہوئے ہیں اور اکثر کسی عالم نے نہیں پڑھے۔ یہ کوئی شرعی حکم نہیں دیتا۔"
+
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.

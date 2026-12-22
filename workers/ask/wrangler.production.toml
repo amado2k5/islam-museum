@@ -1,0 +1,52 @@
+# The host of ask.islam.museum. Deployed only by its own workflows (.github/workflows/ask-deploy*.yml), which the
+# founder starts; never by another product's deploy and never by an agent. It reads objects under ask/ in the
+# environment's bucket and nothing else. The first release of each environment creates the Worker and its Custom Domain.
+#
+# Production: https://ask.islam.museum, Worker islam-museum-ask, bucket islam-museum-search (folder ask/).
+name = "islam-museum-ask"
+main = "src/index.js"
+compatibility_date = "2025-10-11"
+routes = [{ pattern = "ask.islam.museum", custom_domain = true }]
+workers_dev = false
+preview_urls = false
+logpush = false
+
+# No request log: a question an assistant sends is kept nowhere (test/worker.test.mjs).
+[observability]
+enabled = false
+
+[[r2_buckets]]
+binding = "ASK_BUCKET"
+bucket_name = "islam-museum-search"
+
+[vars]
+ROBOTS = "allow"
+
+# A ceiling on MCP requests a minute at one Cloudflare location, all callers together (src/index.js).
+[[ratelimits]]
+name = "MCP_LIMIT"
+namespace_id = "7401"
+simple = { limit = 300, period = 60 }
+
+# UAT: the same code as a second Worker, islam-museum-ask-uat, on the UAT bucket, at https://uat-ask.islam.museum.
+# A wrangler environment inherits no binding, so they are stated again; none names a production resource.
+[env.uat]
+routes = [{ pattern = "uat-ask.islam.museum", custom_domain = true }]
+workers_dev = false
+preview_urls = false
+logpush = false
+
+[env.uat.observability]
+enabled = false
+
+[[env.uat.r2_buckets]]
+binding = "ASK_BUCKET"
+bucket_name = "islam-museum-uat"
+
+[env.uat.vars]
+ROBOTS = "noindex"
+
+[[env.uat.ratelimits]]
+name = "MCP_LIMIT"
+namespace_id = "7402"
+simple = { limit = 300, period = 60 }
