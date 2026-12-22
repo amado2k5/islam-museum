@@ -1,0 +1,268 @@
+// The answer engine of ask.islam.museum. It runs in the visitor's browser, and unchanged inside the Worker that
+// answers AI assistants (workers/ask/src/mcp.js). It calls no AI model: it finds the passages of the four sites that
+// answer the question and shows them as they are written, with the card each comes from.
+//
+//   question -> what it asks (intent.js) -> whom or what it names (names/) -> passages by words (terms/) and by
+//   meaning (near/) -> the best of them read in full (text/, cards/) and ranked -> a dated fact or a relation from the
+//   card when the question asks for one, the passage that answers best, others that add to it -> or: no answer.
+import { readCluster, readTerms } from "./codec.js";
+import { chain, isChained, leftover, kin } from "./chain.js";
+import { CUES, readQuestion } from "./intent.js";
+import { STOP, hash, nameKey, plain, sentences, skeleton, stem, terms, words } from "./text.js";
+
+/** The same thing in other words. Each side brings in the other, at half weight. */
+const SAME = [["pray", "prayer", "salah"], ["fast", "fasting", "sawm"], ["pilgrimage", "hajj"], ["alms", "zakat", "charity"], ["charity", "sadaqa"], ["wife", "wives", "married", "marriage", "spouse"], ["hell", "jahannam"], ["paradise", "heaven", "janna"], ["satan", "devil", "iblis", "shaytan"],
+  ["god", "allah"], ["angel", "gabriel", "jibril"], ["jesus", "isa"], ["moses", "musa"], ["abraham", "ibrahim"], ["noah", "nuh"], ["david", "dawud"], ["solomon", "sulayman"], ["joseph", "yusuf"], ["mary", "maryam"], ["jonah", "yunus"], ["ishmael", "ismail"], ["isaac", "ishaq"], ["jacob", "yaqub"], ["john", "yahya"], ["job", "ayyub"], ["lot", "lut"], ["aaron", "harun"],
+  ["veil", "headscarf", "hijab"], ["interest", "riba"], ["charm", "amulet"], ["alcohol", "wine", "drink", "khamr"], ["pork", "pig", "swine"], ["predestination", "fate", "destiny", "qadar"], ["patience", "sabr"], ["repentance", "repent", "tawba"], ["supplication", "dua"], ["migration", "hijra"], ["divorce", "talaq"], ["faith", "belief", "iman"], ["pillar", "arkan"], ["law", "sharia", "fiqh"], ["school", "madhhab"], ["companion", "sahaba"], ["night journey", "isra", "miraj"], ["convert", "revert"], ["mosque", "masjid"], ["doctor", "physician", "medicine"], ["scholar", "scientist"], ["star", "astronomy"], ["call", "adhan"], ["washing", "wudu"], ["burial", "funeral", "janaza"], ["judgement", "resurrection", "qiyama"], ["died", "death"], ["created", "creation"], 
+  ["taught", "teach", "teacher", "studied", "student"], ["wrote", "write", "written", "author"], ["built", "build", "builder"], ["fought", "fight", "battle"], ["buried", "tomb", "grave"], ["ruled", "ruler", "reign"], ["conquered", "conquest"], ["founded", "founder", "established"], ["killed", "murdered", "assassinated", "stabbed"], ["born", "birth"], ["compiled", "collected"], ["travelled", "travel", "traveller", "voyage"], ["fell", "fall"], ["translated", "translation", "translator"],
+  ["haram", "forbidden", "prohibited", "unlawful"], ["halal", "lawful", "permissible", "permitted", "allowed"], ["music", "singing", "instruments"], ["invented", "invention", "inventor"], ["interest", "usury", "riba"], ["direction", "qibla"], ["custom", "customary", "urf"], ["center", "centre"], ["traveler", "traveller"], ["patronage", "patron"], ["maritime", "sea"], ["decline", "fall"], ["eligible", "entitled", "deserving"], ["mortgage", "financing"], ["printing", "press"], ["craftsmanship", "craftsmen"], ["ablution", "wudu"], ["endowment", "waqf"], ["algebra", "jabr"], ["clerical", "clergy", "ulama"], ["cartography", "map"], ["brotherhood", "tariqa"], ["fourth", "4th"], ["fifth", "5th"], ["sixth", "6th"], ["seventh", "7th"], ["eighth", "8th"], ["ninth", "9th"], ["tenth", "10th"], ["eleventh", "11th"], ["twelfth", "12th"], ["thirteenth", "13th"], ["fourteenth", "14th"], ["fifteenth", "15th"], ["sixteenth", "16th"], ["seventeenth", "17th"], ["eighteenth", "18th"], ["nineteenth", "19th"], ["twentieth", "20th"]];
+/** Words that shape a question more than they name its subject: they count for less. */
+const LIGHT = new Set(terms("difference differ happen haram halal forbidden permissible allowed many main famous important significance islam muslim muslims islamic contribute known world become really believe significant called first last history arabic term name famously famed traditional"));
+const same = new Map();
+for (const g of SAME) for (const a of g) for (const b of g) if (a !== b) { const k = terms(a), v = terms(b); if (k.length === 1) { const l = same.get(k[0]) ?? new Set(); for (const t of v) if (t !== k[0]) l.add(t); same.set(k[0], l); } }
+
+const SITE = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum", t: "https://theory.islam.museum" };
+const SITE_NAME = { m: "islam.museum", u: "university.islam.museum", s: "school.islam.museum", t: "theory.islam.museum" };
+const FOLLOW = [["spouse_of", (x) => `Who was ${x} married to?`], ["parent_of", (x) => `Who were the children of ${x}?`], ["student_of", (x) => `Who were the teachers of ${x}?`], ["teacher_of", (x) => `Who were the students of ${x}?`], ["authored", (x) => `What did ${x} write?`], ["buried_in", (x) => `Where is ${x} buried?`], ["participated_in", (x) => `Which events did ${x} take part in?`], ["had_participant", (x) => `Who took part in ${x}?`], ["authored_by", (x) => `Who wrote ${x}?`], ["ruled_by", (x) => `Who were the rulers of ${x}?`], ["predecessor_of", (x) => `Who succeeded ${x}?`], ["founded_by", (x) => `Who founded ${x}?`]];
+const GENERIC = new Set("people person thing time year day life world history story name word way kind type part place man woman book religion fact art war king city today century number list example meaning important famous first last best great new old good bad right wrong true".split(" ").map(stem));
+
+/** How many letters apart two spellings are. */
+function near(a, b) { let r = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(r[j] + 1, n[j - 1] + 1, r[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); r = n; } return r[b.length]; }
+
+export function createEngine({ json, bytes, limits = {} }) {
+  const lim = { near: 8, read: 48, ...limits };
+  let ready;
+  const open = () => (ready ??= Promise.all([json("index.json"), bytes("centres.bin")]).then(([ix, c]) => ({ ix, centres: new Int8Array(c.buffer, c.byteOffset, c.length) })).catch((e) => { ready = undefined; throw e; }));
+
+  /** Cards the question names: the longest names first, no word used twice. */
+  async function link(ws, ix) {
+    const w = ws.filter((x) => nameKey(x) !== ""), keys = new Map();
+    for (let n = Math.min(7, w.length); n >= 1; n--) for (let a = 0; a + n <= w.length; a++) {
+      const span = w.slice(a, a + n), edge = (x) => STOP.has(x);
+      if (edge(span[0]) || edge(span[n - 1])) continue;
+      if (n === 1 && (GENERIC.has(stem(span[0])) || span[0].length < 3)) continue;
+      const k = span.join(" ");
+      if (!keys.has(k)) keys.set(k, { a, n });
+      if (n === 1) { const st = stem(span[0]); if (st !== span[0] && span[0].endsWith("s") && !keys.has(span[0].slice(0, -1))) keys.set(span[0].slice(0, -1), { a, n }); }
+    }
+    const get = async (list) => { const need = new Map(); for (const k of list) { const s = hash(k) % ix.names; need.set(s, [...(need.get(s) ?? []), k]); } const out = new Map(); await Promise.all([...need].map(async ([s, ks]) => { const j = await json(`names/${s}.json`); for (const k of ks) if (Object.hasOwn(j, k)) out.set(k, j[k]); })); return out; };
+    const hits = await get(keys.keys()), used = new Set(), found = [];
+    const take = (k, list, fuzzy) => { const { a, n } = keys.get(k); for (let i = a; i < a + n; i++) if (used.has(i)) return; for (let i = a; i < a + n; i++) used.add(i); found.push({ key: k, n, at: a, cards: list, fuzzy }); };
+    const ordered = [...keys.keys()].sort((x, y) => keys.get(y).n - keys.get(x).n || keys.get(x).a - keys.get(y).a);
+    for (const k of ordered) if (hits.has(k)) take(k, hits.get(k), false);
+    // a name nobody's list foresaw: try its consonants, for words no exact name has claimed
+    const loose = ordered.filter((k) => { const { a, n } = keys.get(k); if (n > 4) return false; for (let i = a; i < a + n; i++) if (used.has(i)) return false; return skeleton(k); });
+    if (loose.length) { const f = await get(loose.map((k) => `~${skeleton(k)}`)); for (const k of loose) { const l = f.get(`~${skeleton(k)}`)?.filter((x) => near(k, x[2] ?? "") <= Math.max(1, Math.floor(k.length / 3.4))); if (l?.length) take(k, l, true); } }
+    return { found: found.sort((x, y) => x.at - y.at), w };
+  }
+
+  const cardAt = async (ix, d) => (await json(`cards/${Math.floor(d / ix.perCard)}.json`))[d % ix.perCard];
+  /** Cards whose name a phrase is, with nothing of the phrase left over. */
+  async function find(phrase) {
+    const { ix } = await open(), { found, w } = await link(words(phrase), ix), sure = found.filter((f) => !f.fuzzy);
+    const f = sure.sort((a, b) => b.n - a.n || b.cards[0][1] - a.cards[0][1])[0];
+    if (!f || leftover(w, [f]).length || /\b(he|she|him|her|his|it|they|them|their)\b/.test(phrase)) return [];
+    return Promise.all(f.cards.slice(0, 6).map(async ([d, s]) => ({ s, card: await cardAt(ix, d) })));
+  }
+  async function byId(id) { const { ix } = await open(), key = `#${id}`, at = (await json(`names/${hash(key) % ix.names}.json`))[key]; return at === undefined ? null : cardAt(ix, at); }
+
+  async function ask(question) {
+    const nested = isChained(question), r = await plainAsk(question);
+    if (!nested || r.notes.includes("crisis")) return r;
+    const c = await chain(question, { find, byId }), step = (s) => ({ text: s.text, card: face(s.card) });
+    if (c?.answers.length && (c.steps.length > 1 || c.complete)) {
+      const on = new Set(c.cards.map((x) => x.id)), passages = r.passages.filter((p) => on.has(p.card.id));
+      return { ...r, found: true, ...(c.complete ? {} : { incomplete: true }), confidence: c.complete ? "high" : "partial", facts: c.answers.map(step), steps: c.steps.filter((s) => c.answers.length > 1 || s.text !== c.answers[0].text).map(step), passages: c.complete ? passages : r.passages, cards: r.cards };
+    }
+    // no chain of recorded facts leads to the answer: what was found is a step on the way, and is not called the answer
+    const claimed = ["high", "good"].includes(r.confidence);
+    return { ...r, incomplete: true, facts: [], steps: c?.steps.map(step) ?? [], found: r.found || !!c, confidence: claimed || (r.confidence === "none" && c) ? "partial" : r.confidence };
+  }
+
+  /** A question and, when it asks two things at once ("What is zakat and who receives it?") and no page answers both, each half. */
+  async function plainAsk(question) {
+    const whole = await one(question), two = String(question).match(/^(.+?),? and ((?:who|what|why|how|where|when)\b.+)$/i);
+    if (!two || ["high", "good"].includes(whole.confidence) || whole.notes.includes("crisis")) return whole;
+    const a = await one(two[1]); if (!a.found || a.confidence === "parts") return whole;
+    const it = plain(a.cards.find((c) => c.picked)?.label ?? ""), b = await one(it ? two[2].replace(/\b(it|them|they)\b/i, it).replace(/\b(its|their)\b/i, `${it}'s`) : two[2]);
+    const seen = new Set(), passages = []; for (let i = 0; i < 3; i++) for (const p of [a.passages[i], b.found ? b.passages[i] : undefined]) if (p && !seen.has(p.sentences[0])) { seen.add(p.sentences[0]); passages.push(p); }
+    return { ...a, question, confidence: "partial", facts: [...a.facts, ...b.facts].slice(0, 2), passages };
+  }
+
+  async function one(question) {
+    const q = readQuestion(question), empty = { question, found: false, confidence: "none", facts: [], passages: [], cards: [], followups: [], notes: [], unknown: [] };
+    if (q.crisis) return { ...empty, notes: ["crisis"] }; // before anything is loaded: this answer must not wait for the index
+    const { ix, centres } = await open(), D = ix.dim;
+    const ws = words(question), every = [...new Set(terms(question))], own = every.length > 1 ? every.filter((t) => t !== "happen") : every;
+    if (!own.length) return empty;
+
+    // ---- the index entries of the question's words, and of their near-equals
+    const weight = new Map(own.map((t) => [t, 1]));
+    for (const t of own) for (const x of same.get(t) ?? []) if (!weight.has(x)) weight.set(x, 0.45);
+    const shards = new Map(); for (const t of weight.keys()) { const s = hash(t) % ix.terms; (shards.get(s) ?? shards.set(s, new Set()).get(s)).add(t); }
+    const T = new Map();
+    // someone who writes capitals writes them on names: a small word beside them is not a person or a place
+    const raw = String(question).split(/\s+/), low = raw.slice(1).some((x) => /^[^a-z]*[A-Z]/.test(x)) ? new Set(raw.filter((x) => /^[^A-Za-z]*[a-z]/.test(x)).flatMap(words)) : new Set();
+    const [{ found, w }] = await Promise.all([link(ws, ix), ...[...shards].map(async ([s, want]) => { for (const [t, v] of readTerms(await bytes(`terms/${s}.bin`), want, D)) T.set(t, v); })]);
+    const idf = (t) => { const e = T.get(t); return Math.log(1 + (ix.passages - (e?.df ?? 0) + 0.5) / ((e?.df ?? 0) + 0.5)) * (LIGHT.has(t) && own.length > 1 ? 0.5 : 1); };
+    // "Taylor Swift" is not the museum's Frederick Taylor: a name with a rare word beside it that the card does not have
+    const claimed = new Set(found.flatMap((f) => Array.from({ length: f.n }, (_, i) => f.at + i)));
+    for (const f of found) f.beside = [f.at - 1, f.at + f.n].filter((i) => w[i] && !claimed.has(i) && !STOP.has(w[i])).map((i) => stem(w[i])).filter((t) => idf(t) > 6.5);
+    const linkedWords = new Set(found.flatMap((f) => terms(w.slice(f.at, f.at + f.n).join(" "))));
+    const unknown = own.filter((t) => !T.has(t) && !linkedWords.has(t));
+
+    // ---- by words, and by meaning
+    const sparse = new Map(); let ideal = 0;
+    for (const [t, wt] of weight) { const e = T.get(t); if (wt === 1) ideal += idf(t); if (!e) continue; const g = (wt * idf(t)) / 255; for (let i = 0; i < e.ids.length; i++) sparse.set(e.ids[i], (sparse.get(e.ids[i]) ?? 0) + g * e.imp[i]); }
+    const v = new Float32Array(D); for (const [t, wt] of weight) { const e = T.get(t); if (e?.vec) for (let d = 0; d < D; d++) v[d] += wt * e.vec[d]; }
+    const len = Math.hypot(...v), cos = new Map();
+    if (len > 0) {
+      for (let d = 0; d < D; d++) v[d] /= len;
+      const near = []; for (let c = 0; c < ix.near; c++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * centres[c * D + d]; near.push([s, c]); }
+      near.sort((a, b) => b[0] - a[0]);
+      await Promise.all(near.slice(0, lim.near).map(async ([, c]) => { const { ids, vecs } = readCluster(await bytes(`near/${c}.bin`), D); for (let i = 0; i < ids.length; i++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * vecs[i * D + d]; cos.set(ids[i], s / 127); } }));
+    }
+    const first = new Map(); for (const [i, s] of sparse) first.set(i, s / ideal + 0.35 * (cos.get(i) ?? 0)); for (const [i, c] of cos) if (c > 0.45 && !first.has(i)) first.set(i, 0.35 * c);
+    const order = [...first].sort((a, b) => b[1] - a[1] || a[0] - b[0]);
+
+    // ---- read the best candidates, and the named cards' own opening passages
+    const cardShard = new Map(), textShard = new Map();
+    const card = async (d) => { const s = Math.floor(d / ix.perCard); if (!cardShard.has(s)) cardShard.set(s, json(`cards/${s}.json`)); return (await cardShard.get(s))[d % ix.perCard]; };
+    const text = async (i) => { const s = Math.floor(i / ix.perText); if (!textShard.has(s)) textShard.set(s, json(`text/${s}.json`)); return (await textShard.get(s))[i % ix.perText]; };
+    const subjects = [];
+    await Promise.all(found.map(async (f, fi) => { const cs = await Promise.all(f.cards.slice(0, 6).map(async ([d, s]) => ({ d, s, card: await card(d) }))); f.options = cs; subjects[fi] = f; }));
+    const NAMES = new Set(["person", "place", "work", "event", "polity", "job", "group", "exhibit", "building"]);
+    for (const f of subjects) if (f.n === 1 && low.has(w[f.at])) f.options = f.options.filter((o) => o.s >= 38 || !(NAMES.has(o.card.c) || f.fuzzy));
+    for (const f of subjects) { f.options = f.options.filter((o) => o.s >= 38 || !f.beside.some((t) => !terms(o.card.l).includes(t))); f.best = pick(f, q); }
+    const named = new Set(subjects.map((f) => f.best?.d).filter((x) => x !== undefined));
+    const exact = new Set(subjects.filter((f) => f.best?.s >= 38).map((f) => f.best.d)); // a name readers use for just this card
+    const want = new Set(order.slice(0, lim.read).map((x) => x[0]));
+    for (const f of subjects) if (f.best && f.best.card.a >= 0) for (let i = f.best.card.a; i <= Math.min(f.best.card.b, f.best.card.a + 5); i++) want.add(i);
+    const cand = await Promise.all([...want].map(async (i) => { const c = await text(i); return { i, ...c, card: await card(c.d) }; }));
+
+    // ---- rank
+    const relational = own.length < 7 && (q.relations.length > 0 || q.dates.length > 0), about = relational ? 1.9 : 1; // "who taught X", "when did X": the passage must be about X
+    const total = own.reduce((s, t) => s + idf(t), 0) || 1;
+    // a name that is a small part of a long question pulls less: "Which traveller crossed Egypt and India?" is not about Egypt
+    const pull = new Map(); for (const f of subjects) if (f.best) { const ts = [...new Set(terms(w.slice(f.at, f.at + f.n).join(" ")))], share = ts.reduce((s, t) => s + idf(t), 0) / total; pull.set(f.best.d, Math.max(pull.get(f.best.d) ?? 0, relational ? 1 : q.define ? Math.min(1, 3 * share) * (f === subjects.find((x) => x.best) ? 1 : 0.6) : (f.best.card.c === "person" && !f.fuzzy && ts.some((t) => idf(t) > 7.5)) ? 1 : Math.min(1, 2.5 * share))); }
+    for (const c of cand) {
+      const bodyT = terms(plain(c.t)), titleT = new Set(terms(c.card.l)), qT = new Set(c.q ? terms(c.q) : c.card.c === "question" ? titleT : []);
+      const all = new Set([...bodyT, ...titleT, ...qT, ...terms(c.h)]);
+      // "the night journey" is what the card of the Isra and Mi'raj is about, whatever words its title uses
+      const mine = new Set(subjects.filter((f) => !f.fuzzy && f.best?.d === c.d).flatMap((f) => terms(w.slice(f.at, f.at + f.n).join(" "))));
+      const has = (set, t) => (set.has(t) ? 1 : [...(same.get(t) ?? [])].some((x) => set.has(x)) ? 0.7 : 0);
+      const bodyS = new Set(bodyT);
+      c.cover = own.reduce((s, t) => s + idf(t) * (mine.has(t) ? 1 : has(all, t)), 0) / total;
+      const inBody = own.reduce((s, t) => s + idf(t) * has(bodyS, t), 0) / total;
+      // the question another page already asks: how much of each is in the other
+      const opens = c.i === c.card.a;
+      if (qT.size) { const back = [...qT].reduce((s, t) => s + (own.includes(t) || own.some((o) => same.get(o)?.has(t)) ? 1 : 0), 0) / qT.size; const fwd = own.reduce((s, t) => s + idf(t) * has(qT, t), 0) / total; c.asked = fwd * (0.35 + 0.65 * back); } else c.asked = 0;
+      // the question's words close together in one place
+      const pos = []; bodyT.forEach((t, k) => { if (own.includes(t)) pos.push([k, t]); });
+      let tight = 0; for (let k = 0; k < pos.length; k++) { const s = new Set(); for (let m = k; m < pos.length && pos[m][0] - pos[k][0] < 14; m++) s.add(pos[m][1]); tight = Math.max(tight, s.size); }
+      // a card whose name is what the question is about, and the opening of a page before its later sections
+      c.title = titleT.size ? [...titleT].reduce((s, t) => s + (own.includes(t) ? 1 : has(titleT, t) && [...(same.get(t) ?? [])].some((x) => own.includes(x)) ? 0.6 : 0), 0) / titleT.size : 0;
+      c.early = c.i >= c.card.a && c.card.s === "m" ? 0.22 / (1 + (c.i - c.card.a) / 2) : 0;
+      const isNamed = named.has(c.d), mentions = !isNamed && [...named].some((d) => { const id = subjects.find((f) => f.best?.d === d)?.best.card.id; return id && c.t.includes(`[[${id}|`); });
+      c.tight = tight / own.length;
+      c.score = 1.0 * c.cover + 0.45 * inBody + 0.55 * (cos.get(c.i) ?? 0.3) + 1.25 * c.asked ** 1.5 + 0.3 * c.tight + about * (isNamed ? pull.get(c.d) * (q.define ? 0.75 : 0.35) : mentions ? 0.15 : 0) + 0.4 * c.title
+        + (opens && c.card.c === "question" ? 0.5 * c.asked : 0) + (relational && isNamed && opens ? 0.45 : 0) - (relational && !isNamed && !mentions && named.size ? 0.45 : 0)
+        + (isNamed && q.define && opens && exact.has(c.d) ? 0.45 * pull.get(c.d) : 0)
+        + (isNamed && q.define && (c.k === "summary" || c.i <= c.card.a + 1) ? 0.55 * pull.get(c.d) : 0)
+        + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : c.card.s === "t" ? -0.04 : 0) + (c.card.r === "draft" ? -0.05 : 0)
+        + c.early + (CUES[q.type]?.test(c.t) ? 0.12 : 0) + (c.k === "qa" && plain(c.t).length < 25 ? -0.15 : 0) + (c.k === "view" ? -0.2 : 0);
+    }
+    // a long description is rarely met in one passage: what the card's passages say of it together counts too
+    const whole = new Map();
+    if (own.length >= 7) {
+      const say = new Map(); for (const c of cand) { const s = say.get(c.d) ?? say.set(c.d, new Set([...terms(c.card.l)])).get(c.d); for (const t of terms(plain(c.t))) s.add(t); }
+      for (const [d, s] of say) whole.set(d, own.reduce((n, t) => n + (s.has(t) || [...(same.get(t) ?? [])].some((x) => s.has(x)) ? idf(t) : 0), 0) / total);
+      for (const c of cand) c.score += 0.6 * whole.get(c.d);
+    }
+    cand.sort((a, b) => b.score - a.score || a.i - b.i);
+
+    // ---- a fact the card holds as data: a date, a relation
+    const facts = [];
+    const main = subjects.filter((f) => f.best).sort((a, b) => (b.best.card.c !== "concept") - (a.best.card.c !== "concept") || b.n - a.n || b.best.s - a.best.s);
+    for (const f of main) {
+      if (f.n === 1 && main.length > 1 && q.relations.length && /^(fathers?|mothers?|parents?|sons?|daughters?|child|children|wife|wives|husbands?|brothers?|sisters?|teachers?|students?|founders?|authors?|rulers?|successors?|predecessors?)$/.test(w[f.at])) continue; // the relation asked for, not a name
+      const c = f.best.card, X = `[[${c.id}|${c.l}]]`;
+      if (facts.length) break;
+      const names = ([n, list], k) => { const l = list.slice(0, k).map(([id, l]) => (id ? `[[${id}|${l}]]` : l)); return (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0]) + (n > l.length ? ` (${l.length} of ${n} shown)` : ""); };
+      // "sons" are the children whose own record says so; those with no recorded gender are counted apart
+      const asked = [...new Set((q.s.match(/\b(father|mother|dad|mum|mom|sons?|daughters?|brothers?|sisters?)\b/g) ?? []).map((x) => x.replace(/s$/, "")))];
+      const family = (p, got) => { const word = asked.filter((x) => ({ child_of: /^(father|mother|dad|mum|mom)$/, parent_of: /^(son|daughter)$/, sibling_of: /^(brother|sister)$/ })[p]?.test(x)); return word.length === 1 ? [word[0], kin(word[0], got)] : null; };
+      const kinText = (word, v, p) => (p === "child_of" ? `The ${/^(father|dad)$/.test(word) ? "father" : "mother"} of ${X}: ${names(v, 8)}.` : `The museum records ${v[0]} ${word}${v[0] === 1 ? "" : "s"} of ${X}: ${names(v, 12)}.${v[2] ? ` For ${v[2]} more ${p === "parent_of" ? (v[2] === 1 ? "child" : "children") : v[2] === 1 ? "sibling" : "siblings"} it does not record which.` : ""}`);
+      if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) { const k = family(p, c.f[p]); if (k && !k[1][0]) continue; facts.push({ text: `${k ? kinText(k[0], k[1], p) : r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); } continue; }
+      for (const dt of q.dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
+      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) { const v = c.f?.[p], k = v && family(p, v); if ((k ? k[1] : v)?.[0] && !facts.length) facts.push({ text: k ? kinText(k[0], k[1], p) : r.say(X, names(v, 8), v[0]), card: c }); } if (facts.length) break; }
+    }
+
+    // ---- is it an answer?
+    const top = cand[0], weightiest = own.reduce((a, t) => (idf(t) > idf(a) ? t : a), own[0]), rare = own.filter((t) => (idf(t) > 7.5 || (t === weightiest && idf(t) > 5)) && !linkedWords.has(t) && ![...(same.get(t) ?? [])].some((x) => T.has(x))), missing = rare.filter((t) => top && !new Set([...terms(plain(top.t)), ...terms(top.card.l), ...terms(top.q ?? ""), ...terms(top.h)]).has(t));
+    const strongNamed = top && named.has(top.d) && q.define;
+    const c0 = (c) => c.tight > 0.99; // every word of the question within a few words of each other
+    const lost = missing.reduce((s, t) => s + idf(t), 0) / total;
+    let confidence = "none";
+    if (facts.length || (top && (top.asked > 0.72 || (strongNamed && top.cover > 0.8)) && !unknown.length && !missing.length)) confidence = "high";
+    else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d))) confidence = "good";
+    else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > 1.3 && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
+    // a long question no page answers whole: the pages that together speak of the most of it, and only if that is most of it
+    let line = cand;
+    if (confidence === "none" && own.length >= 5 && top) {
+      const left = new Set(own), chosen = [], sets = cand.slice(0, 40).map((c) => ({ c, set: new Set([...terms(plain(c.t)), ...terms(c.card.l)]) }));
+      const speaks = (x, t) => x.set.has(t) || [...(same.get(t) ?? [])].some((y) => x.set.has(y)), add = (x) => { chosen.push(x.c); for (const t of [...left]) if (speaks(x, t)) left.delete(t); };
+      if (named.has(top.d)) add(sets[0]); // the card the question names, when it is also the best found
+      while (chosen.length < 5) {
+        let b, g = 0; for (const x of sets) { if (chosen.some((y) => y.d === x.c.d)) continue; const v = [...left].reduce((s, t) => s + (speaks(x, t) ? idf(t) : 0), 0) / total * (0.6 + 0.4 * Math.min(1, x.c.score / top.score)); if (v > g) { g = v; b = x; } }
+        if (!b || g < 0.07) break; add(b);
+      }
+      const covered = 1 - [...left].reduce((s, t) => s + idf(t), 0) / total;
+      const known = [...new Map(subjects.filter((f) => f.best && !f.fuzzy).map((f) => [f.best.d, f.best.card])).values()]; // names of the museum in the question
+      if (covered > 0.62 && chosen.length > 1 && (known.length > 1 || (known.length === 1 && !["place", "person"].includes(known[0].c)))) { confidence = "parts"; line = chosen; }
+    }
+    if (confidence === "none" && top && whole.get(top.d) > 0.58 && !unknown.length) confidence = "partial";
+    const passages = [], perCard = new Map(), seen = [];
+    for (const c of line) {
+      if (passages.length >= 6) break;
+      if (line === cand && passages.length && c.score < top.score * 0.6) break;
+      if ((perCard.get(c.d) ?? 0) >= (passages.length ? 1 : 2)) continue;
+      const set = new Set(terms(plain(c.t))); if (seen.some((s) => { let n = 0; for (const t of set) if (s.has(t)) n++; return n / Math.max(1, Math.min(set.size, s.size)) > 0.75; })) continue;
+      seen.push(set); perCard.set(c.d, (perCard.get(c.d) ?? 0) + 1);
+      passages.push(show(c, own, q));
+    }
+    const cards = []; for (const f of subjects) for (const o of f.options.slice(0, f === main[0] ? 4 : 2)) if (!cards.some((x) => x.id === o.card.id)) cards.push({ ...face(o.card), picked: o === f.best });
+    const notes = []; if (q.ruling) notes.push("ruling");
+    const other = main[0]?.options.filter((o) => o !== main[0].best && o.s > main[0].best.s - 2).length; if (other && main[0].best.card.c === "person") notes.push("others");
+    const lead = main[0]?.best?.card, followups = [];
+    if (lead?.f) for (const [p, say] of FOLLOW) if (lead.f[p] && !q.relations.some((r) => r.preds.includes(p)) && followups.length < 4) followups.push(say(lead.l.replace(/\s*\([^)]*\)$/, "")));
+    for (const c of cand.slice(0, 40)) if (c.q && c.q.endsWith("?") && c.asked < 0.9 && c.cover > 0.5 && c.card.s === "u" && followups.length < 5 && c.q.length < 90 && c.q.length > 24 && !/\b(it|this|these|those|they|its|lesson)\b/i.test(c.q) && !followups.includes(c.q)) followups.push(c.q);
+    return { question, found: confidence !== "none", confidence, type: q.type, facts: facts.map((f) => ({ text: f.text, card: face(f.card) })), passages, cards: cards.slice(0, 6), followups, notes, unknown };
+  }
+
+  /** Which of the cards that share a name the question means: the best known, unless the question's own words point to a kind. */
+  function pick(f, q) {
+    const s = q.s, fits = (c) => (/\b(who|wife|wives|married|teachers?|students?|children|born|die|died|buried)\b/.test(s) && c.c === "person" ? 2.5 : 0) + (/\b(battle|siege|happen|happened|fought)\b/.test(s) && c.c === "event" ? 2.5 : 0) + (/\b(book|wrote|written|author)\b/.test(s) && c.c === "work" ? 2 : 0) + (/^where\b/.test(s) && ["place", "building"].includes(c.c) ? 1.5 : 0) + (/^what (is|are)\b/.test(s) && ["concept", "practice", "place", "work"].includes(c.c) ? 1.5 : 0) + (/^what\b/.test(s) && c.c === "person" && !q.relations.length && !q.dates.length ? -4 : 0) + (c.c === "question" ? -3 : 0)
+      + (q.relations.some((r) => r.preds.some((p) => c.f?.[p])) ? 2 : 0) + (q.dates.some((d) => c.dt?.[d.field]) ? 1.5 : 0);
+    return [...f.options].sort((a, b) => b.s + fits(b.card) - a.s - fits(a.card))[0];
+  }
+  /** One card in full, by its id (person/al-biruni, university/THE201/05-02): its facts and all its passages in order. */
+  async function read(id) {
+    const { ix } = await open(), key = `#${id}`, at = (await json(`names/${hash(key) % ix.names}.json`))[key];
+    if (at === undefined) return null;
+    const card = (await json(`cards/${Math.floor(at / ix.perCard)}.json`))[at % ix.perCard], shard = new Map(), passages = [];
+    for (let i = card.a; i >= 0 && i <= card.b && passages.length < 60; i++) { const s = Math.floor(i / ix.perText); if (!shard.has(s)) shard.set(s, await json(`text/${s}.json`)); const p = shard.get(s)[i % ix.perText]; passages.push({ kind: p.k, heading: p.h, ...(p.q ? { asks: p.q } : {}), text: p.t, cites: p.c.map(([title, at]) => ({ title, at })) }); }
+    return { card: face(card), relations: Object.fromEntries(Object.entries(card.f ?? {}).map(([p, [n, list]]) => [p, { count: n, shown: list.map(([id, label]) => (id ? { id, label, url: urlOf(id) } : { label })) }])), passages, more: card.a >= 0 && card.b - card.a + 1 > passages.length };
+  }
+  return { ask, read, open };
+}
+
+export const face = (c) => ({ id: c.id, label: c.l, class: c.c, site: SITE_NAME[c.s], url: SITE[c.s] + c.p, draft: c.r === "draft", ...(c.ct ? { course: c.ct } : {}), ...(c.sm ? { summary: c.sm } : {}), ...(c.dt ? { dates: c.dt } : {}), ...(c.op ? { otherProphet: true } : {}) });
+/** A passage as shown: its sentences, and which of them speak most directly to the question. */
+function show(c, own, q) {
+  const list = sentences(c.t), o = new Set(own.flatMap((t) => [t, ...(same.get(t) ?? [])]));
+  const mark = list.map((s) => { const t = new Set(terms(plain(s))); let n = 0; for (const x of t) if (o.has(x)) n++; return n + (s === list[0] ? 0.7 : 0) + (CUES[q.type]?.test(s) && n ? 0.6 : 0); });
+  const best = Math.max(...mark), key = list.length > 1 && best > 0 ? mark.indexOf(best) : -1;
+  return { card: face(c.card), kind: c.k, heading: c.h, ...(c.q ? { asks: c.q } : {}), sentences: list, key, cites: c.c.map(([title, at]) => ({ title, at })), score: Math.round(c.score * 100) / 100, cover: Math.round(c.cover * 100) / 100, asked: Math.round(c.asked * 100) / 100 };
+}
+export const urlOf = (id) => { const [c, s] = id.split("/"); if (c === "theory") return `${SITE.t}/${/^[a-z]\d\d$/.test(s) ? "steps/" : ""}${s}/`; return `${SITE.m}/en/${{ question: "questions", exhibit: "exhibits" }[c] ?? c}/${s}/`; };

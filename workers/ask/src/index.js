@@ -1,0 +1,76 @@
+// The host of ask.islam.museum. For a visitor's browser it only hands out files: the page and the pieces of the index,
+// which the browser searches by itself. For an AI assistant it is an MCP server (/mcp, mcp.js) that runs the same
+// engine here. No AI model is called anywhere, and nothing is billed per answer beyond the hosting.
+//
+// Privacy, held by test/worker.test.mjs: nothing is logged, no cookie is set or read, no address or user agent is
+// looked at, and the only thing reached is the bucket.
+import { createEngine } from "../../../ask/src/engine/engine.js";
+import { handle } from "./mcp.js";
+import { CHANNEL_KEY, IMMUTABLE, contentType, parseChannel, releaseKey, resolve, securityHeaders } from "./route.js";
+
+const TTL = 30_000, RETRY = 5_000, KEEP = 160;
+let pointer = { at: 0, channel: null }, held = { release: null, engine: null };
+export const forget = () => { pointer = { at: 0, channel: null }; held = { release: null, engine: null }; };
+
+/** Which release is live. A good pointer in hand is never replaced by one that cannot be read. */
+async function live(bucket) {
+  const now = Date.now();
+  if (pointer.at && now - pointer.at < TTL) return pointer.channel;
+  let next = null;
+  try { const o = await bucket.get(CHANNEL_KEY); next = o ? parseChannel(await o.text()) : null; } catch { /* keep what is known */ }
+  pointer = next ? { at: now, channel: next } : { at: now - TTL + RETRY, channel: pointer.channel };
+  return pointer.channel;
+}
+
+/** The engine over the live release's index. A few pieces are kept in memory between questions; no question is. */
+function engineOf(bucket, release) {
+  if (held.release === release) return held.engine;
+  const kept = new Map();
+  const piece = (p, read) => {
+    if (!kept.has(p)) { if (kept.size >= KEEP) kept.delete(kept.keys().next().value); kept.set(p, bucket.get(releaseKey(release, `i/${p}`)).then((o) => { if (!o) throw new Error(`missing ${p}`); return read(o); }).catch((e) => { kept.delete(p); throw e; })); }
+    return kept.get(p);
+  };
+  held = { release, engine: createEngine({ json: (p) => piece(p, (o) => o.json()), bytes: (p) => piece(p, async (o) => new Uint8Array(await o.arrayBuffer())) }) };
+  return held.engine;
+}
+
+const CORS = { "access-control-allow-origin": "*", "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type, accept, authorization, mcp-protocol-version, mcp-method, mcp-name, mcp-session-id", "access-control-max-age": "86400" };
+
+export default {
+  async fetch(request, env, ctx) {
+    const url = new URL(request.url), to = resolve(url.pathname), bucket = env.ASK_BUCKET, head = request.method === "HEAD";
+    const noindex = env.ROBOTS !== "allow", sec = securityHeaders(noindex);
+    const say = (status, text, more = {}) => new Response(head ? null : `${text}\n`, { status, headers: { "content-type": contentType(".txt"), "cache-control": "no-store", ...sec, ...more } });
+
+    if (to.type === "mcp") {
+      if (request.method === "OPTIONS") return new Response(null, { status: 204, headers: CORS });
+      // A ceiling on how many tool calls one location answers a minute, so that nobody can run up the bucket's bill.
+      // It counts calls, not callers: the key is the same for everybody.
+      if (request.method === "POST" && env.MCP_LIMIT && !(await env.MCP_LIMIT.limit({ key: "mcp" })).success) return say(429, "Too many questions at once. Try again in a minute.", { ...CORS, "retry-after": "60" });
+      const channel = await live(bucket);
+      if (!channel) return say(503, "Nothing has been released here yet.", { ...CORS, "retry-after": "60" });
+      const { status, body, headers } = await handle(request, engineOf(bucket, channel.current));
+      return new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { ...(body === undefined ? {} : { "content-type": "application/json" }), "cache-control": "no-store", ...sec, ...CORS, ...headers } });
+    }
+    if (request.method !== "GET" && !head) return say(405, "Method not allowed", { allow: "GET, HEAD" });
+
+    if (to.type === "file") {
+      const cache = globalThis.caches?.default, at = new Request(`${url.origin}${url.pathname}`);
+      const hit = await cache?.match(at);
+      if (hit) return head ? new Response(null, hit) : hit;
+      const o = await bucket.get(to.key);
+      if (!o) return say(404, "Not found");
+      const r = new Response(o.body, { headers: { "content-type": contentType(to.key), "cache-control": IMMUTABLE, etag: o.httpEtag, ...sec } });
+      if (cache && !head) ctx.waitUntil(cache.put(at, r.clone()));
+      return head ? new Response(null, r) : r;
+    }
+    if (url.pathname === "/robots.txt" && noindex) return say(200, "User-agent: *\nDisallow: /");
+    const channel = await live(bucket);
+    if (!channel) return say(503, "Nothing has been released here yet.", { "retry-after": "60" });
+    if (to.type === "channel") return new Response(head ? null : JSON.stringify({ current: channel.current, updatedAt: channel.updatedAt }), { headers: { "content-type": contentType(".json"), "cache-control": "no-store", ...sec } });
+    const path = to.type === "page" ? to.path : "404.html", o = await bucket.get(releaseKey(channel.current, path));
+    if (!o) return say(404, "Not found");
+    if (to.type === "page" && request.headers.get("if-none-match")?.replace(/^W\//, "") === o.httpEtag) { await o.body?.cancel?.(); return new Response(null, { status: 304, headers: { etag: o.httpEtag, "cache-control": "no-cache", ...sec } }); }
+    return new Response(head ? null : o.body, { status: to.type === "page" ? 200 : 404, headers: { "content-type": contentType(path), "cache-control": "no-cache", etag: o.httpEtag, ...sec } });
+  },
+};

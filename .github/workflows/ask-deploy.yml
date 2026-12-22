@@ -1,0 +1,180 @@
+name: Deploy Ask
+
+# Publishes ask.islam.museum (or its UAT copy, uat-ask.islam.museum). Manual only, and the founder's alone: no agent
+# or session starts it, and no push, schedule or other workflow does. It publishes a pack already built and tested by
+# "Build Ask" and never builds anything itself.
+#
+# It uses the existing GitHub Environments (production, uat), their variables R2_BUCKET and WRANGLER_ENV and their
+# secrets, and creates no setting. It writes objects under ask/ in the environment's bucket and deploys one Worker,
+# islam-museum-ask or islam-museum-ask-uat. The first release of an environment also creates the Custom Domain with
+# its DNS record and certificate. Runbook: docs/engineering/113-ask-islam-museum.md.
+#
+# A release is about 12,000 R2 writes. "check" writes nothing: start with it.
+on:
+  workflow_dispatch:
+    inputs:
+      environment:
+        description: "uat: https://uat-ask.islam.museum. production: https://ask.islam.museum."
+        required: true
+        type: choice
+        options: [uat, production]
+        default: uat
+      action:
+        description: "check: say what would happen, writing nothing. release: publish and make live. rollback: go back to the release before."
+        required: true
+        type: choice
+        options: [check, release, rollback]
+        default: check
+      build_run_id:
+        description: "Run id of \"Build Ask\" to publish (shown in its summary). Not needed for a rollback."
+        required: false
+        type: string
+      urgent:
+        description: "Founder only: release to production although another release started less than an hour ago."
+        required: false
+        type: boolean
+        default: false
+
+permissions:
+  contents: read
+  deployments: write
+  actions: read
+
+concurrency:
+  group: ask-deploy-${{ inputs.environment }}
+  cancel-in-progress: false
+
+jobs:
+  deploy:
+    name: ${{ inputs.action }} (${{ inputs.environment }})
+    runs-on: ubuntu-latest
+    timeout-minutes: 60
+    environment: ${{ inputs.environment == 'production' && 'production' || 'uat' }}
+    steps:
+      # The founder alone starts deploys (AGENTS.md): not an admin, not an app. A re-run keeps the first run's actor, so
+      # whoever pressed "Re-run" is checked as well.
+      - name: Only the repository owner may start this workflow
+        env:
+          ACTOR: ${{ github.actor }}
+          STARTED_BY: ${{ github.triggering_actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && [ "$STARTED_BY" = "$OWNER" ] || { echo "::error::Only $OWNER may start this workflow, not $ACTOR / $STARTED_BY."; exit 1; }
+      - name: The settings must be this environment's own
+        env:
+          ENVIRONMENT: ${{ inputs.environment }}
+          REF: ${{ github.ref }}
+          R2_BUCKET: ${{ vars.R2_BUCKET }}
+          WRANGLER_ENV: ${{ vars.WRANGLER_ENV }}
+          HAS_SECRETS: ${{ secrets.R2_ACCESS_KEY_ID != '' && secrets.R2_SECRET_ACCESS_KEY != '' && secrets.CLOUDFLARE_API_TOKEN != '' && secrets.CLOUDFLARE_ACCOUNT_ID != '' }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          [ "$HAS_SECRETS" = "true" ] || fail "Environment $ENVIRONMENT lacks an R2 or Cloudflare secret."
+          [ "$REF" = "refs/heads/main" ] || fail "This workflow runs from main only, not from $REF."
+          case "$ENVIRONMENT:$R2_BUCKET:$WRANGLER_ENV" in
+            production:islam-museum-search:|uat:islam-museum-uat:uat) ;;
+            *) fail "R2_BUCKET \"$R2_BUCKET\" and WRANGLER_ENV \"$WRANGLER_ENV\" are not those of $ENVIRONMENT." ;;
+          esac
+      # The repository's R2 cost rule of 28 November 2026: production is released at most once an hour.
+      - name: Hourly spacing
+        if: inputs.environment == 'production' && inputs.action == 'release' && !inputs.urgent
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          RUN: ${{ github.run_id }}
+        run: |
+          set -euo pipefail
+          since=$(( $(date -u +%s) - 3600 ))
+          for id in $(gh api "repos/$REPO/actions/workflows/ask-deploy.yml/runs?per_page=30" --jq ".workflow_runs[] | select(.id != $RUN and .conclusion == \"success\" and (.run_started_at | fromdateiso8601) >= $since) | .id"); do
+            if gh api "repos/$REPO/actions/runs/$id/jobs" --jq '.jobs[].name' | grep -qx "release (production)"; then
+              echo "::error::Run $id released to production less than an hour ago. Wait, or tick urgent."; exit 1
+            fi
+          done
+      - name: Find the build
+        id: build
+        if: inputs.action != 'rollback'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          REPO: ${{ github.repository }}
+          ID: ${{ inputs.build_run_id }}
+        run: |
+          set -euo pipefail
+          fail() { echo "::error::$1"; exit 1; }
+          [[ "$ID" =~ ^[0-9]+$ ]] || fail "build_run_id is needed: the run id shown in the summary of a \"Build Ask\" run."
+          builder=$(gh api "repos/$REPO/actions/workflows/ask-build.yml" --jq .id)
+          run=$(gh api "repos/$REPO/actions/runs/$ID")
+          [ "$(jq -r .workflow_id <<<"$run")" = "$builder" ] || fail "Run $ID is not a run of \"Build Ask\"."
+          [ "$(jq -r .conclusion <<<"$run")" = "success" ] || fail "Build $ID did not succeed."
+          [ "$(jq -r .head_branch <<<"$run")" = "main" ] || fail "Build $ID is not a build of main."
+          [ "$(jq -r .head_repository.full_name <<<"$run")" = "$REPO" ] || fail "Build $ID is not from this repository."
+          echo "sha=$(jq -r .head_sha <<<"$run")" >> "$GITHUB_OUTPUT"
+      - uses: actions/checkout@v7
+        with:
+          # the Worker and the publisher of the commit the pack was built from; a rollback needs only the publisher
+          ref: ${{ steps.build.outputs.sha || github.sha }}
+          persist-credentials: false
+          sparse-checkout: |
+            ask/src
+            workers/ask
+            workers/r2-sync
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: workers/r2-sync/package-lock.json
+      - name: Download the pack
+        if: inputs.action != 'rollback'
+        uses: actions/download-artifact@v8
+        with:
+          name: ask-release
+          path: pack
+          run-id: ${{ inputs.build_run_id }}
+          github-token: ${{ github.token }}
+      - name: Verify the pack and test the host
+        if: inputs.action != 'rollback'
+        run: |
+          set -euo pipefail
+          node workers/ask/tools/pack.mjs pack --check | tee -a "$GITHUB_STEP_SUMMARY"
+          node --test workers/ask/test/*.test.mjs
+      - name: Install wrangler
+        if: inputs.action == 'release'
+        run: npm ci --prefix workers/r2-sync
+      # The Worker first: it answers "nothing released" until the pointer names a release, and an older release is
+      # served by a newer Worker without harm.
+      - name: Deploy the Worker
+        if: inputs.action == 'release'
+        working-directory: workers/ask
+        env:
+          CLOUDFLARE_API_TOKEN: ${{ secrets.CLOUDFLARE_API_TOKEN }}
+          CLOUDFLARE_ACCOUNT_ID: ${{ secrets.CLOUDFLARE_ACCOUNT_ID }}
+          WRANGLER_ENV: ${{ vars.WRANGLER_ENV }}
+        run: ../r2-sync/node_modules/.bin/wrangler deploy -c wrangler.production.toml --env="$WRANGLER_ENV"
+      - name: Publish, roll back, or say what would happen
+        id: publish
+        env:
+          AWS_ACCESS_KEY_ID: ${{ secrets.R2_ACCESS_KEY_ID }}
+          AWS_SECRET_ACCESS_KEY: ${{ secrets.R2_SECRET_ACCESS_KEY }}
+          AWS_DEFAULT_REGION: auto
+          AWS_REQUEST_CHECKSUM_CALCULATION: when_required
+          AWS_RESPONSE_CHECKSUM_VALIDATION: when_required
+          ENDPOINT: https://${{ secrets.CLOUDFLARE_ACCOUNT_ID }}.r2.cloudflarestorage.com
+          BUCKET: ${{ vars.R2_BUCKET }}
+          ACTION: ${{ inputs.action }}
+        run: |
+          set -euo pipefail
+          aws configure set default.s3.max_concurrent_requests 40
+          case "$ACTION" in
+            check)    args=(release --release pack --dry-run) ;;
+            release)  args=(release --release pack) ;;
+            rollback) args=(rollback) ;;
+          esac
+          node workers/ask/publish.mjs "${args[@]}" --bucket "$BUCKET" --endpoint "$ENDPOINT" | tee -a "$GITHUB_STEP_SUMMARY"
+      - name: Ask the host
+        if: inputs.action != 'check'
+        env:
+          SITE: ${{ inputs.environment == 'production' && 'https://ask.islam.museum' || 'https://uat-ask.islam.museum' }}
+          RELEASE: ${{ steps.publish.outputs.release_id }}
+        run: |
+          set -euo pipefail
+          node workers/ask/tools/smoke.mjs --site "$SITE" --release "$RELEASE" | tee -a "$GITHUB_STEP_SUMMARY"

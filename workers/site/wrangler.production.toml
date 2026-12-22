@@ -73,6 +73,6 @@ bucket_name = "islam-museum-uat"
 # in UAT both become uat-dive.islam.museum, in the page and in the Content-Security-Policy.
 # The "Learn as a university student" banner links to the programme's production host (university.islam.museum); in UAT
 # it becomes uat-university.islam.museum (workers/university, deployed by university-deploy-uat.yml).
-HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum,university.islam.museum=uat-university.islam.museum,school.islam.museum=uat-school.islam.museum"
+HOST_REWRITES = "api.islam.museum=uat-api.islam.museum,games.islam.museum=uat-games.islam.museum,dive.islam.museum=uat-dive.islam.museum,university.islam.museum=uat-university.islam.museum,school.islam.museum=uat-school.islam.museum,ask.islam.museum=uat-ask.islam.museum"
 # Crawlers allowed in UAT too (founder, 13 December 2026): robots Allow, no X-Robots-Tag.
 ROBOTS = "allow"

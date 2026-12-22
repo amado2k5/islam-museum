@@ -413,6 +413,11 @@ Devin's schema needs arrive as `docs/requests/devin-*.md`. Unresolved references
   lessons, no scholar review. Translations and their state: `university/docs/translation.md`.
 - **School** (`school.islam.museum`, code in `school/`): live; 60 courses, 1,920 lessons in English, menus in seven
   languages; no human approval recorded in `school/reviews/approvals.yaml`.
+- **Ask islam.museum** (`ask.islam.museum`, code in `ask/` and `workers/ask/`): built 21 December 2026, not deployed.
+  Answers English questions from the museum, the university, the school and the Theory of Islam with no AI model; MCP
+  server and a landing-page banner included, the banner switched off until the host is live. Runbook and test results:
+  `docs/engineering/113-ask-islam-museum.md`. Open models from the same text, none published yet:
+  `docs/engineering/114-open-islam-models.md`.
 - **Open work**, ranked, with what testing the three sites found: `docs/engineering/110-open-work-register.md`.
 - **Board game** (Islam-o-polee, formerly Caravan of Empires; files in `boardgame/`): designed, print files built and, on 19 December 2026,
   entered at The Game Crafter as a private draft with every image proofed and the shop page filled in (cost US$108.10,

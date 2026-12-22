@@ -1,0 +1,162 @@
+# 113 · Ask islam.museum: how it works, how to release it
+
+Decision: [ADR 0004](../adr/0004-ask-islam-museum.md). Proposal: [`ask-proposal.md`](../delegation/ask-proposal.md).
+The open models built from the same text: [114](114-open-islam-models.md).
+
+It answers from four sites: `islam.museum`, `university.islam.museum`, `school.islam.museum` and `theory.islam.museum`. The page is in English; the banner that leads to it is in seven languages.
+
+| Part | Where |
+|---|---|
+| Engine: question, names, search, ranking, chains | `ask/src/engine/` (plain JavaScript, the same file in the browser and in the Worker) |
+| Page | `ask/src/ui/` |
+| Gathering the text, building the index, tests by question | `ask/tools/`, `ask/eval/` |
+| Host and MCP server | `workers/ask/` (Worker; files in R2 under `ask/`) |
+| Workflows | `.github/workflows/ask-build.yml`, `ask-deploy.yml` |
+| Banner on the landing page, and its switch | `site/src/components/AskFront.astro`, `site/src/lib/ask.ts` |
+
+## 1. How a question is answered
+
+1. **Read the question** (`ask/src/engine/intent.js`): a date, a place, a relation of the graph, a reason, a definition.
+2. **Find whom it names** (`names/`): 178,127 spellings, then a match by consonants for spellings no list has, checked letter by letter.
+3. **Find passages** by words (`terms/`) and by nearness of meaning (`near/`, vectors of 96 numbers trained on the museum's own text).
+4. **Read the best 48 in full** and rank them again: how much of the question each covers, whether a page already asks the same question, whether it is about the card named.
+5. **Answer**: a fact from the record if one was asked for, then the best passages. Or say there is none.
+
+### Long questions
+
+A question of seven words or more that count is also matched against all that a card's passages say together. When no page covers it, the engine picks the few pages that cover the most of it and says so: "No single page answers all of this. These cover its parts". "What is X and who receives it?" is asked as two questions.
+
+### Questions in several steps (`ask/src/engine/chain.js`)
+
+"In which city did the author of Sahih al-Bukhari die?" is solved from the inside out. The inner phrase becomes a card through a recorded relation (`authored_by`), that card takes its place, and the next relation (`died_in`) gives the answer. The page lists every step with its card.
+
+| It can follow | From |
+|---|---|
+| parent, child, spouse, brother or sister, teacher, student, author, founder, builder, successor, predecessor, capital, ruler of a place | the graph's relations |
+| where someone was born, died or is buried; the city where something stands; today's country, when each place names the one it lies in | the graph's relations |
+| how many years between two moments, which came first, whether two lives overlap, the century | the dates on the cards |
+
+Rules that keep it honest:
+
+- A step needs one recorded answer. With none, or with several, the chain stops.
+- Every word of a name must belong to that name. A phrase with something left over is not guessed at.
+- When the chain stops, the steps found are shown under "What the records do say, step by step", and the result is never marked as an answer.
+- "He" or "she" in a second question is the one person the first answer names. If it names several, the second question is not answered.
+- "Sons" and "daughters" are the children whose own record gives a gender. Children without one are counted apart and said to be so.
+- Years before the common era are shown as BCE and counted across the two eras.
+- A date recorded as a span is not used for counting. "About" in a date is carried into the result.
+
+It cannot say who ruled at a given moment, because reigns are not recorded as dates on the relation. That, missing burial places and missing parents are the commonest reasons a chain stops.
+
+### Size, 21 December 2026
+
+| | |
+|---|---|
+| Passages searched | 382,532 |
+| Pages they come from | 81,814 museum cards, 4,834 university pages, 1,980 school pages, 90 pages of the Theory of Islam |
+| Files in the index | 311 MB on disk, about 11,800 files with the page itself |
+| One question | about 65 files, 1.6 MB before compression |
+| Time to answer | about 70 to 90 milliseconds with the files on the same machine, while it was busy; a visitor also waits for the files to arrive |
+
+## 2. Work on it
+
+```
+npm run graph && npm ci --prefix university && npm ci --prefix school
+git clone --depth 1 https://github.com/amado2k5/islam-museum-theory ask/.cache/theory   # or set THEORY_DIR
+npm --prefix ask run build      # corpus, index, release folder
+npm --prefix ask run serve      # http://localhost:4871/, MCP at /mcp, through the real Worker code
+npm --prefix ask test && node --test workers/ask/test/*.test.mjs
+npm --prefix ask run eval -- -v
+node ask/tools/try.mjs ask/eval/gemini-50-chained.md   # any file, one question a line
+```
+
+`ask/.cache` and `ask/dist` are never committed. Names readers use for a card go in `ask/tools/names.mjs`.
+
+## 3. Release it (the founder, from the Actions tab)
+
+1. **Build Ask** → Run workflow, on `main`. It publishes nothing. Note the run id in its summary.
+2. **Deploy Ask** → environment `uat`, action `check`, that run id. It writes nothing.
+3. The same with action `release`. Look at `https://uat-ask.islam.museum`.
+4. The same for `production`. Look at `https://ask.islam.museum`.
+5. Only then deploy the website. The banner's switch (`site/src/lib/ask.ts`) is on since 22 December 2026, so the next website deploy shows it, and it must not lead to a host that is not there yet.
+
+Only the founder (the repository owner) can start Deploy Ask; an admin or an app is refused, also on a re-run. A release is named by the date and a fingerprint of its contents, so a rebuild that takes in new text from any of the four sites is a new release, and an unchanged one keeps its name.
+
+To go back: **Deploy Ask**, action `rollback`. Nothing is ever deleted from the bucket; old releases stay until the founder has them removed.
+
+The first release of each environment creates the Worker, the DNS record and the certificate, which can take some minutes. `ask.islam.museum` answers a GitHub error page before that, because of the DNS record `*.islam.museum`.
+
+The four sites are read at build time. What they add later is found only after a new Build Ask and Deploy Ask.
+
+### Robots
+
+Everything is open. `robots.txt` allows every crawler, and names the AI ones so that none has to guess; `Content-Signal` says yes to search, AI answers and AI training; the `X-Robots-Tag` header and the page's robots tag say `index, follow` with no limit on snippets; `sitemap.xml` and `llms.txt` are published. The same holds on UAT. Written by `ask/tools/site.mjs` and `workers/ask/src/route.js`. A zone-wide Cloudflare rule that blocks bots would still win over all of this, so check it in the dashboard if a crawler is refused.
+
+### Problem reports
+
+Each answer, and the foot of the page, links to a new issue on github.com/amado2k5/islam-museum with the question, the page and the first card filled in. The reader needs a free GitHub account, the issue is public (the link says both), and a screenshot is pasted or dragged into GitHub's own form. Nothing is sent to this site.
+
+## 4. What it costs
+
+- **AI: nothing.** No model is called.
+- **A release** is about 12,000 R2 writes, about 5 cents at $4.50 a million once the free million of the month is used.
+- **A question** in a browser is about 70 requests to the Worker, and as many R2 reads at most; pieces already in Cloudflare's cache or the browser are not read again. R2's first 10 million reads a month are free. Worker requests count toward the account's plan.
+- **MCP** needs the paid Workers plan: one question reads more objects than the free plan lets one request read. The ceiling is 300 requests a minute at each Cloudflare location (`wrangler.production.toml`).
+
+## 5. In an AI assistant
+
+The address is `https://ask.islam.museum/mcp`, with no sign-in. Each result says `answered`: true only when the museum answers the whole question. When it is false, whatever is returned is related reading, and the assistant is told to say so.
+
+Read on 21 December 2026:
+
+| Assistant | How a person adds it | Being listed for everyone |
+|---|---|---|
+| Claude | Connectors, Add, Add custom connector, No sign-in. The free plan allows one | The directory form at claude.ai/directory/manage, from a paid account |
+| ChatGPT | On the web: Plugins, plus, Add custom MCP server, No authentication, then install it | A separate submission, not yet looked into |
+| Devin | Customize, MCPs, plus, New MCP, HTTP | "Suggest MCP Integration" on the same page |
+
+A listing is made from the founder's own accounts, after the host is live.
+
+## 6. How well it answers
+
+All results, with the questions, are in [`ask/eval/README.md`](../../ask/eval/README.md).
+
+| Test, 21 December 2026 | Result |
+|---|---|
+| 61 questions used while building | first answer right 54 (89%), right within three 58 (95%); 52 answered with confidence, 2 of them wrong |
+| 55 held-out questions | first answer right 47 (85%), right within three 54 (98%); 47 answered with confidence, 1 of them wrong |
+| 5 questions with no answer in the museum, in each of the two sets | 4 declined in each |
+| 50 questions by Gemini, simple to very complicated, asked once, graded by Gemini | 8 right, 28 partly, 9 missed, 1 wrong, 4 rightly declined |
+| 50 chained questions by Gemini, asked once **before** chains were built, graded by Gemini | 4 right, 23 partly, 9 missed, 14 wrong |
+| The same 50 after chains were built | 3 answered with confidence, all 3 right; the rest show the steps that are recorded, or say there is no answer. Not graded by Gemini again |
+
+The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.
+
+## 7. Why there is no AI model behind it
+
+The founder's condition is that running it costs nothing. What was looked at on 21 December 2026:
+
+| Option | Why not |
+|---|---|
+| Cloudflare Workers AI | 10,000 units a day free, for the whole account; a busy day would use them up, and then answers stop or cost money |
+| Gemini API, OpenRouter free models | Free limits that are low, or that the provider may change; the question would leave the reader's browser |
+| Neo4j AuraDB | Stores the graph; its free tier offers no public AI answering |
+| A model inside the browser (WebLLM) | A download of hundreds of megabytes before the first answer |
+
+An assistant that reaches Ask through MCP writes with its own model, paid for by whoever uses it. That is the free way to have written answers.
+
+## 8. Known limits
+
+- English only.
+- It joins facts only along a chain of recorded relations. "How did A influence B" gets the pages about each, not an argument.
+- It is as good as the cards: a missing teacher, parent or burial place cannot be answered.
+- A question about a detail nobody recorded can still bring back pages on the people it names. It then says that no page answers all of it.
+- Most of the text was written with the help of AI and has not been read by a scholar. The page and the MCP server both say so.
+
+## 9. The short film
+
+`marketing/ask-film/make.mjs` records a silent vertical film (1080 x 1920, under 30 seconds) from the real page: `script.json` holds the captions and the questions, and the answers are whatever the page gives. It needs a running copy:
+
+    node marketing/ask-film/make.mjs --site https://ask.islam.museum/ --out <folder> --sound <ambience.mp3>
+
+The last frame says where and when it was recorded. A film recorded from a local copy is for checking only: record it again from the live site before it is posted, and post nothing until `ask.islam.museum` answers.

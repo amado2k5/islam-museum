@@ -24,6 +24,10 @@ on:
       - "school/**"
       - "workers/school/**"
       - ".github/workflows/school-*.yml"
+      # Ask likewise (ask-build.yml, ask-deploy.yml): its own tests, Worker and deploy.
+      - "ask/**"
+      - "workers/ask/**"
+      - ".github/workflows/ask-*.yml"
   workflow_dispatch:
 
 permissions:

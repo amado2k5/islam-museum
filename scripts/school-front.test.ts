@@ -218,7 +218,8 @@ describe("the school banner and links on the museum", () => {
     }
     // No other website workflow names the school's folders.
     for (const file of readdirSync(join(root, ".github/workflows"))) {
-      if (file.startsWith("school-") || file === "validate.yml" || file === "build.yml") continue;
+      // Ask islam.museum is not the website: its build reads the school's lessons to answer from them, and deploys nothing of the school's.
+      if (file.startsWith("school-") || file === "ask-build.yml" || file === "validate.yml" || file === "build.yml") continue;
       expect(read(`.github/workflows/${file}`), file).not.toMatch(/(^|[\s"'\/])school\/|workers\/school|school-(ci|build|deploy)/m);
     }
     // The shared page utilities are bundled in the school. Keep this one exact

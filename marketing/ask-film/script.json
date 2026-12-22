@@ -1,0 +1,9 @@
+{
+  "scenes": [
+    { "caption": "Ask anything about Islam. Even a question inside a question.", "lead": 1.6, "ask": "In which city did the author of Sahih al-Bukhari die?", "look": [["#answer", 0.6, 2.6]] },
+    { "caption": "Every answer comes from the museum's own pages, and shows which one.", "ask": "Who was Fatima al-Fihri?", "look": [["#answer", 0.5, 2.2], ["#answer .from", 0.9, 1.8]] },
+    { "caption": "It can count the years between two events.", "ask": "How many years between the Battle of Badr and the Battle of Karbala?", "look": [["#answer", 0.5, 3.2]] },
+    { "caption": "And when it has no answer, it says so.", "ask": "Who makes the best pizza in Naples?", "look": [["#answer", 0.5, 2.2]] }
+  ],
+  "end": { "title": "Ask islam.museum", "url": "ask.islam.museum", "line": "Free, in English. No account. No AI model runs when you ask.", "seconds": 5, "note": "The pages were prepared with the help of AI, and most have not been read by a scholar. It gives no religious rulings." }
+}

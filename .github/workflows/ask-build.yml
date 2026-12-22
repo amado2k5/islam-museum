@@ -1,0 +1,92 @@
+name: Build Ask
+
+# Builds ask.islam.museum: compiles the museum's graph, gathers the text of the museum, the university, the school and
+# the Theory of Islam (a repository of its own), builds the index, asks it the test questions, and keeps the pack as one artifact, ask-release. It publishes nothing
+# and needs no secret. Started by hand, when the answers should follow what the four sites have added.
+#
+# On a pull request that touches ask/ or workers/ask/ it runs only the tests that need no index.
+on:
+  pull_request:
+    paths:
+      - "ask/**"
+      - "workers/ask/**"
+      - ".github/workflows/ask-*.yml"
+  workflow_dispatch:
+
+permissions:
+  contents: read
+
+concurrency:
+  group: ask-build-${{ github.ref }}
+  cancel-in-progress: ${{ github.event_name == 'pull_request' }}
+
+jobs:
+  test:
+    name: Tests
+    runs-on: ubuntu-latest
+    timeout-minutes: 10
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: |
+            ask
+            workers/ask
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+      - run: node --test ask/test/*.test.mjs workers/ask/test/*.test.mjs
+
+  build:
+    name: Build and pack
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 90
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            university/package-lock.json
+            school/package-lock.json
+      - run: npm ci && npm ci --prefix university && npm ci --prefix school
+      - name: Compile the graph
+        run: npm run graph
+      - name: Bring in the Theory of Islam
+        uses: actions/checkout@v7
+        with:
+          repository: amado2k5/islam-museum-theory
+          path: ask/.cache/theory
+          persist-credentials: false
+      - name: Gather the text of the four sites
+        run: npm --prefix ask run corpus
+      - name: Build the index
+        run: npm --prefix ask run index
+      - name: Put the release together
+        run: npm --prefix ask run site
+      - name: Ask it the test questions
+        run: |
+          set -euo pipefail
+          npm --prefix ask test
+          npm --prefix ask run -s eval -- --all | tee eval.txt
+          { echo "## Ask: $(git log -1 --format=%h)"; echo '```'; cat eval.txt; echo '```'; } >> "$GITHUB_STEP_SUMMARY"
+      - name: Pack
+        run: |
+          set -euo pipefail
+          id=$(node -e 'import("./ask/tools/site.mjs").then((m) => console.log(m.releaseId()))')
+          node workers/ask/tools/pack.mjs ask/dist/release --release "$id" | tee -a "$GITHUB_STEP_SUMMARY"
+          echo "To publish it, start \"Deploy Ask\" with build_run_id **$GITHUB_RUN_ID**." >> "$GITHUB_STEP_SUMMARY"
+      - name: Keep the pack for the deploy
+        if: github.ref == 'refs/heads/main'
+        uses: actions/upload-artifact@v7
+        with:
+          name: ask-release
+          path: ask/dist/release
+          if-no-files-found: error
+          retention-days: 90

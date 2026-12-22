@@ -13200,6 +13200,14 @@ theory:
   go: "Kuramı keşfedin"
   note: "islam.museum’un, yapay zekâ modelleri tarafından kaynaklardan hazırlanan bir projesi; hiçbir âlim tarafından incelenmemiştir. İslam’ın parçalarının birbirine nasıl dayandığını gösterir. Dinin doğru olup olmadığına hükmetmez ve dinî hüküm vermez."
 
+# The "Ask islam.museum" banner on the landing page (AskFront.astro) and nothing else. The host answers in English only.
+ask_front:
+  eyebrow: "Ücretsiz · Her cevap kaynağıyla"
+  title: "islam.museum’a sorun"
+  lede: "İngilizce bir soru sorun; cevabı müzenin kendi sözleriyle, alındığı sayfayla birlikte okuyun. Müzede, üniversitede, okulda ve İslam Kuramı’nda aynı anda arar."
+  go: "Soru sorun"
+  note: "İngilizce. Metinleri bulur, kendisi bir şey yazmaz: soru sorduğunuzda hiçbir yapay zekâ çalışmaz. Sayfalar yapay zekâ yardımıyla hazırlanmıştır ve çoğu bir âlim tarafından okunmamıştır. Dinî hüküm vermez."
+
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.

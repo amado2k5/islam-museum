@@ -1,0 +1,82 @@
+# 114 · Open Islam models: what is built, how, and where it is published
+
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 21 December 2026: the first two are being trained. Nothing has been uploaded.** The figures and the links below are filled in when they exist, and not before.
+
+Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
+
+## 1. The models
+
+| # | Model | What it does | Ollama | State |
+|---|---|---|---|---|
+| 1 | Word-vector embedding, trained from scratch | Turns a question or a passage into a list of numbers, so that texts close in meaning are close in number. Small and fast; needs no graphics card | No: Ollama does not run this type | Training |
+| 2 | Small neural embedding (BERT type), trained from scratch | The same task, reading the words in order | Yes, as a GGUF file | Code written, starts after model 1 |
+| 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Planned |
+| 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Planned |
+| 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Planned |
+| 6 | Chat model | Talks. It needs an existing open model to start from; its name, size and licence go to the founder for approval before any download | Yes, as a GGUF file | Planned |
+
+## 2. What they learn from
+
+The English text of the four sites, gathered by `ask/tools/corpus.mjs`: [islam.museum](https://islam.museum), [university.islam.museum](https://university.islam.museum), [school.islam.museum](https://school.islam.museum) and [theory.islam.museum](https://theory.islam.museum). On 21 December 2026 that was 382,532 passages: 209,186 from the museum, 160,372 from the university, 10,677 from the school and 2,297 from the Theory of Islam. Theory was added on 21 December 2026, after the first training runs; the packaged models are trained again with it.
+
+**The founder's decision: neither the dataset nor the knowledge graph is published.** Each package holds the model, its code and its card. No package holds the text.
+
+Every upload page has a "What it covers" section. Counted on 21 December 2026 (pages that have English text, or passages, as marked):
+
+| Subject | Pages in the corpus | Passages |
+|---|---|---|
+| Qur'an: verse pages with Pickthall's English translation and notes | 6,236 | 14,003 |
+| Hadith: Bukhari, Muslim, Abu Dawud, al-Tirmidhi, al-Nasa'i, Ibn Majah, the Muwatta and others | 16,115 | 15,249 |
+| Other source passages, tafsir and sira among them | 13,501 | 9,796 |
+| People | 14,205 | 54,669 |
+| Works and books | 5,978 | 25,213 |
+| Ideas and practices | 5,532 | 32,706 |
+| Events | 5,671 | 16,641 |
+| Places | 4,116 | 11,860 |
+| Buildings | 5,792 | 8,499 |
+| University pages | 4,834 | 160,372 |
+| School pages | 1,980 | 10,677 |
+| The Theory of Islam | 90 | 2,297 |
+
+The rest are objects, inventions, jobs, groups, states, quotations, exhibits, films, sport and languages. 13,623 pages of the corpus have a title and dates but no English passage, so a model learns little about them. The museum's explorers and browsers (the Place map, Companions, Inventions, Jobs, the timelines and others) are views over these same records and add no text of their own.
+
+## 3. How they are built and judged
+
+- On the founder's Mac, with open tools that run locally. No cloud service and no other company's model takes part in models 1 and 2.
+- Whole pages are set aside before training, some for choosing settings and some for one final test. A passage repeated word for word in a set-aside page is taken out of the training text.
+- The test: given a question, is its page among the first ten found? The same test is given to plain word search (BM25) and to the 96-number vectors Ask uses, so that a weak model shows as weak.
+- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final scores: *not yet measured*.
+- Example questions, from simple to very complicated, were written before any answer was seen.
+
+The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROGRESS.md` as its log. It is not in this repository.
+
+## 4. Where they are published
+
+| Site | Model 1 | Model 2 |
+|---|---|---|
+| Hugging Face | *not uploaded* | *not uploaded* |
+| Kaggle | *not uploaded* | *not uploaded* |
+| ModelScope | *not uploaded* | *not uploaded* |
+| GitHub release | *not uploaded* | *not uploaded* |
+| Zenodo (gives a DOI) | *not uploaded* | *not uploaded* |
+| Ollama | does not fit | *not uploaded* |
+
+Before an upload the founder sees the final scores and the licence and says yes, and signs in to each site himself. Agents create no accounts and enter no passwords.
+
+Each upload page says what the model is, what it was made from, links the four sites, gives the counts and the scores (also where it loses to plain word search), shows the tested example questions, names the author with ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2906), and says that the text was written with the help of AI, that no scholar has reviewed it, and that the model gives no religious rulings.
+
+## 5. Others have done this before
+
+These are **not the first** open Islamic embedding models, and no page may say so. A search of Hugging Face by name on 21 December 2026 ("islamic", "quran", "hadith", "fiqh", "islam") found more than twenty embedding or retrieval models. Some of them:
+
+| Model | Subject, from its name and tags |
+|---|---|
+| `IslamQA/bge-m3-finetuned` | Islamic questions, several languages |
+| `hamtaai/bge-m3-hadith`, `hamtaai/e5-large-hadith-v2` | Hadith, Arabic |
+| `IdealisticSolutions/islamqa-retriever-quran` (also GGUF) | Qur'an, Arabic |
+| `sadiqoon/fiqh-embed-ar-fa` (also GGUF), `sadiqoon/fiqh-rerank-ar-fa` | Fiqh, Arabic and Persian; a reranker too |
+| `ridloabelian/turath-fiqh-embed-onnx` | Fiqh; Arabic, Indonesian, English |
+| `ramadita/indo-islamic-sentence-bert` | Indonesian |
+| `mustapha/e5-small-Quran` | Qur'an, English |
+
+Only names and tags were read; none was run or compared with ours. What can be said of ours is what it is: English, trained from scratch on one museum's text, across history, people, places and texts together. Other sites were not searched.
