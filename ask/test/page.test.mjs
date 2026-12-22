@@ -23,7 +23,7 @@ test("each assistant has its steps and a prompt that names the tool and its limi
 
 test("the models section links only to published models and says what they cannot do", () => {
   const part = page.slice(page.indexOf('id="models"'), page.indexOf("</main>"));
-  for (const must of ["huggingface.co/amado2020/islam-museum-static-en", "github.com/amado2k5/islam-museum-models", "zenodo.org/records/25514855", "79.4%", "do not write answers", "no Ollama version", 'data-copy="m-code"', 'data-copy="p-model"']) assert.ok(part.includes(must), must);
+  for (const must of ["huggingface.co/amado2020/islam-museum-static-en", "github.com/amado2k5/islam-museum-models", "zenodo.org/records/25514855", "kaggle.com/models/amado2k5/islam-museum-static-en", "modelscope.ai/models/islam_museum/islam-museum-static-en", "79.4%", "do not write answers", "no Ollama version", 'data-copy="m-code"', 'data-copy="p-model"']) assert.ok(part.includes(must), must);
   for (const l of ["English", "Arabic", "Urdu", "French", "Spanish", "Turkish", "Indonesian"]) assert.ok(part.includes(l), l);
 });
 
