@@ -23,7 +23,7 @@ export function releaseId({ index = join(ASK, "dist", "i"), cwd = ASK } = {}) {
 export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
   const ix = JSON.parse(readFileSync(join(index, "index.json"), "utf8")), n = (x) => x.toLocaleString("en-US"), ui = join(ASK, "src", "ui");
   rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
-  for (const f of ["app.js", "examples.js", "honour.js", "style.css", "logo.svg", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
+  for (const f of ["app.js", "theme.js", "examples.js", "honour.js", "style.css", "logo.svg", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
   cpSync(join(ASK, "src", "engine"), join(out, "engine"), { recursive: true });
   const figures = `It searches ${n(ix.passages)} passages from ${n(ix.cards.m)} museum cards, ${n(ix.cards.u)} university pages, ${n(ix.cards.s)} school pages and ${n(ix.cards.t)} pages of the Theory of Islam.`;
   const page = readFileSync(join(ui, "index.html"), "utf8").replaceAll("{{base}}", `/r/${release}/`).replace("{{figures}}", figures);

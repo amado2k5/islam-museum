@@ -92,6 +92,10 @@ The four sites are read at build time. What they add later is found only after a
 
 Everything is open. `robots.txt` allows every crawler, and names the AI ones so that none has to guess; `Content-Signal` says yes to search, AI answers and AI training; the `X-Robots-Tag` header and the page's robots tag say `index, follow` with no limit on snippets; `sitemap.xml` and `llms.txt` are published. The same holds on UAT. Written by `ask/tools/site.mjs` and `workers/ask/src/route.js`. A zone-wide Cloudflare rule that blocks bots would still win over all of this, so check it in the dashboard if a crawler is refused.
 
+### Light and dark
+
+The page has the museum's ◐ button. The choice is one for both sites: `ask/src/ui/theme.js` opens a hidden frame of `islam.museum/shell/theme/` (`site/public/shell/theme/`), which reads and writes the museum's own saved setting in the browser and passes on a change made in another tab. No cookie is used and nothing is sent to a server. With no choice made, the device decides. The frame is a museum file, so sharing starts with the website deploy that follows; until then the choice holds on Ask alone.
+
 ### Problem reports
 
 Each answer, and the foot of the page, links to a new issue on github.com/amado2k5/islam-museum with the question, the page and the first card filled in. The reader needs a free GitHub account, the issue is public (the link says both), and a screenshot is pasted or dragged into GitHub's own form. Nothing is sent to this site.
@@ -113,9 +117,12 @@ Read on 21 December 2026:
 |---|---|---|
 | Claude | Connectors, Add, Add custom connector, No sign-in. The free plan allows one | The directory form at claude.ai/directory/manage, from a paid account |
 | ChatGPT | On the web: Plugins, plus, Add custom MCP server, No authentication, then install it | A separate submission, not yet looked into |
+| Gemini | On the web: Customize, Connectors, Custom, then the address (seen in the app on 22 December 2026; not yet connected to the live host) | Not looked into |
 | Devin | Customize, MCPs, plus, New MCP, HTTP | "Suggest MCP Integration" on the same page |
 
 A listing is made from the founder's own accounts, after the host is live.
+
+The page carries a prompt to copy for each of the four. It tells the assistant to use the tool before its own memory, to link and name sources, to say so when `answered` is false, and to give no rulings.
 
 ## 6. How well it answers
 

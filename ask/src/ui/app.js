@@ -103,6 +103,6 @@ $("form").addEventListener("submit", (e) => { e.preventDefault(); const q = $("q
     if (i >= q.length) { k += 5; i = 0; wait = 40; }
   }, 55);
 }
-$("copy").addEventListener("click", async () => { try { await navigator.clipboard.writeText($("mcp").textContent); $("copy").textContent = "Copied"; } catch { getSelection().selectAllChildren($("mcp")); } setTimeout(() => ($("copy").textContent = "Copy"), 2500); });
+for (const b of document.querySelectorAll("[data-copy]")) { const said = b.textContent, from = $(b.dataset.copy); b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(from.textContent); b.textContent = "Copied"; $("status").textContent = "Copied"; } catch { getSelection().selectAllChildren(from); } setTimeout(() => { b.textContent = said; $("status").textContent = ""; }, 2500); }); }
 $("q").addEventListener("focus", () => engine.open().catch(() => {}), { once: true });
 show();
