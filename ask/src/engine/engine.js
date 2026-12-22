@@ -38,10 +38,11 @@ const alike = (a, b, by) => near(respell(a), respell(b)) <= Math.max(1, Math.flo
 const NUMERAL = /^(?:i{1,3}|iv|vi{0,3}|ix|xi{0,3}|xiv|xvi{0,3})$/;
 
 /** What a page costs that a question of belief or of rules does not name. */
-const ELSEWHERE = { person: -0.45, building: -0.6, place: -0.45, screen: -0.6, sport: -0.6, group: -0.4, object: -0.6, job: -0.4, exhibit: -0.4, invention: -0.5, polity: -0.4, quote: -0.2, figure: -0.2, work: -0.2, course: -0.3, language: -0.3 };
+const CHANCE = new Set(["screen", "group", "listing", "sport"]); // a film called "The Insult" is not what "Why not insult ...?" names
+const ELSEWHERE = { listing: -0.5,  person: -0.45, building: -0.6, place: -0.45, screen: -0.6, sport: -0.6, group: -0.4, object: -0.6, job: -0.4, exhibit: -0.4, invention: -0.5, polity: -0.4, quote: -0.2, figure: -0.2, work: -0.2, course: -0.3, language: -0.3 };
 
 export function createEngine({ json, bytes, limits = {}, pack = en }) {
-  const L = pack, { same, light: LIGHT, asking: ASKING, generic: GENERIC, cues: CUES, readQuestion, text: { STOP, nameKey, sentences, skeleton, stem, terms, words, core, alts } } = L;
+  const L = pack, { same, light: LIGHT, asking: ASKING, generic: GENERIC, cues: CUES, readQuestion, text: { STOP, nameKey, sentences, skeleton, stem, terms, words, core, alts, loose } } = L;
   /** Whether a passage says what the word means: it stands at the head of a sentence that goes on "is", "means", "(". */
   const defines = (c, own) => sentences(c.t).some((s) => { const t = plain(s), m = t.match(/^(.{0,60}?)(?:["”'’)]{0,2},? (?:is|are|was|were|means|refers to|denotes|signifies|is called)\b|: | \()/); return (m && own.every((x) => terms(m[1]).includes(x))) || (own.length > 1 && (() => { const m = t.match(/\b(?:is|are|called|means|named)\b (?:the |a |an )?(.{0,90})/); return m && terms(m[1])[0] === own[0] && own.every((x) => terms(m[1]).includes(x)); })()); });
   const lim = { near: 8, read: 48, ...limits };
@@ -162,6 +163,12 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
       const other = []; for (const x of ws) { const v = respell(x); if (v !== x && x.length > 4 && !STOP.has(x) && !WHEN_WORDS.test(x) && !RELATION_WORDS.test(x) && !T.has(stem(x)) && [...readTerms(await bytes(`terms/${hash(stem(v)) % ix.terms}.bin`), new Set([stem(v)]), D)].length) other.push([x, v]); }
       if (other.length) { const m = new Map(other); return { ...(await one(ws.map((x) => m.get(x) ?? x).join(" "), true)), question: asked }; }
     }
+    // the same in the other languages: a word as it is spoken ("بيحاسبنا", "ngobrolin") is tried once in the forms it is written in
+    if (!L.english && !again) {
+      const gone = ws.filter((x) => x.length > 3 && !STOP.has(x) && !T.has(stem(x)) && !L.drop.has(stem(x))).map((x) => [x, loose(x).filter((v) => v.length > 2)]).filter(([, vs]) => vs.length);
+      const m = new Map(); await Promise.all(gone.map(async ([x, vs]) => { const has = await Promise.all(vs.map(async (v) => STOP.has(v) || L.drop.has(stem(v)) || readTerms(await bytes(`terms/${hash(stem(v)) % ix.terms}.bin`), new Set([stem(v)]), D)[Symbol.iterator]().next().value !== undefined)); const k = has.indexOf(true); if (k >= 0) m.set(x, vs[k]); }));
+      if (m.size) return { ...(await one(ws.map((x) => m.get(x) ?? x).join(" "), true)), question: asked };
+    }
     const idf = (t) => { const e = T.get(t); return Math.log(1 + (ix.passages - (e?.df ?? 0) + 0.5) / ((e?.df ?? 0) + 0.5)) * (own.length < 2 ? 1 : ASKING.has(t) ? 0.15 : LIGHT.has(t) ? 0.5 : 1); };
     // "Taylor Swift" is not the museum's Frederick Taylor: a name with a rare word beside it that the card does not have
     const claimed = new Set(found.flatMap((f) => Array.from({ length: f.n }, (_, i) => f.at + i)));
@@ -213,9 +220,9 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     const pull = new Map(); for (const f of subjects) if (f.best) { const ts = [...new Set(terms(w.slice(f.at, f.at + f.n).join(" ")))], share = ts.reduce((s, t) => s + idf(t), 0) / total; pull.set(f.best.d, Math.max(pull.get(f.best.d) ?? 0, relational ? 1 : q.define ? Math.min(1, 3 * share) * (f === subjects.find((x) => x.best) ? 1 : 0.6) : (f.best.card.c === "person" && !f.fuzzy && ts.some((t) => idf(t) > 7.5)) ? 1 : Math.min(1, 2.5 * share))); }
     // "Are Muslims allowed to ...?", "why do ...?": belief and rules stand on the pages of ideas, practices, questions and lessons.
     // A person, a building or a programme the question does not name is there by the accident of a shared word
-    const ofIdeas = ["yesno", "why", "how"].includes(q.type) || q.ruling;
+    const ofIdeas = ["yesno", "why", "how"].includes(q.type) || q.ruling || (q.type === "what" && !q.define && !q.relations.length && !q.dates.length);
     for (const c of cand) {
-      const bodyT = terms(plain(c.s ?? c.t)), titleT = new Set(terms(c.card.l)), qT = new Set(c.q ? terms(c.q) : c.card.c === "question" ? titleT : []);
+      const bodyT = terms(plain(c.s ?? c.t)), titleT = new Set(terms(c.card.l)), qT = new Set(c.q ? terms(c.q) : c.card.c === "question" || (c.card.kd === "fatwa" && !c.card.x && c.i <= c.card.a + 1) ? titleT : []); // the title of a fatwa is the matter that was asked about
       const all = new Set([...bodyT, ...titleT, ...qT, ...terms(c.h)]);
       // "the night journey" is what the card of the Isra and Mi'raj is about, whatever words its title uses
       const mine = new Set(subjects.filter((f) => (!f.fuzzy || (L.english && (f.n > 1 || !T.has(stem(w[f.at]))))) && f.best?.d === c.d).flatMap((f) => terms(w.slice(f.at, f.at + f.n).join(" "))));
@@ -234,12 +241,14 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
       c.early = c.i >= c.card.a && c.card.s === "m" ? 0.22 / (1 + (c.i - c.card.a) / 2) : 0;
       const isNamed = named.has(c.d), mentions = !isNamed && [...named].some((d) => { const id = subjects.find((f) => f.best?.d === d)?.best.card.id; return id && c.t.includes(`[[${id}|`); });
       c.tight = tight / own.length;
+      c.onTitle = own.reduce((s, t) => s + idf(t) * has(titleT, t), 0) / total; c.named = isNamed; c.over = qT.size ? own.filter((t) => !has(qT, t) && !LIGHT.has(t) && !ASKING.has(t)).length : 0; c.cos = cos.get(c.i) ?? null; // null: outside the groups of passages nearest in meaning
       c.score = 1.0 * c.cover + 0.45 * inBody + 0.55 * (cos.get(c.i) ?? 0.3) + 1.25 * c.asked ** 1.5 + 0.3 * c.tight + about * (isNamed ? pull.get(c.d) * (q.define ? 0.75 : 0.35) : mentions ? 0.15 : 0) + 0.4 * c.title
         + (opens && c.card.c === "question" ? 0.5 * c.asked : 0) + (relational && isNamed && opens ? 0.45 : 0) - (relational && !isNamed && !mentions && named.size ? 0.45 : 0)
         + (isNamed && q.define && opens && exact.has(c.d) ? 0.45 * pull.get(c.d) : 0)
         + (isNamed && q.define && (c.k === "summary" || c.i <= c.card.a + 1) ? 0.55 * pull.get(c.d) : 0)
-        + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : c.card.s === "t" ? -0.04 : 0) + (c.card.r === "draft" ? -0.05 : 0) + (c.card.x ? -0.3 : 0)
-        + (ofIdeas && !isNamed && !mentions ? (ELSEWHERE[c.card.kd === "fatwa" ? "fatwa" : c.card.c] ?? 0) : 0)
+        + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : c.card.s === "t" ? -0.04 : 0) + (c.card.r === "draft" ? -0.05 : 0) + (c.card.x ? -0.15 : 0)
+        + (ofIdeas && ((!isNamed && !mentions) || CHANCE.has(c.card.c)) ? (ELSEWHERE[c.card.kd === "fatwa" ? "fatwa" : c.card.c] ?? 0) : 0)
+        + (ofIdeas && c.card.c === "figure" ? -0.6 * (1 - c.title) : 0) // a count answers "how many", not "is it so" or "why"
         + (L.english && q.define && q.type === "what" && c.card.c === "person" && !isNamed ? -0.6 : 0)
         + c.early + (CUES[q.type]?.test(c.t) ? 0.12 : 0) + (c.k === "qa" && plain(c.t).length < 25 ? -0.15 : 0) + (c.k === "view" ? -0.2 : 0);
     }
@@ -251,6 +260,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
       for (const c of cand) c.score += 0.6 * whole.get(c.d);
     }
     cand.sort((a, b) => b.score - a.score || a.i - b.i);
+    limits.trace?.({ question, own, idf, cand, cos, named, q, subjects }); // for the tools that measure the ranking
 
     // ---- a fact the card holds as data: a date, a relation (in English; the other languages take it from resolve.js)
     const facts = []; let said = null; // the page that says all of it
@@ -296,13 +306,22 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     const strongNamed = top && named.has(top.d) && q.define;
     // "a weak hadith" is not answered by what hadith is: how much of the question is beside the name it holds
     const beside = !L.english || !top || !named.has(top.d) || /\b(?:names? of|called|known as)\b/.test(q.s) ? 0 : (() => { const mine = new Set([...subjects.filter((f) => f.best?.d === top.d).flatMap((f) => terms(w.slice(f.at, f.at + f.n).join(" "))), ...terms(top.card.l)]); return own.filter((t) => !mine.has(t) && !WHEN_WORDS.test(t)).reduce((n, t) => n + idf(t), 0) / total; })();
+    // "Who killed Umar?" is not the question "Who was Umar?": no weighty word may be left over (over)
+    const titleShort = (c) => new Set(terms(c.card.l)).size < 3; // "Hajj" as the title of a fatwa does not say which question it answers
+    // a count of words in the Qur'an, one verse, one saying, or a fatwa on another matter may share every word of "Are women equal to
+    // men?" and still not answer it: such a page is offered as the nearest, not as the answer
+    const aside = (c) => ["figure", "passage", "quote"].includes(c.card.c) || (!c.named && c.card.c in ELSEWHERE && c.card.kd !== "fatwa") || (c.card.kd === "fatwa" && c.onTitle < 0.55) || (c.card.c === "question" && !c.named && c.title < 0.5) || (c.cos === null && !c.named && c.onTitle < 0.6);
+    // The reverse: title, words and meaning all agree. Measured on 740 questions with a judging model (doc 113, "Meaning"): such a page
+    // answered 92 times in 100, and one that is near in meaning and in title about as often as any other "nearest page"
+    const meant = (c) => c.cos >= 0.4 && c.onTitle >= 0.4 && c.title >= 0.5 && c.cover >= 0.85 && !["figure", "passage", "quote"].includes(c.card.c), near = (c) => (c.cos >= 0.4 && (c.title >= 0.5 || c.onTitle >= 0.3)) || (c.named && c.title > 0.99 && ["concept", "practice"].includes(c.card.c)); // the page on the very thing asked about
     const c0 = (c) => c.tight > 0.99; // every word of the question within a few words of each other
     const lost = missing.reduce((s, t) => s + idf(t), 0) / total;
     let confidence = "none";
-    if (facts.length || (top && (top.asked > 0.72 || (strongNamed && top.cover > 0.8 && beside < 0.25)) && !unknown.length && !missing.length)) confidence = "high";
-    else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d))) confidence = "good";
+    if (facts.length || (top && ((top.asked > 0.72 && (!top.over || q.define) && !(top.card.kd === "fatwa" && titleShort(top))) || (strongNamed && top.cover > 0.8 && beside < 0.25)) && !unknown.length && !missing.length)) confidence = "high";
+    else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d) || meant(top)) && !(ofIdeas && aside(top))) confidence = "good";
     // where the question names no card and the page has only some of its words, it takes a better match ("python list comprehension syntax")
     else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > (L.english && !named.size && top.cover < 0.8 ? 1.6 : 1.3) && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
+    else if (top && (near(top) || (top.score >= 1.9 && !unknown.length)) && !["who", "when", "where", "count"].includes(q.type)) confidence = "partial";
     // a page that tells only what somebody asked, and not the answer
     if (top?.card.x && !facts.length && confidence !== "none") confidence = "partial";
     // who, when, where or how many asks for one thing. With no recorded fact, a passage that only shares the question's words

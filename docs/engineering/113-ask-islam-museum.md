@@ -19,9 +19,26 @@ It answers from four sites: `islam.museum`, `university.islam.museum`, `school.i
 
 1. **Read the question** (`ask/src/engine/intent.js`): a date, a place, a relation of the graph, a reason, a definition.
 2. **Find whom it names** (`names/`): 178,127 spellings, then a match by consonants for spellings no list has, checked letter by letter.
-3. **Find passages** by words (`terms/`) and by nearness of meaning (`near/`, vectors of 96 numbers trained on the museum's own text).
+3. **Find passages** by words (`terms/`) and by nearness of meaning (`near/`, 96 numbers for each word and passage; see "Meaning" below).
 4. **Read the best 48 in full** and rank them again: how much of the question each covers, whether a page already asks the same question, whether it is about the card named.
 5. **Answer**: a fact from the record if one was asked for, then the best passages. Or say there is none.
+
+### Meaning (22 December 2026)
+
+People ask "are women equal to men in islam?", and the page that helps may share no word with that. Until 22 December the engine learned nearness of meaning from the museum's own text alone, and it was weak at this.
+
+- **What changed.** An open language model (Harrier 0.6B, MIT licence) read every passage and every word on the founder's Mac, once, and wrote down numbers for each. These are the *tables of meaning* (`meaning.bin`, 256 numbers each, one file for each language). `ask/tools/index.mjs` fits the 96-number vectors of the index to them. When a question is asked, the engine only looks its words up. No model runs for a visitor, and nothing is paid for.
+- **All seven languages.** The numbers of the six other languages were brought nearer to the English ones by one map, learned from English questions only.
+- **Without the tables** the index can still be built; it falls back on the vectors it learns by itself. A passage newer than the tables is placed by its words. A new table is needed only when much of the text has changed.
+- **Where they are.** 481 MB, never in git. `ask/meaning.json` names each file with its SHA-256; they are kept as attachments of a draft release, which only people with write access can see. `ask/tools/meaning-get.mjs` fetches and checks them. The scripts that made them are beside the originals on the microSD (`ask-islam-museum/meaning/`).
+- **What a visitor downloads.** The first question in English now takes about 1.4 MB compressed (it was 1.0), in Arabic 1.5 MB (it was 1.2).
+
+What the engine does with it (`ask/src/engine/engine.js`):
+
+- A page is called an answer to a question of belief, rules or reasons only if it is about that subject. A film, a person or a verse that shares the words is not (`aside`).
+- A page near in meaning and in title is offered as the nearest page instead of "nothing found" (`near`), and so is the page on the very thing named. Not for who, when, where or how many: there a near page is no help.
+- The title of a fatwa that holds an answer counts as the question it answers. A card that holds only the question does not (`answerless` in `tools/answers.mjs`).
+- In the other six languages, small words of speech are dropped (`talk` in the language packs), and a word the index does not know is tried once more in its written forms (`loose`): Egyptian "بيحاسبنا" as "يحاسبنا".
 
 ### Long questions
 
@@ -107,7 +124,7 @@ node ask/tools/try.mjs ask/eval/gemini-50-chained.md   # any file, one question 
 
 ## 3. Release it (the founder, from the Actions tab)
 
-1. **Build Ask** → Run workflow, on `main`. It publishes nothing. Note the run id in its summary.
+1. **Build Ask** → Run workflow, on `main`. It publishes nothing. It fetches the tables of meaning from the draft release named in `ask/meaning.json`, so that draft must not be deleted. Note the run id in its summary.
 2. **Deploy Ask** → environment `uat`, action `check`, that run id. It writes nothing.
 3. The same with action `release`. Look at `https://uat-ask.islam.museum`.
 4. The same for `production`. Look at `https://ask.islam.museum`.
@@ -228,6 +245,30 @@ The "after" columns were reached with these questions in view, so they show what
 
 **Two questions in one.** "When and where did he die?" is read as a question for a date and one for a place (`twoAsked` in `intent.js` for English, `kinds` in `lang/make.js` and `resolve.js` for the others). It counts as answered only when both are found. One alone is shown as a fact of an unfinished answer, and an assistant gets `answered: false`. Devin's review of the pull request found this on 22 December 2026, with two more faults: an index built again wrote over files that an earlier release shared (`tools/files.mjs` now always puts a new file in place of the old one), and a page without text in the reader's language did not show its English text when nothing was found.
 
+**1,000 everyday questions, 22 December 2026.** The founder asked "are women equal to men in islam?" on a phone and got a page that did not answer it. At the founder's request ChatGPT then wrote 1,000 English questions of that kind, and 600 more in the six other languages. 740 of the English ones and half of the others were used for the repairs. The rest, 560, were kept closed: the release that was live and the new engine were both run on them, and ChatGPT graded the two results side by side, without being told which was which, from 0 (nothing, or beside the point) to 3 (a full answer).
+
+| Closed questions | Number | Full answer, live | new | Useful (grade 2 or 3), live | new | Nothing or beside the point, live | new | Wrong but headed "Answer", live | new |
+|---|---|---|---|---|---|---|---|---|---|
+| English | 260 | 34 | 42 | 91 | 107 | 94 | 84 | 5 | 6 |
+| Arabic | 50 | 6 | 8 | 13 | 24 | 32 | 20 | 0 | 0 |
+| Urdu | 50 | 4 | 4 | 14 | 16 | 20 | 18 | 0 | 0 |
+| French | 50 | 2 | 3 | 5 | 11 | 29 | 29 | 0 | 1 |
+| Spanish | 50 | 2 | 2 | 9 | 9 | 24 | 21 | 1 | 1 |
+| Turkish | 50 | 0 | 1 | 10 | 10 | 36 | 29 | 0 | 0 |
+| Indonesian | 50 | 1 | 0 | 8 | 11 | 26 | 24 | 1 | 1 |
+| All | 560 | 49 | 60 | 150 | 188 | 261 | 225 | 7 | 9 |
+
+The new engine did better on 111 of the questions and worse on 63. So it is better, and still far from good: two everyday questions in three do not get a useful first page. Three things to know about the numbers:
+
+- The grades are ChatGPT's own reading and were not checked one by one.
+- After the English half was graded, four rules were changed, partly from reading what had become worse; the other languages were graded after that. Two more rules came after the grading had begun or ended: the page on the very thing named is offered, and a card that only counts words or people does not come first for a question that is not about a number. The engine as it stands was not graded again by ChatGPT.
+- Spanish did not gain in useful pages, nor did Turkish.
+- A second reader, an open ranking model on the founder's Mac, put the share of the 740 development questions with an answering first page at 37% for the live release and 45% for the new engine. Those questions were in view while the engine was changed.
+
+The question that started this now gets a page on inheritance shares first and the Fiqh Academy's two resolutions on women after it, as the closest pages and not as an answer.
+
+The main reason for what is left is not the search. The museum has a page on marriage, on inheritance, on hijab, but for many everyday questions no page that answers just that question.
+
 Many of those that stay unanswered are subjects the museum has no page on. 53 of them are registered as wanted in `data/_stubs.d/ask-wanted.yaml`.
 
 The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.
@@ -249,6 +290,7 @@ An assistant that reaches Ask through MCP writes with its own model, paid for by
 
 - Outside English it follows fewer kinds of question: relations, dates and marriages, and not the counting of years between two events or the comparing of lives.
 - Much of the text in Urdu, French, Spanish, Turkish and Indonesian is machine translation, and it is no better than that.
+- Everyday questions of belief and rules: about one in three gets a useful first page (section 6). "Is music haram?" still leads to a page on selling musical instruments.
 - It joins facts only along a chain of recorded relations. "How did A influence B" gets the pages about each, not an argument.
 - It is as good as the cards: a missing teacher, parent or burial place cannot be answered.
 - A question about a detail nobody recorded can still bring back pages on the people it names. It then says that no page answers all of it.

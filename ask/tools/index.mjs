@@ -13,6 +13,7 @@ import { cpus } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
+import { keyOf, readMeaning } from "./meaning.mjs";
 import { putFile } from "./files.mjs";
 import { KINDS_IN, NAMES, NAMES_IN } from "./names.mjs";
 
@@ -48,8 +49,8 @@ const kernels = {
     return null;
   },
   /** Nearest centre (cosine) for passages [lo, hi). */
-  assign({ P, C, A, K, step }, lo, hi) {
-    for (let i = lo; i < hi; i += step) { const b = i * DIM; let best = -2, at = 0; for (let c = 0; c < K; c++) { const o = c * DIM; let s = 0; for (let d = 0; d < DIM; d++) s += P[b + d] * C[o + d]; if (s > best) { best = s; at = c; } } A[i] = at; }
+  assign({ P, C, A, K, D, step }, lo, hi) {
+    for (let i = lo; i < hi; i += step) { const b = i * D; let best = -2, at = 0; for (let c = 0; c < K; c++) { const o = c * D; let s = 0; for (let d = 0; d < D; d++) s += P[b + d] * C[o + d]; if (s > best) { best = s; at = c; } } A[i] = at; }
     return null;
   },
 };
@@ -95,66 +96,81 @@ if (!isMainThread) {
   const avg = totalLen / N;
   log(`${names.length} terms, average passage ${avg.toFixed(0)} terms`);
 
-  // ---- word vectors
-  const order = names.map((_, i) => i).filter((i) => df[i] >= MIN_DF_VEC && !/^\d+$/.test(names[i])).sort((a, b) => df[b] - df[a] || (names[a] < names[b] ? -1 : 1)).slice(0, MAX_VOCAB_VEC);
-  const V = order.length, vi = new Int32Array(names.length).fill(-1); order.forEach((t, i) => (vi[t] = i));
-  let stream = 0; for (const b of body) stream += b.length + 1;
-  const T = shared(Int32Array, stream), count = shared(Float64Array, V), start = shared(Int32Array, V + 1);
-  { let p = 0; for (const b of body) { for (const t of b) { T[p++] = vi[t] < 0 ? -2 : vi[t]; if (vi[t] >= 0) count[vi[t]]++; } T[p++] = -1; } }
-  for (let i = 0; i < V; i++) start[i + 1] = start[i] + count[i];
-  const occ = shared(Int32Array, start[V]); { const at = start.slice(); for (let p = 0; p < stream; p++) if (T[p] >= 0) occ[at[T[p]]++] = p; }
-  const rows = await run("ppmi", { T, start, occ, count, V, total: stream }, V, 200);
-  const nnz = rows.reduce((s, r) => s + r.cols.length, 0);
-  const ptr = shared(Float64Array, V + 1), col = shared(Int32Array, nnz), val = shared(Float32Array, nnz);
-  { let e = 0, r = 0; for (const x of rows) { col.set(x.cols, e); val.set(x.vals, e); e += x.cols.length; for (const n of x.rows) { ptr[r + 1] = ptr[r] + n; r++; } } }
-  rows.length = 0;
-  log(`${V} words with a vector, ${(nnz / 1e6).toFixed(1)}M co-occurrences`);
-
+  // ---- the numbers of words and passages: from the table of meaning where there is one, else learned here from the text
   let seed = 20261221; const rnd = () => { seed = (seed + 0x6d2b79f5) | 0; let t = Math.imul(seed ^ (seed >>> 15), 1 | seed); t = (t + Math.imul(t ^ (t >>> 7), 61 | t)) ^ t; return ((t ^ (t >>> 14)) >>> 0) / 4294967296; };
-  const K = DIM + 16; let X = shared(Float32Array, V * K), Y = shared(Float32Array, V * K);
-  for (let i = 0; i < X.length; i++) X[i] = Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(6.283185307 * rnd());
-  const gram = (A, B) => { const G = new Float64Array(K * K); for (let r = 0; r < V; r++) { const o = r * K; for (let i = 0; i < K; i++) { const a = A[o + i]; for (let j = 0; j < K; j++) G[i * K + j] += a * B[o + j]; } } return G; };
-  const orth = (A) => { // Cholesky QR
-    const G = gram(A, A), L = new Float64Array(K * K);
-    for (let i = 0; i < K; i++) for (let j = 0; j <= i; j++) { let s = G[i * K + j]; for (let k = 0; k < j; k++) s -= L[i * K + k] * L[j * K + k]; L[i * K + j] = i === j ? Math.sqrt(Math.max(s, 1e-12)) : s / L[j * K + j]; }
-    for (let r = 0; r < V; r++) { const o = r * K; for (let i = 0; i < K; i++) { let s = A[o + i]; for (let k = 0; k < i; k++) s -= L[i * K + k] * A[o + k]; A[o + i] = s / L[i * K + i]; } }
-  };
-  orth(X);
-  for (let it = 0; it < 7; it++) { await run("mul", { ptr, col, val, X, Y, K }, V, 120); [X, Y] = [Y, X]; orth(X); orth(X); }
-  await run("mul", { ptr, col, val, X, Y, K }, V, 120);
-  // Rayleigh-Ritz: eigenvalues of X'MX by Jacobi rotations
-  const H = gram(X, Y), E = new Float64Array(K * K); for (let i = 0; i < K; i++) { E[i * K + i] = 1; for (let j = 0; j < i; j++) H[i * K + j] = H[j * K + i] = (H[i * K + j] + H[j * K + i]) / 2; }
-  for (let sweep = 0; sweep < 12; sweep++) for (let p = 0; p < K; p++) for (let q = p + 1; q < K; q++) {
-    const a = H[p * K + q]; if (Math.abs(a) < 1e-9) continue;
-    const th = (H[q * K + q] - H[p * K + p]) / (2 * a), t = Math.sign(th || 1) / (Math.abs(th) + Math.sqrt(th * th + 1)), c = 1 / Math.sqrt(t * t + 1), s = t * c;
-    for (let k = 0; k < K; k++) { const x = H[k * K + p], y = H[k * K + q]; H[k * K + p] = c * x - s * y; H[k * K + q] = s * x + c * y; }
-    for (let k = 0; k < K; k++) { const x = H[p * K + k], y = H[q * K + k]; H[p * K + k] = c * x - s * y; H[q * K + k] = s * x + c * y; const u = E[k * K + p], v = E[k * K + q]; E[k * K + p] = c * u - s * v; E[k * K + q] = s * u + c * v; }
-  }
-  const eig = Array.from({ length: K }, (_, i) => i).sort((a, b) => H[b * K + b] - H[a * K + a]).slice(0, DIM);
-  const W = new Float32Array(V * DIM);
-  for (let r = 0; r < V; r++) { let n = 0; for (let d = 0; d < DIM; d++) { let s = 0; for (let k = 0; k < K; k++) s += X[r * K + k] * E[k * K + eig[d]]; s *= Math.sqrt(Math.max(H[eig[d] * K + eig[d]], 0)); W[r * DIM + d] = s; n += s * s; } n = Math.sqrt(n) || 1; for (let d = 0; d < DIM; d++) W[r * DIM + d] /= n; }
-  log(`word vectors: eigenvalues ${H[eig[0] * K + eig[0]].toFixed(0)} to ${H[eig[DIM - 1] * K + eig[DIM - 1]].toFixed(0)}`);
+  const meaning = readMeaning(join(CACHE, "meaning.bin")), D = meaning?.dim ?? DIM, vi = new Int32Array(names.length).fill(-1);
+  let V = 0, W, WQ, P, scale = 1, placed = N, order = []; // order: the term of each word that has numbers
+  if (meaning) {
+    const have = names.map((t, i) => [i, meaning.word(t)]).filter((x) => x[1]); V = have.length; order = have.map((x) => x[0]);
+    WQ = new Int8Array(V * D); W = new Float32Array(V * D); have.forEach(([t, v], i) => { vi[t] = i; WQ.set(v, i * D); for (let d = 0; d < D; d++) W[i * D + d] = v[d]; });
+    P = shared(Float32Array, N * D); placed = 0;
+    for (let i = 0; i < N; i++) {
+      const v = P.subarray(i * D, (i + 1) * D), known = meaning.passage(keyOf(docs[chunks[i].d].id, chunks[i]));
+      if (known) { for (let d = 0; d < D; d++) v[d] = known[d]; placed++; }
+      else { const seen = new Map(), put = (t, w) => { const k = vi[t]; if (k < 0) return; const c = seen.get(k) ?? 0; seen.set(k, c + 1); const x = w / (1 + c); for (let d = 0; d < D; d++) v[d] += x * W[k * D + d]; }; for (const t of body[i]) put(t, 1); for (const t of labelTerms[chunks[i].d]) put(t, chunks[i].k === "qa" ? 0.3 : 1.5); }
+      let n = 0; for (let d = 0; d < D; d++) n += v[d] * v[d]; n = Math.sqrt(n) || 1; for (let d = 0; d < D; d++) v[d] /= n;
+    }
+    log(`table of meaning: ${V} words, ${placed} of ${N} passages; the rest are placed by their words`);
+  } else {
+    order = names.map((_, i) => i).filter((i) => df[i] >= MIN_DF_VEC && !/^\d+$/.test(names[i])).sort((a, b) => df[b] - df[a] || (names[a] < names[b] ? -1 : 1)).slice(0, MAX_VOCAB_VEC);
+    V = order.length; order.forEach((t, i) => (vi[t] = i));
+    let stream = 0; for (const b of body) stream += b.length + 1;
+    const T = shared(Int32Array, stream), count = shared(Float64Array, V), start = shared(Int32Array, V + 1);
+    { let p = 0; for (const b of body) { for (const t of b) { T[p++] = vi[t] < 0 ? -2 : vi[t]; if (vi[t] >= 0) count[vi[t]]++; } T[p++] = -1; } }
+    for (let i = 0; i < V; i++) start[i + 1] = start[i] + count[i];
+    const occ = shared(Int32Array, start[V]); { const at = start.slice(); for (let p = 0; p < stream; p++) if (T[p] >= 0) occ[at[T[p]]++] = p; }
+    const rows = await run("ppmi", { T, start, occ, count, V, total: stream }, V, 200);
+    const nnz = rows.reduce((s, r) => s + r.cols.length, 0);
+    const ptr = shared(Float64Array, V + 1), col = shared(Int32Array, nnz), val = shared(Float32Array, nnz);
+    { let e = 0, r = 0; for (const x of rows) { col.set(x.cols, e); val.set(x.vals, e); e += x.cols.length; for (const n of x.rows) { ptr[r + 1] = ptr[r] + n; r++; } } }
+    rows.length = 0;
+    log(`${V} words with a vector, ${(nnz / 1e6).toFixed(1)}M co-occurrences`);
 
-  // ---- passage vectors: rarer words weigh more; the direction all passages share is taken out of every word
-  const sif = (i) => 1 / (1 + count[i] / (stream * 0.0004));
-  const mean = new Float64Array(DIM); { let z = 0; for (let i = 0; i < V; i++) { const w = sif(i) * count[i]; z += w; for (let d = 0; d < DIM; d++) mean[d] += w * W[i * DIM + d]; } let n = 0; for (let d = 0; d < DIM; d++) { mean[d] /= z; n += mean[d] ** 2; } n = Math.sqrt(n); for (let d = 0; d < DIM; d++) mean[d] /= n; }
-  const WQ = new Int8Array(V * DIM), top = new Float32Array(V);
-  for (let i = 0; i < V; i++) { let dot = 0; for (let d = 0; d < DIM; d++) dot += W[i * DIM + d] * mean[d]; let m = 0; for (let d = 0; d < DIM; d++) { W[i * DIM + d] = (W[i * DIM + d] - dot * mean[d]) * sif(i); m = Math.max(m, Math.abs(W[i * DIM + d])); } top[i] = m; }
-  const scale = 127 / top.reduce((a, b) => Math.max(a, b), 0); for (let i = 0; i < W.length; i++) WQ[i] = Math.round(W[i] * scale);
-  const P = shared(Float32Array, N * DIM);
-  for (let i = 0; i < N; i++) {
-    const v = P.subarray(i * DIM, (i + 1) * DIM), seen = new Map();
-    const put = (t, w) => { const k = vi[t]; if (k < 0) return; const c = seen.get(k) ?? 0; seen.set(k, c + 1); const x = w / (1 + c); for (let d = 0; d < DIM; d++) v[d] += x * W[k * DIM + d]; };
-    for (const t of body[i]) put(t, 1); for (const t of labelTerms[chunks[i].d]) put(t, chunks[i].k === "qa" ? 0.3 : 1.5);
-    let n = 0; for (let d = 0; d < DIM; d++) n += v[d] * v[d]; n = Math.sqrt(n) || 1; for (let d = 0; d < DIM; d++) v[d] /= n;
+    const K = DIM + 16; let X = shared(Float32Array, V * K), Y = shared(Float32Array, V * K);
+    for (let i = 0; i < X.length; i++) X[i] = Math.sqrt(-2 * Math.log(1 - rnd())) * Math.cos(6.283185307 * rnd());
+    const gram = (A, B) => { const G = new Float64Array(K * K); for (let r = 0; r < V; r++) { const o = r * K; for (let i = 0; i < K; i++) { const a = A[o + i]; for (let j = 0; j < K; j++) G[i * K + j] += a * B[o + j]; } } return G; };
+    const orth = (A) => { // Cholesky QR
+      const G = gram(A, A), L = new Float64Array(K * K);
+      for (let i = 0; i < K; i++) for (let j = 0; j <= i; j++) { let s = G[i * K + j]; for (let k = 0; k < j; k++) s -= L[i * K + k] * L[j * K + k]; L[i * K + j] = i === j ? Math.sqrt(Math.max(s, 1e-12)) : s / L[j * K + j]; }
+      for (let r = 0; r < V; r++) { const o = r * K; for (let i = 0; i < K; i++) { let s = A[o + i]; for (let k = 0; k < i; k++) s -= L[i * K + k] * A[o + k]; A[o + i] = s / L[i * K + i]; } }
+    };
+    orth(X);
+    for (let it = 0; it < 7; it++) { await run("mul", { ptr, col, val, X, Y, K }, V, 120); [X, Y] = [Y, X]; orth(X); orth(X); }
+    await run("mul", { ptr, col, val, X, Y, K }, V, 120);
+    // Rayleigh-Ritz: eigenvalues of X'MX by Jacobi rotations
+    const H = gram(X, Y), E = new Float64Array(K * K); for (let i = 0; i < K; i++) { E[i * K + i] = 1; for (let j = 0; j < i; j++) H[i * K + j] = H[j * K + i] = (H[i * K + j] + H[j * K + i]) / 2; }
+    for (let sweep = 0; sweep < 12; sweep++) for (let p = 0; p < K; p++) for (let q = p + 1; q < K; q++) {
+      const a = H[p * K + q]; if (Math.abs(a) < 1e-9) continue;
+      const th = (H[q * K + q] - H[p * K + p]) / (2 * a), t = Math.sign(th || 1) / (Math.abs(th) + Math.sqrt(th * th + 1)), c = 1 / Math.sqrt(t * t + 1), s = t * c;
+      for (let k = 0; k < K; k++) { const x = H[k * K + p], y = H[k * K + q]; H[k * K + p] = c * x - s * y; H[k * K + q] = s * x + c * y; }
+      for (let k = 0; k < K; k++) { const x = H[p * K + k], y = H[q * K + k]; H[p * K + k] = c * x - s * y; H[q * K + k] = s * x + c * y; const u = E[k * K + p], v = E[k * K + q]; E[k * K + p] = c * u - s * v; E[k * K + q] = s * u + c * v; }
+    }
+    const eig = Array.from({ length: K }, (_, i) => i).sort((a, b) => H[b * K + b] - H[a * K + a]).slice(0, DIM);
+    W = new Float32Array(V * DIM);
+    for (let r = 0; r < V; r++) { let n = 0; for (let d = 0; d < DIM; d++) { let s = 0; for (let k = 0; k < K; k++) s += X[r * K + k] * E[k * K + eig[d]]; s *= Math.sqrt(Math.max(H[eig[d] * K + eig[d]], 0)); W[r * DIM + d] = s; n += s * s; } n = Math.sqrt(n) || 1; for (let d = 0; d < DIM; d++) W[r * DIM + d] /= n; }
+    log(`word vectors: eigenvalues ${H[eig[0] * K + eig[0]].toFixed(0)} to ${H[eig[DIM - 1] * K + eig[DIM - 1]].toFixed(0)}`);
+
+    // ---- passage vectors: rarer words weigh more; the direction all passages share is taken out of every word
+    const sif = (i) => 1 / (1 + count[i] / (stream * 0.0004));
+    const mean = new Float64Array(DIM); { let z = 0; for (let i = 0; i < V; i++) { const w = sif(i) * count[i]; z += w; for (let d = 0; d < DIM; d++) mean[d] += w * W[i * DIM + d]; } let n = 0; for (let d = 0; d < DIM; d++) { mean[d] /= z; n += mean[d] ** 2; } n = Math.sqrt(n); for (let d = 0; d < DIM; d++) mean[d] /= n; }
+    WQ = new Int8Array(V * DIM); const top = new Float32Array(V);
+    for (let i = 0; i < V; i++) { let dot = 0; for (let d = 0; d < DIM; d++) dot += W[i * DIM + d] * mean[d]; let m = 0; for (let d = 0; d < DIM; d++) { W[i * DIM + d] = (W[i * DIM + d] - dot * mean[d]) * sif(i); m = Math.max(m, Math.abs(W[i * DIM + d])); } top[i] = m; }
+    scale = 127 / top.reduce((a, b) => Math.max(a, b), 0); for (let i = 0; i < W.length; i++) WQ[i] = Math.round(W[i] * scale);
+    P = shared(Float32Array, N * DIM);
+    for (let i = 0; i < N; i++) {
+      const v = P.subarray(i * DIM, (i + 1) * DIM), seen = new Map();
+      const put = (t, w) => { const k = vi[t]; if (k < 0) return; const c = seen.get(k) ?? 0; seen.set(k, c + 1); const x = w / (1 + c); for (let d = 0; d < DIM; d++) v[d] += x * W[k * DIM + d]; };
+      for (const t of body[i]) put(t, 1); for (const t of labelTerms[chunks[i].d]) put(t, chunks[i].k === "qa" ? 0.3 : 1.5);
+      let n = 0; for (let d = 0; d < DIM; d++) n += v[d] * v[d]; n = Math.sqrt(n) || 1; for (let d = 0; d < DIM; d++) v[d] /= n;
+    }
   }
 
   // ---- groups of passages near in meaning
-  const C = shared(Float32Array, N_NEAR * DIM), A = shared(Int32Array, N);
-  for (let c = 0; c < N_NEAR; c++) C.set(P.subarray(Math.floor(rnd() * N) * DIM).subarray(0, DIM), c * DIM);
-  const recentre = (step) => { C.fill(0); for (let i = 0; i < N; i += step) for (let d = 0; d < DIM; d++) C[A[i] * DIM + d] += P[i * DIM + d]; for (let c = 0; c < N_NEAR; c++) { let n = 0; for (let d = 0; d < DIM; d++) n += C[c * DIM + d] ** 2; if (!n) { C.set(P.subarray(Math.floor(rnd() * N) * DIM).subarray(0, DIM), c * DIM); continue; } n = Math.sqrt(n); for (let d = 0; d < DIM; d++) C[c * DIM + d] /= n; } };
+  const C = shared(Float32Array, N_NEAR * D), A = shared(Int32Array, N);
+  for (let c = 0; c < N_NEAR; c++) C.set(P.subarray(Math.floor(rnd() * N) * D).subarray(0, D), c * D);
+  const recentre = (step) => { C.fill(0); for (let i = 0; i < N; i += step) for (let d = 0; d < D; d++) C[A[i] * D + d] += P[i * D + d]; for (let c = 0; c < N_NEAR; c++) { let n = 0; for (let d = 0; d < D; d++) n += C[c * D + d] ** 2; if (!n) { C.set(P.subarray(Math.floor(rnd() * N) * D).subarray(0, D), c * D); continue; } n = Math.sqrt(n); for (let d = 0; d < D; d++) C[c * D + d] /= n; } };
   const each = async (step, times) => { for (let k = 0; k < times; k++) { await runAligned(step); recentre(step); } };
-  const runAligned = (step) => run("assign", { P, C, A, K: N_NEAR, step }, N, Math.max(1, Math.floor(N / (step * Math.ceil(N / step / 100)))));
+  const runAligned = (step) => run("assign", { P, C, A, K: N_NEAR, D, step }, N, Math.max(1, Math.floor(N / (step * Math.ceil(N / step / 100)))));
   await each(8, 8); await each(1, 2); await runAligned(1);
   log("passages grouped");
 
@@ -173,12 +189,12 @@ if (!isMainThread) {
     let list = []; for (let i = 0; i < l.length; i += 2) list.push([l[i], l[i + 1]]);
     if (list.length > CAP) list = list.sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, CAP).sort((a, b) => a[0] - b[0]);
     const k = vi[t];
-    shards[hash(names[t]) % N_TERMS].push({ term: names[t], df: df[t], vec: k >= 0 ? WQ.slice(k * DIM, (k + 1) * DIM) : null, ids: Uint32Array.from(list, (x) => x[0]), imp: Uint8Array.from(list, (x) => x[1]) });
+    shards[hash(names[t]) % N_TERMS].push({ term: names[t], df: df[t], vec: k >= 0 ? WQ.slice(k * D, (k + 1) * D) : null, ids: Uint32Array.from(list, (x) => x[0]), imp: Uint8Array.from(list, (x) => x[1]) });
   }
-  shards.forEach((s, i) => put("terms", `${i}.bin`, writeTerms(s, DIM)));
+  shards.forEach((s, i) => put("terms", `${i}.bin`, writeTerms(s, D)));
   const groups = Array.from({ length: N_NEAR }, () => []); for (let i = 0; i < N; i++) groups[A[i]].push(i);
-  groups.forEach((g, i) => { const v = new Int8Array(g.length * DIM); g.forEach((c, k) => { for (let d = 0; d < DIM; d++) v[k * DIM + d] = Math.round(P[c * DIM + d] * 127); }); put("near", `${i}.bin`, writeCluster(g, v, DIM)); });
-  { const c8 = new Int8Array(N_NEAR * DIM); for (let i = 0; i < c8.length; i++) c8[i] = Math.round(C[i] * 127); put(".", "centres.bin", new Uint8Array(c8.buffer)); }
+  groups.forEach((g, i) => { const v = new Int8Array(g.length * D); g.forEach((c, k) => { for (let d = 0; d < D; d++) v[k * D + d] = Math.round(P[c * D + d] * 127); }); put("near", `${i}.bin`, writeCluster(g, v, D)); });
+  { const c8 = new Int8Array(N_NEAR * D); for (let i = 0; i < c8.length; i++) c8[i] = Math.round(C[i] * 127); put(".", "centres.bin", new Uint8Array(c8.buffer)); }
   for (let i = 0; i < N; i += PER_TEXT) put("text", `${i / PER_TEXT}.json`, JSON.stringify(chunks.slice(i, i + PER_TEXT)));
 
   // ---- cards and names. A name leads to a card by its full form first, then by parts of it, the best known first.
@@ -209,9 +225,9 @@ if (!isMainThread) {
   const first = new Int32Array(docs.length).fill(-1), last = new Int32Array(docs.length).fill(-1); for (let i = 0; i < N; i++) { const d = chunks[i].d; if (first[d] < 0) first[d] = i; last[d] = i; }
   for (let i = 0; i < docs.length; i += PER_CARD) put("cards", `${i / PER_CARD}.json`, JSON.stringify(docs.slice(i, i + PER_CARD).map(({ n, ...d }, k) => ({ ...d, a: first[i + k], b: last[i + k] }))));
   const texts = {}; for (const d of docs) if (d.a >= 0) texts[d.s] = (texts[d.s] ?? 0) + 1; // the cards of each site that have a text in this language
-  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: DIM, scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
+  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: D, ...(meaning ? { meaning: placed } : {}), scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
   log(`${files} files, ${(bytes / 1e6).toFixed(0)} MB; ${nameMap.size} names`);
   // a look at what the vectors learned
-  for (const q of { en: ["wife", "poem", "astronomy", "plague", "fasting"], ar: ["زوجة", "الفلك", "الصيام"], ur: ["بیوی", "روزہ"], fr: ["épouse", "astronomie", "jeûne"], es: ["esposa", "astronomía", "ayuno"], tr: ["eşi", "astronomi", "oruç"], id: ["istri", "astronomi", "puasa"] }[LANG]) { const [t] = terms(q), k = vi[vocab.get(t)]; if (!(k >= 0)) continue; const s = []; let nk = 0; for (let d = 0; d < DIM; d++) nk += W[k * DIM + d] ** 2; for (let i = 0; i < Math.min(V, 20000); i++) { let x = 0, n = 0; for (let d = 0; d < DIM; d++) { x += W[k * DIM + d] * W[i * DIM + d]; n += W[i * DIM + d] ** 2; } s.push([x / Math.sqrt(n * nk), i]); } s.sort((a, b) => b[0] - a[0]); console.log(`  ${q}: ${s.slice(1, 9).map((x) => names[order[x[1]]]).join(", ")}`); }
+  for (const q of { en: ["wife", "poem", "astronomy", "plague", "fasting"], ar: ["زوجة", "الفلك", "الصيام"], ur: ["بیوی", "روزہ"], fr: ["épouse", "astronomie", "jeûne"], es: ["esposa", "astronomía", "ayuno"], tr: ["eşi", "astronomi", "oruç"], id: ["istri", "astronomi", "puasa"] }[LANG]) { const [t] = terms(q), k = vi[vocab.get(t)]; if (!(k >= 0)) continue; const s = []; let nk = 0; for (let d = 0; d < D; d++) nk += W[k * D + d] ** 2; for (let i = 0; i < Math.min(V, 20000); i++) { let x = 0, n = 0; for (let d = 0; d < D; d++) { x += W[k * D + d] * W[i * D + d]; n += W[i * D + d] ** 2; } s.push([x / Math.sqrt(n * nk), i]); } s.sort((a, b) => b[0] - a[0]); console.log(`  ${q}: ${s.slice(1, 9).map((x) => names[order[x[1]]]).join(", ")}`); }
   for (const w of pool) w.terminate();
 }

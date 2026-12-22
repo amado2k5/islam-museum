@@ -67,7 +67,7 @@ export function makePack(p) {
   const MOST = (p.most ?? []).map((x) => new Set(words(x))), says = (question, text) => { const q = words(question), t = new Set(words(text)); return MOST.every((g) => !q.some((w) => g.has(w)) || [...g].some((w) => t.has(w))); };
   const list = ([n, l], k) => { const x = l.slice(0, k).map(([id, name]) => (id ? `[[${id}|${name}]]` : name)); return (x.length > 1 ? `${x.slice(0, -1).join(p.comma ?? ", ")}${p.and}${x.at(-1)}` : x[0]) + (n > x.length ? ` ${p.rtl ? "\u2066" : ""}(${p.say.shown(x.length, n)})${p.rtl ? "\u2069" : ""}` : ""); };
   return {
-    lang: p.lang, text, plainer: p.plain ? (question) => p.plain.reduce((s, [re, to]) => s.replace(re, to), String(question).trim()).trim() : undefined, same, light: new Set(terms(p.light)), asking: new Set(terms(p.asking)), generic: new Set(words(p.generic).map(stem)), drop: new Set(terms(`${p.verbs.happened.replace(/[|*^]|\.\./g, " ")} ${p.idle ?? ""}`)), describes,
+    lang: p.lang, text, plainer: p.plain ? (question) => p.plain.reduce((s, [re, to]) => s.replace(re, to), String(question).trim()).trim() : undefined, same, light: new Set(terms(p.light)), asking: new Set(terms(p.asking)), generic: new Set(words(p.generic).map(stem)), drop: new Set(terms(`${p.verbs.happened.replace(/[|*^]|\.\./g, " ")} ${p.idle ?? ""} ${p.talk ?? ""}`)), describes,
     readQuestion, fits, says, cues: { when: /\d{3,4}|[٠-٩]{3,4}|[۰-۹]{3,4}/, count: /\d|[٠-٩]|[۰-۹]/, ...p.cues }, follow: p.follow, two: p.two, list, say: p.say, labels: p.labels, WHO, WHERE, WHEN, LIFE, pronoun: p.pronoun ?? /(?!)/,
   };
 }

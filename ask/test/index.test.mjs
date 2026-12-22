@@ -64,3 +64,12 @@ for (const l of LANGS.filter((x) => x !== "en")) {
   });
   test(`every example on the ${l} page has a good answer`, { skip: none }, async () => { for (const q of TEXT[l].examples) { const r = await them.ask(q); assert.ok(sure(r), `${q}: ${r.confidence}`); } });
 }
+test("a question about belief or rules is not answered by a page that only shares its words", { skip }, async () => {
+  for (const q of ["are women equal to men in islam?", "can women give fatwas?", "Did prophets know the future?"]) assert.ok(!["high", "good"].includes((await e.ask(q)).confidence), q);
+  const r = await e.ask("What happens if someone falsely accuses another person of adultery?"); assert.notEqual(r.passages[0].card.c, "screen", "a film is not a rule");
+  assert.notEqual((await e.ask("are women equal to men in islam?")).passages[0].card.c, "figure", "a count of words is no answer to it");
+  for (const [q, id] of [["Does the Quran actually say to pray five times?", /five-daily-prayers/], ["What are angels made of in Islam?", /angels/]]) { const r = await e.ask(q); assert.ok(["high", "good"].includes(r.confidence), q); assert.match(r.passages[0].card.id, id, q); }
+});
+test("spoken language reaches the page of its subject", { skip: skip || !existsSync(new URL("../dist/i/ar/index.json", import.meta.url)) }, async () => {
+  for (const [l, q, id] of [["ur", "نماز میں جمائی آ جائے تو کیا کرنا چاہیے؟", /yawn/], ["fr", "On peut faire ses ablutions avec de l'eau de mer ?", /seawater|sea-water/]]) { const r = await localEngine(l).ask(q); assert.ok(r.found, q); assert.match(r.passages[0].card.id, id, q); }
+});

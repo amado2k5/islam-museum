@@ -6,9 +6,10 @@
   "license": "MIT",
   "scripts": {
     "corpus": "node tools/all.mjs corpus",
+    "meaning": "node tools/meaning-get.mjs",
     "index": "node tools/all.mjs index",
     "site": "node tools/site.mjs",
-    "build": "npm run corpus && npm run index && npm run site",
+    "build": "npm run corpus && npm run meaning && npm run index && npm run site",
     "serve": "node tools/serve.mjs",
     "test": "node --test test/*.test.mjs",
     "eval": "node tools/eval.mjs"

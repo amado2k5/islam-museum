@@ -151,13 +151,13 @@ export const arabic = (map) => (s) => map(String(s ?? "").replace(FIRST, " ").no
 
 /** The functions above for another language. `bare` takes the article off a word of a name; `alts` gives the other forms the
  *  first word of a name may stand for in a question (a preposition written onto it, a case ending). */
-export function textOf({ normalize, variants = {}, stop, stem, articles = "", bare = (w) => w, alts = () => [], closing = false, starts, abbr, skeleton = () => "" }) {
+export function textOf({ normalize, variants = {}, stop, stem, articles = "", bare = (w) => w, alts = () => [], loose = () => [], closing = false, starts, abbr, skeleton = () => "" }) {
   const V = new Map(Object.entries(variants)), kept = new Map();
   const words = (s) => { const n = normalize(s); return n ? n.split(" ").map((w) => V.get(w) ?? w).map((w) => (closing && w.length > 4 && w.endsWith("ah") ? w.slice(0, -1) : w)) : []; };
   const STOP = new Set(words(stop)), OFF = new Set(words(articles)), core = (w) => (STOP.has(w) ? w : bare(w));
   const st = (w) => { if (w.length < 3 || /\d/.test(w)) return w; let k = kept.get(w); if (k === undefined) { if (kept.size > 400000) kept.clear(); kept.set(w, (k = stem(w))); } return k; };
   return {
-    normalize, words, STOP, stem: st, alts, core, skeleton,
+    normalize, words, STOP, stem: st, alts, loose, core, skeleton,
     terms: (s) => words(s).filter((w) => !STOP.has(w) && (w.length > 1 || /\d/.test(w))).map(st),
     nameKey: (s) => words(s).filter((w) => !OFF.has(w)).map(core).join(" "),
     sentences: (s) => cutAt(s, starts, abbr),
