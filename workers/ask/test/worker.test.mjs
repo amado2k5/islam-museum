@@ -17,7 +17,7 @@ const page = (r) => `<!doctype html><link rel="stylesheet" href="/r/${r}/style.c
 function tiny(lang = "en") {
   const t = ["Al-Biruni was a scholar of astronomy born in Khwarazm.", "He wrote a book on India."], label = "Al-Biruni", ids = new Map();
   t.forEach((x, i) => new Set([...terms(x), ...terms(label)]).forEach((w) => ids.set(w, [...(ids.get(w) ?? []), i])));
-  const card = { id: "person/al-biruni", s: "m", p: `/${lang}/person/al-biruni/`, l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE" }, f: { parent_of: [4, [["person/a", "Ahmad", "m"], ["person/b", "Bilal", "m"], ["person/c", "Zaynab", "f"], ["person/d", "Nur", ""]]] }, a: 0, b: 1 };
+  const card = { id: "person/al-biruni", s: "m", p: `/${lang}/person/al-biruni/`, l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE", died: "1048 CE" }, f: { died_in: [1, [["place/ghazna", "Ghazna"]]], parent_of: [4, [["person/a", "Ahmad", "m"], ["person/b", "Bilal", "m"], ["person/c", "Zaynab", "f"], ["person/d", "Nur", ""]]] }, a: 0, b: 1 };
   return { "i/index.json": JSON.stringify({ passages: 2, dim: 2, terms: 1, near: 1, names: 1, perText: 10, perCard: 10, cards: { m: 1, u: 0, s: 0 } }), "i/centres.bin": Buffer.from([127, 0]),
     "i/terms/0.bin": Buffer.from(writeTerms([...ids].map(([term, l]) => ({ term, df: l.length, vec: Int8Array.from([100, 5]), ids: Uint32Array.from(l), imp: Uint8Array.from(l, () => 200) })), 2)),
     "i/near/0.bin": Buffer.from(writeCluster([0, 1], Int8Array.from([127, 0, 120, 9]), 2)),
@@ -91,6 +91,16 @@ test("an assistant is told what was answered and what is only related", async ()
   const kids = (await put("Who were the children of al-Biruni?")).facts[0].text; assert.match(kids, /Ahmad.*Nur/);
   for (const q of ["How many sons did al-Biruni have?", "Who were the sons of al-Biruni?"]) { const t = (await put(q)).facts[0].text; assert.match(t, /2 sons of Al-Biruni: Ahmad and Bilal\. For 1 more child it does not record which/); assert.doesNotMatch(t, /Zaynab|Nur/); }
   assert.match((await put("How many daughters did al-Biruni have?")).facts[0].text, /1 daughter of Al-Biruni: Zaynab\./);
+});
+test("when and where is answered by a date and a place, or said to be answered in part", async () => {
+  const b = live(), put = async (question, language) => (await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question, language } })).json()).result.structuredContent;
+  for (const [l, q] of [["en", "When and where did al-Biruni die?"], ["en", "Where did al-Biruni die, and when?"], ["fr", "Quand et où al-Biruni est-il mort ?"], ["es", "¿Dónde y cuándo murió al-Biruni?"], ["id", "Kapan dan di mana al-Biruni wafat?"]]) {
+    const r = await put(q, l), said = r.facts.map((f) => f.text).join(" "); assert.equal(r.answered, true, q); assert.match(said, /1048/, q); assert.match(said, /Ghazna/, q);
+  }
+  // no birthplace is on record: the date is given, and the question is not called answered
+  const r = await put("Quand et où al-Biruni est-il né ?", "fr"); assert.equal(r.answered, false); assert.match(r.facts[0].text, /973/); assert.ok(r.message);
+  // who and when: the date alone is a part
+  const w = await put("Qui était al-Biruni et quand est-il mort ?", "fr"); assert.equal(w.answered, false); assert.match(w.facts[0].text, /1048/);
 });
 test("a body too large is refused before it is read", async () => {
   const b = live(); let sent = 0; const body = new ReadableStream({ pull(c) { sent++; if (sent > 500) c.close(); else c.enqueue(new Uint8Array(5000).fill(32)); } });

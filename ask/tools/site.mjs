@@ -5,10 +5,11 @@
 //   dist/release/i/, i/ar/ ...                                             the index in English and in the other languages
 // The page names its files by release (/r/<id>/...), and a release is never changed, so a browser may keep them.
 import { createHash } from "node:crypto";
-import { cpSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { share } from "./files.mjs";
 import { LANGS, RTL } from "../src/engine/lang/list.js";
 import { TEXT } from "../src/ui/text/index.js";
 
@@ -38,8 +39,6 @@ export function pageOf(template, lang, { release, figures }) {
 }
 /** How much is searched in a language: only cards with a text in it are counted. */
 const figuresOf = (ix, lang) => { const n = (x) => (x ?? 0).toLocaleString({ ar: "en-US", ur: "en-US", en: "en-US" }[lang] ?? lang), c = ix.texts; return TEXT[lang].figures({ p: n(ix.passages), m: n(c.m), u: n(c.u), s: n(c.s), t: n(c.t) }); };
-/** The index is large and never changed once made: the release holds the same files under a second name, not a copy. */
-const share = (from, to) => { mkdirSync(to, { recursive: true }); for (const e of readdirSync(from, { withFileTypes: true })) { const a = join(from, e.name), b = join(to, e.name); if (e.isDirectory()) share(a, b); else try { linkSync(a, b); } catch { cpSync(a, b); } } };
 
 export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
   const ui = join(ASK, "src", "ui"), template = readFileSync(join(ui, "index.html"), "utf8"), figures = {};

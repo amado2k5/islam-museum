@@ -212,6 +212,8 @@ Only the middle column is a clean score of the repaired engine; the last one was
 
 What these questions showed is that people who do not know a name ask for it: "What do Muslims call the meal before dawn?", "What is the call to prayer called?". Such questions are now read as "What is the meal before dawn?", and some 60 cards got the plain description as a further name.
 
+**Two questions in one.** "When and where did he die?" is read as a question for a date and one for a place (`twoAsked` in `intent.js` for English, `kinds` in `lang/make.js` and `resolve.js` for the others). It counts as answered only when both are found. One alone is shown as a fact of an unfinished answer, and an assistant gets `answered: false`. Devin's review of the pull request found this on 22 December 2026, with two more faults: an index built again wrote over files that an earlier release shared (`tools/files.mjs` now always puts a new file in place of the old one), and a page without text in the reader's language did not show its English text when nothing was found.
+
 Many of those that stay unanswered are subjects the museum has no page on. 53 of them are registered as wanted in `data/_stubs.d/ask-wanted.yaml`.
 
 The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.

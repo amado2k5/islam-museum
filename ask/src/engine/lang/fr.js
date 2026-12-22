@@ -13,6 +13,14 @@ export default makePack({
   skeleton: consonants, starts: "\\p{Lu}|\\d", abbr: /(?<![\p{L}\p{N}])(?:\p{Ll}|M|Mme|Mlle|Dr|St|av|apr|ap|env|pp|vol|no|éd|cf|ca|fol|\p{Lu})\.$/u,
 
   raw: [[/(^|\s)où(?=\s|$)|^ou\s+(est|se|a|fut|etait|était|sont|vivait)\s/iu, "where"]],
+  // as people type it, and a thing described whose name is asked for: "Comment s'appelle l'aumône obligatoire ?"
+  plain: [
+    [/^(?:comment (?:s['’]appell?ent?|appelle[- ]t[- ]on|on appelle|se nomme(?:nt)?|nomme[- ]t[- ]on)|quel est le nom d(?:e |u |es |['’])|c['’]est quoi le nom d(?:e |u |es |['’])|c['’]est quoi|c['’]est qui)\s*(?!.*(?:^|[\s'’])(?:père|mère|oncle|tante|épouse|femme|mari|fils|fille|enfants|frère|sœur|soeur|grand-père|grand-mère|compagnon)(?:[\s?,]|$))(.+?)(?:,? (?:exactement|en islam|en arabe|au juste))*\s*\?*$/iu, "Qu'est-ce que $1 ?"],
+    [/^(?:ça|ca) (?:veut dire|signifie) quoi,?\s+(.+?)\s*\?*$/iu, "Que signifie $1 ?"], [/^(que (?:veut dire|signifie) .+?) en (?:français|arabe|islam)\s*\?*$/iu, "$1 ?"], [/^c['’]est qui\s+(.+?)\s*\?*$/iu, "Qui est $1 ?"],
+    [/^(.+?) (?:est|se trouve|est située?) dans quel(?:le)? (?:ville|pays)\s*\?*$/iu, "Où se trouve $1 ?"], [/^dans quel(?:le)? (?:ville|pays)(?: (?:du|de la|de l['’]|des|d['’]|de)\s*\S+)? (?:se trouve|est|est située?) (?!né|mort|enterré)(.+?)\s*\?*$/iu, "Où se trouve $1 ?"],
+    [/^dans quel(?:le)? (?:ville|pays)(?: (?:du|de la|des|de) \S+)? (.+?) est[- ](?:il|elle) (née?|morte?|enterrée?)\s*\?*$/iu, "Où est $2 $1 ?"],
+  ],
+
   types: {
     compare: "difference|differences|quelle est la difference|comparer|comparez|comparaison|difference entre|different de", why: "pourquoi|pour quelle raison|quelles sont les raisons|quelle est la raison|quelles sont les causes|quelle est la cause",
     when: "quand|en quelle annee|quelle annee|a quelle date|quelle est la date|en quel siecle|quel siecle|depuis quand|quelle date", where: "dans quelle ville|dans quel pays|quel lieu|en quel lieu|a quel endroit|dans quel lieu|quelle ville|quel pays|ou est|ou se trouve|ou est ne|ou est mort", count: "combien|combien de|quel nombre|nombre de",

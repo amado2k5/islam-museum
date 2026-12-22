@@ -112,6 +112,13 @@ export function readQuestion(question) {
   }
   return { s, type, define, relations, dates, won: /^who (?:won|was the winner)\b/.test(s), quran: /\b(quran|verse|verses|aya|sura|surah)\b/.test(s), ruling: RULING.test(s), crisis: CRISIS.test(s) };
 }
+const W = "when|(?:in |on )?(?:what|which) (?:year|date)", P = "where|in (?:what|which) (?:city|town|country|place)";
+const FRONT = new RegExp(`^\\s*(${W}|${P}),? and (${W}|${P})\\b(.+)$`, "i"), BACK = new RegExp(`^\\s*(${W}|${P})\\b(.+?),? and (${W}|${P})\\s*\\??\\s*$`, "i"), isWhen = new RegExp(`^(?:${W})$`, "i");
+/** "When and where did he die?", "Where was she born, and when?": the two questions it is made of, or null. */
+export function twoAsked(question) {
+  const f = FRONT.exec(question), b = f ? null : BACK.exec(question), m = f ? [f[1], f[2], f[3]] : b ? [b[1], b[3], `${b[2]}?`] : null;
+  return m && isWhen.test(m[0]) !== isWhen.test(m[1]) ? [m[0] + m[2], m[1] + m[2]] : null;
+}
 /** Cues that a passage gives the kind of answer asked for. */
 export const CUES = {
   why: /\b(because|since|reason|therefore|in order to|so that|purpose|wisdom|for this|thus|due to|explains?)\b/i,

@@ -1,6 +1,6 @@
 // Urdu: how it is written, and how a question is asked in it.
 import { arabic } from "../text.js";
-import { bones, cut, makePack } from "./make.js";
+import { bones, cut, makePack, said } from "./make.js";
 
 export default makePack({
   lang: "ur", rtl: true, and: " اور ", comma: "، ",
@@ -10,6 +10,13 @@ export default makePack({
   stem: (w) => cut(cut(w, ["یون>ی", "یان>ی", "یین", "ون", "ین"], 3), ["ے", "ا", "ہ", "ی"], 3),
   bare: (w) => (w !== "اللہ" && w.startsWith("ال") && w.length >= 5 ? w.slice(2) : w),
   alts: () => [], skeleton: bones, starts: "\\p{L}|\\p{N}", abbr: /(?<![\p{L}\p{N}])(?:ڈاکٹر|ص|ج|م|ھ|ق)\.$/u,
+
+  // as people type it, and a thing described whose name is asked for: "روزہ کھولنے کو کیا کہتے ہیں"
+  plain: [
+    [/\s*ﷺ/g, ""], ...said(["حضور پاک|حضور اکرم|حضور|نبی پاک|نبی اکرم|رسول پاک|آنحضرت|پیارے نبی", "نبی کریم"]),
+    [/^کس\s+\S+\s+کو\s+(.+?)\s+(?:کہا جاتا ہے|کہتے ہیں|کا لقب (?:ملا|دیا گیا))\s*[؟?]*$/u, "$1 کون ہیں؟"], [/^(.+?)\s+کو\s+کیا\s+(?:کہتے ہیں|کہا جاتا ہے|کہا جاتا|کہتے|بولتے ہیں)\s*[؟?]*$/u, "$1 کیا ہے؟"],
+    [/^(.+?)\s+کس\s+\S+\s+کے\s+کس\s+شہر\s+میں\s+(?:ہے|واقع ہے)\s*[؟?]*$/u, "$1 کہاں ہے؟"], [/^(.+?)\s+\S+\s+کے\s+کس\s+شہر\s+میں\s+(?:ہے|واقع ہے)\s*[؟?]*$/u, "$1 کہاں ہے؟"],
+  ],
 
   types: {
     compare: "فرق|کیا فرق|موازنہ|مختلف", why: "کیوں|کس لیے|کیا وجہ|کی وجہ|وجوہات|کیا اسباب|کی حکمت|اسباب", when: "کب|کس سال|کس تاریخ|کس صدی|کون سے سال|کونسے سال|کس سن", where: "کہاں|کس شہر|کس ملک|کس جگہ|کون سے شہر|کونسے شہر|کدھر",

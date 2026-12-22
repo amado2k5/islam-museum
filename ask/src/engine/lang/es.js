@@ -11,6 +11,12 @@ export default makePack({
   stem: (w) => cut(cut(w, ["ciones>cion", "siones>sion", "amente", "mente", "aron", "ieron", "aban", "ando", "iendo", "ados>ad", "idos>id", "adas>ad", "idas>id", "ado>ad", "ido>id", "ada>ad", "ida>id", "ar", "er", "ir", "es", "s"], 4), ["a", "o", "e"], 3),
   skeleton: consonants, starts: "\\p{Lu}|\\d", abbr: /(?<![\p{L}\p{N}])(?:\p{Ll}|Sr|Sra|Dr|Dra|C|H|pp|pág|vol|núm|ed|cf|ca|\p{Lu})\.$/u,
 
+  // as people type it, and a thing described whose name is asked for: "¿Cómo se llama la fiesta del sacrificio?"
+  plain: [
+    [/^¿?\s*(?:c[oó]mo se (?:llaman?|les? (?:dice|llama) al?)|qu[eé] nombre reciben?|cu[aá]l es el nombre del?)\s+(?!.*\s(?:padre|madre|t[ií]o|t[ií]a|espos[oa]s?|mujer|hij[oa]s?|herman[oa]s?|abuel[oa])(?:[\s?,]|$))(.+?)(?: en (?:[aá]rabe|el islam|espa[nñ]ol))*\s*\?*$/iu, "¿Qué es $1?"],
+    [/^(¿?\s*qu[eé] (?:significa|quiere decir) .+?) en (?:espa[nñ]ol|[aá]rabe|el islam)(?: .*)?$/iu, "$1?"], [/^¿?\s*en qu[eé] (?:ciudad|pa[ií]s|pueblo) (naci[oó]|muri[oó]|est[aá]n?|fue enterrad[oa])\s+(.+)$/iu, "¿Dónde $1 $2"],
+  ],
+
   types: {
     compare: "diferencia|diferencias|en que se diferencia|comparar|compara|comparacion|se diferencian", why: "por que|cual es la razon|cuales son las razones|cual es la causa|cuales son las causas|cuales fueron las causas|cual fue la causa|porque motivo|por que motivo",
     when: "cuando|en que año|que año|en que fecha|que fecha|en que siglo|cual es la fecha|que siglo", where: "donde|en que ciudad|en que pais|en que lugar|que ciudad|que pais|adonde", count: "cuantos|cuantas|cuanto|cuanta|que cantidad|numero de", how: "como|de que manera|de que modo",

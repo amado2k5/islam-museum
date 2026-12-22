@@ -12,6 +12,15 @@ export default makePack({
   stop: "yang dan di ke dari dalam untuk pada dengan oleh atau adalah ialah merupakan ini itu tersebut ia dia mereka kami kita saya aku anda kamu nya apa apakah siapa siapakah kapan kapankah mana dimana manakah mengapa kenapa bagaimana bagaimanakah berapa berapakah sebagai juga tidak bukan akan telah sudah sedang masih lebih sangat para seorang sebuah suatu setiap semua karena jika maka agar supaya tetapi namun saat ketika setelah sebelum sesudah antara tentang terhadap hingga sampai sejak secara serta bahwa ada adanya menjadi jadi dapat bisa jelaskan ceritakan sebutkan beritahu tolong al el hal bagi oleh lain satu per yakni yaitu",
   stem: root, skeleton: (k) => consonants(k.replace(/sy/g, "sh").replace(/ts/g, "th")), starts: "\\p{Lu}|\\d", abbr: /(?<![\p{L}\p{N}])(?:\p{Ll}|dr|Dr|Prof|hlm|jil|no|ed|cet|sekitar|dll|dsb|\p{Lu})\.$/u,
 
+  // as people type it, and a thing described whose name is asked for: "Lari-lari kecil antara Safa dan Marwah disebut apa?"
+  plain: [
+    [/^(?:kalau|kalo|terus|nah)\s+/iu, ""], [/\b(?:gak|nggak)\b/giu, "tidak"], [/\b(?:kapan sih|sih|dong)\b/giu, ""],
+    [/^apa(?:kah)? (?:sebutan|nama|istilah|nama lain)(?:nya)?(?: (?:untuk|dari|bagi|buat))?\s+(?!.*\s(?:ayah|ibu|kakek|nenek|istri|suami|anak|putra|putri|paman|bibi|saudara)(?:\s|\?|$))(.+?)\s*\?*$/iu, "Apa itu $1?"],
+    [/^(.+?)\s+(?:disebut|dinamakan|namanya|disebut dengan|dikenal dengan nama|itu disebut)\s+apa\s*\?*$/iu, "Apa itu $1?"],
+    [/^(.+?)\s+lahir di (?:kota|desa|negara|daerah)? ?(?:mana|apa)(?: .*)?$/iu, "Di mana $1 lahir?"], [/^(.+?)\s+(?:ada|terletak|berada|berlokasi) di (?:kota|provinsi|negara|daerah)? ?(?:mana|apa)\s*\?*$/iu, "Di mana letak $1?"],
+    [/^(.+?)\s+(?:terjadi|dimulai|berlangsung) (?:pada )?tahun berapa(?: .*)?$/iu, "Kapan $1 terjadi?"],
+  ],
+
   types: {
     compare: "perbedaan|beda|bedanya|apa perbedaan|apa beda|bandingkan|perbandingan", why: "mengapa|kenapa|apa alasan|alasan|apa sebab|sebab|penyebab|apa penyebab|apa hikmah", when: "kapan|kapankah|tahun berapa|pada tahun berapa|abad berapa|abad ke berapa|tanggal berapa|sejak kapan", where: "di mana|dimana|di manakah|dimanakah|di kota mana|kota mana|di negara mana|negara mana|dari mana|ke mana|di mana letak",
     count: "berapa|berapakah|berapa banyak|berapa jumlah|jumlah", how: "bagaimana|bagaimanakah|cara|gimana", yesno: "^apakah..haram|^apakah..halal|^apakah..boleh|bolehkah|haramkah|halalkah|^apakah benar|benarkah|^apakah..pernah|^apakah..wajib", who: "siapa|siapakah|siapa saja|siapa yang|oleh siapa|siapa itu|dengan siapa", what: "apa|apakah|apa itu|apa saja|apa yang dimaksud|apa arti|arti|pengertian|definisi|jelaskan tentang|jelaskan|ceritakan tentang|sebutkan|manakah|mana",

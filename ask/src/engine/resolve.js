@@ -27,14 +27,17 @@ async function attempt(question, L, { link, cardAt, byId }, apart) {
   const left = [...new Set(marks.filter(Boolean))], far = (m) => (m.at < f.at ? f.at - m.at - m.n : m.at - f.at - f.n);
   const nouns = left.filter((m) => m.kind === "noun").sort((a, b) => far(a) - far(b)).map((m) => m.key), sup = left.find((m) => m.kind === "sup")?.key;
   let verbs = left.filter((m) => m.kind === "verb").sort((a, b) => far(a) - far(b)).map((m) => m.key).filter((v, i, l) => l.indexOf(v) === i), date = null, last = null;
-  if (q.type === "when") { const v = verbs.find((x) => L.LIFE.includes(x) && L.WHEN[x]) ?? verbs.find((x) => L.WHEN[x]); date = L.WHEN[v] ?? "start"; verbs = verbs.filter((x) => x !== v && x !== "happened"); }
-  else if (q.type === "where") { const v = verbs.find((x) => L.WHERE[x]); last = v ? L.WHERE[v] : "place"; verbs = verbs.filter((x) => x !== v && x !== "happened"); if (!v && nouns.length && ["tomb", "birthplace", "deathplace", "home", "capital"].includes(nouns.at(-1))) last = null; }
+  // "when and where did he die" asks for a date and a place of the same card; any other two questions in one are answered in part only
+  const kinds = q.kinds ?? new Set([q.type]), both = kinds.has("when") && kinds.has("where"), whole = kinds.size < 2 || (both && kinds.size === 2), used = new Set();
+  if (q.type === "when" || both) { const v = verbs.find((x) => L.LIFE.includes(x) && L.WHEN[x]) ?? verbs.find((x) => L.WHEN[x]); date = L.WHEN[v] ?? "start"; used.add(v).add("happened"); }
+  if (q.type === "where" || both) { const v = verbs.find((x) => L.WHERE[x]); last = v ? L.WHERE[v] : "place"; used.add(v).add("happened"); if (!v && nouns.length && ["tomb", "birthplace", "deathplace", "home", "capital"].includes(nouns.at(-1))) last = null; }
+  verbs = verbs.filter((x) => !used.has(x));
   if (nouns.length) verbs = verbs.filter((x) => x !== "happened"); // "fue" is "happened" beside a date and "was" beside a wife
   if (nouns.includes("works") || nouns.includes("author")) verbs = verbs.filter((x) => x !== "wrote");
   if (nouns.includes("spouse")) verbs = verbs.filter((x) => x !== "married");
   if (nouns.includes("battles")) verbs = verbs.filter((x) => x !== "fought");
   if (verbs.some((v) => !L.WHO[v])) return nested ? { complete: false, facts: [], steps: [], cards: [], nested } : null; // "who died at...": no relation says it
-  const hops = [...nouns, ...verbs.map((v) => (v === "wrote" && !["who", "when", "where"].includes(q.type) ? "works" : L.WHO[v])), ...(last ? [last] : [])];
+  const hops = [...nouns, ...verbs.map((v) => (v === "wrote" && !["who", "when", "where"].includes(q.type) ? "works" : L.WHO[v])), ...(last && !both ? [last] : [])];
   if (!hops.length && !date) return null;
 
   const cards = await Promise.all(f.cards.slice(0, 6).map(async ([d, s]) => ({ s, card: await cardAt(d) })));
@@ -49,12 +52,20 @@ async function attempt(question, L, { link, cardAt, byId }, apart) {
     steps.push({ text: say(L, card, role, got) + (end && q.type === "count" ? ` ${L.say.notAll}` : ""), card });
     if (!end) { card = await byId(list[0][0]); if (!card) return stop(); met.push(card); } else if (n === 1 && list[0][0]) { const c = await byId(list[0][0]); if (c) met.push(c); }
   }
+  let halves = 0;
   if (date) {
-    const at = field(card, date); if (!at) return stop();
-    const v = at === "start" && card.dt.end && card.dt.end !== card.dt.start ? `${card.dt.start} – ${card.dt.end}` : card.dt[at];
-    steps.push({ text: at === "born" && date !== "born" ? `${X(card)} — ${L.say.born}: ${v}${card.dt.died ? `${L.say.semi}${L.say.died}: ${card.dt.died}` : ""}.` : at === "start" ? `${X(card)}: ${v}.` : `${X(card)} — ${L.say[at]}: ${v}.`, card });
+    const at = field(card, date); if (!at && !both) return stop();
+    if (at) {
+      const v = at === "start" && card.dt.end && card.dt.end !== card.dt.start ? `${card.dt.start} – ${card.dt.end}` : card.dt[at];
+      steps.push({ text: at === "born" && date !== "born" ? `${X(card)} — ${L.say.born}: ${v}${card.dt.died ? `${L.say.semi}${L.say.died}: ${card.dt.died}` : ""}.` : at === "start" ? `${X(card)}: ${v}.` : `${X(card)} — ${L.say[at]}: ${v}.`, card }); halves++;
+    }
   }
-  return { complete: true, facts: [steps.at(-1)], steps: steps.length > 1 ? steps : [], cards: met, nested };
+  if (both) {
+    const got = last && follow(card, last); if (got) { steps.push({ text: say(L, card, last, got), card }); halves++; if (got[0] === 1 && got[1][0][0]) { const c = await byId(got[1][0][0]); if (c) met.push(c); } }
+    if (!halves) return { complete: false, facts: [], steps, cards: met, nested: true };
+  }
+  const n = both ? halves : 1;
+  return { complete: whole && (!both || halves === 2), facts: steps.slice(-n), steps: steps.length > n ? steps : [], cards: met, nested };
 }
 const field = (c, d) => (c.dt?.[d] ? d : d === "start" ? ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) : d === "built" && c.dt?.start ? "start" : undefined);
 /** One relation of a card; for a father, a son or a sister, those whose own record says so. */

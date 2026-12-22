@@ -14,6 +14,7 @@ import { chain, isChained, leftover, kin } from "./chain.js";
 import en from "./lang/en.js";
 import { marriage, marriageAsked } from "./marriage.js";
 import { resolve } from "./resolve.js";
+import { twoAsked } from "./intent.js";
 import { hash, plain } from "./text.js";
 
 const SITE = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum", t: "https://theory.islam.museum" };
@@ -86,7 +87,11 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
 
   async function ask(question) {
     if (!L.english) return otherAsk(question);
+    const two = twoAsked(question); if (two) return joined(question, await ask(two[0]), await ask(two[1]));
     const nested = isChained(question), r = await plainAsk(question);
+    // "When did he die and where was he buried?": a date answers the first half only
+    const more = !nested && r.facts.length && ["high", "good"].includes(r.confidence) ? String(question).match(L.two) : null;
+    if (more) { const it = plain(r.facts[0].card.label); return joined(question, r, await ask(more[2].replace(/\b(?:he|she|it|they|him|them)\b/i, it).replace(/\b(?:his|her|its|their)\b/i, `${it}'s`))); }
     const step = (s) => ({ text: s.text, card: face(s.card) });
     if (marriageAsked(question) && !r.notes.includes("crisis")) {
       const m = await marriage(question, { find, byId });
@@ -106,11 +111,19 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     return { ...r, incomplete: true, facts: [], steps: c?.steps.map(step) ?? [], found: r.found || !!c, confidence: claimed || (r.confidence === "none" && c) ? "partial" : r.confidence };
   }
 
+  /** Two questions in one, each answered by itself: the whole is answered only when both are. */
+  function joined(question, a, b) {
+    if (a.notes.includes("crisis")) return { ...a, question };
+    const sure = (r) => ["high", "good"].includes(r.confidence) && !r.incomplete, all = sure(a) && sure(b), said = new Set(), once = (list, key) => list.filter((x) => { const k = key(x); return !said.has(k) && said.add(k); });
+    const mix = (k) => { const out = []; for (let i = 0; i < Math.max(a[k].length, b[k].length); i++) out.push(...[a[k][i], b[k][i]].filter(Boolean)); return out; };
+    return { ...a, question, found: a.found || b.found, incomplete: !all, confidence: all ? "high" : a.found || b.found ? "partial" : "none", facts: once([...a.facts, ...b.facts], (f) => f.text), steps: once([...(a.steps ?? []), ...(b.steps ?? [])], (s) => `s${s.text}`), passages: once(mix("passages"), (p) => p.sentences[0]).slice(0, 6), cards: once(mix("cards"), (c) => c.id).slice(0, 6) };
+  }
+
   /** The same for a language whose questions are read from its pack: search first, then the recorded relations. */
   async function otherAsk(question) {
     const r = await plainAsk(question), step = (s) => ({ text: s.text, card: face(s.card) }); if (r.notes.includes("crisis")) return r;
     const { ix } = await open(), x = await resolve(question, L, { link: (w) => link(w, ix), cardAt: (d) => cardAt(ix, d), byId }); if (!x) return r;
-    if (!x.complete) { const claimed = ["high", "good"].includes(r.confidence); return { ...r, incomplete: true, steps: x.steps.map(step), found: r.found || x.steps.length > 0, confidence: claimed || (r.confidence === "none" && x.steps.length) ? "partial" : r.confidence }; }
+    if (!x.complete) { const claimed = ["high", "good"].includes(r.confidence); const some = x.steps.length + x.facts.length > 0; return { ...r, incomplete: true, facts: x.facts.map(step), steps: x.steps.map(step), found: r.found || some, confidence: claimed || (r.confidence === "none" && some) ? "partial" : r.confidence }; }
     const on = new Set(x.cards.map((c) => c.id)), sure = ["high", "good"].includes(r.confidence), faces = x.cards.map((c) => ({ ...face(c), picked: true }));
     return { ...r, found: true, confidence: "high", facts: x.facts.map(step), steps: x.steps.map(step), passages: sure ? r.passages : r.passages.filter((p) => on.has(p.card.id) || p.sentences.some((s) => [...on].some((id) => s.includes(`[[${id}|`)))), cards: [...faces, ...r.cards.filter((c) => !on.has(c.id))].slice(0, 6) };
   }

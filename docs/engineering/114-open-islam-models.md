@@ -12,7 +12,7 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 | 2 | Neural embedding, 0.6 billion parameters, fine-tuned from Microsoft's open Harrier 0.6B (MIT) | The same task, reading the words in order | Yes, as a GGUF file | Training |
 | 2L | Large neural embedding, 4 billion parameters, fine-tuned from Qwen3-Embedding-4B (Apache 2.0) | The same task | Yes, as a GGUF file | After model 2 |
 | 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Planned |
-| 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Planned |
+| 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Dropped for now (section 3) |
 | 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Planned |
 | 6 | Chat model | Talks. It needs an existing open model to start from; its name, size and licence go to the founder for approval before any download | Yes, as a GGUF file | Planned |
 
@@ -60,6 +60,16 @@ The rest are objects, inventions, jobs, groups, states, quotations, exhibits, fi
 | Qwen3-Embedding-4B, untouched | 45.3% / 81.5% | 81.5% / 96.5% |
 
 So model 2 now starts from Harrier and is fine-tuned on the training pages, with wrong answers picked by word search and by Harrier itself. It is kept only if it beats the untouched Harrier. Qwen's lead of about 2 points could be chance (every 95% interval includes zero), so the large model starts from Qwen but is published only if, once trained, it clearly beats the trained medium one. These figures come from a small pool and cannot be compared with the final test above, which searches every passage.
+
+**22 December 2026: the medium model, so far.** It is not published and its final test has not been run or read. Everything below is measured on validation questions, which are used for choosing between versions, so none of it is the model's final score.
+
+- *What the first recipe did.* Practised on lesson passages only, the model found lesson passages better but seemed to find the museum's own pages worse. How high the right passage comes (mean reciprocal rank, 1 is always first), untouched Harrier against our step 1,000: lessons .522 and .670; museum sections .960 and .769; dated facts .937 and .835. The pool of passages it was searched in held only that recipe's own nearest passages, which favours the untouched model, so the size of the loss is not certain and is being measured again in a neutral pool and in all passages.
+- *What was changed because of it.* Three kinds of museum question were added to the practice: headings with their section (20,000), facts written from the records' own dates and relations (8,500), and names in other spellings (5,258). The first sample of 100 fact questions, read by the agent, had about 15 wrong or odd ones; after the rules were tightened a second sample had about 2.
+- *How a version is kept.* The rules were written down before any of the runs was scored. A change is kept only if, with both random seeds, the gain on lesson questions is at least .010 and its interval lies above zero, and no other group falls by more than .010. A quarter of the validation pages is held back for one confirmation. A model is published only if no group falls more than .010 below the untouched Harrier on all passages.
+- *Real people's questions.* 201 questions people really asked, taken from two open sets (KILT Natural Questions and Mintaka), are used for checking only and never for training.
+- *Questions written by a local model.* Qwen3.5-9B (Apache 2.0), running on the founder's Mac, wrote 72 trial questions; its own check and simple filters kept 57, of which about 5 were weak on the agent's reading. Up to 9,000 training passages may get such questions in one of the runs. They are used only in training and are not published. No question or answer from ChatGPT, Gemini, Word or Google Translate is trained on.
+
+**The question answering model was dropped.** Such a model needs answers that stand word for word in the page. Only 4,942 of the 35,129 answers on the training review cards do, nobody has marked where they stand, and the model at hand reads from left to right only, so it cannot see what follows a starting point.
 
 The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROGRESS.md` as its log. It is not in this repository.
 

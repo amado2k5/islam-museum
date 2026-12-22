@@ -8,11 +8,12 @@
 // (positive pointwise mutual information), reduced to 96 numbers a word by a truncated eigendecomposition (Levy and
 // Goldberg 2014 show this is what word2vec approximates). A question is the weighted sum of its words' vectors, so
 // the browser needs a table lookup and a sum. Every random choice is seeded: the same corpus gives the same index.
-import { mkdirSync, readFileSync, rmSync, writeFileSync } from "node:fs";
+import { mkdirSync, readFileSync, rmSync } from "node:fs";
 import { cpus } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
+import { putFile } from "./files.mjs";
 import { KINDS_IN, NAMES, NAMES_IN } from "./names.mjs";
 
 export const DIM = 96, WINDOW = 6, MIN_DF_VEC = 5, MAX_VOCAB_VEC = 60000;
@@ -159,7 +160,8 @@ if (!isMainThread) {
 
   // ---- write
   for (const d of ["terms", "near", "text", "cards", "names"]) rmSync(join(OUT, d), { recursive: true, force: true }); // not the folders of the other languages
-  let files = 0, bytes = 0; const put = (dir, n, data) => { writeFileSync(join(OUT, dir, n), data); files++; bytes += data.length; };
+  // a new file each time, never the old one written over: a release made before holds the same files under a second name (site.mjs)
+  let files = 0, bytes = 0; const put = (dir, n, data) => { putFile(join(OUT, dir, n), data); files++; bytes += data.length; };
   for (const d of ["terms", "near", "text", "cards", "names"]) mkdirSync(join(OUT, d), { recursive: true });
 
   const post = Array.from({ length: names.length }, () => null);

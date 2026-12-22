@@ -71,6 +71,7 @@ function draw(r, extra) {
   if (r.confidence === "none") {
     const near = r.cards.length ? r.cards : r.passages.map((p) => ({ ...p.card })).slice(0, 4);
     if (near.length) kids.push(el("p", {}, T.near), el("ul", { class: "cards" }, ...near.map((c) => el("li", {}, source(c)))));
+    if (extra) kids.push(...extra);
     kids.push(el("p", { class: "tip" }, T.tip));
   } else {
     const facts = r.facts.map((f) => el("article", { class: "lead fact" }, el("p", { class: "big" }, ...rich(f.text, { done: false, other: f.card.otherProphet })), source(f.card)));
@@ -98,7 +99,7 @@ async function run(q) {
   if (!box.childElementCount) box.replaceChildren(el("p", { class: "youasked", dir: "auto" }, q), el("p", { class: "wait" }, P.wait));
   try {
     const [words, engine] = await Promise.all([textOf(to), engineOf(to)]), r = await engine.ask(q), before = T; T = words;
-    const extra = to === "en" || r.confidence === "none" ? null : await untranslated(r, engine).catch(() => null); if (mine !== turn) { T = before; return; }
+    const extra = to === "en" || r.notes.includes("crisis") ? null : await untranslated(r, engine).catch(() => null); if (mine !== turn) { T = before; return; }
     lang = to; speak(box, to); draw(r, extra); document.title = `${q} | ${T.name}`; speak($("status"), to).textContent = title(r); box.focus({ preventScroll: true });
     if (box.getBoundingClientRect().top > innerHeight * 0.6) box.scrollIntoView({ block: "start" });
   } catch {

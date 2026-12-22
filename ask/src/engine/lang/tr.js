@@ -19,6 +19,12 @@ export default makePack({
   alts: (span) => { const r = span.slice(0, -1), z = span.at(-1), o = []; for (const e of ENDS) if (e.length > 1 && z.endsWith(e) && z.length - e.length >= 3) o.push([...r, z.slice(0, -e.length)].join(" ")); return o; },
   skeleton: (k) => consonants(k.replace(/c/g, "j")), starts: "\\p{Lu}|\\d", abbr: /(?<![\p{L}\p{N}])(?:\p{Ll}|Hz|Dr|Prof|Doç|bkz|bk|yy|vb|vs|yak|ed|\d{1,2}|[IVX]+|\p{Lu})\.$/u,
 
+  // as people type it, and a thing described whose name is asked for: "Kabe'nin etrafında dönmeye ne denir?"
+  plain: [
+    [/^(.+?)\s+ne (?:denir|denirdi|derler|ad verilir|isim verilir|demek)\s*\?*$/iu, "$1 nedir?"], [/^(?!.*(?:['’]n?[ıiuü]n\s|,|\btam\b|anne|baba|dede|nine|eş|karı|oğl|kız|kardeş|amca|teyze|hala))(.+?)\s+(?:adı|ismi)\s+(?:ne|nedir|neydi|ne idi)\s*\?*$/iu, "$1 nedir?"],
+    [/^(.+?)\s+hangi (?:ilde|şehirde|ilimizde|ülkede)(?: (?:bulunuyor|bulunur|yer alıyor|yer alır))?\s*\?*$/iu, "$1 nerede?"], [/^(.+?)\s+(?:kaç yılında|hangi yıl|kaçta)\s+(oldu|yapıldı)\s*\?*$/iu, "$1 ne zaman oldu?"],
+  ],
+
   types: {
     compare: "fark|farki|farklar|farklari|arasindaki fark|karsilastir|farki nedir", why: "neden|nicin|niye|sebebi nedir|nedenleri|sebepleri|sebebi|hikmeti|nedenleri nelerdir", when: "ne zaman|hangi yil|hangi yilda|hangi tarihte|hangi yuzyilda|kac yilinda|tarihi nedir|hangi sene",
     where: "nerede|nerededir|nereye|nerelidir|hangi sehirde|hangi ulkede|neresi|neresidir|neresiydi|hangi sehir|nerede bulunur|nereli|nerdedir|nerde", count: "kac|kac tane|kac kisi|sayisi|ne kadar", how: "nasil|nasildir|nasil yapilir", yesno: "haram mi|haram midir|helal mi|helal midir|caiz mi|caiz midir|gunah mi|var mi|dogru mu|midir|mudur|olur mu", who: "kim|kimdir|kimdi|kimler|kimlerdir|kimlerdi|kimin|kimi|kimle|kim tarafindan|kime|kimdiler",

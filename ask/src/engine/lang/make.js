@@ -43,6 +43,8 @@ export function makePack(p) {
     for (const [k, re] of TYPES) mark("ask", k, re);
     mark("fill", "", FILL);
     const all = [...new Set(marks.filter(Boolean))], nouns = all.filter((m) => m.kind === "noun").map((m) => m.key), verbs = all.filter((m) => m.kind === "verb").map((m) => m.key);
+    // "quand et où": everything the question asks for, of the kinds a record can hold
+    const kinds = new Set([type, ...(p.raw ?? []).filter(([re]) => re.test(question)).map((x) => x[1]), ...all.filter((m) => m.kind === "ask").map((m) => m.key)].filter((k) => ["when", "where", "who", "count"].includes(k)));
     const relations = [], dates = [], asks = !["why", "how", "compare", "yesno"].includes(type);
     if (asks) {
       for (const n of nouns) relations.push({ preds: preds(n) });
@@ -51,7 +53,7 @@ export function makePack(p) {
       else for (const v of verbs) if (WHO[v]) relations.push({ preds: preds(v === "wrote" && type !== "who" ? "works" : WHO[v]) });
     }
     const define = !relations.length && !dates.length && !verbs.length && (type === "who" || type === "what" || (type === "topic" && w.length <= 5));
-    return { s, w, type, define, relations, dates, marks, nouns, verbs, quran: has(QURAN, s), ruling: has(RULING, s), crisis: has(CRISIS, s) };
+    return { s, w, type, kinds, define, relations, dates, marks, nouns, verbs, quran: has(QURAN, s), ruling: has(RULING, s), crisis: has(CRISIS, s) };
   }
 
   const fits = (c, q) => (c.c === "person" && (q.type === "who" || q.nouns.some((n) => /^(teacher|student|spouse|child|son|daughter|parent|father|mother|sibling|brother|sister|works)$/.test(n)) || q.verbs.some((v) => /^(born|died|buried|married|taught)$/.test(v))) ? 2.5 : 0)
@@ -63,11 +65,13 @@ export function makePack(p) {
   for (const line of p.same.trim().split("\n")) { const g = line.split(",").map((x) => terms(x)).filter((x) => x.length === 1).map((x) => x[0]); for (const a of g) for (const b of g) if (a !== b) (same.get(a) ?? same.set(a, new Set()).get(a)).add(b); }
   const list = ([n, l], k) => { const x = l.slice(0, k).map(([id, name]) => (id ? `[[${id}|${name}]]` : name)); return (x.length > 1 ? `${x.slice(0, -1).join(p.comma ?? ", ")}${p.and}${x.at(-1)}` : x[0]) + (n > x.length ? ` ${p.rtl ? "\u2066" : ""}(${p.say.shown(x.length, n)})${p.rtl ? "\u2069" : ""}` : ""); };
   return {
-    lang: p.lang, text, same, light: new Set(terms(p.light)), generic: new Set(words(p.generic).map(stem)), drop: new Set(terms(`${p.verbs.happened.replace(/[|*^]|\.\./g, " ")} ${p.idle ?? ""}`)), describes,
+    lang: p.lang, text, plainer: p.plain ? (question) => p.plain.reduce((s, [re, to]) => s.replace(re, to), String(question).trim()).trim() : undefined, same, light: new Set(terms(p.light)), generic: new Set(words(p.generic).map(stem)), drop: new Set(terms(`${p.verbs.happened.replace(/[|*^]|\.\./g, " ")} ${p.idle ?? ""}`)), describes,
     readQuestion, fits, cues: { when: /\d{3,4}|[٠-٩]{3,4}|[۰-۹]{3,4}/, count: /\d|[٠-٩]|[۰-۹]/, ...p.cues }, follow: p.follow, two: p.two, list, say: p.say, labels: p.labels, WHO, WHERE, WHEN, LIFE, pronoun: p.pronoun ?? /(?!)/,
   };
 }
 
+/** Everyday words for the written ones, whole words only: said(["فين|وين", "أين"]). */
+export const said = (...list) => list.map(([x, to]) => [new RegExp(`(?<![\\p{L}\\p{N}])(?:${x})(?![\\p{L}\\p{N}])`, "giu"), to]);
 /** What every language written in Latin letters shares: names keep their consonants when their vowels are spelt another way. */
 export const consonants = (k) => { const s = String(k).replace(/\b(al|el|ibn|abu|bint)\b/g, "").replace(/ou/g, "u").replace(/ph/g, "f").replace(/ck|q/g, "k").replace(/kh/g, "h").replace(/gh/g, "g").replace(/dh/g, "d").replace(/th/g, "t").replace(/sh|ch/g, "s").replace(/[aeiouywh ]/g, "").replace(/(.)\1+/g, "$1"); return s.length >= 3 ? s : ""; };
 /** Arabic script without its long vowels. */
