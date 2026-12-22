@@ -17,7 +17,7 @@ test("a date comes from the record, and every card shown has an address on one o
   const r = await e.ask("When did Saladin die?"); assert.match(plain(r.facts[0].text), /1193/);
   for (const c of [...r.facts, ...r.passages].map((x) => x.card)) assert.match(c.url, /^https:\/\/((university\.|school\.)?islam\.museum\/en|theory\.islam\.museum)\/.+\/$/);
 });
-test("no answer is said to be no answer", { skip }, async () => { for (const q of ["best pizza in Naples", "python list comprehension syntax", "Who is Taylor Swift?"]) assert.equal((await e.ask(q)).found, false, q); });
+test("no answer is said to be no answer", { skip }, async () => { for (const q of ["best pizza in Naples", "python list comprehension syntax", "javascript array sort function", "how to fix a flat tire", "Who is Taylor Swift?"]) assert.equal((await e.ask(q)).found, false, q); });
 test("a passage that only shares the words of a who, when or where question is not called the answer", { skip }, async () => {
   for (const q of ["Who won the 2022 World Cup?", "Who scored the most goals in 2023?", "Who killed Umar ibn al-Khattab?"]) assert.ok(!["high", "good"].includes((await e.ask(q)).confidence), q);
   for (const q of ["Who founded Baghdad?", "Who conquered Constantinople?", "When did the hijra happen?"]) assert.ok(["high", "good"].includes((await e.ask(q)).confidence), q);

@@ -294,7 +294,8 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     let confidence = "none";
     if (facts.length || (top && (top.asked > 0.72 || (strongNamed && top.cover > 0.8 && beside < 0.25)) && !unknown.length && !missing.length)) confidence = "high";
     else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d))) confidence = "good";
-    else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > 1.3 && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
+    // where the question names no card and the page has only some of its words, it takes a better match ("python list comprehension syntax")
+    else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > (L.english && !named.size && top.cover < 0.8 ? 1.6 : 1.3) && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
     // who, when, where or how many asks for one thing. With no recorded fact, a passage that only shares the question's words
     // is something to read and not the answer ("Who won the 2022 World Cup?" finds a cricketer), unless it is on
     // the page of the thing asked about or on a question card
