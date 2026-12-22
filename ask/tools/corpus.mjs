@@ -97,7 +97,7 @@ const FACTS = new Set(("born_in died_in buried_in lived_in traveled_to student_o
   "successor_of predecessor_of patron_of patronized_by authored authored_by written_by commentary_on has_commentary translation_of translated_as built built_by commissioned commissioned_by located_in contains capital_of had_capital allied_with fought opposed invented_by transmitted made_by composed_by directed_by " +
   "occurred_at site_of participated_in had_participant part_of has_part caused caused_by influenced influenced_by invented invented_by improved improved_by converted_under example_of").split(" "));
 const seenTypes = {};
-const facts = new Map();
+const facts = new Map(), wed = new Map(); // wed: the years a recorded marriage began and ended
 for (const e of graph.edges) {
   seenTypes[e.type] = (seenTypes[e.type] ?? 0) + 1;
   const from = byId.get(e.from), to = byId.get(e.to);
@@ -105,6 +105,7 @@ for (const e of graph.edges) {
   if (!FACTS.has(e.type) && !/^(member|founder|wrote|author|teacher|birth|death|burial|place_|home)/.test(e.type)) continue;
   let f = facts.get(e.from); if (!f) facts.set(e.from, (f = {}));
   (f[e.type] ??= []).push(e.to);
+  if (e.type === "spouse_of" && (e.start || e.end)) { const k = `${e.from} ${e.to}`, was = wed.get(k) ?? ["", ""]; wed.set(k, [was[0] || factDate(e.start) || "", was[1] || factDate(e.end) || ""]); }
 }
 writeFileSync(join(OUT, "predicates.json"), JSON.stringify(seenTypes, null, 1));
 
@@ -116,7 +117,7 @@ for (const n of graph.nodes) {
   if (n.stub || NO_CARD.has(n.class)) continue;
   const f = facts.get(n.id);
   const deg = (id) => byId.get(id)?.degree ?? 0;
-  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id)), ...(["child_of", "parent_of", "sibling_of"].includes(k) ? [{ male: "m", female: "f" }[byId.get(id).data?.gender] ?? ""] : [])])]]; }));
+  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id)), ...(["child_of", "parent_of", "sibling_of"].includes(k) ? [{ male: "m", female: "f" }[byId.get(id).data?.gender] ?? ""] : k === "spouse_of" && wed.has(`${n.id} ${id}`) ? ["", ...wed.get(`${n.id} ${id}`)] : [])])]]; }));
   const dates = {};
   for (const [k, v] of Object.entries({ born: n.data.born, died: n.data.died, start: n.data.date?.start ?? n.data.start ?? n.data.founded, end: n.data.date?.end ?? n.data.end ?? n.data.dissolved, built: n.data.built, made: n.data.made, composed: n.data.composed })) { const t = v && factDate(v); if (t) dates[k] = t; }
   const names = new Set();

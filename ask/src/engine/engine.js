@@ -8,6 +8,7 @@
 import { readCluster, readTerms } from "./codec.js";
 import { chain, isChained, leftover, kin } from "./chain.js";
 import { CUES, readQuestion } from "./intent.js";
+import { marriage, marriageAsked } from "./marriage.js";
 import { STOP, hash, nameKey, plain, sentences, skeleton, stem, terms, words } from "./text.js";
 
 /** The same thing in other words. Each side brings in the other, at half weight. */
@@ -68,8 +69,16 @@ export function createEngine({ json, bytes, limits = {} }) {
 
   async function ask(question) {
     const nested = isChained(question), r = await plainAsk(question);
+    const step = (s) => ({ text: s.text, card: face(s.card) });
+    if (marriageAsked(question) && !r.notes.includes("crisis")) {
+      const m = await marriage(question, { find, byId });
+      // a list of marriages does not say how long they lasted, or which came first: without the years it is not the answer
+      if (!m) return { ...r, incomplete: true, confidence: ["high", "good"].includes(r.confidence) ? "partial" : r.confidence };
+      const on = new Set(m.cards.map((c) => c.id)), linked = m.facts.map((f) => `[[${f.card.id}|`);
+      return { ...r, found: true, ...(m.missing ? { incomplete: true, confidence: "partial" } : { incomplete: false, confidence: "high" }), facts: m.facts.map(step), steps: m.steps.map(step), passages: r.passages.filter((p) => on.has(p.card.id) || p.sentences.some((x) => linked.some((l) => x.includes(l)))), cards: m.cards.map((c) => ({ ...face(c), picked: true })) };
+    }
     if (!nested || r.notes.includes("crisis")) return r;
-    const c = await chain(question, { find, byId }), step = (s) => ({ text: s.text, card: face(s.card) });
+    const c = await chain(question, { find, byId });
     if (c?.answers.length && (c.steps.length > 1 || c.complete)) {
       const on = new Set(c.cards.map((x) => x.id)), passages = r.passages.filter((p) => on.has(p.card.id));
       return { ...r, found: true, ...(c.complete ? {} : { incomplete: true }), confidence: c.complete ? "high" : "partial", facts: c.answers.map(step), steps: c.steps.filter((s) => c.answers.length > 1 || s.text !== c.answers[0].text).map(step), passages: c.complete ? passages : r.passages, cards: r.cards };
@@ -207,6 +216,10 @@ export function createEngine({ json, bytes, limits = {} }) {
     if (facts.length || (top && (top.asked > 0.72 || (strongNamed && top.cover > 0.8)) && !unknown.length && !missing.length)) confidence = "high";
     else if (top && !unknown.length && !missing.length && top.cover > 0.8 && top.score > 1.75 && (c0(top) || named.has(top.d))) confidence = "good";
     else if (top && top.cover > (missing.length ? 0.6 : 0.55) && top.score > 1.3 && (!missing.length || (own.length >= 5 && lost < 0.3)) && unknown.length < own.length / 2) confidence = "partial";
+    // who, when, where or how many asks for one thing. With no recorded fact, a passage that only shares the question's words
+    // is something to read and not the answer ("Who won the 2022 World Cup?" finds a cricketer), unless it is on
+    // the page of the thing asked about or on a question card
+    if (confidence === "good" && !facts.length && !q.define && ["who", "when", "where", "count"].includes(q.type) && top.card.c !== "question" && !named.has(top.d)) confidence = "partial";
     // a long question no page answers whole: the pages that together speak of the most of it, and only if that is most of it
     let line = cand;
     if (confidence === "none" && own.length >= 5 && top) {
