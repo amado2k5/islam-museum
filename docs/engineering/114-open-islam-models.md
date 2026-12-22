@@ -68,13 +68,13 @@ The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROG
 | Site | Model 1 | Model 2 |
 |---|---|---|
 | Hugging Face | [amado2020/islam-museum-static-en](https://huggingface.co/amado2020/islam-museum-static-en) | *not uploaded* |
-| Kaggle | *not uploaded* | *not uploaded* |
-| ModelScope | *not uploaded* | *not uploaded* |
+| Kaggle | [amado2k5/islam-museum-static-en](https://www.kaggle.com/models/amado2k5/islam-museum-static-en) | *not uploaded* |
+| ModelScope | [islam_museum/islam-museum-static-en](https://www.modelscope.ai/models/islam_museum/islam-museum-static-en) | *not uploaded* |
 | GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | *not uploaded* |
 | Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | *not uploaded* |
 | Ollama | does not fit | *not uploaded* |
 
-The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle and ModelScope wait for his sign-in. On his word, version 1.0.0 was deleted from Hugging Face and GitHub on the same day, release and history included. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
+The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle and ModelScope were published on the same day, after he signed in to both. Agents can fill in those two pages, but he drags in any file over 10 MB himself, because the browser tool stops there and Kaggle refused our GitHub, Zenodo and Hugging Face links. On his word, version 1.0.0 was deleted from Hugging Face and GitHub on the same day, release and history included. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
 
 Each upload page says what the model is, what it was made from, links the four sites, gives the counts and the scores (also where it loses to plain word search), shows the tested example questions, names the author with ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2906), and says that the text was written with the help of AI, that no scholar has reviewed it, and that the model gives no religious rulings.
 
