@@ -12,14 +12,14 @@ const engine = createEngine({ json: (p) => keep(p, async () => (await get(p)).js
 
 // ---- the museum's text: [[id|label]] is a link to a card
 const SEG = { question: "questions", exhibit: "exhibits" };
-const cardUrl = (id) => { const [c, s] = id.split("/"); return `https://islam.museum/en/${SEG[c] ?? c}/${s}/`; };
+const cardUrl = (id) => { const [c, s] = id.split("/"); if (c === "theory") return `https://theory.islam.museum/${/^[a-z]\d\d$/.test(s) ? "steps/" : ""}${s}/`; return `https://islam.museum/en/${SEG[c] ?? c}/${s}/`; };
 function rich(text, state) {
   const out = []; let at = 0;
   for (const m of text.matchAll(/\[\[([^\]|]+)\|([^\]]*)\]\]/g)) { out.push(honour(text.slice(at, m.index), state, m[2])); out.push(el("a", { href: cardUrl(m[1]) }, m[2])); at = m.index + m[0].length; }
   out.push(honour(text.slice(at), state, ""));
   return out;
 }
-const KIND = { "islam.museum": "Museum", "university.islam.museum": "University", "school.islam.museum": "School" };
+const KIND = { "islam.museum": "Museum", "university.islam.museum": "University", "school.islam.museum": "School", "theory.islam.museum": "Theory" };
 const source = (c) => el("a", { class: "from", href: c.url }, el("span", { class: `site s-${KIND[c.site].toLowerCase()}` }, KIND[c.site]), el("span", { class: "name" }, c.label), el("span", { class: "url" }, c.url.replace(/^https:\/\//, "")));
 const cites = (list) => { const l = list.filter((c, i) => list.findIndex((x) => x.title === c.title && x.at === c.at) === i); return l.length ? el("p", { class: "cites" }, `Source${l.length > 1 ? "s" : ""}: `, l.map((c) => (c.at ? `${c.title} (${c.at})` : c.title)).join("; ")) : null; };
 
@@ -51,8 +51,10 @@ function draw(r) {
     const [first, ...rest] = r.passages;
     kids.push(...facts); if (first && !facts.length) kids.push(passage(first, true));
     const others = facts.length ? r.passages.slice(0, 4) : rest.slice(0, 4);
+    // a question in several steps: each step, and the card it was read from
+    if (r.steps?.length) kids.push(el("h3", {}, facts.length ? "How the answer was reached" : "What the records do say, step by step"), el("ol", { class: "chain" }, ...r.steps.map((s) => el("li", {}, el("p", {}, ...rich(s.text, { done: false, other: s.card.otherProphet })), source(s.card)))));
     if (r.notes.includes("ruling")) kids.push(el("p", { class: "note" }, "This reports what the sources say. It is not a ruling for your own case; for that, ask a qualified scholar."));
-    if (others.length) kids.push(el("h3", {}, "More from the three sites"), el("div", { class: "grid" }, ...others.map((p) => passage(p, false))));
+    if (others.length) kids.push(el("h3", {}, "More from the four sites"), el("div", { class: "grid" }, ...others.map((p) => passage(p, false))));
     const alt = r.cards.filter((c) => !c.picked && ![r.facts[0]?.card.id, first?.card.id].includes(c.id)).slice(0, 4);
     if (r.notes.includes("others") && alt.length) kids.push(el("h3", {}, "Did you mean someone else?"), el("ul", { class: "cards" }, ...alt.map((c) => el("li", {}, source(c)))));
   }
@@ -64,8 +66,8 @@ function draw(r) {
 let turn = 0;
 async function run(q) {
   const mine = ++turn, box = $("answer");
-  document.body.classList.add("asked"); box.hidden = false; box.setAttribute("aria-busy", "true"); box.classList.add("busy"); $("status").textContent = "Looking through the three sites";
-  if (!box.childElementCount) box.replaceChildren(el("p", { class: "youasked" }, q), el("p", { class: "wait" }, "Looking through the three sites"));
+  document.body.classList.add("asked"); box.hidden = false; box.setAttribute("aria-busy", "true"); box.classList.add("busy"); $("status").textContent = "Looking through the four sites";
+  if (!box.childElementCount) box.replaceChildren(el("p", { class: "youasked" }, q), el("p", { class: "wait" }, "Looking through the four sites"));
   try {
     const r = await engine.ask(q); if (mine !== turn) return;
     draw(r); document.title = `${q} | Ask islam.museum`; $("status").textContent = TITLE[r.confidence]; box.focus({ preventScroll: true });

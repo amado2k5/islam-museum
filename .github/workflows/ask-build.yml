@@ -1,8 +1,8 @@
 name: Build Ask
 
-# Builds ask.islam.museum: compiles the museum's graph, gathers the text of the museum, the university and the school,
-# builds the index, asks it the test questions, and keeps the pack as one artifact, ask-release. It publishes nothing
-# and needs no secret. Started by hand, when the answers should follow what the three sites have added.
+# Builds ask.islam.museum: compiles the museum's graph, gathers the text of the museum, the university, the school and
+# the Theory of Islam (a repository of its own), builds the index, asks it the test questions, and keeps the pack as one artifact, ask-release. It publishes nothing
+# and needs no secret. Started by hand, when the answers should follow what the four sites have added.
 #
 # On a pull request that touches ask/ or workers/ask/ it runs only the tests that need no index.
 on:
@@ -58,7 +58,13 @@ jobs:
       - run: npm ci && npm ci --prefix university && npm ci --prefix school
       - name: Compile the graph
         run: npm run graph
-      - name: Gather the text of the three sites
+      - name: Bring in the Theory of Islam
+        uses: actions/checkout@v7
+        with:
+          repository: amado2k5/islam-museum-theory
+          path: ask/.cache/theory
+          persist-credentials: false
+      - name: Gather the text of the four sites
         run: npm --prefix ask run corpus
       - name: Build the index
         run: npm --prefix ask run index

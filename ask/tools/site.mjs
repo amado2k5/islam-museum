@@ -19,7 +19,7 @@ export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK
   rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
   for (const f of ["app.js", "examples.js", "honour.js", "style.css", "logo.svg", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
   cpSync(join(ASK, "src", "engine"), join(out, "engine"), { recursive: true });
-  const figures = `It searches ${n(ix.passages)} passages from ${n(ix.cards.m)} museum cards, ${n(ix.cards.u)} university pages and ${n(ix.cards.s)} school pages.`;
+  const figures = `It searches ${n(ix.passages)} passages from ${n(ix.cards.m)} museum cards, ${n(ix.cards.u)} university pages, ${n(ix.cards.s)} school pages and ${n(ix.cards.t)} pages of the Theory of Islam.`;
   const page = readFileSync(join(ui, "index.html"), "utf8").replaceAll("{{base}}", `/r/${release}/`).replace("{{figures}}", figures);
   if (page.includes("{{")) throw new Error("index.html has a placeholder nobody filled");
   writeFileSync(join(out, "index.html"), page);
@@ -27,7 +27,7 @@ export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK
   writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ask.islam.museum/</loc></url></urlset>\n`);
   // everything is open, to search engines and to AI crawlers by name (founder's instruction, 21 December 2026)
   writeFileSync(join(out, "robots.txt"), `${["*", ...CRAWLERS].map((b) => `User-agent: ${b}`).join("\n")}\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\nSitemap: https://ask.islam.museum/sitemap.xml\n`);
-  writeFileSync(join(out, "llms.txt"), `# Ask islam.museum\n\n> Answers questions in English with passages from islam.museum, university.islam.museum and school.islam.museum, each with its page and sources. It finds passages and runs no AI model.\n\n${figures}\n\n- MCP server (Streamable HTTP, no sign-in): https://ask.islam.museum/mcp\n- Tools: ask_islam_museum (a question), read_card (a card by its id)\n- Prose CC BY-SA 4.0, data CC0. Written with the help of AI from cited sources; most pages have not been read by a scholar. It gives no religious rulings.\n`);
+  writeFileSync(join(out, "llms.txt"), `# Ask islam.museum\n\n> Answers questions in English with passages from islam.museum, university.islam.museum, school.islam.museum and theory.islam.museum, each with its page and sources. It finds passages and runs no AI model.\n\n${figures}\n\n- MCP server (Streamable HTTP, no sign-in): https://ask.islam.museum/mcp\n- Tools: ask_islam_museum (a question), read_card (a card by its id)\n- Prose CC BY-SA 4.0, data CC0. Written with the help of AI from cited sources; most pages have not been read by a scholar. It gives no religious rulings.\n`);
   if (link) symlinkSync(index, join(out, "i")); else cpSync(index, join(out, "i"), { recursive: true });
   return { out, release, figures };
 }

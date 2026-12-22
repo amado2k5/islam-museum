@@ -1,6 +1,7 @@
 // Names people use for a card that the card itself does not carry. A reader asks for "the first caliph" or "the night
 // journey", not for a record's title. One line per card; the index builder stops if a card named here does not exist.
 export const NAMES = {
+  "theory/theory": ["theory of islam", "the theory of islam"],
   "person/muhammad": ["prophet", "the prophet", "messenger of god", "messenger of allah", "prophet muhammad", "rasulullah", "muhammad", "last prophet", "final prophet", "seal of the prophets", "founder of islam"],
   "person/abu-bakr": ["first caliph", "1st caliph", "first caliph of islam", "abu bakr", "first leader after the prophet"],
   "person/umar-ibn-al-khattab": ["second caliph", "2nd caliph", "umar", "caliph umar"],

@@ -11,9 +11,17 @@ const e = skip ? null : localEngine();
 test("every example on the first screen has a good answer", { skip }, async () => {
   for (const q of EXAMPLES) { const r = await e.ask(q); assert.ok(["high", "good"].includes(r.confidence), `${q}: ${r.confidence}`); }
 });
-test("a date comes from the record, and every card shown has an address on one of the three sites", { skip }, async () => {
+test("a date comes from the record, and every card shown has an address on one of the four sites", { skip }, async () => {
   const r = await e.ask("When did Saladin die?"); assert.match(plain(r.facts[0].text), /1193/);
-  for (const c of [...r.facts, ...r.passages].map((x) => x.card)) assert.match(c.url, /^https:\/\/(university\.|school\.)?islam\.museum\/en\/.+\/$/);
+  for (const c of [...r.facts, ...r.passages].map((x) => x.card)) assert.match(c.url, /^https:\/\/((university\.|school\.)?islam\.museum\/en|theory\.islam\.museum)\/.+\/$/);
 });
 test("no answer is said to be no answer", { skip }, async () => { for (const q of ["best pizza in Naples", "python list comprehension syntax", "Who is Taylor Swift?"]) assert.equal((await e.ask(q)).found, false, q); });
 test("a card can be read in full", { skip }, async () => { const c = await e.read("person/al-shafii"); assert.ok(c.passages.length > 2 && c.relations.teacher_of.count > 1); assert.equal(await e.read("person/nobody-at-all"), null); });
+test("a question in two steps is answered from the records, step by step", { skip }, async () => {
+  const r = await e.ask("In which city did the author of Sahih al-Bukhari die?"); assert.equal(r.confidence, "high"); assert.match(plain(r.facts[0].text), /died in Khartank/); assert.match(plain(r.steps[0].text), /Sahih al-Bukhari is by/);
+  const y = await e.ask("How many years separate the death of the Prophet Muhammad and the Battle of Karbala?"); assert.match(y.facts[0].text, /^48 years, from 632 to 680 CE/);
+});
+test("a step that is not on record is never called an answer", { skip }, async () => {
+  for (const q of ["Who was the ruling caliph when the founder of the Abbasid capital of Baghdad was born?", "Which battle did the commander who later conquered Sindh fight in under the Umayyad caliph al-Walid I?"]) { const r = await e.ask(q); assert.ok(!["high", "good"].includes(r.confidence), q); assert.equal(r.facts.length, 0, q); }
+});
+test("the Theory of Islam is searched too", { skip }, async () => { const c = await e.read("theory/q38"); assert.equal(c.card.url, "https://theory.islam.museum/steps/q38/"); assert.ok(c.passages.length > 5); });

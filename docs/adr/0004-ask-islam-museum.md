@@ -8,7 +8,7 @@ The plan ruled out "ask the museum" because it meant a model answering visitors:
 
 ## Decision
 
-- `ask.islam.museum` answers questions in English with passages of the three sites, word for word, each with its card's address and sources, and with dates and relations read from the records.
+- `ask.islam.museum` answers questions in English with passages of the four sites (museum, university, school and, since 21 December 2026, the Theory of Islam), word for word, each with its card's address and sources, and with dates and relations read from the records.
 - **No model runs at runtime.** The index holds words and word vectors computed at build time from the museum's own text. The engine is plain JavaScript.
 - **For a visitor, it runs in the browser.** The host hands out files; the question is never sent to it.
 - **For an AI assistant, the same engine runs in the Worker** at `/mcp`, an open MCP server with two read-only tools. There the question does reach the host. It is not logged or stored.

@@ -1,11 +1,12 @@
 // The answer engine of ask.islam.museum. It runs in the visitor's browser, and unchanged inside the Worker that
-// answers AI assistants (workers/ask/src/mcp.js). It calls no AI model: it finds the passages of the three sites that
+// answers AI assistants (workers/ask/src/mcp.js). It calls no AI model: it finds the passages of the four sites that
 // answer the question and shows them as they are written, with the card each comes from.
 //
 //   question -> what it asks (intent.js) -> whom or what it names (names/) -> passages by words (terms/) and by
 //   meaning (near/) -> the best of them read in full (text/, cards/) and ranked -> a dated fact or a relation from the
 //   card when the question asks for one, the passage that answers best, others that add to it -> or: no answer.
 import { readCluster, readTerms } from "./codec.js";
+import { chain, isChained, leftover, parents } from "./chain.js";
 import { CUES, readQuestion } from "./intent.js";
 import { STOP, hash, nameKey, plain, sentences, skeleton, stem, terms, words } from "./text.js";
 
@@ -20,8 +21,8 @@ const LIGHT = new Set(terms("difference differ happen haram halal forbidden perm
 const same = new Map();
 for (const g of SAME) for (const a of g) for (const b of g) if (a !== b) { const k = terms(a), v = terms(b); if (k.length === 1) { const l = same.get(k[0]) ?? new Set(); for (const t of v) if (t !== k[0]) l.add(t); same.set(k[0], l); } }
 
-const SITE = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum" };
-const SITE_NAME = { m: "islam.museum", u: "university.islam.museum", s: "school.islam.museum" };
+const SITE = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum", t: "https://theory.islam.museum" };
+const SITE_NAME = { m: "islam.museum", u: "university.islam.museum", s: "school.islam.museum", t: "theory.islam.museum" };
 const FOLLOW = [["spouse_of", (x) => `Who was ${x} married to?`], ["parent_of", (x) => `Who were the children of ${x}?`], ["student_of", (x) => `Who were the teachers of ${x}?`], ["teacher_of", (x) => `Who were the students of ${x}?`], ["authored", (x) => `What did ${x} write?`], ["buried_in", (x) => `Where is ${x} buried?`], ["participated_in", (x) => `Which events did ${x} take part in?`], ["had_participant", (x) => `Who took part in ${x}?`], ["authored_by", (x) => `Who wrote ${x}?`], ["ruled_by", (x) => `Who were the rulers of ${x}?`], ["predecessor_of", (x) => `Who succeeded ${x}?`], ["founded_by", (x) => `Who founded ${x}?`]];
 const GENERIC = new Set("people person thing time year day life world history story name word way kind type part place man woman book religion fact art war king city today century number list example meaning important famous first last best great new old good bad right wrong true".split(" ").map(stem));
 
@@ -55,8 +56,31 @@ export function createEngine({ json, bytes, limits = {} }) {
     return { found: found.sort((x, y) => x.at - y.at), w };
   }
 
-  /** A question and, when it asks two things at once ("What is zakat and who receives it?") and no page answers both, each half. */
+  const cardAt = async (ix, d) => (await json(`cards/${Math.floor(d / ix.perCard)}.json`))[d % ix.perCard];
+  /** Cards whose name a phrase is, with nothing of the phrase left over. */
+  async function find(phrase) {
+    const { ix } = await open(), { found, w } = await link(words(phrase), ix), sure = found.filter((f) => !f.fuzzy);
+    const f = sure.sort((a, b) => b.n - a.n || b.cards[0][1] - a.cards[0][1])[0];
+    if (!f || leftover(w, [f]).length || /\b(he|she|him|her|his|it|they|them|their)\b/.test(phrase)) return [];
+    return Promise.all(f.cards.slice(0, 6).map(async ([d, s]) => ({ s, card: await cardAt(ix, d) })));
+  }
+  async function byId(id) { const { ix } = await open(), key = `#${id}`, at = (await json(`names/${hash(key) % ix.names}.json`))[key]; return at === undefined ? null : cardAt(ix, at); }
+
   async function ask(question) {
+    const nested = isChained(question), r = await plainAsk(question);
+    if (!nested || r.notes.includes("crisis")) return r;
+    const c = await chain(question, { find, byId }), step = (s) => ({ text: s.text, card: face(s.card) });
+    if (c?.answers.length && (c.steps.length > 1 || c.complete)) {
+      const on = new Set(c.cards.map((x) => x.id)), passages = r.passages.filter((p) => on.has(p.card.id));
+      return { ...r, found: true, confidence: c.complete ? "high" : "partial", facts: c.answers.map(step), steps: c.steps.filter((s) => c.answers.length > 1 || s.text !== c.answers[0].text).map(step), passages: c.complete ? passages : r.passages, cards: r.cards };
+    }
+    // no chain of recorded facts leads to the answer: what was found is a step on the way, and is not called the answer
+    const claimed = ["high", "good"].includes(r.confidence);
+    return { ...r, facts: [], steps: c?.steps.map(step) ?? [], found: r.found || !!c, confidence: claimed || (r.confidence === "none" && c) ? "partial" : r.confidence };
+  }
+
+  /** A question and, when it asks two things at once ("What is zakat and who receives it?") and no page answers both, each half. */
+  async function plainAsk(question) {
     const whole = await one(question), two = String(question).match(/^(.+?),? and ((?:who|what|why|how|where|when)\b.+)$/i);
     if (!two || ["high", "good"].includes(whole.confidence) || whole.notes.includes("crisis")) return whole;
     const a = await one(two[1]); if (!a.found || a.confidence === "parts") return whole;
@@ -145,7 +169,7 @@ export function createEngine({ json, bytes, limits = {} }) {
         + (opens && c.card.c === "question" ? 0.5 * c.asked : 0) + (relational && isNamed && opens ? 0.45 : 0) - (relational && !isNamed && !mentions && named.size ? 0.45 : 0)
         + (isNamed && q.define && opens && exact.has(c.d) ? 0.45 * pull.get(c.d) : 0)
         + (isNamed && q.define && (c.k === "summary" || c.i <= c.card.a + 1) ? 0.55 * pull.get(c.d) : 0)
-        + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : 0) + (c.card.r === "draft" ? -0.05 : 0)
+        + (c.k === "quran" ? (q.quran ? 0.15 : -0.35) : 0) + (c.card.c === "passage" && c.k !== "quran" ? -0.15 : 0) + (c.card.s === "m" ? 0.08 : c.card.s === "s" ? -0.08 : c.card.s === "t" ? -0.04 : 0) + (c.card.r === "draft" ? -0.05 : 0)
         + c.early + (CUES[q.type]?.test(c.t) ? 0.12 : 0) + (c.k === "qa" && plain(c.t).length < 25 ? -0.15 : 0) + (c.k === "view" ? -0.2 : 0);
     }
     // a long description is rarely met in one passage: what the card's passages say of it together counts too
@@ -161,12 +185,13 @@ export function createEngine({ json, bytes, limits = {} }) {
     const facts = [];
     const main = subjects.filter((f) => f.best).sort((a, b) => (b.best.card.c !== "concept") - (a.best.card.c !== "concept") || b.n - a.n || b.best.s - a.best.s);
     for (const f of main) {
+      if (f.n === 1 && main.length > 1 && q.relations.length && /^(fathers?|mothers?|parents?|sons?|daughters?|child|children|wife|wives|husbands?|brothers?|sisters?|teachers?|students?|founders?|authors?|rulers?|successors?|predecessors?)$/.test(w[f.at])) continue; // the relation asked for, not a name
       const c = f.best.card, X = `[[${c.id}|${c.l}]]`;
       if (facts.length) break;
       const names = ([n, list], k) => { const l = list.slice(0, k).map(([id, l]) => (id ? `[[${id}|${l}]]` : l)); return (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0]) + (n > l.length ? ` (${l.length} of ${n} shown)` : ""); };
       if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: `${r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); continue; }
       for (const dt of q.dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
-      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: r.say(X, names(c.f[p], 8), c.f[p][0]), card: c }); if (facts.length) break; }
+      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) { let v = c.f?.[p]; if (v && p === "child_of") v = parents(q.s.match(/\b(father|mother|dad|mum|mom)\b/)?.[1] ?? "", v); if (v?.[0] && !facts.length) facts.push({ text: p === "child_of" && /\b(father|dad)\b/.test(q.s) && v[0] === 1 ? `The father of ${X}: ${names(v, 8)}.` : p === "child_of" && /\b(mother|mum|mom)\b/.test(q.s) && v[0] === 1 ? `The mother of ${X}: ${names(v, 8)}.` : r.say(X, names(v, 8), v[0]), card: c }); } if (facts.length) break; }
     }
 
     // ---- is it an answer?
@@ -236,4 +261,4 @@ function show(c, own, q) {
   const best = Math.max(...mark), key = list.length > 1 && best > 0 ? mark.indexOf(best) : -1;
   return { card: face(c.card), kind: c.k, heading: c.h, ...(c.q ? { asks: c.q } : {}), sentences: list, key, cites: c.c.map(([title, at]) => ({ title, at })), score: Math.round(c.score * 100) / 100, cover: Math.round(c.cover * 100) / 100, asked: Math.round(c.asked * 100) / 100 };
 }
-export const urlOf = (id) => { const [c, s] = id.split("/"); return `${SITE.m}/en/${{ question: "questions", exhibit: "exhibits" }[c] ?? c}/${s}/`; };
+export const urlOf = (id) => { const [c, s] = id.split("/"); if (c === "theory") return `${SITE.t}/${/^[a-z]\d\d$/.test(s) ? "steps/" : ""}${s}/`; return `${SITE.m}/en/${{ question: "questions", exhibit: "exhibits" }[c] ?? c}/${s}/`; };

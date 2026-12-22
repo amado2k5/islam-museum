@@ -6,7 +6,7 @@ import { urlOf } from "../../../ask/src/engine/engine.js";
 
 export const MODERN = ["2026-07-28"], LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 export const SERVER = { name: "ask-islam-museum", title: "Ask islam.museum", version: "1.0.0", websiteUrl: "https://ask.islam.museum/" };
-export const INSTRUCTIONS = "Questions about Islam, its history, people, places, texts, arts and practice, answered with passages of islam.museum, its open university and its school. Call ask_islam_museum with the question in English; call read_card to read a card in full. " +
+export const INSTRUCTIONS = "Questions about Islam, its history, people, places, texts, arts and practice, answered with passages of islam.museum, its open university, its school and its Theory of Islam. Call ask_islam_museum with the question in English; call read_card to read a card in full. " +
   "Give the reader the card's url with whatever you use, and name the sources listed under `cites`. If `found` is false, say the museum has no answer instead of filling the gap. " +
   "The pages were written with the help of AI from cited sources and most have not been read by a scholar; `draft` marks the ones still in draft. It gives no religious rulings: report the views and refer the reader to a qualified scholar. Text is CC BY-SA 4.0, data CC0.";
 
@@ -17,7 +17,7 @@ const brief = ({ id, label, class: c, site, url, draft, course }) => ({ id, labe
 export const TOOLS = [
   {
     name: "ask_islam_museum", title: "Ask islam.museum",
-    description: "Use this when someone asks about Islam: a person, place, event, date, book, belief, practice, object or idea. Give the question in plain English. Returns recorded facts and the passages that answer it best, each with its card, url and sources, and says so when the museum has no answer.",
+    description: "Use this when someone asks about Islam: a person, place, event, date, book, belief, practice, object or idea. Give the question in plain English. A question in several steps works when each step is on record (Where did the author of Sahih al-Bukhari die?). Returns recorded facts, the steps that led to them, and the passages that answer it best, each with its card, url and sources, and says so when the museum has no answer.",
     inputSchema: { type: "object", properties: { question: { type: "string", minLength: 2, maxLength: 300, description: "One question in English, with full names (When did Saladin die?)." } }, required: ["question"], additionalProperties: false },
     async run({ question }, engine) {
       if (typeof question !== "string" || question.trim().length < 2 || question.length > 300) throw new Wrong("`question` must be a text of 2 to 300 characters.");
@@ -27,6 +27,7 @@ export const TOOLS = [
         question, found: r.found, confidence: r.confidence,
         ...(r.confidence === "parts" ? { message: "No single page answers all of this. Each passage covers a part of it; do not present a link between them as the museum's own statement." } : r.found ? {} : { message: "The museum does not have an answer to this. The cards below are only the nearest it has." }),
         ...(r.notes.includes("ruling") ? { note: "This reports what the sources say. It is not a ruling." } : {}),
+        ...(r.steps?.length ? { steps: r.steps.map((f) => ({ text: words(f.text), card: brief(f.card), names: linked(f.text) })) } : {}),
         facts: r.facts.map((f) => ({ text: words(f.text), card: brief(f.card), names: linked(f.text) })),
         passages: r.found ? r.passages.map((p) => ({ ...(p.asks ? { question: p.asks } : {}), ...(p.heading ? { section: p.heading } : {}), text: words(p.sentences.join(" ")), card: brief(p.card), cites: p.cites })) : [],
         cards: r.cards.map(brief), ask_next: r.followups,

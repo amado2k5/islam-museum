@@ -1,6 +1,7 @@
-// Gathers everything the three sites say in English into one corpus: cards (a museum record, a university lesson, a
+// Gathers everything the four sites say in English into one corpus: cards (a museum record, a chapter of the Theory of Islam, a university lesson, a
 // school lesson) and passages (a paragraph or two, a question with its answer, a verse in translation).
-//   npm --prefix ask run corpus          needs .cache/graph.json (npm run graph) and university/ and school/ installed
+//   npm --prefix ask run corpus          needs .cache/graph.json (npm run graph) university/ and school/ installed,
+//                                        and the Theory's repository in .cache/theory (or where THEORY_DIR points)
 //
 // Nothing is written or rephrased here. A passage is the site's own text, cut at paragraphs, with its citations kept.
 // Only what the sites publish goes in: museum records (not wanted stubs), and the courses each release gate releases.
@@ -19,7 +20,7 @@ const { parse } = createRequire(join(REPO, "package.json"))("yaml");
 const OUT = join(ASK, ".cache");
 mkdirSync(OUT, { recursive: true });
 
-export const SITES = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum" };
+export const SITES = { m: "https://islam.museum", u: "https://university.islam.museum", s: "https://school.islam.museum", t: "https://theory.islam.museum" };
 const NO_CARD = new Set(["source", "media", "dataset"]);
 // Sections that speak about the record or the page, not about its subject.
 const SKIP_HEADING = /^(references?|sources?( and .*)?|curatorial notes?|about this record|notes for researchers|place in the museum|its (location|place) in the museum|introduction to (the section|hadith|the record)|in the encyclopa?edia of islamic content|full report.*|try this|think about it|into the museum|go deeper|earlier text|nature and selection|further reading|see also|for researchers|provenance|image credits?|links?)$/i;
@@ -115,7 +116,7 @@ for (const n of graph.nodes) {
   if (n.stub || NO_CARD.has(n.class)) continue;
   const f = facts.get(n.id);
   const deg = (id) => byId.get(id)?.degree ?? 0;
-  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id))])]]; }));
+  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id)), ...(k === "child_of" ? [{ male: "m", female: "f" }[byId.get(id).data?.gender] ?? ""] : [])])]]; }));
   const dates = {};
   for (const [k, v] of Object.entries({ born: n.data.born, died: n.data.died, start: n.data.date?.start ?? n.data.start ?? n.data.founded, end: n.data.date?.end ?? n.data.end ?? n.data.dissolved, built: n.data.built, made: n.data.made, composed: n.data.composed })) { const t = v && factDate(v); if (t) dates[k] = t; }
   const names = new Set();
@@ -226,6 +227,29 @@ console.log(`museum: ${docs.length} cards, ${chunks.length} passages`);
     }
   }
   console.log(`school: ${docs.length - before[0]} cards, ${chunks.length - before[1]} passages`);
+}
+
+// ---------------------------------------------------------------- the Theory of Islam
+// It is kept in a repository of its own, github.com/amado2k5/islam-museum-theory. The build checks it out; without it
+// there is no complete corpus, so its absence is an error and not a smaller index.
+{
+  const before = [docs.length, chunks.length];
+  const T = process.env.THEORY_DIR ?? join(OUT, "theory");
+  if (!existsSync(join(T, "docs", "steps"))) throw new Error(`the Theory of Islam is not at ${T}: git clone --depth 1 https://github.com/amado2k5/islam-museum-theory ${T}`);
+  const PAGES = { theory: "theory", challenges: "questions", gaps: "objections", "prior-work": "before", method: "method", about: "about", experiments: "experiments", "independent-check": "independent-check", data: "sources" };
+  const files = readdirSync(join(T, "docs", "steps")).filter((f) => /^[A-Z]\d\d\.md$/.test(f)).sort(), steps = new Set(files.map((f) => f.slice(0, 3)));
+  const pages = [...files.map((f) => [`steps/${f}`, `theory/${f.slice(0, 3).toLowerCase()}`, `/steps/${f.slice(0, 3).toLowerCase()}/`]), ...Object.entries(PAGES).map(([f, slug]) => [`${f}.md`, `theory/${slug}`, `/${slug}/`])];
+  for (const [f, id, path] of pages) {
+    const md = readFileSync(join(T, "docs", f), "utf8").replace(/\r\n/g, "\n"), title = /^# (?:[A-Z]\d\d\. )?(.+)$/m.exec(md)[1].trim();
+    const di = doc({ id, s: "t", p: path, l: title, c: "idea", r: "published", pop: 12, ct: "The Theory of Islam" });
+    // "Q33" in the text names another chapter: it becomes a link to it, and stays as written
+    const linked = (x) => x.replace(/\[([QHO]\d\d)\]\([^)]*\)/g, "$1").replace(/(?<![A-Za-z0-9])([QHO]\d\d)(?![A-Za-z0-9])/g, (m, s) => (steps.has(s) ? `[[theory/${s.toLowerCase()}|${s}]]` : m));
+    for (const [n, sec] of md.slice(md.indexOf("\n", md.indexOf("# ")) + 1).split(/^## /m).entries()) {
+      const nl = n ? sec.indexOf("\n") : -1, h = n ? sec.slice(0, nl).trim() : "";
+      cut(di, "lesson", h, linked(sec.slice(nl + 1).replace(/^### (.*)$/gm, "$1:")), { known: (x) => x.startsWith("theory/"), title: () => "" });
+    }
+  }
+  console.log(`theory: ${docs.length - before[0]} cards, ${chunks.length - before[1]} passages`);
 }
 
 // ---------------------------------------------------------------- boilerplate and duplicates

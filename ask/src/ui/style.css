@@ -75,7 +75,7 @@ mark { background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 60% / 1
 .from { display: grid; grid-template-columns: auto 1fr; gap: 0 .8rem; align-items: center; padding: .7rem .9rem; border: 1px solid var(--rule); border-radius: .8rem; color: var(--fg); text-decoration: none; }
 .from:hover { border-color: var(--gold); } .from:hover .name { text-decoration: underline; }
 .site { grid-row: span 2; padding: .2rem .65rem; border-radius: 99px; color: #fff; font-size: .82rem; font-weight: 600; }
-.s-museum { background: #113f4e; } .s-university { background: #7a3b2d; } .s-school { background: #1c4e40; }
+.s-museum { background: #113f4e; } .s-university { background: #7a3b2d; } .s-school { background: #1c4e40; } .s-theory { background: #4b3a78; }
 .name { font-weight: 600; line-height: 1.35; } .url { color: var(--muted); font-size: .85rem; overflow-wrap: anywhere; }
 .cites { margin: .8rem 0 0; color: var(--muted); font-size: .9rem; line-height: 1.5; overflow-wrap: anywhere; }
 .asks { margin: 0 0 .5rem; font-weight: 600; }
@@ -96,3 +96,4 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
 @media print { .top, .ask, .more, .chips { display: none; } }
 .report { margin-top: 2.2rem; font-size: .92rem; color: var(--muted); max-width: 62ch; }
 .report a { display: block; font-weight: 600; margin-bottom: .2rem; }
+.chain { margin: 0; padding-left: 1.5rem; } .chain li { padding: .2rem 0 .9rem .3rem; } .chain p { margin: 0 0 .5rem; }
