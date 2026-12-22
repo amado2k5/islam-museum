@@ -1,6 +1,6 @@
 // Puts one release together:  npm --prefix ask run site [-- --release <id>]
 //   dist/release/index.html, 404.html, robots.txt, sitemap.xml, llms.txt   the pages of the host
-//   dist/release/app.js, style.css, engine/, fonts/, logo.svg              the page's own files
+//   dist/release/app.js, style.css, engine/, fonts/, brand/                the page's own files
 //   dist/release/i/                                                        the index (moved here by tools/index.mjs' output)
 // The page names its files by release (/r/<id>/...), and a release is never changed, so a browser may keep them.
 import { createHash } from "node:crypto";
@@ -23,7 +23,7 @@ export function releaseId({ index = join(ASK, "dist", "i"), cwd = ASK } = {}) {
 export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
   const ix = JSON.parse(readFileSync(join(index, "index.json"), "utf8")), n = (x) => x.toLocaleString("en-US"), ui = join(ASK, "src", "ui");
   rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
-  for (const f of ["app.js", "theme.js", "examples.js", "honour.js", "style.css", "logo.svg", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
+  for (const f of ["app.js", "theme.js", "examples.js", "honour.js", "style.css", "brand", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
   cpSync(join(ASK, "src", "engine"), join(out, "engine"), { recursive: true });
   const figures = `It searches ${n(ix.passages)} passages from ${n(ix.cards.m)} museum cards, ${n(ix.cards.u)} university pages, ${n(ix.cards.s)} school pages and ${n(ix.cards.t)} pages of the Theory of Islam.`;
   const page = readFileSync(join(ui, "index.html"), "utf8").replaceAll("{{base}}", `/r/${release}/`).replace("{{figures}}", figures);
