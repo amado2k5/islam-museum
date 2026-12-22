@@ -78,7 +78,7 @@ node ask/tools/try.mjs ask/eval/gemini-50-chained.md   # any file, one question 
 2. **Deploy Ask** → environment `uat`, action `check`, that run id. It writes nothing.
 3. The same with action `release`. Look at `https://uat-ask.islam.museum`.
 4. The same for `production`. Look at `https://ask.islam.museum`.
-5. Tell an agent it is live: the banner's switch (`site/src/lib/ask.ts`) is set to true in a small pull request and appears with the next website deploy.
+5. Only then deploy the website. The banner's switch (`site/src/lib/ask.ts`) is on since 22 December 2026, so the next website deploy shows it, and it must not lead to a host that is not there yet.
 
 Only the founder (the repository owner) can start Deploy Ask; an admin or an app is refused, also on a re-run. A release is named by the date and a fingerprint of its contents, so a rebuild that takes in new text from any of the four sites is a new release, and an unchanged one keeps its name.
 

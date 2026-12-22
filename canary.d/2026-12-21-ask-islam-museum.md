@@ -11,8 +11,8 @@ bump: minor
   museum has recorded, and shows each step. When a step is not on record it says so.
 - The same answers for AI assistants: an open MCP server with no account and no key, for Claude, ChatGPT, Devin and
   any other assistant that can use one.
-- A banner for it on the landing page in all seven languages, right below the Theory of Islam. It stays hidden until
-  the new site is released.
+- A banner for it on the landing page in all seven languages, right below the Theory of Islam. It appears with
+  the website deploy that follows the release of the new site.
 - The recorder and script of a short vertical film of Ask (`marketing/ask-film/`), made from the real page.
 - Engineering pages for Ask and for the open Islamic language models being built from the four sites
   (`docs/engineering/113-ask-islam-museum.md`, `114-open-islam-models.md`). No model has been published yet.
