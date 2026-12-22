@@ -20,3 +20,8 @@ test("in which city", () => {
   to("tr", "Selimiye Camii hangi ilde?", "Selimiye Camii nerede?"); to("id", "Masjid Istiqlal ada di kota mana?", "Di mana letak Masjid Istiqlal?");
 });
 test("the six languages name the same subjects", () => { const ids = Object.keys(NAMES_IN.ar).length; for (const l of ["ur", "fr", "es", "tr", "id"]) assert.ok(Object.keys(NAMES_IN[l]).length > ids - 10, l); });
+test("the first and the last are answered by a passage that says so", () => {
+  assert.equal(PACKS.ur.says("آخری مغل بادشاہ کون تھا؟", "اکبر مغل بادشاہ تھا۔"), false); assert.equal(PACKS.ur.says("آخری مغل بادشاہ کون تھا؟", "بہادر شاہ ظفر آخری مغل بادشاہ تھے۔"), true);
+  assert.equal(PACKS.fr.says("Qui fut le premier calife ?", "Abou Bakr, premier calife."), true); assert.equal(PACKS.es.says("¿Quién fue el último rey de Granada?", "Un rey de Granada."), false);
+  assert.equal(PACKS.tr.says("Süleymaniye'yi kim yaptı?", "Mimar Sinan."), true);
+});

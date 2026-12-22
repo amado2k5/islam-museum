@@ -63,10 +63,12 @@ export function makePack(p) {
   // the same thing in other words, as in engine.js
   const same = new Map();
   for (const line of p.same.trim().split("\n")) { const g = line.split(",").map((x) => terms(x)).filter((x) => x.length === 1).map((x) => x[0]); for (const a of g) for (const b of g) if (a !== b) (same.get(a) ?? same.set(a, new Set()).get(a)).add(b); }
+  // the first, the last, the longest: a question that asks for it is answered by a passage that says it
+  const MOST = (p.most ?? []).map((x) => new Set(words(x))), says = (question, text) => { const q = words(question), t = new Set(words(text)); return MOST.every((g) => !q.some((w) => g.has(w)) || [...g].some((w) => t.has(w))); };
   const list = ([n, l], k) => { const x = l.slice(0, k).map(([id, name]) => (id ? `[[${id}|${name}]]` : name)); return (x.length > 1 ? `${x.slice(0, -1).join(p.comma ?? ", ")}${p.and}${x.at(-1)}` : x[0]) + (n > x.length ? ` ${p.rtl ? "\u2066" : ""}(${p.say.shown(x.length, n)})${p.rtl ? "\u2069" : ""}` : ""); };
   return {
     lang: p.lang, text, plainer: p.plain ? (question) => p.plain.reduce((s, [re, to]) => s.replace(re, to), String(question).trim()).trim() : undefined, same, light: new Set(terms(p.light)), generic: new Set(words(p.generic).map(stem)), drop: new Set(terms(`${p.verbs.happened.replace(/[|*^]|\.\./g, " ")} ${p.idle ?? ""}`)), describes,
-    readQuestion, fits, cues: { when: /\d{3,4}|[٠-٩]{3,4}|[۰-۹]{3,4}/, count: /\d|[٠-٩]|[۰-۹]/, ...p.cues }, follow: p.follow, two: p.two, list, say: p.say, labels: p.labels, WHO, WHERE, WHEN, LIFE, pronoun: p.pronoun ?? /(?!)/,
+    readQuestion, fits, says, cues: { when: /\d{3,4}|[٠-٩]{3,4}|[۰-۹]{3,4}/, count: /\d|[٠-٩]|[۰-۹]/, ...p.cues }, follow: p.follow, two: p.two, list, say: p.say, labels: p.labels, WHO, WHERE, WHEN, LIFE, pronoun: p.pronoun ?? /(?!)/,
   };
 }
 

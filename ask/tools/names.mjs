@@ -155,6 +155,7 @@ export const NAMES_IN = {
 // Plain descriptions and everyday spellings in the six other languages (240 questions by ChatGPT, 22 December 2026).
 for (const [l, more] of Object.entries({
   ar: {
+    "person/muhammad-vi-uthmani": "آخر سلاطين الدولة العثمانية|آخر سلطان عثماني|السلطان وحيد الدين",
     "person/hamza": "أسد الله|عم النبي الذي استشهد في أحد|حمزة بن عبد المطلب",
     "concept/shahada": "الشهادتان|نطق الشهادتين|كلمة التوحيد", "practice/suhur": "السحور|الأكل قبل الفجر|الأكل قبل الفجر في رمضان|وجبة قبل الفجر|أكلة السحور", "practice/iftar": "الإفطار|الفطور في رمضان|الأكل عند المغرب في رمضان",
     "practice/tayammum": "التيمم|الاغتسال بالتراب|الاغتسال بالتراب عند فقد الماء|الوضوء بالتراب|التطهر بالتراب", "practice/wudu": "الوضوء|الغسل قبل الصلاة", "practice/zakat": "الزكاة|الصدقة المفروضة",
@@ -176,6 +177,7 @@ for (const [l, more] of Object.entries({
     "event/battle-of-badr": "معركة بدر|غزوة بدر|بدر الكبرى", "group/ansar": "الأنصار",
   },
   ur: {
+    "person/muhammad-vi-uthmani": "آخری عثمانی سلطان|سلطان وحید الدین",
     "person/hamza": "حضرت حمزہ|سید الشہداء",
     "concept/shahada": "کلمہ شہادت|کلمہ|ایمان کا اعلان", "practice/suhur": "سحری|سحری کا کھانا|فجر سے پہلے کا کھانا", "practice/iftar": "افطار|افطاری|روزہ کھولنا|روزہ کھولنے", "practice/tayammum": "تیمم|مٹی سے وضو|مٹی سے پاکی",
     "practice/wudu": "وضو|نماز سے پہلے دھونا", "practice/zakat": "زکوٰۃ|فرض صدقہ", "practice/zakat-al-fitr": "صدقہ فطر|فطرانہ|زکوٰۃ الفطر", "practice/umrah": "عمرہ|چھوٹا حج",
@@ -194,6 +196,7 @@ for (const [l, more] of Object.entries({
     "work/tawq-al-hamama": "طوق الحمامہ", "event/hijra": "ہجرت|ہجرت مدینہ", "event/conquest-of-mecca": "فتح مکہ", "event/battle-of-badr": "غزوہ بدر|جنگ بدر", "group/ansar": "انصار",
   },
   fr: {
+    "person/muhammad-vi-uthmani": "le dernier sultan ottoman|dernier sultan ottoman|Mehmed VI",
     "person/hamza": "lion de Dieu|Hamza",
     "concept/shahada": "profession de foi|profession de foi des musulmans|profession de foi musulmane|chahada|shahada", "practice/suhur": "souhour|repas avant l'aube|repas avant l'aube pendant le ramadan|repas d'avant le jeûne",
     "practice/iftar": "iftar|ftour|rupture du jeûne|repas de rupture du jeûne", "practice/tayammum": "tayammum|ablution sèche|ablutions sèches", "practice/wudu": "ablutions|petites ablutions|ablution avant la prière|woudou",
@@ -216,6 +219,7 @@ for (const [l, more] of Object.entries({
     "event/conquest-of-mecca": "conquête de La Mecque", "event/battle-of-badr": "bataille de Badr", "group/ansar": "ansar|ansars|auxiliaires du Prophète",
   },
   es: {
+    "person/muhammad-vi-uthmani": "el último sultán otomano|último sultán otomano|Mehmed VI",
     "person/hamza": "león de Dios|Hamza",
     "concept/shahada": "profesión de fe|profesión de fe musulmana|testimonio de fe|shahada", "practice/suhur": "suhur|comida antes del amanecer|comida antes del ayuno",
     "practice/iftar": "iftar|ruptura del ayuno|comida para romper el ayuno", "practice/tayammum": "tayammum|ablución seca|ablución con tierra",
@@ -238,6 +242,8 @@ for (const [l, more] of Object.entries({
     "event/conquest-of-mecca": "conquista de La Meca", "event/battle-of-badr": "batalla de Badr", "group/ansar": "ansar|auxiliares|musulmanes de Medina que acogieron a los emigrados",
   },
   tr: {
+    "person/muhammad-vi-uthmani": "Vahdettin|Sultan Vahdettin|VI. Mehmet|son Osmanlı padişahı|son padişah",
+    "event/battle-of-manzikert-463": "Malazgirt Savaşı|Malazgirt Meydan Muharebesi|Malazgirt Muharebesi|Malazgirt", "event/battle-ankara-804": "Ankara Savaşı|Ankara Muharebesi", "event/farewell-sermon-at-arafat": "Veda Hutbesi", "event/farewell-pilgrimage": "Veda Haccı", "work/riyad-al-salihin": "Riyazüs Salihin|Riyazü's-Salihin|Riyâzü's-Sâlihîn", "concept/kutub-al-sitta": "Kütüb-i Sitte|altı hadis kitabı", "work/ihya-ulum-al-din": "İhya|İhyâu Ulûmi'd-Dîn|İhya-u Ulumiddin", "work/mathnawi-rumi": "Mesnevi|Mevlana'nın Mesnevisi", "person/timur-lang": "Timur|Timurlenk", "concept/imsak": "imsak|oruca başlama vakti", "building/mevlana-celaleddin-rumi-tomb": "Mevlana Türbesi|Mevlana Müzesi",
     "person/hamza": "Hz. Hamza|Allah'ın aslanı",
     "concept/shahada": "kelime-i şehadet|şehadet getirmek|şahadet", "practice/suhur": "sahur|sahur yemeği|imsaktan önce yenen yemek", "practice/iftar": "iftar|iftar yemeği|oruç açma",
     "practice/tayammum": "teyemmüm|toprakla abdest", "practice/wudu": "abdest|abdest almak", "practice/zakat": "zekât|zekat|farz sadaka", "practice/zakat-al-fitr": "fitre|fıtır sadakası|sadaka-i fıtır",
@@ -257,6 +263,7 @@ for (const [l, more] of Object.entries({
     "event/hijra": "hicret", "event/conquest-of-mecca": "Mekke'nin fethi", "event/battle-of-badr": "Bedir Savaşı|Bedir Gazvesi", "group/ansar": "ensar",
   },
   id: {
+    "polity/mataram-sultanate": "Mataram Islam|Kesultanan Mataram|Kerajaan Mataram Islam", "polity/safavid-iran": "Dinasti Safawi|Kerajaan Safawi|Safawiyah", "work/hikam-al-ataiyya": "Kitab Al Hikam|Al Hikam", "person/abu-al-abbas-al-saffah": "Abu al-Abbas as-Saffah|pendiri Dinasti Abbasiyah|khalifah pertama Abbasiyah", "person/quraish-shihab": "M. Quraish Shihab|Quraish Shihab", "event/java-war-1825": "Perang Diponegoro|Perang Jawa", "passage/quran-2-255": "Ayat Kursi", "person/muhammad-vi-uthmani": "sultan Utsmaniyah terakhir|sultan terakhir Utsmaniyah|Mehmed VI",
     "person/hamza": "Hamzah|Singa Allah|paman Nabi yang dijuluki Singa Allah",
     "concept/shahada": "syahadat|dua kalimat syahadat|kalimat syahadat|rukun Islam yang pertama|rukun Islam pertama", "practice/suhur": "sahur|makan sahur|makan sebelum subuh|makan sebelum puasa",
     "practice/iftar": "buka puasa|berbuka|berbuka puasa|iftar", "practice/tayammum": "tayamum|bersuci dengan debu", "practice/wudu": "wudu|bersuci sebelum salat", "practice/zakat": "zakat|zakat mal",

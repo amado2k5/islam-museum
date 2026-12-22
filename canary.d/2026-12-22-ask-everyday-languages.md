@@ -20,3 +20,4 @@ bump: patch
 - When a page has no text in the reader's language, its English text is now shown also when the question itself found no answer.
 - Building the search files of one language again no longer changes a release that was made before.
 - Ask no longer offers "nearest pages" for a question that has nothing to do with the museum and only shares a few words with a lesson.
+- In the six languages, a question about the first or the last of something is answered with confidence only by a page that says so, and "who was the Prophet's first wife?" now gives her name.

@@ -122,7 +122,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
   /** The same for a language whose questions are read from its pack: search first, then the recorded relations. */
   async function otherAsk(question) {
     const r = await plainAsk(question), step = (s) => ({ text: s.text, card: face(s.card) }); if (r.notes.includes("crisis")) return r;
-    const { ix } = await open(), x = await resolve(question, L, { link: (w) => link(w, ix), cardAt: (d) => cardAt(ix, d), byId }); if (!x) return r;
+    const { ix } = await open(), x = await resolve(L.plainer?.(question) ?? question, L, { link: (w) => link(w, ix), cardAt: (d) => cardAt(ix, d), byId }); if (!x) return r;
     if (!x.complete) { const claimed = ["high", "good"].includes(r.confidence); const some = x.steps.length + x.facts.length > 0; return { ...r, incomplete: true, facts: x.facts.map(step), steps: x.steps.map(step), found: r.found || some, confidence: claimed || (r.confidence === "none" && some) ? "partial" : r.confidence }; }
     const on = new Set(x.cards.map((c) => c.id)), sure = ["high", "good"].includes(r.confidence), faces = x.cards.map((c) => ({ ...face(c), picked: true }));
     return { ...r, found: true, confidence: "high", facts: x.facts.map(step), steps: x.steps.map(step), passages: sure ? r.passages : r.passages.filter((p) => on.has(p.card.id) || p.sentences.some((s) => [...on].some((id) => s.includes(`[[${id}|`)))), cards: [...faces, ...r.cards.filter((c) => !on.has(c.id))].slice(0, 6) };
@@ -314,6 +314,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     if (L.english && ["high", "good"].includes(confidence) && !facts.length && !told && named.has(top.d) && q.define && /\b(?:before|after|except|besides|other than)\b/.test(q.s) && !/\b(?:before|after|except|besides|other than)\b/i.test(c0(top) ? plain(top.t) : "")) confidence = "partial";
     // the first, the oldest, the only one: the passage has to say so
     if (L.english && confidence === "good" && !facts.length && !told) { const most = q.s.match(/\b(?:first|last|oldest|largest|biggest|longest|youngest|only)\b/)?.[0]; if (most && !new RegExp(`\\b${most}\\b`, "i").test(`${plain(top.t)} ${top.card.l}`)) confidence = "partial"; }
+    if (!L.english && confidence === "good" && !L.says(question, `${plain(top.t)} ${top.card.l} ${top.q ?? ""}`)) confidence = "partial";
     // a year in the question that the passage does not have, and a number asked for that it does not give
     if (L.english && confidence === "good" && !facts.length && !told) { const all = `${plain(top.t)} ${top.card.l} ${top.q ?? ""}`; if ((q.s.match(/\b\d{3,4}\b/g) ?? []).some((y) => !all.includes(y)) || (q.type === "count" && !/\d|\b(?:one|two|three|four|five|six|seven|eight|nine|ten|eleven|twelve|thirteen|fourteen|fifteen|twenty|thirty|forty|fifty|sixty|seventy|eighty|ninety|hundred|thousand|once|twice|no)\b/i.test(plain(top.t)))) confidence = "partial"; }
     // "which surah ...?" is answered by a passage that speaks of a surah; and what a lesson promises to teach is not an answer

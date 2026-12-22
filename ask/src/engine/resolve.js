@@ -14,7 +14,8 @@ export async function resolve(question, L, tools) {
 async function attempt(question, L, { link, cardAt, byId }, apart) {
   const q = L.readQuestion(question); if (["why", "how", "compare", "yesno"].includes(q.type) || q.crisis || !(q.relations.length || q.dates.length)) return null;
   const { text: { STOP } } = L; if (apart && !q.marks.some((m) => m?.kind === "noun")) return null;
-  const { found } = await link(apart ? q.w.map((x, i) => (["noun", "sup"].includes(q.marks[i]?.kind) ? "\u0000" : x)) : q.w), w = q.w;
+  // a nought holds the place of a word set aside: link() drops empty words, and the places after them would move
+  const { found } = await link(apart ? q.w.map((x, i) => (["noun", "sup"].includes(q.marks[i]?.kind) ? "0" : x)) : q.w), w = q.w;
   const marks = q.marks.slice(), at = (f) => Array.from({ length: f.n }, (_, i) => f.at + i), idle = (i) => marks[i] || STOP.has(w[i]);
   // the name: a word that asks for nothing. "The prophet" is one too when no other name stands in the question.
   const open = found.filter((f) => at(f).some((i) => !idle(i))), named = open.filter((f) => at(f).some((i) => !idle(i) && !L.describes.has(w[i]))), pool = named.length ? named : open;
