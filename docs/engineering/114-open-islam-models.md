@@ -1,6 +1,6 @@
 # 114 · Open Islam models: what is built, how, and where it is published
 
-Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub; model 2 is being trained.** The figures and the links below are filled in when they exist, and not before.
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub (version 1.1.0); model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
 
 Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
 
@@ -9,7 +9,8 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 | # | Model | What it does | Ollama | State |
 |---|---|---|---|---|
 | 1 | Word-vector embedding, trained from scratch | Turns a question or a passage into a list of numbers, so that texts close in meaning are close in number. Small and fast; needs no graphics card | No: Ollama does not run this type | Published 22 December 2026 |
-| 2 | Small neural embedding (BERT type), trained from scratch | The same task, reading the words in order | Yes, as a GGUF file | Training |
+| 2 | Neural embedding, 0.6 billion parameters, fine-tuned from Microsoft's open Harrier 0.6B (MIT) | The same task, reading the words in order | Yes, as a GGUF file | Training |
+| 2L | Large neural embedding, 4 billion parameters, fine-tuned from Qwen3-Embedding-4B (Apache 2.0) | The same task | Yes, as a GGUF file | After model 2 |
 | 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Planned |
 | 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Planned |
 | 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Planned |
@@ -18,6 +19,8 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 ## 2. What they learn from
 
 The English text of the four sites, gathered by `ask/tools/corpus.mjs`: [islam.museum](https://islam.museum), [university.islam.museum](https://university.islam.museum), [school.islam.museum](https://school.islam.museum) and [theory.islam.museum](https://theory.islam.museum). On 21 December 2026 that was 382,532 passages: 209,186 from the museum, 160,372 from the university, 10,677 from the school and 2,297 from the Theory of Islam. Theory was added on 21 December 2026, after the first training runs; the packaged models are trained again with it.
+
+**Text that is left out (22 December 2026).** 29,664 of those passages, and none of the rest, say of themselves that Microsoft Word or Google Translate translated them, or that Gemini wrote them. Microsoft's Services Agreement (section 14.s.iv) forbids using data from its AI services to create, train or improve any AI technology, and Google's terms forbid using AI-generated content from their services to develop machine learning models. Neither says plainly that a translated page is meant; this is a reading by an agent, not legal advice, and the safe side was taken. Version 1.0.0 of model 1 was published before this was noticed; version 1.1.0, built without that text, replaced it the same day. Every later model uses the reduced text: 352,868 English passages and, for Arabic, 252,587 of 294,671. The French, Spanish, Turkish and Indonesian text is nearly all such translation, so no model is trained on it.
 
 **The founder's decision: neither the dataset nor the knowledge graph is published.** Each package holds the model, its code and its card. No package holds the text.
 
@@ -42,11 +45,21 @@ The rest are objects, inventions, jobs, groups, states, quotations, exhibits, fi
 
 ## 3. How they are built and judged
 
-- On the founder's Mac, with open tools that run locally. No cloud service and no other company's model takes part in models 1 and 2.
+- On the founder's Mac, with open tools that run locally. No cloud service takes part. Model 1 uses no other company's model; models 2 and 2L start from the open models named in the table.
 - Whole pages are set aside before training, some for choosing settings and some for one final test. A passage repeated word for word in a set-aside page is taken out of the training text.
 - The test: given a question, is its page among the first ten found? The same test is given to plain word search (BM25) and to the 96-number vectors Ask uses, so that a weak model shows as weak.
-- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final test, 3,000 questions kept out of training: model 1 puts the right page in the first ten for 65.8% and first for 23.1%; plain word search 79.2% and 44.5%; the two together 79.2% and 44.2%.
+- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final test, 3,000 questions kept out of training: model 1 puts the right page in the first ten for 65.8% and first for 23.1%; plain word search 79.2% and 44.5%; the two together 79.2% and 44.2%. That was version 1.0.0; version 1.1.0, tested on less text, reaches 66.3% and 23.5%, word search 79.4% and 45.0%, the two together 79.6% and 45.1%.
 - Example questions, from simple to very complicated, were written before any answer was seen.
+
+**22 December 2026: a small neural model trained from scratch did not work well enough, and is not published.** Four layers, trained only on the museum's text, reached 42% in the first ten on the validation questions, below model 1 and far below plain word search. Two open models that learned English from far more text, untouched, were then tested on 600 validation questions against one shared set of 12,218 passages:
+
+| Validation, first / first ten | 400 review-card questions | 200 page descriptions |
+|---|---|---|
+| Plain word search (BM25) | 46.3% / 80.3% | 80.0% / 92.5% |
+| Harrier 0.6B, untouched | 43.2% / 79.7% | 79.5% / 95.0% |
+| Qwen3-Embedding-4B, untouched | 45.3% / 81.5% | 81.5% / 96.5% |
+
+So model 2 now starts from Harrier and is fine-tuned on the training pages, with wrong answers picked by word search and by Harrier itself. It is kept only if it beats the untouched Harrier. Qwen's lead of about 2 points could be chance (every 95% interval includes zero), so the large model starts from Qwen but is published only if, once trained, it clearly beats the trained medium one. These figures come from a small pool and cannot be compared with the final test above, which searches every passage.
 
 The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROGRESS.md` as its log. It is not in this repository.
 
@@ -87,4 +100,4 @@ These are **not the first** open Islamic embedding models, and no page may say s
 | `ramadita/indo-islamic-sentence-bert` | Indonesian |
 | `mustapha/e5-small-Quran` | Qur'an, English |
 
-Only names and tags were read; none was run or compared with ours. What can be said of ours is what it is: English, trained from scratch on one museum's text, across history, people, places and texts together. Other sites were not searched.
+Only names and tags were read; none was run or compared with ours. What can be said of model 1 is what it is: English, trained from scratch on one museum's text, across history, people, places and texts together. Other sites were not searched.
