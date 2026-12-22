@@ -1,6 +1,6 @@
 # 114 · Open Islam models: what is built, how, and where it is published
 
-Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub; model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub (version 1.1.0); model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
 
 Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
 
@@ -19,6 +19,8 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 ## 2. What they learn from
 
 The English text of the four sites, gathered by `ask/tools/corpus.mjs`: [islam.museum](https://islam.museum), [university.islam.museum](https://university.islam.museum), [school.islam.museum](https://school.islam.museum) and [theory.islam.museum](https://theory.islam.museum). On 21 December 2026 that was 382,532 passages: 209,186 from the museum, 160,372 from the university, 10,677 from the school and 2,297 from the Theory of Islam. Theory was added on 21 December 2026, after the first training runs; the packaged models are trained again with it.
+
+**Text that is left out (22 December 2026).** 29,664 of those passages, and none of the rest, say of themselves that Microsoft Word or Google Translate translated them, or that Gemini wrote them. Microsoft's Services Agreement (section 14.s.iv) forbids using data from its AI services to create, train or improve any AI technology, and Google's terms forbid using AI-generated content from their services to develop machine learning models. Neither says plainly that a translated page is meant; this is a reading by an agent, not legal advice, and the safe side was taken. Version 1.0.0 of model 1 was published before this was noticed; version 1.1.0, built without that text, replaced it the same day. Every later model uses the reduced text: 352,868 English passages and, for Arabic, 252,587 of 294,671. The French, Spanish, Turkish and Indonesian text is nearly all such translation, so no model is trained on it.
 
 **The founder's decision: neither the dataset nor the knowledge graph is published.** Each package holds the model, its code and its card. No package holds the text.
 
@@ -46,7 +48,7 @@ The rest are objects, inventions, jobs, groups, states, quotations, exhibits, fi
 - On the founder's Mac, with open tools that run locally. No cloud service takes part. Model 1 uses no other company's model; models 2 and 2L start from the open models named in the table.
 - Whole pages are set aside before training, some for choosing settings and some for one final test. A passage repeated word for word in a set-aside page is taken out of the training text.
 - The test: given a question, is its page among the first ten found? The same test is given to plain word search (BM25) and to the 96-number vectors Ask uses, so that a weak model shows as weak.
-- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final test, 3,000 questions kept out of training: model 1 puts the right page in the first ten for 65.8% and first for 23.1%; plain word search 79.2% and 44.5%; the two together 79.2% and 44.2%.
+- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final test, 3,000 questions kept out of training: model 1 puts the right page in the first ten for 65.8% and first for 23.1%; plain word search 79.2% and 44.5%; the two together 79.2% and 44.2%. That was version 1.0.0; version 1.1.0, tested on less text, reaches 66.3% and 23.5%, word search 79.4% and 45.0%, the two together 79.6% and 45.1%.
 - Example questions, from simple to very complicated, were written before any answer was seen.
 
 **22 December 2026: a small neural model trained from scratch did not work well enough, and is not published.** Four layers, trained only on the museum's text, reached 42% in the first ten on the validation questions, below model 1 and far below plain word search. Two open models that learned English from far more text, untouched, were then tested on 600 validation questions against one shared set of 12,218 passages:
