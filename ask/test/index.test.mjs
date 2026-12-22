@@ -16,6 +16,14 @@ test("a date comes from the record, and every card shown has an address on one o
   for (const c of [...r.facts, ...r.passages].map((x) => x.card)) assert.match(c.url, /^https:\/\/((university\.|school\.)?islam\.museum\/en|theory\.islam\.museum)\/.+\/$/);
 });
 test("no answer is said to be no answer", { skip }, async () => { for (const q of ["best pizza in Naples", "python list comprehension syntax", "Who is Taylor Swift?"]) assert.equal((await e.ask(q)).found, false, q); });
+test("a passage that only shares the words of a who, when or where question is not called the answer", { skip }, async () => {
+  for (const q of ["Who won the 2022 World Cup?", "Who scored the most goals in 2023?", "Who killed Umar ibn al-Khattab?"]) assert.ok(!["high", "good"].includes((await e.ask(q)).confidence), q);
+  for (const q of ["Who founded Baghdad?", "Who conquered Constantinople?", "When did the hijra happen?"]) assert.ok(["high", "good"].includes((await e.ask(q)).confidence), q);
+});
+test("how long a marriage lasted is counted from the record", { skip }, async () => {
+  for (const q of ["which wife of mohamed was he married to the longest?", "Which wife of the Prophet Muhammad was he married to the longest?"]) { const r = await e.ask(q); assert.equal(r.confidence, "high", q); assert.match(plain(r.facts[0].text), /the longest was to Khadija bint Khuwaylid: about 24 years/); assert.ok(!r.passages.some((p) => p.card.id === "person/asiya")); }
+  assert.match(plain((await e.ask("How long was Muhammad married to Khadija?")).facts[0].text), /about 24 years/);
+});
 test("a card can be read in full", { skip }, async () => { const c = await e.read("person/al-shafii"); assert.ok(c.passages.length > 2 && c.relations.teacher_of.count > 1); assert.equal(await e.read("person/nobody-at-all"), null); });
 test("a question in two steps is answered from the records, step by step", { skip }, async () => {
   const r = await e.ask("In which city did the author of Sahih al-Bukhari die?"); assert.equal(r.confidence, "high"); assert.match(plain(r.facts[0].text), /died in Khartank/); assert.match(plain(r.steps[0].text), /Sahih al-Bukhari is by/);

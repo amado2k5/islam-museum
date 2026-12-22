@@ -137,6 +137,11 @@ All results, with the questions, are in [`ask/eval/README.md`](../../ask/eval/RE
 | 50 chained questions by Gemini, asked once **before** chains were built, graded by Gemini | 4 right, 23 partly, 9 missed, 14 wrong |
 | The same 50 after chains were built | 3 answered with confidence, all 3 right; the rest show the steps that are recorded, or say there is no answer. Not graded by Gemini again |
 
+**22 December 2026, after the first release.** Two faults were found on the live site and repaired:
+
+- A who, when, where or how-many question with no recorded fact was headed "Answer" over any passage that shared its words ("Who won the 2022 World Cup?" over a cricketer). Such a passage now counts as the answer only when it is on the page of the thing asked about, or on a question card.
+- The founder asked "which wife of mohamed was he married to the longest?" and got Pharaoh's wife first. The index now carries the years a recorded marriage began and ended, and `ask/src/engine/marriage.js` counts from them: the longest or shortest marriage, how long two people were married, the first or last spouse. It says how many of the recorded marriages have years, since only those are compared.
+
 The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.
 
 ## 7. Why there is no AI model behind it
