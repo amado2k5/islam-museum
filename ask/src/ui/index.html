@@ -15,6 +15,7 @@
 <meta name="theme-color" content="#0a2533">
 <link rel="icon" href="{{base}}logo.svg" type="image/svg+xml">
 <link rel="preload" href="{{base}}fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
+<script src="{{base}}theme.js"></script>
 <link rel="stylesheet" href="{{base}}style.css">
 <script type="module" src="{{base}}app.js"></script>
 </head>
@@ -24,6 +25,7 @@
   <a class="brand" href="https://islam.museum/en/"><img src="{{base}}logo.svg" alt="" width="34" height="34"><span>islam.museum</span></a>
   <nav aria-label="The four sites">
     <a href="https://islam.museum/en/">Museum</a><a href="https://university.islam.museum/en/">University</a><a href="https://school.islam.museum/en/">School</a><a href="https://theory.islam.museum/en/">Theory</a>
+    <button id="theme" type="button" aria-label="Use dark colours" hidden>◐</button>
   </nav>
 </header>
 <main id="main">
@@ -57,12 +59,44 @@
   <section class="more" id="connect" aria-labelledby="con">
     <h2 id="con">Use it inside your AI assistant</h2>
     <p>The same answers are open to any assistant that speaks MCP, the common way to give an assistant a tool. It is free, with no account and no key. Give the assistant this address:</p>
-    <div class="addr"><code id="mcp">https://ask.islam.museum/mcp</code><button type="button" id="copy">Copy</button></div>
-    <dl class="steps">
-      <div><dt>Claude</dt><dd>Connectors, then Add, then Add custom connector. Paste the address and choose No sign-in.</dd></div>
-      <div><dt>ChatGPT</dt><dd>On the web: Plugins, the plus button, then Add custom MCP server. Paste the address, choose No authentication, create it and install it.</dd></div>
-      <div><dt>Devin</dt><dd>Customize, then MCPs, the plus button, then New MCP. Choose HTTP and paste the address.</dd></div>
-    </dl>
+    <div class="addr"><code id="mcp">https://ask.islam.museum/mcp</code><button type="button" data-copy="mcp" aria-label="Copy the address">Copy</button></div>
+    <div class="helpers">
+      <section aria-labelledby="h-claude">
+        <h3 id="h-claude">Claude</h3>
+        <p>Connectors, then Add, then Add custom connector. Paste the address and choose No sign-in.</p>
+        <p class="where">Paste this into a project’s instructions, or at the start of a chat:</p>
+        <blockquote id="p-claude">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum connector (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Use read_card when you need a whole page.</blockquote>
+        <button type="button" data-copy="p-claude" aria-label="Copy the prompt for Claude">Copy the prompt</button>
+      </section>
+      <section aria-labelledby="h-chatgpt">
+        <h3 id="h-chatgpt">ChatGPT</h3>
+        <p>On the web: Plugins, the plus button, then Add custom MCP server. Paste the address, choose No authentication, create it and install it.</p>
+        <p class="where">Paste this into your custom instructions, or at the start of a chat:</p>
+        <blockquote id="p-chatgpt">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum plugin (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Do not use web search instead of it unless I ask you to.</blockquote>
+        <button type="button" data-copy="p-chatgpt" aria-label="Copy the prompt for ChatGPT">Copy the prompt</button>
+      </section>
+      <section aria-labelledby="h-gemini">
+        <h3 id="h-gemini">Gemini</h3>
+        <p>On the web: Customize, then Connectors, then Custom. Paste the address.</p>
+        <p class="where">Paste this at the start of a chat:</p>
+        <blockquote id="p-gemini">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum connector (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Do not use Google Search instead of it unless I ask you to.</blockquote>
+        <button type="button" data-copy="p-gemini" aria-label="Copy the prompt for Gemini">Copy the prompt</button>
+      </section>
+      <section aria-labelledby="h-devin">
+        <h3 id="h-devin">Devin</h3>
+        <p>Customize, then MCPs, the plus button, then New MCP. Choose HTTP and paste the address.</p>
+        <p class="where">Paste this into a task, or keep it as knowledge for every task:</p>
+        <blockquote id="p-devin">When a task needs a fact about Islam (a name, date, place, event, book, belief or practice), look it up with the ask_islam_museum tool of the Ask islam.museum MCP server, and not from memory. Ask in English, one question at a time, with full names; use read_card for a whole page. Put the page link and the sources it lists beside each fact, in the code comment, the document or the pull request. If the result says &quot;answered&quot;: false, leave the fact out and list it as open. Write no religious rulings.</blockquote>
+        <button type="button" data-copy="p-devin" aria-label="Copy the prompt for Devin">Copy the prompt</button>
+      </section>
+    </div>
+    <h3>Then ask, for example</h3>
+    <ul class="tries">
+      <li>Use Ask islam.museum: who was Fatima al-Fihri, and what is she remembered for?</li>
+      <li>With Ask islam.museum, make a short timeline of the life of Ibn Battuta. Link every date to its page.</li>
+      <li>Ask islam.museum in which city the author of Sahih al-Bukhari died, and show me the steps.</li>
+      <li>Using only Ask islam.museum, explain zakat to a ten-year-old, with the pages you used.</li>
+    </ul>
     <p class="small">An assistant writes its own reply from what it finds here, and it does send us the question it asks. We keep no record of it.</p>
   </section>
 </main>

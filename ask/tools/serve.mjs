@@ -23,6 +23,6 @@ if (process.argv[1] === fileURLToPath(import.meta.url)) {
   const port = Number(process.env.PORT ?? 4871);
   createServer(async (q, s) => {
     const r = await worker.fetch(new Request(`http://localhost:${port}${q.url}`, { method: q.method, headers: q.headers, ...(q.method === "POST" ? { body: Readable.toWeb(q), duplex: "half" } : {}) }), env, { waitUntil() {} });
-    s.writeHead(r.status, { ...Object.fromEntries(r.headers), ...(q.url.startsWith("/r/") ? { "cache-control": "no-cache" } : {}) }); if (r.body) Readable.fromWeb(r.body).pipe(s); else s.end();
+    s.writeHead(r.status, { ...Object.fromEntries(r.headers), ...(r.headers.has("content-security-policy") ? { "content-security-policy": r.headers.get("content-security-policy").replace("frame-src ", "frame-src http://localhost:4321 ") } : {}), ...(q.url.startsWith("/r/") ? { "cache-control": "no-cache" } : {}) }); if (r.body) Readable.fromWeb(r.body).pipe(s); else s.end();
   }).listen(port, "127.0.0.1", () => console.log(`http://localhost:${port}/`));
 }
