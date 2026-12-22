@@ -4,4 +4,6 @@
 // the host itself: until ask.islam.museum is released, its address leads to an error page. Set it to false to take the
 // banner away.
 export const ASK = "https://ask.islam.museum/";
+/** Ask has a page in each of the seven languages; the English one is its front page. */
+export const askIn = (lang: string): string => (lang === "en" ? ASK : `${ASK}${lang}/`);
 export const ASK_IS_LIVE = true;

@@ -1,4 +1,5 @@
-// Turns the corpus into the files the browser reads (ask/dist/i/): small shards, fetched only when a question needs them.
+// Turns the corpus of one language into the files the browser reads: small shards, fetched only when a question needs them.
+//   node tools/index.mjs [--lang ar]      English is written to dist/i/, another language to dist/i/<lang>/
 //   terms/   for each word, the passages it matters most in, with its word vector
 //   near/    passages grouped by meaning (k-means over passage vectors), to find a passage that says it in other words
 //   text/    the passages themselves     cards/  the cards with their dates and relations     names/  every name -> card
@@ -12,7 +13,7 @@ import { cpus } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
-import { NAMES } from "./names.mjs";
+import { KINDS_IN, NAMES, NAMES_IN } from "./names.mjs";
 
 export const DIM = 96, WINDOW = 6, MIN_DF_VEC = 5, MAX_VOCAB_VEC = 60000;
 
@@ -54,9 +55,11 @@ const kernels = {
 if (!isMainThread) {
   parentPort.on("message", ({ id, kernel, data, lo, hi }) => parentPort.postMessage({ id, out: kernels[kernel](data, lo, hi) }));
 } else {
-  const { hash, nameKey, plain, skeleton, terms, words } = await import("../src/engine/text.js");
+  const { LANGS, PACKS } = await import("../src/engine/lang/index.js"), { hash, plain } = await import("../src/engine/text.js");
+  const asked = process.argv.indexOf("--lang"), LANG = asked > 0 ? process.argv[asked + 1] : "en", EN = LANG === "en"; if (!LANGS.includes(LANG)) throw new Error(`--lang is one of ${LANGS.join(", ")}`);
+  const { nameKey, skeleton, terms } = PACKS[LANG].text;
   const { writeCluster, writeTerms } = await import("../src/engine/codec.js");
-  const ASK = join(dirname(fileURLToPath(import.meta.url)), ".."), CACHE = join(ASK, ".cache"), OUT = join(ASK, "dist", "i");
+  const ASK = join(dirname(fileURLToPath(import.meta.url)), ".."), CACHE = join(ASK, ".cache", ...(EN ? [] : [LANG])), OUT = join(ASK, "dist", "i", ...(EN ? [] : [LANG]));
   const N_TERMS = 1024, N_NEAR = 1024, N_NAMES = 1024, PER_TEXT = 64, PER_CARD = 32, CAP = 6000;
   const t0 = Date.now(), log = (m) => console.log(`${((Date.now() - t0) / 1000).toFixed(1).padStart(6)}s  ${m}`);
   const shared = (T, n) => new T(new SharedArrayBuffer(n * T.BYTES_PER_ELEMENT));
@@ -81,7 +84,7 @@ if (!isMainThread) {
   const labelTerms = docs.map((d) => terms(d.l).map(idOf));
   for (let i = 0; i < N; i++) {
     const c = chunks[i], tf = new Map(), add = (list, w) => { for (const t of list) tf.set(t, (tf.get(t) ?? 0) + w); };
-    const b = terms(plain(c.t)).map(idOf), q = c.q ? terms(c.q).map(idOf) : [];
+    const b = terms(plain(c.s ?? c.t)).map(idOf), q = c.q ? terms(c.q).map(idOf) : [];
     add(b, 1); add(q, 2.2); add(labelTerms[c.d], c.k === "qa" ? 0.4 : c.k === "summary" ? 2.2 : 1.4); if (c.h && !c.q) add(terms(c.h).map(idOf), 1.2);
     for (const t of tf.keys()) df[t]++;
     for (const t of b) cf[t]++; for (const t of q) cf[t]++;
@@ -155,7 +158,7 @@ if (!isMainThread) {
   log("passages grouped");
 
   // ---- write
-  rmSync(OUT, { recursive: true, force: true });
+  for (const d of ["terms", "near", "text", "cards", "names"]) rmSync(join(OUT, d), { recursive: true, force: true }); // not the folders of the other languages
   let files = 0, bytes = 0; const put = (dir, n, data) => { writeFileSync(join(OUT, dir, n), data); files++; bytes += data.length; };
   for (const d of ["terms", "near", "text", "cards", "names"]) mkdirSync(join(OUT, d), { recursive: true });
 
@@ -184,26 +187,29 @@ if (!isMainThread) {
     const whole = [d.l, ...(d.n ?? [])];
     for (const [k, n] of whole.entries()) {
       const clean = n.replace(/\s*\([^)]*\)\s*/g, " ").trim(), key = nameKey(clean), full = (k ? 8 : 10) + pop;
-      file(key, i, full); const inside = /\(([^)]+)\)/.exec(n); if (inside && inside[1].length > 3 && !/\d/.test(inside[1])) file(nameKey(inside[1]), i, 6 + pop);
+      file(key, i, full); const inside = /\(([^)]+)\)/.exec(n); if (inside && inside[1].length > 3 && (EN || ["person", "work", "building", "polity"].includes(d.c)) && !/\d/.test(inside[1])) file(nameKey(inside[1]), i, 6 + pop);
       if (d.c === "question") continue;
       const sk = skeleton(key); if (sk) file(`~${sk}`, i, full - 4, key);
       const w = key.split(" ");
-      if (d.c === "person" && w.length > 1 && w.length < 12) { const ps = new Set(); for (let a = 0; a < w.length; a++) for (let b = a + 1; b <= w.length && b - a <= 3; b++) if (b - a < w.length) ps.add(w.slice(a, b).join(" ")); for (const p of ps) if (!/^(ibn|abu|abd|umm|bint|abi)$/.test(p) && !/(^| )(ibn|abu|bint|abi|abd|umm)$/.test(p)) file(p, i, (key.startsWith(p) || key.endsWith(p) ? 1 : 0) + pop - (k ? 1.5 : 0)); }
+      if (d.c === "person" && w.length > 1 && w.length < 12) { const ps = new Set(), part = EN ? /^(ibn|abu|bint|abi|abd|umm)$/ : /^(ibn|abu|bint|abi|abd|umm|ابن|ابو|عبد|ام|بنت|ال|الدين|دين|de|la)$/; for (let a = 0; a < w.length; a++) for (let b = a + 1; b <= w.length && b - a <= 3; b++) if (b - a < w.length) ps.add(w.slice(a, b).join(" ")); for (const p of ps) if (!part.test(p.split(" ").at(-1))) file(p, i, (key.startsWith(p) || key.endsWith(p) ? 1 : 0) + pop - (k ? 1.5 : 0)); }
+      if (!EN) { for (const re of KINDS_IN[LANG]) { const m = re.exec(key); if (m && m[1].length > 2) file(m[1], i, 2 + pop); } continue; }
       const m = /^(?:battle|siege|conquest|treaty|expedition|city|kingdom|sultanate|caliphate|great mosque|mosque|book|empire|dynasty) (?:of )?(.+)$/.exec(key); if (m) file(m[1], i, 1 + pop);
       const m2 = /^(.+) (?:caliphate|sultanate|empire|dynasty|emirate|mosque|madrasa)$/.exec(key); if (m2) file(m2[1], i, 2 + pop);
+      const m3 = d.c === "polity" && /^(\w{3,}id)s?(?: |$)/.exec(key); if (m3) { file(m3[1], i, 2 + pop); file(`${m3[1]} dynasty`, i, 5 + pop); } // "Jalayirids": the Jalayirid dynasty
     }
   });
   // the names readers use (tools/names.mjs)
-  { const at = new Map(docs.map((d, i) => [d.id, i])); for (const [id, list] of Object.entries(NAMES)) { if (!at.has(id)) throw new Error(`tools/names.mjs names ${id}, which is not in the corpus`); for (const n of list) file(nameKey(n), at.get(id), 40); } }
+  { const at = new Map(docs.map((d, i) => [d.id, i])); for (const [id, list] of Object.entries(EN ? NAMES : NAMES_IN[LANG])) { if (!at.has(id)) throw new Error(`tools/names.mjs names ${id}, which is not in the corpus`); for (const n of list) file(nameKey(n), at.get(id), 40, EN ? undefined : nameKey(n)); } }
   const nshards = Array.from({ length: N_NAMES }, () => ({}));
   for (const [k, m] of nameMap) nshards[hash(k) % N_NAMES][k] = [...m].sort((a, b) => b[1] - a[1] || a[0] - b[0]).slice(0, 6).map(([d, w]) => { const as = spelt.get(`${k}|${d}`); return [d, Math.round(w * 10) / 10, ...(as ? [as] : [])]; });
   docs.forEach((d, i) => { const k = `#${d.id}`; nshards[hash(k) % N_NAMES][k] = i; }); // a card by its id
   nshards.forEach((s, i) => put("names", `${i}.json`, JSON.stringify(s)));
   const first = new Int32Array(docs.length).fill(-1), last = new Int32Array(docs.length).fill(-1); for (let i = 0; i < N; i++) { const d = chunks[i].d; if (first[d] < 0) first[d] = i; last[d] = i; }
   for (let i = 0; i < docs.length; i += PER_CARD) put("cards", `${i / PER_CARD}.json`, JSON.stringify(docs.slice(i, i + PER_CARD).map(({ n, ...d }, k) => ({ ...d, a: first[i + k], b: last[i + k] }))));
-  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, commit: corpus.commit, passages: N, cards: corpus.cards, docs: docs.length, kinds: corpus.kinds, dim: DIM, scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
+  const texts = {}; for (const d of docs) if (d.a >= 0) texts[d.s] = (texts[d.s] ?? 0) + 1; // the cards of each site that have a text in this language
+  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: DIM, scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
   log(`${files} files, ${(bytes / 1e6).toFixed(0)} MB; ${nameMap.size} names`);
   // a look at what the vectors learned
-  for (const q of ["wife", "poem", "astronomy", "plague", "fasting"]) { const [t] = terms(q), k = vi[vocab.get(t)]; if (!(k >= 0)) continue; const s = []; let nk = 0; for (let d = 0; d < DIM; d++) nk += W[k * DIM + d] ** 2; for (let i = 0; i < Math.min(V, 20000); i++) { let x = 0, n = 0; for (let d = 0; d < DIM; d++) { x += W[k * DIM + d] * W[i * DIM + d]; n += W[i * DIM + d] ** 2; } s.push([x / Math.sqrt(n * nk), i]); } s.sort((a, b) => b[0] - a[0]); console.log(`  ${q}: ${s.slice(1, 9).map((x) => names[order[x[1]]]).join(", ")}`); }
+  for (const q of { en: ["wife", "poem", "astronomy", "plague", "fasting"], ar: ["زوجة", "الفلك", "الصيام"], ur: ["بیوی", "روزہ"], fr: ["épouse", "astronomie", "jeûne"], es: ["esposa", "astronomía", "ayuno"], tr: ["eşi", "astronomi", "oruç"], id: ["istri", "astronomi", "puasa"] }[LANG]) { const [t] = terms(q), k = vi[vocab.get(t)]; if (!(k >= 0)) continue; const s = []; let nk = 0; for (let d = 0; d < DIM; d++) nk += W[k * DIM + d] ** 2; for (let i = 0; i < Math.min(V, 20000); i++) { let x = 0, n = 0; for (let d = 0; d < DIM; d++) { x += W[k * DIM + d] * W[i * DIM + d]; n += W[i * DIM + d] ** 2; } s.push([x / Math.sqrt(n * nk), i]); } s.sort((a, b) => b[0] - a[0]); console.log(`  ${q}: ${s.slice(1, 9).map((x) => names[order[x[1]]]).join(", ")}`); }
   for (const w of pool) w.terminate();
 }

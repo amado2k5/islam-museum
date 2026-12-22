@@ -5,9 +5,10 @@ import { createHash } from "node:crypto";
 import { readFileSync, readdirSync, writeFileSync } from "node:fs";
 import { join, relative, resolve, sep } from "node:path";
 import { fileURLToPath } from "node:url";
-import { MANIFEST, RELEASE_FORMAT, RELEASE_ID, resolve as route } from "../src/route.js";
+import { MANIFEST, RELEASE_FORMAT, RELEASE_ID, TONGUES, resolve as route } from "../src/route.js";
 
-const NEEDED = ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "app.js", "style.css", "engine/engine.js", "i/index.json", "i/centres.bin"];
+const PAGE = /^(?:(?:[a-z]{2}\/)?index|404)\.html$/;
+const NEEDED = ["index.html", "404.html", "robots.txt", "sitemap.xml", "llms.txt", "app.js", "style.css", "engine/engine.js", "i/index.json", "i/centres.bin", ...TONGUES.flatMap((l) => [`${l}/index.html`, `text/${l}.js`, `engine/lang/${l}.js`, `i/${l}/index.json`, `i/${l}/centres.bin`])];
 export function describe(dir) {
   const files = readdirSync(dir, { recursive: true, withFileTypes: true }).filter((e) => !e.isDirectory()).map((e) => { if (!e.isFile()) throw new Error(`${e.name} is not a plain file`); return relative(dir, join(e.parentPath, e.name)).split(sep).join("/"); }).filter((p) => p !== MANIFEST).sort();
   const all = createHash("sha256"); let bytes = 0;
@@ -20,8 +21,8 @@ export function problems(dir) {
   if (m.format !== RELEASE_FORMAT || !RELEASE_ID.test(m.release ?? "")) list.push("the manifest is not one of this site's");
   if (m.digest !== d.digest) list.push("the files are not the ones the manifest describes");
   for (const n of NEEDED) if (!have.has(n)) list.push(`${n} is missing`);
-  for (const [p] of d.files) if (!/^(index|404)\.html$/.test(p) && route(`/r/${m.release}/${p}`).type !== "file") list.push(`${p}: the host would never serve this name`);
-  if (have.has("index.html")) { const page = readFileSync(join(dir, "index.html"), "utf8"); if (!page.includes(`/r/${m.release}/app.js`)) list.push("index.html names another release's files"); if (/<script(?![^>]*\bsrc=)|<style|\sstyle="|\son[a-z]+="/i.test(page)) list.push("index.html has an inline script or style, which the host's policy blocks"); }
+  for (const [p] of d.files) if (!PAGE.test(p) && route(`/r/${m.release}/${p}`).type !== "file") list.push(`${p}: the host would never serve this name`);
+  for (const p of [...have].filter((p) => PAGE.test(p) && p !== "404.html")) { const page = readFileSync(join(dir, p), "utf8"); if (!page.includes(`/r/${m.release}/app.js`)) list.push(`${p} names another release's files`); if (/<script(?![^>]*\bsrc=)|<style|\sstyle="|\son[a-z]+="/i.test(page)) list.push(`${p} has an inline script or style, which the host's policy blocks`); }
   return { manifest: m, list };
 }
 if (process.argv[1] && fileURLToPath(import.meta.url) === resolve(process.argv[1])) {

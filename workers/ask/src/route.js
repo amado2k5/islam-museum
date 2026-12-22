@@ -2,7 +2,7 @@
 //
 // In the environment's bucket, under ask/ and nowhere else:
 //   ask/channel.json                     the pointer: which release is live, and the one before it
-//   ask/r/<release>/index.html, 404.html, robots.txt, sitemap.xml, llms.txt
+//   ask/r/<release>/index.html, ar/index.html ..., 404.html, robots.txt, sitemap.xml, llms.txt
 //   ask/r/<release>/app.js, engine/, i/  the page's own files and the index it searches
 //   ask/r/<release>/deploy-manifest.json every file with its size; uploaded last
 // A release folder is written once and never changed. Releasing and rolling back move only the pointer. The page names
@@ -16,10 +16,14 @@ export const RELEASE_FORMAT = "im.ask.release";
 export const RELEASE_ID = /^[0-9]{8}-[0-9a-f]{11}$/;
 export const releaseKey = (release, path) => `${PREFIX}r/${release}/${path}`;
 
-const PAGES = { "/": "index.html", "/robots.txt": "robots.txt", "/sitemap.xml": "sitemap.xml", "/llms.txt": "llms.txt" };
-/** { type: "page", path } of the live release, { type: "file", key } of a named release, or channel, mcp, missing. */
+/** The page in the other six languages; English is the front page. */
+export const TONGUES = ["ar", "ur", "fr", "es", "tr", "id"];
+const PAGES = { "/": "index.html", ...Object.fromEntries(TONGUES.map((l) => [`/${l}/`, `${l}/index.html`])), "/robots.txt": "robots.txt", "/sitemap.xml": "sitemap.xml", "/llms.txt": "llms.txt" };
+/** { type: "page", path } of the live release, { type: "move", to } for a language without its slash, { type: "file", key } of a named release, or channel, mcp, missing. */
 export function resolve(pathname) {
   if (Object.hasOwn(PAGES, pathname)) return { type: "page", path: PAGES[pathname] };
+  if (TONGUES.includes(pathname.slice(1))) return { type: "move", to: `${pathname}/` };
+  if (pathname === "/en" || pathname === "/en/") return { type: "move", to: "/" };
   if (pathname === "/_channel") return { type: "channel" };
   if (pathname === "/mcp" || pathname === "/mcp/") return { type: "mcp" };
   const m = /^\/r\/([^/]+)\/([A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*\.[a-z0-9]+)$/.exec(pathname);

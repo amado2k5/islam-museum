@@ -1,8 +1,9 @@
 // How text becomes terms. The index builder (tools/) and the visitor's browser run this same file, so a word typed in
-// a question always meets the word as it was indexed. No imports and no data files: plain rules only.
+// a question always meets the word as it was indexed. No imports and no data files: plain rules only. The functions
+// exported one by one are the English ones; textOf() at the end makes the same set for another language (lang/).
 
 /** Spellings people type, folded to the spelling the museum uses. Whole words, after normalising. */
-const VARIANTS = {
+export const VARIANTS = {
   koran: "quran", quraan: "quran", coran: "quran", quranic: "quran", koranic: "quran",
   mohammed: "muhammad", mohammad: "muhammad", muhammed: "muhammad", mohamed: "muhammad", mohamad: "muhammad", muhamad: "muhammad", mahomet: "muhammad",
   moslem: "muslim", moslems: "muslims", mussulman: "muslim",
@@ -138,3 +139,37 @@ export function sentences(s) {
   if (cur.trim()) out.push(cur.trim());
   return out;
 }
+
+const FIRST = /[\ufdfa\ufdfb\ufdfd]|[\u2066-\u2069\u200e\u200f]/g;
+/** Lower case Latin letters and digits, whatever the accents. `before` handles what the language ties to a word with an apostrophe. */
+export const latin = (before) => (s) => before(String(s ?? "").replace(FIRST, " ").replace(/İ/g, "I").replace(/[’‘`ʿʾʼʻ´]/g, "'"))
+  .normalize("NFKD").replace(/[\u0300-\u036f]/g, "").toLowerCase().replace(/'/g, "").replace(/ı/g, "i").replace(/ß/g, "ss").replace(/æ/g, "ae").replace(/œ/g, "oe").replace(/ø/g, "o").replace(/đ/g, "d").replace(/ł/g, "l").replace(/[^a-z0-9]+/g, " ").trim();
+/** Arabic script without its vowel signs, one letter for the spellings people mix, plain digits. `map` is the language's own. */
+export const arabic = (map) => (s) => map(String(s ?? "").replace(FIRST, " ").normalize("NFKC").replace(/[\u0610-\u061a\u064b-\u065f\u0670\u06d6-\u06ed\u0640\u200c\u200d]/g, ""))
+  .replace(/[أإآٱ]/g, "ا").replace(/ؤ/g, "و").replace(/ء/g, "").replace(/[٠-٩]/g, (d) => d.charCodeAt(0) - 0x660).replace(/[۰-۹]/g, (d) => d.charCodeAt(0) - 0x6f0)
+  .normalize("NFKD").replace(/[\u0300-\u036f\u0653-\u0655]/g, "").toLowerCase().replace(/['’‘`ʿʾʼʻ´]/g, "").replace(/[^a-z0-9\u0621-\u064a\u066e-\u06d3]+/g, " ").trim();
+
+/** The functions above for another language. `bare` takes the article off a word of a name; `alts` gives the other forms the
+ *  first word of a name may stand for in a question (a preposition written onto it, a case ending). */
+export function textOf({ normalize, variants = {}, stop, stem, articles = "", bare = (w) => w, alts = () => [], closing = false, starts, abbr, skeleton = () => "" }) {
+  const V = new Map(Object.entries(variants)), kept = new Map();
+  const words = (s) => { const n = normalize(s); return n ? n.split(" ").map((w) => V.get(w) ?? w).map((w) => (closing && w.length > 4 && w.endsWith("ah") ? w.slice(0, -1) : w)) : []; };
+  const STOP = new Set(words(stop)), OFF = new Set(words(articles)), core = (w) => (STOP.has(w) ? w : bare(w));
+  const st = (w) => { if (w.length < 3 || /\d/.test(w)) return w; let k = kept.get(w); if (k === undefined) { if (kept.size > 400000) kept.clear(); kept.set(w, (k = stem(w))); } return k; };
+  return {
+    normalize, words, STOP, stem: st, alts, core, skeleton,
+    terms: (s) => words(s).filter((w) => !STOP.has(w) && (w.length > 1 || /\d/.test(w))).map(st),
+    nameKey: (s) => words(s).filter((w) => !OFF.has(w)).map(core).join(" "),
+    sentences: (s) => cutAt(s, starts, abbr),
+  };
+}
+const cutAt = (s, starts, abbr) => {
+  const out = []; let cur = "";
+  for (const part of String(s).split(new RegExp(`(?<=[.!?؟۔]["”’»)\\]\u2069]*)\\s+(?=["“‘«(\\[*\u2066¿¡]*${starts})|\\n+`, "u"))) {
+    if (!part) continue; cur = cur ? `${cur} ${part}` : part;
+    if ((cur.match(/\[\[/g) || []).length !== (cur.match(/\]\]/g) || []).length || abbr.test(cur)) continue;
+    out.push(cur.trim()); cur = "";
+  }
+  if (cur.trim()) out.push(cur.trim());
+  return out;
+};

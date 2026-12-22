@@ -1,13 +1,16 @@
 // Puts one release together:  npm --prefix ask run site [-- --release <id>]
-//   dist/release/index.html, 404.html, robots.txt, sitemap.xml, llms.txt   the pages of the host
-//   dist/release/app.js, style.css, engine/, fonts/, brand/                the page's own files
-//   dist/release/i/                                                        the index (moved here by tools/index.mjs' output)
+//   dist/release/index.html, ar/index.html, ur/ fr/ es/ tr/ id/            the page, once in each of the seven languages
+//   dist/release/404.html, robots.txt, sitemap.xml, llms.txt               the other pages of the host
+//   dist/release/app.js, style.css, text/, engine/, fonts/, brand/         the page's own files
+//   dist/release/i/, i/ar/ ...                                             the index in English and in the other languages
 // The page names its files by release (/r/<id>/...), and a release is never changed, so a browser may keep them.
 import { createHash } from "node:crypto";
-import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { cpSync, existsSync, linkSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
 import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
+import { LANGS, RTL } from "../src/engine/lang/list.js";
+import { TEXT } from "../src/ui/text/index.js";
 
 const ASK = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : undefined; };
@@ -20,21 +23,39 @@ export function releaseId({ index = join(ASK, "dist", "i"), cwd = ASK } = {}) {
   return `${execFileSync("git", ["log", "-1", "--format=%cd", "--date=format:%Y%m%d"], { cwd, encoding: "utf8" }).trim()}-${all.digest("hex").slice(0, 11)}`;
 }
 
-export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
-  const ix = JSON.parse(readFileSync(join(index, "index.json"), "utf8")), n = (x) => x.toLocaleString("en-US"), ui = join(ASK, "src", "ui");
-  rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
-  for (const f of ["app.js", "theme.js", "examples.js", "honour.js", "style.css", "brand", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
-  cpSync(join(ASK, "src", "engine"), join(out, "engine"), { recursive: true });
-  const figures = `It searches ${n(ix.passages)} passages from ${n(ix.cards.m)} museum cards, ${n(ix.cards.u)} university pages, ${n(ix.cards.s)} school pages and ${n(ix.cards.t)} pages of the Theory of Islam.`;
-  const page = readFileSync(join(ui, "index.html"), "utf8").replaceAll("{{base}}", `/r/${release}/`).replace("{{figures}}", figures);
-  if (page.includes("{{")) throw new Error("index.html has a placeholder nobody filled");
-  writeFileSync(join(out, "index.html"), page);
-  writeFileSync(join(out, "404.html"), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>Not found</title><link rel="stylesheet" href="/r/${release}/style.css"><main class="more"><h1>This page is not here</h1><p><a href="/">Ask a question instead</a></p></main></html>\n`);
-  writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9"><url><loc>https://ask.islam.museum/</loc></url></urlset>\n`);
-  // everything is open, to search engines and to AI crawlers by name (founder's instruction, 21 December 2026)
-  writeFileSync(join(out, "robots.txt"), `${["*", ...CRAWLERS].map((b) => `User-agent: ${b}`).join("\n")}\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\nSitemap: https://ask.islam.museum/sitemap.xml\n`);
-  writeFileSync(join(out, "llms.txt"), `# Ask islam.museum\n\n> Answers questions in English with passages from islam.museum, university.islam.museum, school.islam.museum and theory.islam.museum, each with its page and sources. It finds passages and runs no AI model.\n\n${figures}\n\n- MCP server (Streamable HTTP, no sign-in): https://ask.islam.museum/mcp\n- Tools: ask_islam_museum (a question), read_card (a card by its id)\n- Prose CC BY-SA 4.0, data CC0. Written with the help of AI from cited sources; most pages have not been read by a scholar. It gives no religious rulings.\n`);
-  if (link) symlinkSync(index, join(out, "i")); else cpSync(index, join(out, "i"), { recursive: true });
-  return { out, release, figures };
+const HOST = "https://ask.islam.museum", NATIVE = { ar: "العربية", en: "English", ur: "اردو", fr: "Français", es: "Español", tr: "Türkçe", id: "Bahasa Indonesia" };
+const pathOf = (l) => (l === "en" ? "/" : `/${l}/`), dirOf = (l) => (RTL.includes(l) ? "rtl" : "ltr");
+const alternates = [...LANGS.map((l) => [l, l]), ["x-default", "en"]].map(([tag, l]) => `<link rel="alternate" hreflang="${tag}" href="${HOST}${pathOf(l)}">`).join("\n");
+/** The page in one language: every {{name}} of index.html is a text of src/ui/text/<lang>.js or is worked out here. */
+export function pageOf(template, lang, { release, figures }) {
+  const t = TEXT[lang], li = (list, l) => list.map((x) => `<li${l ? ` lang="${l}" dir="${dirOf(l)}"` : ""}>${x}</li>`).join("");
+  const values = { ...Object.fromEntries(Object.entries(t).filter(([, v]) => typeof v === "string")), lang, dir: dirOf(lang), path: pathOf(lang), alternates, base: `/r/${release}/`, figures,
+    font: RTL.includes(lang) ? "noto-naskh-arabic-600.woff2" : "source-serif-4-600.woff2", noscript: t.noscript.replace("{browse}", `https://islam.museum/${lang}/browse/`),
+    tongues: LANGS.map((l) => `<a href="${pathOf(l)}" hreflang="${l}" lang="${l}" dir="${dirOf(l)}"${l === lang ? ' aria-current="page"' : ""}>${NATIVE[l]}</a>`).join(""),
+    tries: li(t.tries), m_tries: li(t.m_tries), th: t.th.map((x) => `<th scope="col">${x}</th>`).join(""), lang_en: t.langs.en, lang_ar: t.langs.ar, lang_rest: t.langs.rest,
+    ...Object.fromEntries(["claude", "chatgpt", "gemini", "devin"].map((a) => [`copyfor_${a}`, t.copyfor.replace("{x}", { claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", devin: "Devin" }[a])])) };
+  return template.replace(/\{\{([a-z0-9_]+)\}\}/g, (_, k) => { if (values[k] === undefined) throw new Error(`index.html asks for {{${k}}}, which ${lang}.js does not have`); return values[k]; });
 }
-if (process.argv[1] === fileURLToPath(import.meta.url)) { if (!existsSync(join(ASK, "dist", "i", "index.json"))) throw new Error("run the corpus and index steps first"); const r = buildSite({ release: arg("release") ?? releaseId() }); console.log(`${r.release} in ${r.out}\n${r.figures}`); }
+/** How much is searched in a language: only cards with a text in it are counted. */
+const figuresOf = (ix, lang) => { const n = (x) => (x ?? 0).toLocaleString({ ar: "en-US", ur: "en-US", en: "en-US" }[lang] ?? lang), c = ix.texts; return TEXT[lang].figures({ p: n(ix.passages), m: n(c.m), u: n(c.u), s: n(c.s), t: n(c.t) }); };
+/** The index is large and never changed once made: the release holds the same files under a second name, not a copy. */
+const share = (from, to) => { mkdirSync(to, { recursive: true }); for (const e of readdirSync(from, { withFileTypes: true })) { const a = join(from, e.name), b = join(to, e.name); if (e.isDirectory()) share(a, b); else try { linkSync(a, b); } catch { cpSync(a, b); } } };
+
+export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
+  const ui = join(ASK, "src", "ui"), template = readFileSync(join(ui, "index.html"), "utf8"), figures = {};
+  rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
+  for (const f of ["app.js", "theme.js", "honour.js", "style.css", "text", "brand", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });
+  cpSync(join(ASK, "src", "engine"), join(out, "engine"), { recursive: true });
+  for (const l of LANGS) {
+    figures[l] = figuresOf(JSON.parse(readFileSync(join(index, ...(l === "en" ? [] : [l]), "index.json"), "utf8")), l);
+    const dir = l === "en" ? out : join(out, l); mkdirSync(dir, { recursive: true }); writeFileSync(join(dir, "index.html"), pageOf(template, l, { release, figures: figures[l] }));
+  }
+  writeFileSync(join(out, "404.html"), `<!doctype html><html lang="en"><meta charset="utf-8"><meta name="viewport" content="width=device-width"><title>404 | Ask islam.museum</title><link rel="stylesheet" href="/r/${release}/style.css"><main class="more">${["en", ...LANGS.filter((l) => l !== "en")].map((l, i) => `<div lang="${l}" dir="${dirOf(l)}"><${i ? "h2" : "h1"}>${TEXT[l].nf}</${i ? "h2" : "h1"}><p><a href="${pathOf(l)}">${TEXT[l].nfgo}</a></p></div>`).join("")}</main></html>\n`);
+  writeFileSync(join(out, "sitemap.xml"), `<?xml version="1.0" encoding="UTF-8"?>\n<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9" xmlns:xhtml="http://www.w3.org/1999/xhtml">${LANGS.map((l) => `<url><loc>${HOST}${pathOf(l)}</loc>${LANGS.map((x) => `<xhtml:link rel="alternate" hreflang="${x}" href="${HOST}${pathOf(x)}"/>`).join("")}</url>`).join("")}</urlset>\n`);
+  // everything is open, to search engines and to AI crawlers by name (founder's instruction, 21 December 2026)
+  writeFileSync(join(out, "robots.txt"), `${["*", ...CRAWLERS].map((b) => `User-agent: ${b}`).join("\n")}\nAllow: /\nContent-Signal: ai-train=yes, search=yes, ai-input=yes\n\nSitemap: ${HOST}/sitemap.xml\n`);
+  writeFileSync(join(out, "llms.txt"), `# Ask islam.museum\n\n> Answers questions in Arabic, English, Urdu, French, Spanish, Turkish and Indonesian with passages from islam.museum, university.islam.museum, school.islam.museum and theory.islam.museum, each with its page and sources. It finds passages and runs no AI model.\n\n${LANGS.map((l) => `- [${NATIVE[l]}](${HOST}${pathOf(l)}): ${figures[l]}`).join("\n")}\n\n- MCP server (Streamable HTTP, no sign-in): ${HOST}/mcp\n- Tools: ask_islam_museum (a question in any of the seven languages), read_card (a card by its id)\n- Prose CC BY-SA 4.0, data CC0. Written with the help of AI from cited sources; most pages have not been read by a scholar. It gives no religious rulings.\n`);
+  if (link) symlinkSync(index, join(out, "i")); else share(index, join(out, "i"));
+  return { out, release, figures: Object.values(figures).join("\n") };
+}
+if (process.argv[1] === fileURLToPath(import.meta.url)) { if (!existsSync(join(ASK, "dist", "i", "index.json"))) throw new Error("run the corpus and index steps first"); const r = buildSite({ release: arg("release") ?? releaseId() }); writeFileSync(join(ASK, "dist", "release.id"), r.release); console.log(`${r.release} in ${r.out}\n${r.figures}`); }

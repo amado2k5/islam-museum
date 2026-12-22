@@ -3,12 +3,13 @@
 Decision: [ADR 0004](../adr/0004-ask-islam-museum.md). Proposal: [`ask-proposal.md`](../delegation/ask-proposal.md).
 The open models built from the same text: [114](114-open-islam-models.md).
 
-It answers from four sites: `islam.museum`, `university.islam.museum`, `school.islam.museum` and `theory.islam.museum`. The page is in English; the banner that leads to it is in seven languages.
+It answers from four sites: `islam.museum`, `university.islam.museum`, `school.islam.museum` and `theory.islam.museum`. The page, the questions and the answers are in the museum's seven languages (section 1a).
 
 | Part | Where |
 |---|---|
 | Engine: question, names, search, ranking, chains | `ask/src/engine/` (plain JavaScript, the same file in the browser and in the Worker) |
-| Page | `ask/src/ui/` |
+| Page | `ask/src/ui/`: one template (`index.html`), its words in `text/<lang>.js` |
+| What is particular to a language | `ask/src/engine/lang/<lang>.js` |
 | Gathering the text, building the index, tests by question | `ask/tools/`, `ask/eval/` |
 | Host and MCP server | `workers/ask/` (Worker; files in R2 under `ask/`) |
 | Workflows | `.github/workflows/ask-build.yml`, `ask-deploy.yml` |
@@ -48,7 +49,38 @@ Rules that keep it honest:
 
 It cannot say who ruled at a given moment, because reigns are not recorded as dates on the relation. That, missing burial places and missing parents are the commonest reasons a chain stops.
 
-### Size, 21 December 2026
+## 1a. Seven languages (22 December 2026)
+
+A question is answered in the language it is written in, whichever page it is asked on. No text is translated when someone asks: the answer is the museum's own text in that language.
+
+| Part | How |
+|---|---|
+| Pages | `/` is English; `/ar/`, `/ur/`, `/fr/`, `/es/`, `/tr/`, `/id/` are the same page in the other six, right to left for Arabic and Urdu. Links between them keep the question |
+| Which language | `lang/list.js` counts the common words of each language. When they do not say ("Saladin"), the page's own language is used |
+| Reading the question | English keeps its own rules (`intent.js`, `chain.js`). The other six use phrase lists for question words, relations and verbs (`lang/make.js` and one file per language), and `resolve.js` follows the relations and dates from the name outwards. If one word stays unexplained, no recorded fact is claimed |
+| Text | `tools/corpus.mjs --lang <l>` gathers the museum, university and theory texts of that language; `tools/headings.mjs` knows the headings the pages use |
+| Index | one for each language: `i/` for English, `i/<lang>/` for the others |
+| Names readers use | `tools/names.mjs`: `NAMES` for English, `NAMES_IN` for the others |
+| Honorifics | `ui/honour.js`, after Muhammad's title alone, in each language |
+| MCP | both tools take an optional `language`; without it the question decides (`read_card`: English) |
+
+What each language has, counted in the index of 22 December 2026:
+
+| | Museum cards with a text | University pages | School pages | Theory pages | Passages |
+|---|---|---|---|---|---|
+| Arabic | 61,591 | 2,066 | none | 90 | 251,723 |
+| English | 68,403 | 4,732 | 1,870 | 90 | 382,532 |
+| Urdu | 65,887 | 643 | none | 90 | 237,102 |
+| French | 69,604 | 48 | none | 90 | 215,608 |
+| Spanish | 69,418 | 48 | none | 90 | 211,575 |
+| Turkish | 65,330 | 48 | none | 90 | 196,245 |
+| Indonesian | 64,353 | 48 | none | 90 | 201,804 |
+
+Where a card has no text in the language asked in, the page says so and shows its English text. Under each answer in the other six, a button looks up the same subject in the English pages, because the school and most of the university exist only there.
+
+Tests: `ask/test/questions.mjs` holds 29 questions in each of the six languages, `ask/test/index.test.mjs` asks them of the built index and also asks the 18 examples of each page, and `ask/test/page.test.mjs` checks that no text is missing in any language. On 22 December 2026 all 29 were answered as expected in each of the six. The questions and the phrase lists were written by the same AI agent, so this shows that the parts work together and is no measure of quality. No speaker of the six languages has checked the page's words yet.
+
+### Size of the English index, 21 December 2026
 
 | | |
 |---|---|
@@ -63,7 +95,8 @@ It cannot say who ruled at a given moment, because reigns are not recorded as da
 ```
 npm run graph && npm ci --prefix university && npm ci --prefix school
 git clone --depth 1 https://github.com/amado2k5/islam-museum-theory ask/.cache/theory   # or set THEORY_DIR
-npm --prefix ask run build      # corpus, index, release folder
+npm --prefix ask run build      # corpus and index in seven languages, release folder
+node ask/tools/all.mjs index tr ur   # one step for some languages only
 npm --prefix ask run serve      # http://localhost:4871/, MCP at /mcp, through the real Worker code
 npm --prefix ask test && node --test workers/ask/test/*.test.mjs
 npm --prefix ask run eval -- -v
@@ -103,7 +136,7 @@ Each answer, and the foot of the page, links to a new issue on github.com/amado2
 ## 4. What it costs
 
 - **AI: nothing.** No model is called.
-- **A release** is about 12,000 R2 writes, about 5 cents at $4.50 a million once the free million of the month is used.
+- **A release** in seven languages is about 66,000 R2 writes and 1.8 GB, about 30 cents at $4.50 a million once the free million of the month is used. In English alone it was about 12,000. Old releases stay in the bucket until the founder has them removed; each adds about 3 cents a month of storage.
 - **A question** in a browser is about 70 requests to the Worker, and as many R2 reads at most; pieces already in Cloudflare's cache or the browser are not read again. R2's first 10 million reads a month are free. Worker requests count toward the account's plan.
 - **MCP** needs the paid Workers plan: one question reads more objects than the free plan lets one request read. The ceiling is 300 requests a minute at each Cloudflare location (`wrangler.production.toml`).
 
@@ -159,7 +192,8 @@ An assistant that reaches Ask through MCP writes with its own model, paid for by
 
 ## 8. Known limits
 
-- English only.
+- Outside English it follows fewer kinds of question: relations, dates and marriages, and not the counting of years between two events or the comparing of lives.
+- Much of the text in Urdu, French, Spanish, Turkish and Indonesian is machine translation, and it is no better than that.
 - It joins facts only along a chain of recorded relations. "How did A influence B" gets the pages about each, not an argument.
 - It is as good as the cards: a missing teacher, parent or burial place cannot be answered.
 - A question about a detail nobody recorded can still bring back pages on the people it names. It then says that no page answers all of it.

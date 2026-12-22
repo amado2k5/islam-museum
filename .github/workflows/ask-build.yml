@@ -1,7 +1,8 @@
 name: Build Ask
 
 # Builds ask.islam.museum: compiles the museum's graph, gathers the text of the museum, the university, the school and
-# the Theory of Islam (a repository of its own), builds the index, asks it the test questions, and keeps the pack as one artifact, ask-release. It publishes nothing
+# the Theory of Islam (a repository of its own), builds the index once in each of the museum's seven languages, asks
+# the test questions in all of them, and keeps the pack as one artifact, ask-release. It publishes nothing
 # and needs no secret. Started by hand, when the answers should follow what the four sites have added.
 #
 # On a pull request that touches ask/ or workers/ask/ it runs only the tests that need no index.
@@ -44,7 +45,7 @@ jobs:
     if: github.event_name == 'workflow_dispatch'
     needs: test
     runs-on: ubuntu-latest
-    timeout-minutes: 90
+    timeout-minutes: 180
     steps:
       - uses: actions/checkout@v7
         with:
@@ -81,8 +82,7 @@ jobs:
       - name: Pack
         run: |
           set -euo pipefail
-          id=$(node -e 'import("./ask/tools/site.mjs").then((m) => console.log(m.releaseId()))')
-          node workers/ask/tools/pack.mjs ask/dist/release --release "$id" | tee -a "$GITHUB_STEP_SUMMARY"
+          node workers/ask/tools/pack.mjs ask/dist/release --release "$(cat ask/dist/release.id)" | tee -a "$GITHUB_STEP_SUMMARY"
           echo "To publish it, start \"Deploy Ask\" with build_run_id **$GITHUB_RUN_ID**." >> "$GITHUB_STEP_SUMMARY"
       - name: Keep the pack for the deploy
         if: github.ref == 'refs/heads/main'

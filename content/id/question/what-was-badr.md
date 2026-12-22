@@ -7,4 +7,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Ringkasan
-Badr al-Kubra, 17 Ramadan 2 AH / 624 M, pertempuran penentu pertama Islam; di dalamnya, 313 Muslim dikalahkan oleh seribu orang dari Quraisy, dan para pemimpin politeisme tewas. {cite:wikidata}
+Badr al-Kubra, 17 Ramadan 2 AH / 624 M, pertempuran penentu pertama Islam; di dalamnya, 313 Muslim meraih kemenangan atas seribu orang Quraisy, dan para pemuka kaum musyrik tewas. {cite:wikidata}

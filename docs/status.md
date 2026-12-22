@@ -414,8 +414,9 @@ Devin's schema needs arrive as `docs/requests/devin-*.md`. Unresolved references
 - **School** (`school.islam.museum`, code in `school/`): live; 60 courses, 1,920 lessons in English, menus in seven
   languages; no human approval recorded in `school/reviews/approvals.yaml`.
 - **Ask islam.museum** (`ask.islam.museum`, code in `ask/` and `workers/ask/`): live since 22 December 2026.
-  Answers English questions from the museum, the university, the school and the Theory of Islam with no AI model; MCP
-  server included; the landing-page banner is on in `main` and shows from the next website deploy. Runbook and test results:
+  Answers questions from the museum, the university, the school and the Theory of Islam with no AI model; MCP server
+  included. In English on the live host; in all seven languages from the next Ask deploy, which must come before the next
+  website deploy, because the landing-page banner then leads to Ask in the reader's language. Runbook and test results:
   `docs/engineering/113-ask-islam-museum.md`. Open models from the same text, the first one published 22 December 2026:
   `docs/engineering/114-open-islam-models.md`.
 - **Open work**, ranked, with what testing the three sites found: `docs/engineering/110-open-work-register.md`.

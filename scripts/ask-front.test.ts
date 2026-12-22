@@ -7,13 +7,15 @@ import { join } from "node:path";
 import { parse } from "yaml";
 
 const read = (path: string) => readFileSync(join(import.meta.dirname, "..", path), "utf8").replace(/\r\n/g, "\n");
-const ENGLISH: Record<string, RegExp> = { ar: /بالإنجليزية/, en: /in English/i, ur: /انگریزی/, fr: /anglais/, es: /inglés/, tr: /İngilizce/, id: /Inggris/ };
+const SEVEN: Record<string, RegExp> = { ar: /سبع لغات/, en: /seven languages/, ur: /سات زبانوں/, fr: /sept langues/, es: /siete idiomas/, tr: /Yedi dilden/, id: /tujuh bahasa/ };
+const ENGLISH: Record<string, RegExp> = { ar: /بالإنجليزية فقط/, en: /in English only/, ur: /صرف انگریزی/, fr: /uniquement en anglais/, es: /solo en inglés/, tr: /yalnızca İngilizce/, id: /hanya tersedia dalam bahasa Inggris/ };
 const AI: Record<string, RegExp> = { ar: /الذكاء الاصطناعي/, en: /help of AI/, ur: /مصنوعی ذہانت/, fr: /IA/, es: /IA/, tr: /yapay zekâ/, id: /AI/ };
 const banner = read("site/src/components/AskFront.astro"), css = read("site/src/components/ask-front.css"), landing = read("site/src/components/Landing.astro");
 
 describe("the Ask banner on the landing page", () => {
   it("writes the address and the switch in one place, and stands right below the theory banner", () => {
     expect(read("site/src/lib/ask.ts")).toMatch(/^export const ASK_IS_LIVE = (true|false);$/m);
+    expect(banner).toContain("href={askIn(lang)} hreflang={lang}");
     expect(landing + banner.replace(/^\/\/.*$/gm, "")).not.toMatch(/ask\.islam\.museum/);
     expect(landing).toMatch(/\{THEORY_IS_LIVE && <TheoryFront lang=\{lang\} \/>\}\s*\{ASK_IS_LIVE && <AskFront lang=\{lang\} \/>\}/);
   });
@@ -24,11 +26,11 @@ describe("the Ask banner on the landing page", () => {
     expect(css).toContain("prefers-reduced-motion: reduce");
     expect(css).toContain('html[data-motion="reduce"]');
   });
-  it("says in all seven languages that it answers in English, how the pages were made, and that no ruling is given", () => {
+  it("says in all seven languages that it answers in all seven, what is in English only, how the pages were made, and that no ruling is given", () => {
     for (const lang of Object.keys(ENGLISH)) {
       const s = (parse(read(`i18n/${lang}.yaml`)) as Record<string, Record<string, string>>).ask_front!;
       expect(Object.keys(s).sort(), lang).toEqual(["eyebrow", "go", "lede", "note", "title"]);
-      expect(s.lede, lang).toMatch(ENGLISH[lang]!); expect(s.note, lang).toMatch(ENGLISH[lang]!); expect(s.note, lang).toMatch(AI[lang]!);
+      expect(s.lede, lang).toMatch(SEVEN[lang]!); expect(s.note, lang).toMatch(ENGLISH[lang]!); expect(s.note, lang).toMatch(AI[lang]!);
       expect(s.title, lang).toContain("islam.museum");
     }
   });

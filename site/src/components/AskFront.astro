@@ -6,7 +6,7 @@
 // The styles are written into the landing page only, and the strings are the `ask_front` block of i18n/<lang>.yaml.
 import css from "./ask-front.css?raw";
 import { ui, type Lang } from "../lib/i18n";
-import { ASK } from "../lib/ask";
+import { askIn } from "../lib/ask";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -15,7 +15,7 @@ const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replac
 ---
 <section class="akf" aria-labelledby="akf-t">
   <style is:inline set:html={min}></style>
-  <a class="akf-box" href={ASK} hreflang="en" rel="noopener">
+  <a class="akf-box" href={askIn(lang)} hreflang={lang} rel="noopener">
     <svg class="akf-scene" viewBox="0 0 1200 270" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
       <path d="M638 270V266A262 262 0 0 1 1162 266V270" fill="#1b5566"/><path d="M686 270V238A214 214 0 0 1 1114 238V270" fill="#226577"/><path d="M734 270V210A166 166 0 0 1 1066 210V270" fill="#2b7588"/>
       <g class="akf-lit"><g transform="rotate(-7 720 210)"><rect x="640" y="150" width="160" height="150" rx="12" fill="#e6d5b8"/><path d="M660 180h74M660 204h118M660 224h104" stroke="#0a2533" stroke-opacity=".5" stroke-width="7" stroke-linecap="round"/><path d="M660 250h58" stroke="#c5a059" stroke-width="7" stroke-linecap="round"/></g><g transform="rotate(7 1080 210)"><rect x="1000" y="150" width="160" height="150" rx="12" fill="#e6d5b8"/><path d="M1020 180h74M1020 204h118M1020 224h104" stroke="#0a2533" stroke-opacity=".5" stroke-width="7" stroke-linecap="round"/><path d="M1020 250h58" stroke="#c5a059" stroke-width="7" stroke-linecap="round"/></g><g transform="rotate(0 900 196)"><rect x="820" y="136" width="160" height="150" rx="12" fill="#fffaf0"/><path d="M840 166h74M840 190h118M840 210h104" stroke="#0a2533" stroke-opacity=".5" stroke-width="7" stroke-linecap="round"/><path d="M840 236h58" stroke="#c5a059" stroke-width="7" stroke-linecap="round"/></g></g>
