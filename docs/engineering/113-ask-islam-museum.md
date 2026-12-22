@@ -41,6 +41,9 @@ Rules that keep it honest:
 - A step needs one recorded answer. With none, or with several, the chain stops.
 - Every word of a name must belong to that name. A phrase with something left over is not guessed at.
 - When the chain stops, the steps found are shown under "What the records do say, step by step", and the result is never marked as an answer.
+- "He" or "she" in a second question is the one person the first answer names. If it names several, the second question is not answered.
+- "Sons" and "daughters" are the children whose own record gives a gender. Children without one are counted apart and said to be so.
+- Years before the common era are shown as BCE and counted across the two eras.
 - A date recorded as a span is not used for counting. "About" in a date is carried into the result.
 
 It cannot say who ruled at a given moment, because reigns are not recorded as dates on the relation. That, missing burial places and missing parents are the commonest reasons a chain stops.
@@ -77,6 +80,8 @@ node ask/tools/try.mjs ask/eval/gemini-50-chained.md   # any file, one question 
 4. The same for `production`. Look at `https://ask.islam.museum`.
 5. Tell an agent it is live: the banner's switch (`site/src/lib/ask.ts`) is set to true in a small pull request and appears with the next website deploy.
 
+Only the founder (the repository owner) can start Deploy Ask; an admin or an app is refused, also on a re-run. A release is named by the date and a fingerprint of its contents, so a rebuild that takes in new text from any of the four sites is a new release, and an unchanged one keeps its name.
+
 To go back: **Deploy Ask**, action `rollback`. Nothing is ever deleted from the bucket; old releases stay until the founder has them removed.
 
 The first release of each environment creates the Worker, the DNS record and the certificate, which can take some minutes. `ask.islam.museum` answers a GitHub error page before that, because of the DNS record `*.islam.museum`.
@@ -100,7 +105,9 @@ Each answer, and the foot of the page, links to a new issue on github.com/amado2
 
 ## 5. In an AI assistant
 
-The address is `https://ask.islam.museum/mcp`, with no sign-in. Read on 21 December 2026:
+The address is `https://ask.islam.museum/mcp`, with no sign-in. Each result says `answered`: true only when the museum answers the whole question. When it is false, whatever is returned is related reading, and the assistant is told to say so.
+
+Read on 21 December 2026:
 
 | Assistant | How a person adds it | Being listed for everyone |
 |---|---|---|

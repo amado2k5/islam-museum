@@ -7,7 +7,7 @@ import { urlOf } from "../../../ask/src/engine/engine.js";
 export const MODERN = ["2026-07-28"], LEGACY = ["2025-11-25", "2025-06-18", "2025-03-26"];
 export const SERVER = { name: "ask-islam-museum", title: "Ask islam.museum", version: "1.0.0", websiteUrl: "https://ask.islam.museum/" };
 export const INSTRUCTIONS = "Questions about Islam, its history, people, places, texts, arts and practice, answered with passages of islam.museum, its open university, its school and its Theory of Islam. Call ask_islam_museum with the question in English; call read_card to read a card in full. " +
-  "Give the reader the card's url with whatever you use, and name the sources listed under `cites`. If `found` is false, say the museum has no answer instead of filling the gap. " +
+  "Give the reader the card's url with whatever you use, and name the sources listed under `cites`. Look at `answered` first. When it is false the question was not answered: say so, and offer any `facts`, `steps` and `passages` only as related reading, never as the answer; when `found` is false too, the museum has nothing on it. Do not fill the gap yourself. " +
   "The pages were written with the help of AI from cited sources and most have not been read by a scholar; `draft` marks the ones still in draft. It gives no religious rulings: report the views and refer the reader to a qualified scholar. Text is CC BY-SA 4.0, data CC0.";
 
 const words = (s) => s.replace(/\[\[([^\]|]+)\|([^\]]*)\]\]/g, "$2");
@@ -17,15 +17,17 @@ const brief = ({ id, label, class: c, site, url, draft, course }) => ({ id, labe
 export const TOOLS = [
   {
     name: "ask_islam_museum", title: "Ask islam.museum",
-    description: "Use this when someone asks about Islam: a person, place, event, date, book, belief, practice, object or idea. Give the question in plain English. A question in several steps works when each step is on record (Where did the author of Sahih al-Bukhari die?). Returns recorded facts, the steps that led to them, and the passages that answer it best, each with its card, url and sources, and says so when the museum has no answer.",
+    description: "Use this when someone asks about Islam: a person, place, event, date, book, belief, practice, object or idea. Give the question in plain English. A question in several steps works when each step is on record (Where did the author of Sahih al-Bukhari die?). Returns `answered` (true only when the museum answers the whole question), recorded facts, the steps that led to them, and the closest passages, each with its card, url and sources.",
     inputSchema: { type: "object", properties: { question: { type: "string", minLength: 2, maxLength: 300, description: "One question in English, with full names (When did Saladin die?)." } }, required: ["question"], additionalProperties: false },
     async run({ question }, engine) {
       if (typeof question !== "string" || question.trim().length < 2 || question.length > 300) throw new Wrong("`question` must be a text of 2 to 300 characters.");
       const r = await engine.ask(question);
-      if (r.notes.includes("crisis")) return { found: false, message: "This reads like someone in danger of hurting themselves. Do not answer from the museum. Urge them to contact local emergency services or a helpline now (988 in the United States and Canada; findahelpline.com elsewhere)." };
+      if (r.notes.includes("crisis")) return { answered: false, found: false, message: "This reads like someone in danger of hurting themselves. Do not answer from the museum. Urge them to contact local emergency services or a helpline now (988 in the United States and Canada; findahelpline.com elsewhere)." };
+      // found: there is something to read. answered: it answers the question that was asked, all of it
+      const answered = r.found && !r.incomplete && ["high", "good"].includes(r.confidence);
       return {
-        question, found: r.found, confidence: r.confidence,
-        ...(r.confidence === "parts" ? { message: "No single page answers all of this. Each passage covers a part of it; do not present a link between them as the museum's own statement." } : r.found ? {} : { message: "The museum does not have an answer to this. The cards below are only the nearest it has." }),
+        question, answered, found: r.found, confidence: r.confidence,
+        ...(r.confidence === "parts" ? { message: "No single page answers all of this. Each passage covers a part of it; do not present a link between them as the museum's own statement." } : r.found && r.incomplete ? { message: r.facts.length ? "Only part of this question is answered: `facts` holds the part on record. Say which part is missing." : "The museum's records do not lead to the answer. The steps and passages are related to the question and do not answer it." } : r.found && !answered ? { message: "The passages are the closest the museum has. Read them before you say that they answer the question." } : r.found ? {} : { message: "The museum does not have an answer to this. The cards below are only the nearest it has." }),
         ...(r.notes.includes("ruling") ? { note: "This reports what the sources say. It is not a ruling." } : {}),
         ...(r.steps?.length ? { steps: r.steps.map((f) => ({ text: words(f.text), card: brief(f.card), names: linked(f.text) })) } : {}),
         facts: r.facts.map((f) => ({ text: words(f.text), card: brief(f.card), names: linked(f.text) })),
@@ -60,11 +62,19 @@ async function call(params, engine) {
   catch (e) { return { ok: { content: [{ type: "text", text: e instanceof Wrong ? e.message : "The index could not be read just now. Try again in a moment." }], isError: true } }; }
 }
 
+/** The body as text, or null once it is longer than `max` bytes: what comes after that is never read into memory. */
+async function bodyOf(request, max) {
+  if (Number(request.headers.get("content-length")) > max) { await request.body?.cancel().catch(() => {}); return null; }
+  const reader = request.body?.getReader(), parts = []; let size = 0;
+  try { for (let r; reader && !(r = await reader.read()).done;) { if ((size += r.value.byteLength) > max) { await reader.cancel().catch(() => {}); return null; } parts.push(r.value); } } catch { return ""; }
+  const all = new Uint8Array(size); let at = 0; for (const p of parts) { all.set(p, at); at += p.byteLength; } return new TextDecoder().decode(all);
+}
+
 /** Answers one MCP request: { status, body?, headers? }. */
 export async function handle(request, engine) {
   if (request.method !== "POST") return { status: 405, headers: { allow: "POST, OPTIONS" }, body: error(null, INVALID, "This is an MCP server: it accepts POST only, keeps no session and opens no stream. See https://ask.islam.museum/#connect") };
-  let text = ""; try { text = await request.text(); } catch { /* read as empty */ }
-  if (text.length > 20_000) return { status: 413, body: error(null, INVALID, "The request is too large.") };
+  const text = await bodyOf(request, 20_000);
+  if (text === null) return { status: 413, body: error(null, INVALID, "The request is too large.") };
   let msg; try { msg = JSON.parse(text); } catch { return { status: 400, body: error(null, PARSE, "The body is not JSON.") }; }
   if (!msg || typeof msg !== "object" || Array.isArray(msg) || msg.jsonrpc !== "2.0" || typeof msg.method !== "string") return { status: 400, body: error(msg?.id, INVALID, "Send one JSON-RPC 2.0 request per POST.") };
   if (msg.id === undefined || msg.id === null) return { status: 202 }; // a notification asks for nothing back

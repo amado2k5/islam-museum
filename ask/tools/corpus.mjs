@@ -116,7 +116,7 @@ for (const n of graph.nodes) {
   if (n.stub || NO_CARD.has(n.class)) continue;
   const f = facts.get(n.id);
   const deg = (id) => byId.get(id)?.degree ?? 0;
-  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id)), ...(k === "child_of" ? [{ male: "m", female: "f" }[byId.get(id).data?.gender] ?? ""] : [])])]]; }));
+  const fact = f && Object.fromEntries(Object.entries(f).map(([k, ids]) => { const u = [...new Set(ids)].sort((a, b) => deg(b) - deg(a) || a.localeCompare(b)); return [k, [u.length, u.slice(0, 24).map((id) => [byId.get(id).stub ? "" : id, label(byId.get(id)), ...(["child_of", "parent_of", "sibling_of"].includes(k) ? [{ male: "m", female: "f" }[byId.get(id).data?.gender] ?? ""] : [])])]]; }));
   const dates = {};
   for (const [k, v] of Object.entries({ born: n.data.born, died: n.data.died, start: n.data.date?.start ?? n.data.start ?? n.data.founded, end: n.data.date?.end ?? n.data.end ?? n.data.dissolved, built: n.data.built, made: n.data.made, composed: n.data.composed })) { const t = v && factDate(v); if (t) dates[k] = t; }
   const names = new Set();

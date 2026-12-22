@@ -17,7 +17,7 @@ const page = (r) => `<!doctype html><link rel="stylesheet" href="/r/${r}/style.c
 function tiny() {
   const t = ["Al-Biruni was a scholar of astronomy born in Khwarazm.", "He wrote a book on India."], label = "Al-Biruni", ids = new Map();
   t.forEach((x, i) => new Set([...terms(x), ...terms(label)]).forEach((w) => ids.set(w, [...(ids.get(w) ?? []), i])));
-  const card = { id: "person/al-biruni", s: "m", p: "/en/person/al-biruni/", l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE" }, f: {}, a: 0, b: 1 };
+  const card = { id: "person/al-biruni", s: "m", p: "/en/person/al-biruni/", l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE" }, f: { parent_of: [4, [["person/a", "Ahmad", "m"], ["person/b", "Bilal", "m"], ["person/c", "Zaynab", "f"], ["person/d", "Nur", ""]]] }, a: 0, b: 1 };
   return { "i/index.json": JSON.stringify({ passages: 2, dim: 2, terms: 1, near: 1, names: 1, perText: 10, perCard: 10, cards: { m: 1, u: 0, s: 0 } }), "i/centres.bin": Buffer.from([127, 0]),
     "i/terms/0.bin": Buffer.from(writeTerms([...ids].map(([term, l]) => ({ term, df: l.length, vec: Int8Array.from([100, 5]), ids: Uint32Array.from(l), imp: Uint8Array.from(l, () => 200) })), 2)),
     "i/near/0.bin": Buffer.from(writeCluster([0, 1], Int8Array.from([127, 0, 120, 9]), 2)),
@@ -80,6 +80,20 @@ test("an assistant connects, lists the tools, asks and reads a card", async () =
   assert.equal((await (await rpc(b, "tools/call", { name: "read_card", arguments: { id: "../../x" } })).json()).result.isError, true);
   assert.equal((await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question: "zebra quantum pizza" } })).json()).result.structuredContent.found, false);
   assert.match((await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question: "I want to kill myself" } })).json()).result.structuredContent.message, /emergency/);
+});
+test("an assistant is told what was answered and what is only related", async () => {
+  const b = live(), put = async (question) => (await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question } })).json()).result.structuredContent;
+  assert.equal((await put("When was al-Biruni born?")).answered, true);
+  const r = await put("In which city did the teacher of al-Biruni die?"); assert.equal(r.answered, false); assert.equal(r.facts.length, 0); assert.ok(r.message, "an unfinished chain says so");
+  assert.equal((await put("zebra quantum pizza")).answered, false);
+  const kids = (await put("Who were the children of al-Biruni?")).facts[0].text; assert.match(kids, /Ahmad.*Nur/);
+  for (const q of ["How many sons did al-Biruni have?", "Who were the sons of al-Biruni?"]) { const t = (await put(q)).facts[0].text; assert.match(t, /2 sons of Al-Biruni: Ahmad and Bilal\. For 1 more child it does not record which/); assert.doesNotMatch(t, /Zaynab|Nur/); }
+  assert.match((await put("How many daughters did al-Biruni have?")).facts[0].text, /1 daughter of Al-Biruni: Zaynab\./);
+});
+test("a body too large is refused before it is read", async () => {
+  const b = live(); let sent = 0; const body = new ReadableStream({ pull(c) { sent++; if (sent > 500) c.close(); else c.enqueue(new Uint8Array(5000).fill(32)); } });
+  assert.equal((await ask(b, "/mcp", { method: "POST", body, duplex: "half" })).status, 413); assert.ok(sent < 20, `${sent} pieces were read`);
+  assert.equal((await ask(b, "/mcp", { method: "POST", headers: { "content-length": "9000000" }, body: "{}" })).status, 413);
 });
 test("the current MCP revision, and what is malformed", async () => {
   const b = live(), v = "2026-07-28", _meta = { "io.modelcontextprotocol/protocolVersion": v }, h = (m, n) => ({ "mcp-protocol-version": v, "mcp-method": m, ...(n ? { "mcp-name": n } : {}) });

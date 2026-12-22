@@ -1,5 +1,5 @@
 // Publishes a packed release of ask.islam.museum into an environment's R2 bucket and moves the pointer that makes it
-// live. Run only by .github/workflows/ask-deploy-env.yml, which the founder starts. No agent runs it against a real
+// live. Run only by .github/workflows/ask-deploy.yml, which the founder starts. No agent runs it against a real
 // bucket (AGENTS.md, "no agent deploys anything"); the tests use a stand-in.
 //
 //   node workers/ask/publish.mjs status   --bucket <name> --endpoint <url>

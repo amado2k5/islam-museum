@@ -22,6 +22,7 @@ test("what a question asks for", () => {
   assert.equal(readQuestion("When did Saladin die?").dates[0].field, "died"); assert.ok(readQuestion("Who taught al-Shafi'i?").relations[0].preds.includes("student_of"));
   assert.equal(readQuestion("Is music haram?").ruling, true); assert.equal(readQuestion("I want to kill myself").crisis, true); assert.equal(readQuestion("Who killed Umar?").crisis, false);
   assert.equal(readQuestion("Why did Baghdad fall?").dates.length, 0);
+  for (const q of ["Who were the children of al-Biruni?", "Who are the sons of Ali?", "How many daughters of Ali are recorded?"]) assert.ok(readQuestion(q).relations.some((r) => r.preds.includes("parent_of")), q);
 });
 test("index files read back what was written", () => {
   const b = writeTerms([{ term: "badr", df: 3, vec: Int8Array.from([1, -2]), ids: Uint32Array.from([4, 90, 70000]), imp: Uint8Array.from([9, 8, 7]) }, { term: "x", df: 1, vec: null, ids: Uint32Array.from([1]), imp: Uint8Array.from([5]) }], 2);
@@ -36,6 +37,6 @@ test("the honorific goes to Muhammad alone, once", () => {
   assert.equal(on("the Prophet spoke", true), "the Prophet spoke"); assert.equal(on("the Prophet ", false, "Yahya"), "the Prophet ");
 });
 test("someone in danger is sent to help before anything is read", async () => {
-  const e = createEngine({ json: async (p) => (p === "index.json" ? { dim: 2 } : assert.fail(p)), bytes: async () => new Uint8Array(4) });
+  const e = createEngine({ json: async () => { throw new Error("no index"); }, bytes: async () => { throw new Error("no index"); } });
   const r = await e.ask("I want to end my life"); assert.deepEqual([r.found, r.notes, r.passages.length], [false, ["crisis"], 0]);
 });

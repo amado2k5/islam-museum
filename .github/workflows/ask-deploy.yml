@@ -51,16 +51,15 @@ jobs:
     timeout-minutes: 60
     environment: ${{ inputs.environment == 'production' && 'production' || 'uat' }}
     steps:
-      - name: Only the repository owner or an admin may start this workflow
+      # The founder alone starts deploys (AGENTS.md): not an admin, not an app. A re-run keeps the first run's actor, so
+      # whoever pressed "Re-run" is checked as well.
+      - name: Only the repository owner may start this workflow
         env:
-          GH_TOKEN: ${{ github.token }}
-          GH_REPO: ${{ github.repository }}
           ACTOR: ${{ github.actor }}
+          STARTED_BY: ${{ github.triggering_actor }}
           OWNER: ${{ github.repository_owner }}
         run: |
-          [ "$ACTOR" = "$OWNER" ] && exit 0
-          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
-          [ "$perm" = "admin" ] || { echo "::error::$ACTOR ($perm) may not start this workflow."; exit 1; }
+          [ "$ACTOR" = "$OWNER" ] && [ "$STARTED_BY" = "$OWNER" ] || { echo "::error::Only $OWNER may start this workflow, not $ACTOR / $STARTED_BY."; exit 1; }
       - name: The settings must be this environment's own
         env:
           ENVIRONMENT: ${{ inputs.environment }}
@@ -176,4 +175,6 @@ jobs:
         env:
           SITE: ${{ inputs.environment == 'production' && 'https://ask.islam.museum' || 'https://uat-ask.islam.museum' }}
           RELEASE: ${{ steps.publish.outputs.release_id }}
-        run: node workers/ask/tools/smoke.mjs --site "$SITE" --release "$RELEASE" | tee -a "$GITHUB_STEP_SUMMARY"
+        run: |
+          set -euo pipefail
+          node workers/ask/tools/smoke.mjs --site "$SITE" --release "$RELEASE" | tee -a "$GITHUB_STEP_SUMMARY"

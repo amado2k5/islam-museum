@@ -6,7 +6,7 @@
 //   meaning (near/) -> the best of them read in full (text/, cards/) and ranked -> a dated fact or a relation from the
 //   card when the question asks for one, the passage that answers best, others that add to it -> or: no answer.
 import { readCluster, readTerms } from "./codec.js";
-import { chain, isChained, leftover, parents } from "./chain.js";
+import { chain, isChained, leftover, kin } from "./chain.js";
 import { CUES, readQuestion } from "./intent.js";
 import { STOP, hash, nameKey, plain, sentences, skeleton, stem, terms, words } from "./text.js";
 
@@ -72,11 +72,11 @@ export function createEngine({ json, bytes, limits = {} }) {
     const c = await chain(question, { find, byId }), step = (s) => ({ text: s.text, card: face(s.card) });
     if (c?.answers.length && (c.steps.length > 1 || c.complete)) {
       const on = new Set(c.cards.map((x) => x.id)), passages = r.passages.filter((p) => on.has(p.card.id));
-      return { ...r, found: true, confidence: c.complete ? "high" : "partial", facts: c.answers.map(step), steps: c.steps.filter((s) => c.answers.length > 1 || s.text !== c.answers[0].text).map(step), passages: c.complete ? passages : r.passages, cards: r.cards };
+      return { ...r, found: true, ...(c.complete ? {} : { incomplete: true }), confidence: c.complete ? "high" : "partial", facts: c.answers.map(step), steps: c.steps.filter((s) => c.answers.length > 1 || s.text !== c.answers[0].text).map(step), passages: c.complete ? passages : r.passages, cards: r.cards };
     }
     // no chain of recorded facts leads to the answer: what was found is a step on the way, and is not called the answer
     const claimed = ["high", "good"].includes(r.confidence);
-    return { ...r, facts: [], steps: c?.steps.map(step) ?? [], found: r.found || !!c, confidence: claimed || (r.confidence === "none" && c) ? "partial" : r.confidence };
+    return { ...r, incomplete: true, facts: [], steps: c?.steps.map(step) ?? [], found: r.found || !!c, confidence: claimed || (r.confidence === "none" && c) ? "partial" : r.confidence };
   }
 
   /** A question and, when it asks two things at once ("What is zakat and who receives it?") and no page answers both, each half. */
@@ -90,10 +90,10 @@ export function createEngine({ json, bytes, limits = {} }) {
   }
 
   async function one(question) {
+    const q = readQuestion(question), empty = { question, found: false, confidence: "none", facts: [], passages: [], cards: [], followups: [], notes: [], unknown: [] };
+    if (q.crisis) return { ...empty, notes: ["crisis"] }; // before anything is loaded: this answer must not wait for the index
     const { ix, centres } = await open(), D = ix.dim;
-    const q = readQuestion(question), ws = words(question), every = [...new Set(terms(question))], own = every.length > 1 ? every.filter((t) => t !== "happen") : every;
-    const empty = { question, found: false, confidence: "none", facts: [], passages: [], cards: [], followups: [], notes: [], unknown: [] };
-    if (q.crisis) return { ...empty, notes: ["crisis"] };
+    const ws = words(question), every = [...new Set(terms(question))], own = every.length > 1 ? every.filter((t) => t !== "happen") : every;
     if (!own.length) return empty;
 
     // ---- the index entries of the question's words, and of their near-equals
@@ -189,9 +189,13 @@ export function createEngine({ json, bytes, limits = {} }) {
       const c = f.best.card, X = `[[${c.id}|${c.l}]]`;
       if (facts.length) break;
       const names = ([n, list], k) => { const l = list.slice(0, k).map(([id, l]) => (id ? `[[${id}|${l}]]` : l)); return (l.length > 1 ? `${l.slice(0, -1).join(", ")} and ${l.at(-1)}` : l[0]) + (n > l.length ? ` (${l.length} of ${n} shown)` : ""); };
-      if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) facts.push({ text: `${r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); continue; }
+      // "sons" are the children whose own record says so; those with no recorded gender are counted apart
+      const asked = [...new Set((q.s.match(/\b(father|mother|dad|mum|mom|sons?|daughters?|brothers?|sisters?)\b/g) ?? []).map((x) => x.replace(/s$/, "")))];
+      const family = (p, got) => { const word = asked.filter((x) => ({ child_of: /^(father|mother|dad|mum|mom)$/, parent_of: /^(son|daughter)$/, sibling_of: /^(brother|sister)$/ })[p]?.test(x)); return word.length === 1 ? [word[0], kin(word[0], got)] : null; };
+      const kinText = (word, v, p) => (p === "child_of" ? `The ${/^(father|dad)$/.test(word) ? "father" : "mother"} of ${X}: ${names(v, 8)}.` : `The museum records ${v[0]} ${word}${v[0] === 1 ? "" : "s"} of ${X}: ${names(v, 12)}.${v[2] ? ` For ${v[2]} more ${p === "parent_of" ? (v[2] === 1 ? "child" : "children") : v[2] === 1 ? "sibling" : "siblings"} it does not record which.` : ""}`);
+      if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) { const k = family(p, c.f[p]); if (k && !k[1][0]) continue; facts.push({ text: `${k ? kinText(k[0], k[1], p) : r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); } continue; }
       for (const dt of q.dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
-      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) { let v = c.f?.[p]; if (v && p === "child_of") v = parents(q.s.match(/\b(father|mother|dad|mum|mom)\b/)?.[1] ?? "", v); if (v?.[0] && !facts.length) facts.push({ text: p === "child_of" && /\b(father|dad)\b/.test(q.s) && v[0] === 1 ? `The father of ${X}: ${names(v, 8)}.` : p === "child_of" && /\b(mother|mum|mom)\b/.test(q.s) && v[0] === 1 ? `The mother of ${X}: ${names(v, 8)}.` : r.say(X, names(v, 8), v[0]), card: c }); } if (facts.length) break; }
+      if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) { const v = c.f?.[p], k = v && family(p, v); if ((k ? k[1] : v)?.[0] && !facts.length) facts.push({ text: k ? kinText(k[0], k[1], p) : r.say(X, names(v, 8), v[0]), card: c }); } if (facts.length) break; }
     }
 
     // ---- is it an answer?

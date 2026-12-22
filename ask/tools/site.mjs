@@ -3,18 +3,24 @@
 //   dist/release/app.js, style.css, engine/, fonts/, logo.svg              the page's own files
 //   dist/release/i/                                                        the index (moved here by tools/index.mjs' output)
 // The page names its files by release (/r/<id>/...), and a release is never changed, so a browser may keep them.
-import { cpSync, existsSync, mkdirSync, readFileSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
+import { createHash } from "node:crypto";
+import { cpSync, existsSync, mkdirSync, readFileSync, readdirSync, rmSync, symlinkSync, writeFileSync } from "node:fs";
 import { execFileSync } from "node:child_process";
-import { dirname, join } from "node:path";
+import { dirname, join, relative, sep } from "node:path";
 import { fileURLToPath } from "node:url";
 
 const ASK = join(dirname(fileURLToPath(import.meta.url)), "..");
 const arg = (n) => { const i = process.argv.indexOf(`--${n}`); return i > 0 ? process.argv[i + 1] : undefined; };
-/** A release id: the commit's date and the first eleven characters of its hash. */
 const CRAWLERS = "Googlebot Google-Extended Bingbot Applebot Applebot-Extended GPTBot OAI-SearchBot ChatGPT-User ClaudeBot Claude-SearchBot Claude-User anthropic-ai PerplexityBot Perplexity-User CCBot Amazonbot Bytespider Meta-ExternalAgent DuckAssistBot MistralAI-User cohere-ai YandexBot".split(" ");
-export const releaseId = (cwd = ASK) => { const [d, h] = execFileSync("git", ["log", "-1", "--format=%cd %H", "--date=format:%Y%m%d"], { cwd, encoding: "utf8" }).trim().split(" "); return `${d}-${h.slice(0, 11)}`; };
+/** A release id: the commit's date, then a fingerprint of everything the release is made of. The index holds the text of
+ *  four sites, one of them another repository's, so the museum's commit alone would give two different releases one name. */
+export function releaseId({ index = join(ASK, "dist", "i"), cwd = ASK } = {}) {
+  const all = createHash("sha256"), add = (root, name) => { for (const f of readdirSync(root, { recursive: true, withFileTypes: true }).filter((e) => e.isFile()).map((e) => relative(root, join(e.parentPath, e.name)).split(sep).join("/")).sort()) all.update(`${name}/${f}\0`).update(createHash("sha256").update(readFileSync(join(root, f))).digest()); };
+  add(join(ASK, "src"), "src"); all.update(readFileSync(fileURLToPath(import.meta.url))); add(index, "i");
+  return `${execFileSync("git", ["log", "-1", "--format=%cd", "--date=format:%Y%m%d"], { cwd, encoding: "utf8" }).trim()}-${all.digest("hex").slice(0, 11)}`;
+}
 
-export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId(), link = false } = {}) {
+export function buildSite({ out = join(ASK, "dist", "release"), index = join(ASK, "dist", "i"), release = releaseId({ index }), link = false } = {}) {
   const ix = JSON.parse(readFileSync(join(index, "index.json"), "utf8")), n = (x) => x.toLocaleString("en-US"), ui = join(ASK, "src", "ui");
   rmSync(out, { recursive: true, force: true }); mkdirSync(out, { recursive: true });
   for (const f of ["app.js", "examples.js", "honour.js", "style.css", "logo.svg", "fonts"]) cpSync(join(ui, f), join(out, f), { recursive: true });

@@ -14,8 +14,8 @@ const HOP = [
   [/^(teachers?|instructor)$/, ["student_of"], (X, Y) => `Recorded teachers of ${X}: ${Y}.`],
   [/^(students?|pupils?|disciple)$/, ["teacher_of"], (X, Y) => `Recorded students of ${X}: ${Y}.`],
   [/^(wife|wives|husband|spouse)$/, ["spouse_of"], (X, Y) => `Recorded marriages of ${X}: ${Y}.`],
-  [/^(sons?|daughters?|child|children)$/, ["parent_of"], (X, Y) => `Recorded children of ${X}: ${Y}.`],
-  [/^(brothers?|sisters?|siblings?)$/, ["sibling_of"], (X, Y) => `Recorded brothers and sisters of ${X}: ${Y}.`],
+  [/^(sons?|daughters?|child|children)$/, ["parent_of"], (X, Y, r) => `Recorded ${/^child/.test(r) ? "children" : r.replace(/s?$/, "s")} of ${X}: ${Y}.`],
+  [/^(brothers?|sisters?|siblings?)$/, ["sibling_of"], (X, Y, r) => `Recorded ${/^sibling/.test(r) ? "brothers and sisters" : r.replace(/s?$/, "s")} of ${X}: ${Y}.`],
   [/^(successor)$/, ["predecessor_of"], (X, Y) => `${X} was succeeded by ${Y}.`],
   [/^(predecessor)$/, ["successor_of"], (X, Y) => `${X} came after ${Y}.`],
   [/^(capital)$/, ["had_capital"], (X, Y) => `The capital of ${X}: ${Y}.`],
@@ -36,8 +36,15 @@ const DESCRIBES = new Set("famous great prophet caliph sultan emperor king shah 
 const DYNASTY = /^(dynasty|empire|caliphate|kingdom|sultanate)$/;
 const COUNTRY = new Set("afghanistan albania algeria armenia azerbaijan bahrain bangladesh bosnia brunei bulgaria chad china cyprus egypt eritrea ethiopia france gambia georgia germany ghana greece guinea india indonesia iran iraq israel italy jordan kazakhstan kenya kosovo kuwait kyrgyzstan lebanon libya malaysia maldives mali malta mauritania morocco mozambique myanmar niger nigeria oman pakistan palestine philippines portugal qatar russia senegal singapore somalia spain sudan syria tajikistan tanzania thailand tunisia turkey turkiye turkmenistan uganda ukraine uzbekistan yemen".split(" ").concat(["saudi arabia", "north macedonia", "united arab emirates", "sri lanka"]));
 
-/** The record says "parent", not which: so a father is a parent whose own record says he is a man. */
-export const parents = (word, [n, l]) => { if (!/^(father|mother|dad|mum|mom)$/.test(word)) return [n, l]; const f = l.filter((x) => x[2] === (/^(father|dad)$/.test(word) ? "m" : "f")); return [f.length, f]; };
+/** The record says "parent" or "child", not which: so a father is a parent, and a son a child, whose own record says he is a
+ *  man. Returns the count, the list, and how many of the list have no recorded gender (`open`), or were not looked at. */
+export function kin(word, [n, l]) {
+  const g = /^(father|dad|sons?|brothers?)$/.test(word) ? "m" : /^(mother|mum|mom|daughters?|sisters?)$/.test(word) ? "f" : ""; if (!g) return [n, l, 0];
+  const f = l.filter((x) => x[2] === g); return [f.length, f, l.filter((x) => !x[2]).length + n - l.length];
+}
+/** A year as readers write it. Inside, 1 BCE is 0, so that years can be subtracted across the two eras. */
+export const era = (y) => (y > 0 ? `${y} CE` : `${1 - y} BCE`);
+const range = (a, b) => (a > 0 ? `${a} to ${b} CE` : `${era(a)} to ${era(b)}`);
 
 /** The year of a recorded date, and whether the record calls it rough. Null when the date is a span or has no year. */
 export function yearOf(d) {
@@ -69,7 +76,7 @@ export async function chain(question, t) {
     for (const p of h[1]) {
       let got = c.f?.[p]; if (!got) continue;
       let [n, l] = got;
-      if (p === "child_of") { [n, l] = parents(role, got); if (!n) return null; }
+      if (/^(child_of|parent_of|sibling_of)$/.test(p)) { let open; [n, l, open] = kin(role, got); if (!n) return null; if (one && open && p !== "child_of") return null; } // another son may be among those whose gender is not recorded
       if (kind) { l = l.filter(([id]) => (DYNASTY.test(kind) ? /^(polity|group)\// : /^(person|group|polity)\//).test(id)); if (!l.length) continue; if (l.length < Math.min(n, 24)) n = l.length; }
       if (one && (n > 1 || !l[0][0])) return null;
       keep(c); steps.push({ text: h[2](L(c), list(n, l), role), card: c });
@@ -118,20 +125,20 @@ export async function chain(question, t) {
   /** One question. Returns the final sentence and its card, or null. */
   async function solve(q) {
     let m;
-    const last = () => ({ text: steps.at(-1).text, card: steps.at(-1).card });
-    const end = async (e, role, land) => { const r = await hop(e, role, false); if (!r) return null; if (!land) return last(); const x = r.card && await country(r.card); return x ? { text: `${L(e)}: the place is in today's ${L(x)}.`, card: x } : null; };
+    const last = (r) => ({ text: steps.at(-1).text, card: steps.at(-1).card, ...(/^person\//.test(r?.list[0]?.[0] ?? "") ? { to: r.card } : {}) }); // `to`: the one person the answer names; null when it names several
+    const end = async (e, role, land) => { const r = await hop(e, role, false); if (!r) return null; if (!land) return last(r); const x = r.card && await country(r.card); return x ? { text: `${L(e)}: the place is in today's ${L(x)}.`, card: x } : null; };
     q = q.replace(/^(and|then) /, "").trim();
     // how many years between two moments
     if ((m = q.match(/^how many years (?:separate|separated|are there between|passed between|elapsed between|are between|were there between|between)(?: the)? (.+)$/))) { const p = await pairOf(m[1], " and "); return p && gap(p); }
     if ((m = q.match(/^how many years (after|before) (.+?) (?:did|was|were) (.+)$/))) { const at = steps.length, a = await moment(m[2]), b = a && await moment(m[3]); if (!b) return null; if ((m[1] === "after") !== (b.y >= a.y)) { steps.length = at; return null; } return gap([a, b]); }
     // which came first
-    if ((m = q.match(/^(?:which|what|who)(?: \w+)? (?:came|happened|was|died|lived)(?: born)? (first|earlier|later|last) (.+)$/))) { const f = /\bborn\b/.test(q) ? " born" : /^who|\bdied\b/.test(q) ? " died" : "", late = /later|last/.test(m[1]), at = steps.length, two = m[2].split(" or "); if (two.length !== 2) return null; const a = await moment(two[0] + f), b = a && await moment(two[1] + f); if (!b || a.y === b.y) { steps.length = at; return null; } const w = (a.y < b.y) !== late ? a : b; return { text: `${w.what[0].toUpperCase()}${w.what.slice(1)} came ${late ? "later" : "first"}: ${w.y} CE, against ${(w === a ? b : a).y} CE.`, card: w.card }; }
+    if ((m = q.match(/^(?:which|what|who)(?: \w+)? (?:came|happened|was|died|lived)(?: born)? (first|earlier|later|last) (.+)$/))) { const f = /\bborn\b/.test(q) ? " born" : /^who|\bdied\b/.test(q) ? " died" : "", late = /later|last/.test(m[1]), at = steps.length, two = m[2].split(" or "); if (two.length !== 2) return null; const a = await moment(two[0] + f), b = a && await moment(two[1] + f); if (!b || a.y === b.y) { steps.length = at; return null; } const w = (a.y < b.y) !== late ? a : b; return { text: `${w.what[0].toUpperCase()}${w.what.slice(1)} came ${late ? "later" : "first"}: ${era(w.y)}, against ${era((w === a ? b : a).y)}.`, card: w.card }; }
     // did two people live at the same time
-    if ((m = q.match(/^(?:did|were|could|was) (.+?) (?:and|a contemporary of) (.+?)(?: (?:live|alive|living) at the same time| at the same time| (?:ever )?meet| contemporaries|(?<=contemporary of .*))$/))) { const a = await noun(m[1], ["born"]), b = await noun(m[2], ["born"]); const [ab, ad, bb, bd] = [a?.dt?.born, a?.dt?.died, b?.dt?.born, b?.dt?.died].map(yearOf); if (!ab || !ad || !bb || !bd || a.id === b.id) return null; for (const c of [a, b]) { keep(c); steps.push({ text: `${L(c)}: born ${c.dt.born}, died ${c.dt.died}.`, card: c }); } const from = Math.max(ab.y, bb.y), to = Math.min(ad.y, bd.y); return { text: to >= from ? `Their recorded lives overlap, from ${from} to ${to} CE. That does not show that they met.` : `Their recorded lives do not overlap: ${from - to} years lie between them.`, card: a }; }
+    if ((m = q.match(/^(?:did|were|could|was) (.+?) (?:and|a contemporary of) (.+?)(?: (?:live|alive|living) at the same time| at the same time| (?:ever )?meet| contemporaries|(?<=contemporary of .*))$/))) { const a = await noun(m[1], ["born"]), b = await noun(m[2], ["born"]); const [ab, ad, bb, bd] = [a?.dt?.born, a?.dt?.died, b?.dt?.born, b?.dt?.died].map(yearOf); if (!ab || !ad || !bb || !bd || a.id === b.id) return null; for (const c of [a, b]) { keep(c); steps.push({ text: `${L(c)}: born ${c.dt.born}, died ${c.dt.died}.`, card: c }); } const from = Math.max(ab.y, bb.y), to = Math.min(ad.y, bd.y); return { text: to >= from ? `Their recorded lives overlap, from ${range(from, to)}. That does not show that they met.` : `Their recorded lives do not overlap: ${from - to} years lie between them.`, card: a, to: null }; }
     if ((m = q.match(new RegExp(`^in (?:which|what) (${PLACE}) (?:did|was|is|were) (.+?) (die|died|born|buried)\\b(?: .*)?$`))) || (m = q.match(/^(where) (?:did|was|is|were) (.+?) (die|died|born|buried)$/))) { const r = /^die/.test(m[3]) ? "deathplace" : m[3] === "born" ? "birthplace" : "tomb"; return end(await noun(m[2], predsOf(r)), r, /country/.test(m[1])); }
     if ((m = q.match(new RegExp(`^in (?:which|what) (${PLACE}) (?:is|was) (?:the )?(birthplace|tomb|grave) of (.+)$`)))) return end(await noun(m[3], predsOf(m[2])), m[2], /country/.test(m[1]));
     if ((m = q.match(/^in (?:which|what) (?:modern day |present day |modern )?country is (.+)$/))) { const e = await noun(m[1], ["part_of", "located_in"]), x = e && await country(e); return x ? { text: `${L(e)} is in today's ${L(x)}.`, card: x } : null; }
-    if ((m = q.match(/^(?:in )?(when|what year|which year|which century|what century) (?:did|was|were) (.+?) (die|died|born|founded|built|happen|fought)$/))) { const f = /^die/.test(m[3]) ? "death of " : m[3] === "born" ? "birth of " : "", a = await moment(f + m[2]); if (!a) return null; if (!/century/.test(m[1])) return last(); const c = Math.ceil(a.y / 100), e = c % 100 > 10 && c % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][c % 10] ?? "th"; return { text: `${a.what[0].toUpperCase()}${a.what.slice(1)}: the ${c}${e} century (${a.y} CE).`, card: a.card }; }
+    if ((m = q.match(/^(?:in )?(when|what year|which year|which century|what century) (?:did|was|were) (.+?) (die|died|born|founded|built|happen|fought)$/))) { const f = /^die/.test(m[3]) ? "death of " : m[3] === "born" ? "birth of " : "", a = await moment(f + m[2]); if (!a) return null; if (!/century/.test(m[1])) return last(); const c = Math.ceil((a.y > 0 ? a.y : 1 - a.y) / 100), e = c % 100 > 10 && c % 100 < 14 ? "th" : ["th", "st", "nd", "rd"][c % 10] ?? "th"; return { text: `${a.what[0].toUpperCase()}${a.what.slice(1)}: the ${c}${e} century${a.y > 0 ? "" : " BCE"} (${era(a.y)}).`, card: a.card }; }
     if ((m = q.match(/^(?:who|which \w+)(?: else)? (?:was |were )?born in the same (?:city|town|place) as (.+)$/))) { const e = await hop(await noun(m[1], ["born_in"]), "birthplace", true); return e?.card ? end(e.card, "natives") : null; }
     if ((m = q.match(new RegExp(`^(?:who|what|which) (?:is|was|are|were) (.+) zs (?:\\w+ )?(${ROLES})$`)))) return end(await noun(m[1], predsOf(m[2])), m[2]);
     if ((m = q.match(new RegExp(`^(?:who|what|which)(?: \\w+)? (?:is|was|are|were) (?:the )?(?:\\w+ )?(${ROLES}) (?:of|to) (.+)$`)))) return end(await noun(m[2], predsOf(m[1])), m[1]);
@@ -139,7 +146,7 @@ export async function chain(question, t) {
     if ((m = q.match(/^(?:what|which)(?: books?| works?)?(?: did| has| have) (.+?) (?:write|written|compose)$/))) return end(await noun(m[1], ["authored"]), "works");
     return null;
   }
-  const gap = ([a, b]) => { const n = Math.abs(a.y - b.y), r = a.rough || b.rough; return { text: `${r ? "About " : ""}${years(n)}, from ${Math.min(a.y, b.y)} to ${Math.max(a.y, b.y)} CE, counted from the years the museum records.`, card: b.card }; };
+  const gap = ([a, b]) => { const n = Math.abs(a.y - b.y), r = a.rough || b.rough; return { text: `${r ? "About " : ""}${years(n)}, from ${range(Math.min(a.y, b.y), Math.max(a.y, b.y))}, counted from the years the museum records.`, card: b.card }; };
 
   // two questions in one: the second may speak of someone the first has found
   const parts = text.split(/ and (?=(?:in |under |on )?(?:who|which|where|what|when|how)\b)/).slice(0, 3), answers = [];
@@ -148,7 +155,8 @@ export async function chain(question, t) {
     const before = steps.length;
     if (answers.length || who) { p = p.replace(/\bthat (\w+)\b/, (x, h) => (heads.has(h) ? `zzent${held.push(heads.get(h)) - 1}` : x)); if (who) p = p.replace(/\b(he|she|him|her)\b/, () => `zzent${held.push(who) - 1}`); }
     const a = await solve(p); if (a) { solved++; if (!answers.some((x) => x.text === a.text)) answers.push(a); }
-    who ??= [...cards.values()].find((c) => c.c === "person") ?? null;
+    // "he" in the next part is the person this answer names, else the person it is about; never someone met on the way
+    if (a) who = a.to !== undefined ? a.to : a.card?.c === "person" ? a.card : who;
     if (!a && steps.length === before && !solved && parts.length === 1) return null;
   }
   const uniq = []; for (const s of steps) if (!uniq.some((x) => x.text === s.text)) uniq.push(s);
