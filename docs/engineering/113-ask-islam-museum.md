@@ -212,6 +212,20 @@ Only the middle column is a clean score of the repaired engine; the last one was
 
 What these questions showed is that people who do not know a name ask for it: "What do Muslims call the meal before dawn?", "What is the call to prayer called?". Such questions are now read as "What is the meal before dawn?", and some 60 cards got the plain description as a further name.
 
+**Everyday questions in the other six languages, 22 December 2026.** ChatGPT wrote 240 questions, 40 in each language, the way people type them, with accepted answers. The engine before this round and the one after it were run on the same questions. A script marked the results; the confident answers it marked wrong were then read one by one by the agent (Claude), because it cannot match another spelling of the same name. "Right" is that reading; "words found" is the script's count for the nearest pages, not read by hand.
+
+| | Confident before | right | Near before | words found | None before | Confident after | right | Near after | words found | None after |
+|---|---|---|---|---|---|---|---|---|---|---|
+| Arabic | 9 | 9 | 23 | 17 | 8 | 23 | 23 | 13 | 11 | 4 |
+| Urdu | 17 | 12 | 17 | 9 | 6 | 23 | 20 | 15 | 7 | 2 |
+| French | 13 | 11 | 21 | 12 | 6 | 17 | 17 | 18 | 12 | 5 |
+| Spanish | 7 | 7 | 18 | 12 | 15 | 16 | 14 | 14 | 11 | 10 |
+| Turkish | 4 | 4 | 24 | 12 | 12 | 14 | 10 | 20 | 9 | 6 |
+| Indonesian | 6 | 3 | 27 | 8 | 7 | 16 | 13 | 18 | 7 | 6 |
+| All 240 | 56 | 46 | 130 | 70 | 54 | 109 | 97 | 98 | 57 | 33 |
+
+The "after" columns were reached with these questions in view, so they show what was repaired and are not a clean score. Turkish and Indonesian stay behind: many of their pages are rough machine translations, and the right page is found more often than a clear sentence on it. Known limit: a page that mentions "the last emperor" without naming him can still be shown with confidence, as for the last Mughal emperor in Urdu.
+
 **Two questions in one.** "When and where did he die?" is read as a question for a date and one for a place (`twoAsked` in `intent.js` for English, `kinds` in `lang/make.js` and `resolve.js` for the others). It counts as answered only when both are found. One alone is shown as a fact of an unfinished answer, and an assistant gets `answered: false`. Devin's review of the pull request found this on 22 December 2026, with two more faults: an index built again wrote over files that an earlier release shared (`tools/files.mjs` now always puts a new file in place of the old one), and a page without text in the reader's language did not show its English text when nothing was found.
 
 Many of those that stay unanswered are subjects the museum has no page on. 53 of them are registered as wanted in `data/_stubs.d/ask-wanted.yaml`.
