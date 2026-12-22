@@ -44,7 +44,7 @@ test("the emblem and the icons are the museum's own files", () => {
 test("every language has every text, and no text is left in English", () => {
   const same = new Set(["museum"]); // "Museum" is also the Indonesian word
   for (const l of LANGS) {
-    assert.deepEqual(Object.keys(TEXT[l]).sort(), Object.keys(TEXT.en).sort(), l); assert.equal(TEXT[l].examples.length, 18, l); assert.equal(TEXT[l].tries.length, 4, l); assert.equal(TEXT[l].m_tries.length, 4, l); assert.equal(TEXT[l].th.length, 5, l);
+    assert.deepEqual(Object.keys(TEXT[l]).sort(), Object.keys(TEXT.en).sort(), l); assert.equal(TEXT[l].examples.length, 24, l); assert.equal(TEXT[l].tries.length, 4, l); assert.equal(TEXT[l].m_tries.length, 4, l); assert.equal(TEXT[l].th.length, 5, l);
     for (const [k, v] of Object.entries(TEXT[l])) {
       if (typeof v === "string") assert.ok(v.trim(), `${l} ${k}`);
       if (l !== "en" && typeof v === "string" && !same.has(k) && !(l === "fr" && ["r_q", "r_page", "source", "sources", "partial"].includes(k)) && !(l === "id" && k === "copyprompt")) assert.notEqual(v, TEXT.en[k], `${l} ${k}`);

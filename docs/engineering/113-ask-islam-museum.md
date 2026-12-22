@@ -15,13 +15,119 @@ It answers from four sites: `islam.museum`, `university.islam.museum`, `school.i
 | Workflows | `.github/workflows/ask-build.yml`, `ask-deploy.yml` |
 | Banner on the landing page, and its switch | `site/src/components/AskFront.astro`, `site/src/lib/ask.ts` |
 
+### Architecture
+
+```mermaid
+flowchart TB
+  subgraph mac["Workstation, only when much of the text has changed"]
+    M["Open model Harrier 0.6B"] --> T["Tables of meaning<br/>7 files, 481 MB, outside git"]
+  end
+  subgraph gh["GitHub: Build Ask, started by hand, publishes nothing"]
+    C["corpus.mjs<br/>text of the four sites, per language"] --> I["index.mjs<br/>7 indexes of small files"]
+    I --> S["site.mjs<br/>pages, robots, sitemap"] --> E["tests and test questions"] --> A["pack.mjs<br/>artifact ask-release"]
+  end
+  subgraph cf["Cloudflare, after Deploy Ask by the founder"]
+    R["R2: ask/"] --> W["Worker"]
+  end
+  T -- "meaning-get.mjs, SHA-256 checked" --> I
+  A --> R
+  W -- "files" --> B["Engine in the visitor's browser"]
+  W -- "/mcp: the same engine in the Worker" --> X["AI assistant"]
+```
+
+The three parts are kept apart on purpose. The model works once, away from the site. The build turns text and tables into small files. When a question is asked, the engine fetches the few files it needs and calculates; there is no server program that knows the question, except at `/mcp`.
+
+**The files of an index** (`dist/i/` for English, `dist/i/<lang>/` for the others; formats in `ask/src/engine/codec.js`):
+
+| Files | Hold | Chosen by |
+|---|---|---|
+| `index.json` | sizes, the number of dimensions, how many passages came from the table of meaning | always read |
+| `centres.bin` | the middle of each of 1,024 groups of passages near in meaning | always read |
+| `terms/` (1,024) | for each word: its numbers, and the passages it stands in with a weight | the words of the question |
+| `near/` (1,024) | the numbers of each passage, by group | the groups nearest to the question |
+| `names/` (1,024) | the spellings of names, and their cards | the words of the question |
+| `cards/`, `text/` | titles, addresses, facts; the passages themselves | the best candidates |
+
 ## 1. How a question is answered
 
 1. **Read the question** (`ask/src/engine/intent.js`): a date, a place, a relation of the graph, a reason, a definition.
 2. **Find whom it names** (`names/`): 178,127 spellings, then a match by consonants for spellings no list has, checked letter by letter.
-3. **Find passages** by words (`terms/`) and by nearness of meaning (`near/`, vectors of 96 numbers trained on the museum's own text).
-4. **Read the best 48 in full** and rank them again: how much of the question each covers, whether a page already asks the same question, whether it is about the card named.
-5. **Answer**: a fact from the record if one was asked for, then the best passages. Or say there is none.
+3. **Find passages** by words (`terms/`) and by nearness of meaning (`near/`, 256 numbers for each word and passage; see "Meaning" below).
+4. **Read the best 48 in full** and rank them again: how much of the question each covers, whether a page already asks the same question, whether it is about the card named ("Ranking" below).
+5. **Answer**: a fact from the record if one was asked for, then the best passages, under a heading that says how sure it is ("What the heading says" below). Or say there is none.
+
+### Meaning (22 December 2026)
+
+People ask "are women equal to men in islam?", and the page that helps may share no word with that. Until 22 December the engine learned nearness of meaning from the museum's own text alone, and it was weak at this.
+
+- **What changed.** An open language model (Harrier 0.6B, MIT licence) read every English passage, 41,659 English questions and 88,718 titles from the pages, and the words the pages use, once, on the founder's Mac. What it learned is kept as 256 numbers for each word and each passage: the *tables of meaning* (`meaning.bin`, one file for each language). `ask/tools/index.mjs` puts those numbers into the index as they are. When a question is asked, the engine adds up the numbers of its words and compares. No model runs for a visitor, and nothing is paid for.
+- **Without the tables** the index can still be built. It then learns 96 numbers for each word by itself, from which words stand near each other, as it did before. A passage newer than the tables is placed by its words; `index.json` says how many passages came from the table. New tables are needed only when much of the text has changed.
+- **What a visitor downloads.** The first question in English now takes about 1.4 MB compressed (it was 1.0), in Arabic 1.5 MB (it was 1.2). The other five were not measured.
+
+**How the tables are made** (scripts beside the originals on the microSD, `ask-islam-museum/meaning/scripts/`; none of this runs in the build):
+
+1. *English passages* (`missing.py`): the model's 1,024 numbers for each, cut to the 256 directions that carry most of the difference between passages.
+2. *English words* (`distil2.py`): a table of word numbers is trained so that the sum over a question's words comes close to what the model itself says of the whole question. The Mac's graphics chip does it.
+3. *Words of the other six languages* (`words.py`, `tables.py`): the model reads each word alone; one map, learned on English questions only, turns single words into parts of a question. On 3,000 English questions kept out of it, the agreement with the model was 0.82, against 0.74 without the map.
+4. *Passages of the other six languages* (`pack.py`): they are **not** read by the model. Each takes the numbers of the English passage at the same place of the same card, since most of these texts are translations of one another. A card with no English counterpart has none, and is placed by its words: 6,569 of 251,723 passages in Arabic, about 2,700 to 3,900 in the others.
+5. `pack.py` writes the file: one line of JSON, the words, and for each passage the first eight bytes of its SHA-1, so that a changed text is known to be a new passage (`ask/tools/meaning.mjs` reads it).
+
+On 1,500 lesson questions of university and school courses kept out of the training, the passage was first for 15.5% and in the first ten for 37.0% with the vectors Ask had before. The word table reached 25.9% and 49.6%, the model itself 39.1% and 62.5%. That is the price of running no model when a question is asked.
+
+**From the Mac to the build.** `ask/meaning.json` names the seven files with their SHA-256. They are attachments of the draft release `ask-meaning-1`, which only people with write access to the repository can see. GitHub shows a draft only to a token that may write, so in `ask-build.yml` a small job of its own ("Tables of meaning") holds that token, installs no package, fetches the files with `ask/tools/meaning-get.mjs` and hands them on in the workflow cache. The build job can only read. If the draft or a file is missing or wrong, the build stops and says so.
+
+To make new tables: run the scripts, attach the files to a new draft release, change `ask/meaning.json`, merge, then Build Ask.
+
+### Ranking (`ask/src/engine/engine.js`)
+
+The first search takes passages that share the question's words, and passages of the groups nearest in meaning. The best 48 are read in full and scored. The main parts of the score:
+
+| Part | Weight |
+|---|---|
+| How much of the question the passage, its heading and its title cover, rarer words counting more | 1.0 |
+| The same, in the passage's own text | 0.45 |
+| Nearness in meaning | 0.55 |
+| Another page already asks this question | up to 1.25 |
+| How much of the card's title is in the question | 0.4 |
+| The question's words close together | 0.3 |
+| The card is the one named in the question | up to 0.75 of its name's strength |
+
+For questions of belief, rules and reasons (yes or no, why, how, and "what" without a name, a date or a relation) there are deductions:
+
+- A person, a building, a film or another card of that kind loses 0.2 to 0.6 when the question does not name it (`ELSEWHERE`). Films, groups, lists and sports lose it even when their title happens to match (`CHANCE`): the film "The Insult" is not what "why not insult other people's gods?" is about.
+- A card that only counts words or people (`figure`) loses up to 0.6, less when its title is what was asked.
+- A fatwa card that keeps only the question and not the answer loses 0.15 (`x` on the card, set by `answerless` in `ask/tools/answers.mjs`).
+
+The title of a fatwa that holds an answer counts as the question it answers.
+
+### What the heading says
+
+| `confidence` | The page says | When |
+|---|---|---|
+| `high`, `good` | Answer | a recorded fact, a page that asks the same question, or a passage that covers it and is about that subject |
+| `partial` | The closest passages found | much of the question is covered, or the page is near in meaning and in title (`near`), or it is the page on the very thing named |
+| `parts` | No single page answers all of this | several pages cover it together |
+| `none` | That the museum does not have an answer | everything else |
+
+- **`aside`** keeps a page from being called an answer to a question of belief or rules when it only shares the words: a verse, a saying, a count, an unnamed person or film, a fatwa whose title is about something else.
+- **`meant`** allows it when title, words and meaning all agree.
+- **`near`** is not used for who, when, where or how many: there a near page is no help.
+- "Who killed Umar?" is not "Who was Umar?": a weighty word left over (`over`) stops a title from counting as the same question.
+- A question with two steps gets the heading "Answer" only when the last step is answered. "Where was the architect of the Süleymaniye Mosque born?" stops at who built it, because the records do not give Sinan's birthplace as a relation, so it says "closest passages" (`isChained` in `chain.js`; `resolve.js` for the other six).
+- "How many years were they married?" is computed in English only (`marriage.js`). The other six languages do not list the husbands as if that were the answer (`span` in each pack).
+- The examples on the front page (24 in each language, `ask/src/ui/text/<lang>.js`) must each be answered with `high` or `good`; `ask/test/index.test.mjs` asks them all.
+
+### Spoken forms in the other six languages
+
+Small words of speech that are no subject are dropped (`talk` in the language packs). A word the index does not know is tried once more in its written forms (`loose`): Egyptian "بيحاسبنا" as "يحاسبنا", Indonesian "ngobrol" without its "ng".
+
+### How the ranking was measured, and what was tried and left out
+
+The 740 development questions were judged by an open ranking model on the Mac (Qwen3-Reranker-4B), which read each question with the first page shown for it. It is a second opinion and no truth: cards that only repeat a question fool it.
+
+- *How far the headings can be trusted* (before the last changes): pages under `high` answered 91 times in 100, `good` 73, `partial` 53, and what stood behind `none` 35. Where title, words and meaning agreed it was 92 in 100, but that is a sample of 12.
+- *Left out:* weights fitted to 120 judged questions did no better on questions left aside than the weights by hand (0.46 against 0.44). Letting meaning lead the ranking gained nothing.
+- *Left out:* a deduction for fatwas on one narrow case ("equal inheritance shares" for "are they equal?"). It put the founder's question right and made 13 others worse against 8 better.
 
 ### Long questions
 
@@ -71,23 +177,25 @@ What each language has, counted in the index of 22 December 2026:
 | Arabic | 61,591 | 2,066 | none | 90 | 251,723 |
 | English | 68,403 | 4,732 | 1,870 | 90 | 382,532 |
 | Urdu | 65,887 | 643 | none | 90 | 237,102 |
-| French | 69,604 | 48 | none | 90 | 215,608 |
-| Spanish | 69,418 | 48 | none | 90 | 211,575 |
-| Turkish | 65,330 | 48 | none | 90 | 196,245 |
-| Indonesian | 64,353 | 48 | none | 90 | 201,804 |
+| French | 69,604 | 48 | none | 90 | 215,557 |
+| Spanish | 69,418 | 48 | none | 90 | 211,457 |
+| Turkish | 65,330 | 48 | none | 90 | 196,293 |
+| Indonesian | 64,353 | 48 | none | 90 | 201,835 |
 
 Where a card has no text in the language asked in, the page says so and shows its English text. Under each answer in the other six, a button looks up the same subject in the English pages, because the school and most of the university exist only there.
 
-Tests: `ask/test/questions.mjs` holds 29 questions in each of the six languages, `ask/test/index.test.mjs` asks them of the built index and also asks the 18 examples of each page, and `ask/test/page.test.mjs` checks that no text is missing in any language. On 22 December 2026 all 29 were answered as expected in each of the six. The questions and the phrase lists were written by the same AI agent, so this shows that the parts work together and is no measure of quality. No speaker of the six languages has checked the page's words yet.
+Tests: `ask/test/questions.mjs` holds 29 questions in each of the six languages, `ask/test/index.test.mjs` asks them of the built index and also asks the 24 examples of each page, and `ask/test/page.test.mjs` checks that no text is missing in any language. On 22 December 2026 all 29 were answered as expected in each of the six. The questions and the phrase lists were written by the same AI agent, so this shows that the parts work together and is no measure of quality. No speaker of the six languages has checked the page's words yet.
 
-### Size of the English index, 21 December 2026
+### Size of the index, 22 December 2026
 
 | | |
 |---|---|
 | Passages searched | 382,532 |
 | Pages they come from | 81,814 museum cards, 4,834 university pages, 1,980 school pages, 90 pages of the Theory of Islam |
-| Files in the index | 311 MB on disk, about 11,800 files with the page itself |
-| One question | about 65 files, 1.6 MB before compression |
+| Files in the English index | 373 MB on disk, 11,825 files (311 MB before the tables of meaning) |
+| All seven indexes | 2.04 GB, 66,259 files |
+| One question | median 64 files, 2.0 MB before compression (61 questions of the development set) |
+| The first question of a visit | about 110 files, 1.4 MB compressed |
 | Time to answer | about 70 to 90 milliseconds with the files on the same machine, while it was busy; a visitor also waits for the files to arrive |
 
 ## 2. Work on it
@@ -95,7 +203,8 @@ Tests: `ask/test/questions.mjs` holds 29 questions in each of the six languages,
 ```
 npm run graph && npm ci --prefix university && npm ci --prefix school
 git clone --depth 1 https://github.com/amado2k5/islam-museum-theory ask/.cache/theory   # or set THEORY_DIR
-npm --prefix ask run build      # corpus and index in seven languages, release folder
+npm --prefix ask run build      # corpus, tables of meaning, index in seven languages, release folder
+node ask/tools/meaning-get.mjs  # the tables alone; needs gh signed in with write access
 node ask/tools/all.mjs index tr ur   # one step for some languages only
 npm --prefix ask run serve      # http://localhost:4871/, MCP at /mcp, through the real Worker code
 npm --prefix ask test && node --test workers/ask/test/*.test.mjs
@@ -107,7 +216,7 @@ node ask/tools/try.mjs ask/eval/gemini-50-chained.md   # any file, one question 
 
 ## 3. Release it (the founder, from the Actions tab)
 
-1. **Build Ask** → Run workflow, on `main`. It publishes nothing. Note the run id in its summary.
+1. **Build Ask** → Run workflow, on `main`. It publishes nothing. It fetches the tables of meaning from the draft release named in `ask/meaning.json`, so that draft must not be deleted. Note the run id in its summary.
 2. **Deploy Ask** → environment `uat`, action `check`, that run id. It writes nothing.
 3. The same with action `release`. Look at `https://uat-ask.islam.museum`.
 4. The same for `production`. Look at `https://ask.islam.museum`.
@@ -136,8 +245,8 @@ Each answer, and the foot of the page, links to a new issue on github.com/amado2
 ## 4. What it costs
 
 - **AI: nothing.** No model is called.
-- **A release** in seven languages is about 66,000 R2 writes and 1.8 GB, about 30 cents at $4.50 a million once the free million of the month is used. In English alone it was about 12,000. Old releases stay in the bucket until the founder has them removed; each adds about 3 cents a month of storage.
-- **A question** in a browser is about 70 requests to the Worker, and as many R2 reads at most; pieces already in Cloudflare's cache or the browser are not read again. R2's first 10 million reads a month are free. Worker requests count toward the account's plan.
+- **A release** in seven languages is about 66,000 R2 writes and 2 GB, about 30 cents at $4.50 a million once the free million of the month is used. In English alone it was about 12,000. Old releases stay in the bucket until the founder has them removed; each adds about 3 cents a month of storage.
+- **A question** in a browser is about 64 requests to the Worker, about 110 for the first of a visit, and as many R2 reads at most; pieces already in Cloudflare's cache or the browser are not read again. R2's first 10 million reads a month are free. Worker requests count toward the account's plan.
 - **MCP** needs the paid Workers plan: one question reads more objects than the free plan lets one request read. The ceiling is 300 requests a minute at each Cloudflare location (`wrangler.production.toml`).
 
 ## 5. In an AI assistant
@@ -228,6 +337,30 @@ The "after" columns were reached with these questions in view, so they show what
 
 **Two questions in one.** "When and where did he die?" is read as a question for a date and one for a place (`twoAsked` in `intent.js` for English, `kinds` in `lang/make.js` and `resolve.js` for the others). It counts as answered only when both are found. One alone is shown as a fact of an unfinished answer, and an assistant gets `answered: false`. Devin's review of the pull request found this on 22 December 2026, with two more faults: an index built again wrote over files that an earlier release shared (`tools/files.mjs` now always puts a new file in place of the old one), and a page without text in the reader's language did not show its English text when nothing was found.
 
+**1,000 everyday questions, 22 December 2026.** The founder asked "are women equal to men in islam?" on a phone and got a page that did not answer it. At the founder's request ChatGPT then wrote 1,000 English questions of that kind, and 600 more in the six other languages. 740 of the English ones and half of the others were used for the repairs. The rest, 560, were kept closed: the release that was live and the new engine were both run on them, and ChatGPT graded the two results side by side, without being told which was which, from 0 (nothing, or beside the point) to 3 (a full answer).
+
+| Closed questions | Number | Full answer, live | new | Useful (grade 2 or 3), live | new | Nothing or beside the point, live | new | Wrong but headed "Answer", live | new |
+|---|---|---|---|---|---|---|---|---|---|
+| English | 260 | 34 | 42 | 91 | 107 | 94 | 84 | 5 | 6 |
+| Arabic | 50 | 6 | 8 | 13 | 24 | 32 | 20 | 0 | 0 |
+| Urdu | 50 | 4 | 4 | 14 | 16 | 20 | 18 | 0 | 0 |
+| French | 50 | 2 | 3 | 5 | 11 | 29 | 29 | 0 | 1 |
+| Spanish | 50 | 2 | 2 | 9 | 9 | 24 | 21 | 1 | 1 |
+| Turkish | 50 | 0 | 1 | 10 | 10 | 36 | 29 | 0 | 0 |
+| Indonesian | 50 | 1 | 0 | 8 | 11 | 26 | 24 | 1 | 1 |
+| All | 560 | 49 | 60 | 150 | 188 | 261 | 225 | 7 | 9 |
+
+The new engine did better on 111 of the questions and worse on 63. So it is better, and still far from good: two everyday questions in three do not get a useful first page. Three things to know about the numbers:
+
+- The grades are ChatGPT's own reading and were not checked one by one.
+- After the English half was graded, four rules were changed, partly from reading what had become worse; the other languages were graded after that. Two more rules came after the grading had begun or ended: the page on the very thing named is offered, and a card that only counts words or people does not come first for a question that is not about a number. The engine as it stands was not graded again by ChatGPT.
+- Spanish did not gain in useful pages, nor did Turkish.
+- A second reader, an open ranking model on the founder's Mac, put the share of the 740 development questions with an answering first page at 37% for the live release and 45% for the new engine. Those questions were in view while the engine was changed.
+
+The question that started this now gets a page on inheritance shares first and the Fiqh Academy's two resolutions on women after it, as the closest pages and not as an answer.
+
+The main reason for what is left is not the search. The museum has a page on marriage, on inheritance, on hijab, but for many everyday questions no page that answers just that question.
+
 Many of those that stay unanswered are subjects the museum has no page on. 53 of them are registered as wanted in `data/_stubs.d/ask-wanted.yaml`.
 
 The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.
@@ -249,6 +382,7 @@ An assistant that reaches Ask through MCP writes with its own model, paid for by
 
 - Outside English it follows fewer kinds of question: relations, dates and marriages, and not the counting of years between two events or the comparing of lives.
 - Much of the text in Urdu, French, Spanish, Turkish and Indonesian is machine translation, and it is no better than that.
+- Everyday questions of belief and rules: about one in three gets a useful first page (section 6). "Is music haram?" still leads to a page on selling musical instruments.
 - It joins facts only along a chain of recorded relations. "How did A influence B" gets the pages about each, not an argument.
 - It is as good as the cards: a missing teacher, parent or burial place cannot be answered.
 - A question about a detail nobody recorded can still bring back pages on the people it names. It then says that no page answers all of it.

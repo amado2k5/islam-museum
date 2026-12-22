@@ -111,7 +111,7 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
 .report a { display: block; font-weight: 600; margin-bottom: .2rem; }
 .chain { margin: 0; padding-inline-start: 1.5rem; } .chain li { padding-block: .2rem .9rem; padding-inline-start: .3rem; } .chain p { margin: 0 0 .5rem; }
 /* the seven languages: the page's own links to itself, and what Arabic and Urdu letters need */
-.tongues { flex-basis: 100%; justify-content: flex-end; border-top: 1px solid #ffffff26; } .tongues a { font-size: .92rem; } .tongues a[aria-current] { color: var(--gold); font-weight: 600; }
+.tongues { flex-basis: 100%; justify-content: flex-end; border-top: 1px solid #ffffff26; } .tongues a { font-size: .92rem; } .tongues a[aria-current] { color: var(--gold); font-weight: 600; } @media (max-width: 40rem) { .tongues { justify-content: flex-start; } }
 [dir="rtl"] { text-align: start; line-height: 1.8; } [dir="ltr"] { text-align: start; } .ask, .ask .box { text-align: center; } #q { text-align: start; }
 [dir="rtl"] h1, h1[dir="rtl"] { letter-spacing: 0; line-height: 1.35; } [dir="rtl"] :is(h2, h3, .youasked) { line-height: 1.45; } [dir="rtl"] :is(.lead .text, .big, blockquote, .tries) { line-height: 1.85; }
 [dir="rtl"] .box button svg { scale: -1 1; }

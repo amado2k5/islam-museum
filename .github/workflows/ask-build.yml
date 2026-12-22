@@ -3,7 +3,7 @@ name: Build Ask
 # Builds ask.islam.museum: compiles the museum's graph, gathers the text of the museum, the university, the school and
 # the Theory of Islam (a repository of its own), builds the index once in each of the museum's seven languages, asks
 # the test questions in all of them, and keeps the pack as one artifact, ask-release. It publishes nothing
-# and needs no secret. Started by hand, when the answers should follow what the four sites have added.
+# and needs no secret of its own. Started by hand, when the answers should follow what the four sites have added.
 #
 # On a pull request that touches ask/ or workers/ask/ it runs only the tests that need no index.
 on:
@@ -40,10 +40,35 @@ jobs:
           node-version: 22
       - run: node --test ask/test/*.test.mjs workers/ask/test/*.test.mjs
 
+  # The tables of meaning are attachments of a draft release, and GitHub shows a draft only to a token that may write.
+  # So this job alone holds one: it runs no package, fetches the seven files and hands them on in the cache.
+  meaning:
+    name: Tables of meaning
+    if: github.event_name == 'workflow_dispatch'
+    needs: test
+    runs-on: ubuntu-latest
+    timeout-minutes: 15
+    permissions:
+      contents: write
+    steps:
+      - uses: actions/checkout@v7
+        with:
+          persist-credentials: false
+          sparse-checkout: ask
+      - id: held
+        uses: actions/cache@v6
+        with:
+          path: ask/.cache/meaning
+          key: ask-meaning-${{ hashFiles('ask/meaning.json') }}
+      - if: steps.held.outputs.cache-hit != 'true'
+        env:
+          GH_TOKEN: ${{ github.token }}
+        run: node ask/tools/meaning-get.mjs
+
   build:
     name: Build and pack
     if: github.event_name == 'workflow_dispatch'
-    needs: test
+    needs: [test, meaning]
     runs-on: ubuntu-latest
     timeout-minutes: 180
     steps:
@@ -69,6 +94,14 @@ jobs:
           persist-credentials: false
       - name: Gather the text of the four sites
         run: npm --prefix ask run corpus
+      - name: Bring in the tables of meaning
+        uses: actions/cache/restore@v6
+        with:
+          path: ask/.cache/meaning
+          key: ask-meaning-${{ hashFiles('ask/meaning.json') }}
+          fail-on-cache-miss: true
+      - name: Check them and put them in place
+        run: npm --prefix ask run meaning
       - name: Build the index
         run: npm --prefix ask run index
       - name: Put the release together

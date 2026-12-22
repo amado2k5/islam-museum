@@ -21,3 +21,11 @@ The plan ruled out "ask the museum" because it meant a model answering visitors:
 - A new kind of server code answers requests (the MCP endpoint), with a ceiling on requests a minute, because each uncached question reads about 70 small objects.
 - The answers are as old as the last "Build Ask" run that was deployed.
 - An assistant writes its own words from what the tools return. The museum does not control those words; the server's instructions ask for the card's address, its sources, and no filling of gaps.
+
+## Amendment, 22 December 2026: numbers from an open model, made beforehand
+
+- The word and passage numbers in the index now come from an open language model (Harrier 0.6B, MIT) that ran once on the founder's Mac, and no longer from the museum's text alone. **It is still true that no model runs at runtime**, in the browser, in the Worker or in the build.
+- Why: everyday questions often share no word with the page that helps. On 560 unseen questions a useful first page came up for 188 instead of 150.
+- The price: a third more to download for the first question in English, 481 MB of tables kept outside git, and a build that needs them.
+- It answers in all seven languages since 22 December 2026, and not only in English.
+- Details: `docs/engineering/113-ask-islam-museum.md`, "Architecture", "Meaning" and "Ranking".
