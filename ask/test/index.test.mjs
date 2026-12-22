@@ -1,7 +1,7 @@
 // Tests that ask real questions of a built index. They are skipped where none is built (npm run build makes one).
 import test from "node:test";
 import assert from "node:assert/strict";
-import { existsSync } from "node:fs";
+import { existsSync, readFileSync, readdirSync } from "node:fs";
 import { join } from "node:path";
 import { DIST, localEngine } from "../tools/local.mjs";
 import { plain } from "../src/engine/text.js";
@@ -78,4 +78,14 @@ test("a question left half answered is not headed Answer", { skip }, async () =>
 });
 test("how many years a marriage lasted is not answered by a list of husbands", { skip: skip || !existsSync(new URL("../dist/i/ur/index.json", import.meta.url)) }, async () => {
   const r = await localEngine("ur").ask("نبی اور حضرت خدیجہ کی شادی کتنے سال رہی؟"); assert.ok(!["high", "good"].includes(r.confidence)); assert.equal(r.facts.length, 0);
+});
+test("each index counts the cards it searches, and the page says that number", { skip }, async () => {
+  const { figuresOf } = await import("../tools/site.mjs");
+  for (const l of LANGS) {
+    const at = join(DIST, "i", ...(l === "en" ? [] : [l])); if (!existsSync(join(at, "index.json"))) continue;
+    const ix = JSON.parse(readFileSync(join(at, "index.json"), "utf8")), held = {};
+    for (const f of readdirSync(join(at, "cards"))) for (const d of JSON.parse(readFileSync(join(at, "cards", f), "utf8"))) if (d.a >= 0) held[d.s] = (held[d.s] ?? 0) + 1;
+    assert.deepEqual(ix.texts, held, l); const digits = figuresOf(ix, l).replace(/\D/g, ""); assert.ok(digits.includes(String(held.m)) && digits.includes(String(held.u)), l);
+  }
+  assert.throws(() => figuresOf({ passages: 5, texts: {} }, "en"), /does not say how much/);
 });
