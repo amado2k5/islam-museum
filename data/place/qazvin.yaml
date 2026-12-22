@@ -24,11 +24,14 @@ coordinate_note: Coordinates from Wikidata Q181578; approximate until checked ag
 external_ids:
   wikidata: Q181578
   nomisma: qazwin
+relations:
+  - { type: capital_of, target: polity/safavid-iran, sources: [source/encyclopaedia-of-islam-2] }
 sources:
 - source/farghani-elements-astronomy
 - source/wikidata
 - source/nomisma
 - source/mujam-al-buldan-sader-1995
+- source/encyclopaedia-of-islam-2
 provenance:
   layer: own-research
   source: Golius (ed.), Alfraganus, Elementa astronomica (Amsterdam 1669), Latin notes, PDF pp. 389-549

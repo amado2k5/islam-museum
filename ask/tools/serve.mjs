@@ -19,7 +19,7 @@ export function folderBucket(dir, release) {
   } };
 }
 if (process.argv[1] === fileURLToPath(import.meta.url)) {
-  const { out, release } = buildSite({ out: join(dirname(fileURLToPath(import.meta.url)), "..", "dist", "local"), link: true }), env = { ASK_BUCKET: folderBucket(out, release), ROBOTS: "noindex" };
+  const { out, release } = buildSite({ out: join(dirname(fileURLToPath(import.meta.url)), "..", "dist", "local"), release: "20260101-00000000000", link: true }), env = { ASK_BUCKET: folderBucket(out, release), ROBOTS: "noindex" };
   const port = Number(process.env.PORT ?? 4871);
   createServer(async (q, s) => {
     const r = await worker.fetch(new Request(`http://localhost:${port}${q.url}`, { method: q.method, headers: q.headers, ...(q.method === "POST" ? { body: Readable.toWeb(q), duplex: "half" } : {}) }), env, { waitUntil() {} });

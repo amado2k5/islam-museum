@@ -67,6 +67,7 @@ occupations:
     note: "merge-map link from role 'theologian', Job Browser linking wave"
     sources: [source/wikipedia-usman-dan-fodio-en, source/wikipedia-usman-dan-fodio-ar, source/wikipedia-usman-dan-fodio-ur, source/wikidata-usman-dan-fodio, source/britannica-usman-dan-fodio]
 relations:
+  - { type: founder_of, target: polity/sokoto-caliphate, sources: [source/oxford-dictionary-of-islam] }
   - { type: ruled_over, target: polity/sokoto-caliphate, sources: [source/britannica-usman-dan-fodio, source/wikipedia-usman-dan-fodio-en] }
   - { type: sibling_of, target: person/abdullahi-dan-fodio, sources: [source/wikipedia-usman-dan-fodio-en, source/britannica-usman-dan-fodio] }
   - { type: student_of, target: person/jibril-ibn-umar, sources: [source/wikipedia-usman-dan-fodio-en, source/britannica-usman-dan-fodio] }
@@ -106,6 +107,7 @@ sources:
   - source/wikipedia-usman-dan-fodio-ur
   - source/wikidata-usman-dan-fodio
   - source/britannica-usman-dan-fodio
+  - source/oxford-dictionary-of-islam
 
 provenance:
   layer: own-research

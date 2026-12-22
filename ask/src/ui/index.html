@@ -1,146 +1,138 @@
 <!doctype html>
-<html lang="en">
+<html lang="{{lang}}" dir="{{dir}}">
 <head>
 <meta charset="utf-8">
 <meta name="viewport" content="width=device-width, initial-scale=1">
-<title>Ask islam.museum</title>
-<meta name="description" content="Ask a question about Islam in plain English. The answer is a passage from islam.museum, its open university, its school or its Theory of Islam, with the page it comes from. No AI writes it.">
+<title>{{name}}</title>
+<meta name="description" content="{{desc}}">
 <meta name="robots" content="index, follow, max-snippet:-1, max-image-preview:large">
-<link rel="canonical" href="https://ask.islam.museum/">
-<meta property="og:title" content="Ask islam.museum">
-<meta property="og:description" content="Ask in plain English. Every answer is a passage from the museum, the university or the school, with its page and its sources.">
+<link rel="canonical" href="https://ask.islam.museum{{path}}">
+{{alternates}}
+<meta property="og:title" content="{{name}}">
+<meta property="og:description" content="{{og}}">
 <meta property="og:type" content="website">
-<meta property="og:url" content="https://ask.islam.museum/">
+<meta property="og:url" content="https://ask.islam.museum{{path}}">
 <meta property="og:image" content="https://islam.museum/brand/og-image.jpg">
 <meta name="theme-color" content="#0a2533">
 <link rel="icon" href="{{base}}brand/favicon-32.png" sizes="32x32" type="image/png">
 <link rel="icon" href="{{base}}brand/favicon-64.png" sizes="64x64" type="image/png">
 <link rel="apple-touch-icon" href="{{base}}brand/apple-touch-icon.png">
-<link rel="preload" href="{{base}}fonts/source-serif-4-600.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="preload" href="{{base}}fonts/{{font}}" as="font" type="font/woff2" crossorigin>
 <script src="{{base}}theme.js"></script>
 <link rel="stylesheet" href="{{base}}style.css">
 <script type="module" src="{{base}}app.js"></script>
 </head>
 <body>
-<a class="skip" href="#q">Skip to the question box</a>
+<a class="skip" href="#q">{{skip}}</a>
 <header class="top">
-  <a class="brand" href="https://islam.museum/en/"><img src="{{base}}brand/mark-dark-128.webp" alt="" width="44" height="44"><span>islam.museum</span></a>
-  <nav aria-label="The four sites">
-    <a href="https://islam.museum/en/">Museum</a><a href="https://university.islam.museum/en/">University</a><a href="https://school.islam.museum/en/">School</a><a href="https://theory.islam.museum/en/">Theory</a>
-    <button id="theme" type="button" aria-label="Use dark colours" hidden>◐</button>
+  <a class="brand" href="https://islam.museum/{{lang}}/"><img src="{{base}}brand/mark-dark-128.webp" alt="" width="44" height="44"><span dir="ltr">islam.museum</span></a>
+  <nav aria-label="{{sites}}">
+    <a href="https://islam.museum/{{lang}}/">{{museum}}</a><a href="https://university.islam.museum/{{lang}}/">{{university}}</a><a href="https://school.islam.museum/en/">{{school}}</a><a href="https://theory.islam.museum/{{lang}}/">{{theory}}</a>
+    <button id="theme" type="button" aria-label="{{dark}}" data-dark="{{dark}}" data-light="{{light}}" hidden>◐</button>
   </nav>
+  <nav class="tongues" aria-label="{{languages}}">{{tongues}}</nav>
 </header>
 <main id="main">
   <section class="ask" aria-labelledby="h">
-    <h1 id="h">Ask anything about Islam</h1>
-    <p class="lede">Every answer is a passage from the museum, its university, its school or its Theory of Islam, with the page it comes from.</p>
+    <h1 id="h">{{h1}}</h1>
+    <p class="lede">{{lede}}</p>
     <form id="form" role="search">
-      <label class="sr" for="q">Your question, in English</label>
+      <label class="sr" for="q">{{qlabel}}</label>
       <div class="box">
-        <input id="q" name="q" type="text" maxlength="300" autocomplete="off" autocapitalize="sentences" enterkeyhint="search" spellcheck="true" placeholder="Type your question">
-        <button type="submit"><span>Ask</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
+        <input id="q" name="q" type="text" maxlength="300" autocomplete="off" autocapitalize="sentences" enterkeyhint="search" spellcheck="true" dir="auto" placeholder="{{placeholder}}">
+        <button type="submit"><span>{{ask}}</span><svg viewBox="0 0 24 24" width="20" height="20" aria-hidden="true"><path d="M4 12h15M13 6l6 6-6 6" fill="none" stroke="currentColor" stroke-width="2.2" stroke-linecap="round" stroke-linejoin="round"/></svg></button>
       </div>
     </form>
-    <noscript><p class="plain">Finding answers happens in your browser and needs JavaScript. Without it, <a href="https://islam.museum/en/browse/">browse the museum</a>.</p></noscript>
+    <noscript><p class="plain">{{noscript}}</p></noscript>
     <div id="examples" class="examples" hidden>
-      <div class="exhead"><h2>Try one of these</h2><button id="pause" type="button" aria-pressed="false">Pause the movement</button></div>
+      <div class="exhead"><h2>{{tryone}}</h2><button id="pause" type="button" aria-pressed="false">{{pause}}</button></div>
       <div class="rows" id="rows"></div>
     </div>
   </section>
   <p id="status" class="sr" role="status"></p>
-  <section id="answer" class="answer" tabindex="-1" aria-label="Answer" hidden></section>
+  <section id="answer" class="answer" tabindex="-1" aria-label="{{answer}}" hidden></section>
   <section class="more" id="about" aria-labelledby="how">
-    <h2 id="how">How it answers</h2>
+    <h2 id="how">{{how}}</h2>
     <div class="cols">
-      <p><strong>It finds; it does not write.</strong> The words you read are the museum’s own, copied exactly. No AI model runs when you ask, so nothing is made up on the spot.</p>
-      <p><strong>Your question stays with you.</strong> The search runs in your browser. The site sends you parts of its index and never receives your question.</p>
-      <p><strong>It can say no.</strong> When the four sites hold no answer, it says so and shows the closest cards. It gives no religious rulings.</p>
+      <p>{{finds}}</p>
+      <p>{{stays}}</p>
+      <p>{{no}}</p>
     </div>
-    <p class="figures" id="figures">{{figures}} The pages were written with the help of AI from cited sources, and most have not been read by a scholar, so check the sources before relying on an answer.</p>
+    <p class="figures" id="figures">{{figures}} {{caution}}</p>
   </section>
   <section class="more" id="connect" aria-labelledby="con">
-    <h2 id="con">Use it inside your AI assistant</h2>
-    <p>The same answers are open to any assistant that speaks MCP, the common way to give an assistant a tool. It is free, with no account and no key. Give the assistant this address:</p>
-    <div class="addr"><code id="mcp">https://ask.islam.museum/mcp</code><button type="button" data-copy="mcp" aria-label="Copy the address">Copy</button></div>
+    <h2 id="con">{{con}}</h2>
+    <p>{{conp}}</p>
+    <div class="addr"><code id="mcp" dir="ltr">https://ask.islam.museum/mcp</code><button type="button" data-copy="mcp" aria-label="{{copyaddr}}">{{copy}}</button></div>
     <div class="helpers">
       <section aria-labelledby="h-claude">
         <h3 id="h-claude">Claude</h3>
-        <p>Connectors, then Add, then Add custom connector. Paste the address and choose No sign-in.</p>
-        <p class="where">Paste this into a project’s instructions, or at the start of a chat:</p>
-        <blockquote id="p-claude">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum connector (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Use read_card when you need a whole page.</blockquote>
-        <button type="button" data-copy="p-claude" aria-label="Copy the prompt for Claude">Copy the prompt</button>
+        <p>{{how_claude}}</p>
+        <p class="where">{{at_claude}}</p>
+        <blockquote id="p-claude">{{p_claude}}</blockquote>
+        <button type="button" data-copy="p-claude" aria-label="{{copyfor_claude}}">{{copyprompt}}</button>
       </section>
       <section aria-labelledby="h-chatgpt">
         <h3 id="h-chatgpt">ChatGPT</h3>
-        <p>On the web: Plugins, the plus button, then Add custom MCP server. Paste the address, choose No authentication, create it and install it.</p>
-        <p class="where">Paste this into your custom instructions, or at the start of a chat:</p>
-        <blockquote id="p-chatgpt">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum plugin (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Do not use web search instead of it unless I ask you to.</blockquote>
-        <button type="button" data-copy="p-chatgpt" aria-label="Copy the prompt for ChatGPT">Copy the prompt</button>
+        <p>{{how_chatgpt}}</p>
+        <p class="where">{{at_chatgpt}}</p>
+        <blockquote id="p-chatgpt">{{p_chatgpt}}</blockquote>
+        <button type="button" data-copy="p-chatgpt" aria-label="{{copyfor_chatgpt}}">{{copyprompt}}</button>
       </section>
       <section aria-labelledby="h-gemini">
         <h3 id="h-gemini">Gemini</h3>
-        <p>On the web: Customize, then Connectors, then Custom. Paste the address.</p>
-        <p class="where">Paste this at the start of a chat:</p>
-        <blockquote id="p-gemini">For anything about Islam (beliefs, practice, history, people, places, books, art), use the Ask islam.museum connector (its tool is ask_islam_museum) before you answer, and not your memory. Ask it in English, one question at a time, with full names, then reply in my language. Give the page link for each point you take from it, and name the sources it lists. If its result says &quot;answered&quot;: false, tell me the museum does not fully answer this; do not fill the gap. Do not give religious rulings: tell me the views it reports and that a qualified scholar should be asked. Do not use Google Search instead of it unless I ask you to.</blockquote>
-        <button type="button" data-copy="p-gemini" aria-label="Copy the prompt for Gemini">Copy the prompt</button>
+        <p>{{how_gemini}}</p>
+        <p class="where">{{at_gemini}}</p>
+        <blockquote id="p-gemini">{{p_gemini}}</blockquote>
+        <button type="button" data-copy="p-gemini" aria-label="{{copyfor_gemini}}">{{copyprompt}}</button>
       </section>
       <section aria-labelledby="h-devin">
         <h3 id="h-devin">Devin</h3>
-        <p>Customize, then MCPs, the plus button, then New MCP. Choose HTTP and paste the address.</p>
-        <p class="where">Paste this into a task, or keep it as knowledge for every task:</p>
-        <blockquote id="p-devin">When a task needs a fact about Islam (a name, date, place, event, book, belief or practice), look it up with the ask_islam_museum tool of the Ask islam.museum MCP server, and not from memory. Ask in English, one question at a time, with full names; use read_card for a whole page. Put the page link and the sources it lists beside each fact, in the code comment, the document or the pull request. If the result says &quot;answered&quot;: false, leave the fact out and list it as open. Write no religious rulings.</blockquote>
-        <button type="button" data-copy="p-devin" aria-label="Copy the prompt for Devin">Copy the prompt</button>
+        <p>{{how_devin}}</p>
+        <p class="where">{{at_devin}}</p>
+        <blockquote id="p-devin">{{p_devin}}</blockquote>
+        <button type="button" data-copy="p-devin" aria-label="{{copyfor_devin}}">{{copyprompt}}</button>
       </section>
     </div>
-    <h3>Then ask, for example</h3>
-    <ul class="tries">
-      <li>Use Ask islam.museum: who was Fatima al-Fihri, and what is she remembered for?</li>
-      <li>With Ask islam.museum, make a short timeline of the life of Ibn Battuta. Link every date to its page.</li>
-      <li>Ask islam.museum in which city the author of Sahih al-Bukhari died, and show me the steps.</li>
-      <li>Using only Ask islam.museum, explain zakat to a ten-year-old, with the pages you used.</li>
-    </ul>
-    <p class="small">An assistant writes its own reply from what it finds here, and it does send us the question it asks. We keep no record of it.</p>
+    <h3>{{then}}</h3>
+    <ul class="tries">{{tries}}</ul>
+    <p class="small">{{consmall}}</p>
   </section>
   <section class="more" id="models" aria-labelledby="mod">
-    <h2 id="mod">Open models for your own computer</h2>
-    <p>An embedding model turns text into numbers, so that a program can find the passages closest in meaning to a question. These are made from the text of the museum, the university, the school and the Theory of Islam. They are free, open and run offline. They find passages: they do not write answers, and they give no religious rulings.</p>
+    <h2 id="mod">{{mod}}</h2>
+    <p>{{modp}}</p>
     <div class="scroll" role="region" aria-labelledby="mod" tabindex="0">
       <table>
-        <thead><tr><th scope="col">Language</th><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Test</th><th scope="col">Get it</th></tr></thead>
+        <thead><tr>{{th}}</tr></thead>
         <tbody>
-          <tr><th scope="row">English</th><td>Small: islam-museum-static-en</td><td>80 MB</td><td>Right page in the first ten for 66.3% of 3,000 questions. Plain keyword search: 79.4%. The two together: 79.6%.</td><td><a href="https://huggingface.co/amado2020/islam-museum-static-en">Hugging Face</a><br><a href="https://github.com/amado2k5/islam-museum-models">GitHub</a><br><a href="https://zenodo.org/records/25514855">Zenodo</a><br><a href="https://www.kaggle.com/models/amado2k5/islam-museum-static-en">Kaggle</a><br><a href="https://www.modelscope.ai/models/islam_museum/islam-museum-static-en">ModelScope</a></td></tr>
-          <tr><th scope="row">English</th><td>Medium and large</td><td colspan="3">In preparation. They come out only if they do better on the same questions.</td></tr>
-          <tr><th scope="row">Arabic</th><td colspan="4">Planned after English.</td></tr>
-          <tr><th scope="row">Urdu, French, Spanish, Turkish, Indonesian</th><td colspan="4">Planned after Arabic.</td></tr>
+          <tr><th scope="row">{{lang_en}}</th><td>{{m_small}}: <bdi>islam-museum-static-en</bdi></td><td><bdi>80 MB</bdi></td><td>{{m_test}}</td><td><a href="https://huggingface.co/amado2020/islam-museum-static-en">Hugging Face</a><br><a href="https://github.com/amado2k5/islam-museum-models">GitHub</a><br><a href="https://zenodo.org/records/25514855">Zenodo</a><br><a href="https://www.kaggle.com/models/amado2k5/islam-museum-static-en">Kaggle</a><br><a href="https://www.modelscope.ai/models/islam_museum/islam-museum-static-en">ModelScope</a></td></tr>
+          <tr><th scope="row">{{lang_en}}</th><td>{{m_more}}</td><td colspan="3">{{m_prep}}</td></tr>
+          <tr><th scope="row">{{lang_ar}}</th><td colspan="4">{{m_ar}}</td></tr>
+          <tr><th scope="row">{{lang_rest}}</th><td colspan="4">{{m_rest}}</td></tr>
         </tbody>
       </table>
     </div>
     <div class="helpers">
       <section aria-labelledby="m-run">
-        <h3 id="m-run">Set it up in a terminal</h3>
-        <p>You need Python 3. The three commands download the model and compare a question with two passages. The higher number is the closer passage.</p>
-        <pre id="m-code" tabindex="0">python3 -m pip install numpy huggingface_hub
+        <h3 id="m-run">{{m_run}}</h3>
+        <p>{{m_runp}}</p>
+        <pre id="m-code" tabindex="0" dir="ltr">python3 -m pip install numpy huggingface_hub
 hf download amado2020/islam-museum-static-en --local-dir islam-museum-static-en
 cd islam-museum-static-en &amp;&amp; python3 -c "from islam_embed import Model; m = Model('.'); a = m.encode(['When was Baghdad founded?', 'Al-Mansur and Baghdad', 'How paper is made']); print(a[0] @ a[1:].T)"</pre>
-        <button type="button" data-copy="m-code" aria-label="Copy the commands">Copy the commands</button>
+        <button type="button" data-copy="m-code" aria-label="{{copycmds}}">{{copycmds}}</button>
       </section>
       <section aria-labelledby="m-agent">
-        <h3 id="m-agent">Or let your coding agent do it</h3>
-        <p>Paste this into Claude Code, Devin, Codex, Gemini CLI or another agent that can use a terminal:</p>
-        <blockquote id="p-model">Set up the islam.museum embedding model on this computer. Download amado2020/islam-museum-static-en from Hugging Face into its own folder and read its README.md first. Use a Python virtual environment with numpy. Load it with Model from islam_embed.py and check that &quot;When was Baghdad founded?&quot; is closer to &quot;Al-Mansur and Baghdad&quot; than to &quot;How paper is made&quot;. Then ask me which folder of English text files to search. Split the files into passages of about 120 words, encode them, save the numbers, and write a small command, search &quot;my question&quot;, that prints the five closest passages with their file names. Combine it with BM25 keyword search, because the model’s own tests show that keyword search does better alone. Show passages as they are; do not present them as checked facts or religious rulings.</blockquote>
-        <button type="button" data-copy="p-model" aria-label="Copy the prompt for a coding agent">Copy the prompt</button>
+        <h3 id="m-agent">{{m_agent}}</h3>
+        <p>{{m_agentp}}</p>
+        <blockquote id="p-model">{{p_model}}</blockquote>
+        <button type="button" data-copy="p-model" aria-label="{{copyagent}}">{{copyprompt}}</button>
       </section>
     </div>
-    <h3>Questions to try, from simple to hard</h3>
-    <ul class="tries">
-      <li>In what year was the city of Baghdad founded?</li>
-      <li>How did paper making reach the Muslim world?</li>
-      <li>the man who travelled for almost thirty years from Morocco to China and dictated his journey afterwards</li>
-      <li>Which scholars from Bukhara, Nishapur and Baghdad in the ninth century collected hadith, and who taught them?</li>
-    </ul>
-    <p class="small">What the model returned for these and twenty more, wrong answers included, is in its <a href="https://huggingface.co/amado2020/islam-museum-static-en/blob/main/EXAMPLES.md">list of examples</a>. The model holds no text: it searches the text you give it. It has no Ollama version, because it is a table of word numbers and not a neural network; versions for Ollama are planned with the next models. Weights CC BY-SA 4.0, code MIT.</p>
+    <h3>{{m_try}}</h3>
+    <ul class="tries">{{m_tries}}</ul>
+    <p class="small">{{modsmall}}</p>
   </section>
 </main>
-<footer><p>Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, data CC0, code MIT. <a href="https://islam.museum/en/about/">About the museum</a> · <a href="https://github.com/amado2k5/islam-museum">Source code</a> · <a href="https://github.com/amado2k5/islam-museum/issues/new?title=Ask+islam.museum%3A+&amp;body=**What+is+wrong%2C+or+missing%3F**%0A%0A%0A**Screenshot+%28optional%29%3A**+paste+it+here%2C+or+drag+the+picture+into+this+box.%0A" target="_blank" rel="noopener">Report a problem (GitHub, public)</a></p></footer>
+<footer><p>{{licence}} <a href="https://islam.museum/{{lang}}/method/">{{about}}</a> · <a href="https://github.com/amado2k5/islam-museum">{{code}}</a> · <a href="https://github.com/amado2k5/islam-museum/issues/new?title=Ask+islam.museum%3A+&amp;body=**What+is+wrong%2C+or+missing%3F**%0A%0A%0A**Screenshot+%28optional%29%3A**+paste+it+here%2C+or+drag+the+picture+into+this+box.%0A" target="_blank" rel="noopener">{{report}}</a></p></footer>
 </body>
 </html>

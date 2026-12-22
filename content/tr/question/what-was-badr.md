@@ -7,4 +7,4 @@ provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian la
 ---
 
 ## Özet
-Badr el-Kubra, 17 Ramazan 2 Hicri / 624 M.S. İslam'ın ilk kesin savaşı; bu savaşta 313 Müslüman bin kişi tarafından yenildi ve çürekperestliğin liderleri öldürüldü. {cite:wikidata}
+Badr el-Kubra, 17 Ramazan 2 Hicri / 624 M.S. İslam'ın ilk belirleyici savaşı; bu savaşta 313 Müslüman, Kureyş'in bin kişilik ordusuna karşı zafer kazandı ve müşriklerin ileri gelenleri öldürüldü. {cite:wikidata}

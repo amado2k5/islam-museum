@@ -43,6 +43,7 @@ external_ids:
   nomisma: nishapur
   idai: "2368554"
 relations:
+  - { type: capital_of, target: polity/tahirid-dynasty, sources: [source/encyclopaedia-of-islam-2] }
   - { type: capital_of, target: polity/seljuk-empire, note: "the polity record's capitals field gives this place (polity/seljuk-empire)", sources: [source/wikidata, source/encyclopaedia-of-islam-2, source/nomisma] }
 sources:
 - source/geonames-gazetteer

@@ -22,9 +22,10 @@ provenance:
 external_ids:
   wikidata: Q32853
   viaf: "63473979"
-sources: [source/wafayat-ayan, source/wikidata]
+sources: [source/wafayat-ayan, source/wikidata, source/encyclopaedia-of-islam-2]
 status:
   review: published
   completeness: 3
 relations:
+  - { type: founder_of, target: polity/ghaznavid-empire, sources: [source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/ghazna, confidence: low, note: "Place named in the record's date note; the specific connection is as stated there.", sources: [source/wafayat-ayan] }

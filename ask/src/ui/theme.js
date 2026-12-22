@@ -7,7 +7,7 @@
   const isDark = () => (root.dataset.theme ? root.dataset.theme === "dark" : dark.matches);
   const show = (theme) => {
     if (theme === "light" || theme === "dark") root.dataset.theme = theme; else delete root.dataset.theme;
-    const b = document.getElementById("theme"); if (b) b.setAttribute("aria-label", isDark() ? "Use light colours" : "Use dark colours");
+    const b = document.getElementById("theme"); if (b) b.setAttribute("aria-label", isDark() ? b.dataset.light : b.dataset.dark);
   };
   show(store("theme"));
   const { hostname, port } = location, museum = hostname === "ask.islam.museum" ? "https://islam.museum" : hostname === "uat-ask.islam.museum" ? "https://uat.islam.museum" : hostname === "localhost" && port === "4871" ? "http://localhost:4321" : "";

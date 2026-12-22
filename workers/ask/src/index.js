@@ -5,12 +5,13 @@
 // Privacy, held by test/worker.test.mjs: nothing is logged, no cookie is set or read, no address or user agent is
 // looked at, and the only thing reached is the bucket.
 import { createEngine } from "../../../ask/src/engine/engine.js";
+import { PACKS } from "../../../ask/src/engine/lang/index.js";
 import { handle } from "./mcp.js";
 import { CHANNEL_KEY, IMMUTABLE, contentType, parseChannel, releaseKey, resolve, securityHeaders } from "./route.js";
 
 const TTL = 30_000, RETRY = 5_000, KEEP = 160;
-let pointer = { at: 0, channel: null }, held = { release: null, engine: null };
-export const forget = () => { pointer = { at: 0, channel: null }; held = { release: null, engine: null }; };
+let pointer = { at: 0, channel: null }, held = { release: null, engines: null };
+export const forget = () => { pointer = { at: 0, channel: null }; held = { release: null, engines: null }; };
 
 /** Which release is live. A good pointer in hand is never replaced by one that cannot be read. */
 async function live(bucket) {
@@ -22,16 +23,17 @@ async function live(bucket) {
   return pointer.channel;
 }
 
-/** The engine over the live release's index. A few pieces are kept in memory between questions; no question is. */
-function engineOf(bucket, release) {
-  if (held.release === release) return held.engine;
-  const kept = new Map();
+/** The engines over the live release's index, one for each language that has been asked in. A few pieces are kept in memory between questions; no question is. */
+function enginesOf(bucket, release) {
+  if (held.release === release) return held.engines;
+  const kept = new Map(), made = {};
   const piece = (p, read) => {
     if (!kept.has(p)) { if (kept.size >= KEEP) kept.delete(kept.keys().next().value); kept.set(p, bucket.get(releaseKey(release, `i/${p}`)).then((o) => { if (!o) throw new Error(`missing ${p}`); return read(o); }).catch((e) => { kept.delete(p); throw e; })); }
     return kept.get(p);
   };
-  held = { release, engine: createEngine({ json: (p) => piece(p, (o) => o.json()), bytes: (p) => piece(p, async (o) => new Uint8Array(await o.arrayBuffer())) }) };
-  return held.engine;
+  const make = (l) => { const dir = l === "en" ? "" : `${l}/`; return createEngine({ pack: PACKS[l], json: (p) => piece(dir + p, (o) => o.json()), bytes: (p) => piece(dir + p, async (o) => new Uint8Array(await o.arrayBuffer())) }); };
+  held = { release, engines: (l) => (made[l] ??= make(l)) };
+  return held.engines;
 }
 
 const CORS = { "access-control-allow-origin": "*", "access-control-allow-methods": "POST, OPTIONS", "access-control-allow-headers": "content-type, accept, authorization, mcp-protocol-version, mcp-method, mcp-name, mcp-session-id", "access-control-max-age": "86400" };
@@ -49,11 +51,12 @@ export default {
       if (request.method === "POST" && env.MCP_LIMIT && !(await env.MCP_LIMIT.limit({ key: "mcp" })).success) return say(429, "Too many questions at once. Try again in a minute.", { ...CORS, "retry-after": "60" });
       const channel = await live(bucket);
       if (!channel) return say(503, "Nothing has been released here yet.", { ...CORS, "retry-after": "60" });
-      const { status, body, headers } = await handle(request, engineOf(bucket, channel.current));
+      const { status, body, headers } = await handle(request, enginesOf(bucket, channel.current));
       return new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { ...(body === undefined ? {} : { "content-type": "application/json" }), "cache-control": "no-store", ...sec, ...CORS, ...headers } });
     }
     if (request.method !== "GET" && !head) return say(405, "Method not allowed", { allow: "GET, HEAD" });
 
+    if (to.type === "move") return new Response(null, { status: 308, headers: { location: to.to, "cache-control": "no-cache", ...sec } });
     if (to.type === "file") {
       const cache = globalThis.caches?.default, at = new Request(`${url.origin}${url.pathname}`);
       const hit = await cache?.match(at);

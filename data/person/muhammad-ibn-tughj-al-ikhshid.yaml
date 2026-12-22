@@ -34,6 +34,7 @@ provenance:
 born: { edtf: "882", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Ibn Khallikan (Wafayat al-A'yan)" }
 died: { edtf: "946", calendar: gregorian, precision: year, derived: true, note: "Date-enrichment pass; source: EI2; Ibn Khallikan (Wafayat al-A'yan)" }
 relations:
+- { type: founder_of, target: polity/ikhshidid-dynasty, sources: [source/tarikh-ibn-khaldun-ibar] }
 - type: ruler_of
   target: place/farghana
   sources:
@@ -58,6 +59,7 @@ sources:
 - source/muruj-al-dhahab
 - source/nomisma
 - source/wikidata-muhammad-ibn-tughj-al-ikhshid
+- source/tarikh-ibn-khaldun-ibar
 status:
   review: published
   completeness: 3

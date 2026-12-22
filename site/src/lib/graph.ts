@@ -47,13 +47,15 @@ export const updatedOn = (n: Pick<Node, "updated" | "prose">, lang: Lang): strin
 // caliph headings and connection lists did). An Arabic or Urdu page shows the Arabic label, then the English one.
 // The records still missing a label are listed in /api/v1/meta/label-gaps.json.
 const PARTICLES = new Set(["al", "ibn", "bint", "bin", "abi", "abu", "umm", "of", "the", "and", "wa", "li", "bi", "fi"]);
+/** The number of a ruler: selim-iii-uthmani is Selim III. */
+const RULER_NUMBER = /^(?:ii|iii|iv|vi|vii|viii|ix|xi|xii|xiii|xiv|xv|xvi)$/;
 export const slugTitle = (slug: string) => {
   const words = slug.split("-").filter(Boolean);
   const out: string[] = [];
   for (let i = 0; i < words.length; i++) {
     const w = words[i];
     if (w === "al" && words[i + 1]) { out.push(`${i === 0 ? "Al" : "al"}-${words[i + 1][0].toUpperCase()}${words[i + 1].slice(1)}`); i++; continue; }
-    out.push(i > 0 && PARTICLES.has(w) ? w : /^\d+$/.test(w) ? w : `${w[0].toUpperCase()}${w.slice(1)}`);
+    out.push(i > 0 && RULER_NUMBER.test(w) ? w.toUpperCase() : i > 0 && PARTICLES.has(w) ? w : /^\d+$/.test(w) ? w : `${w[0].toUpperCase()}${w.slice(1)}`);
   }
   return out.join(" ");
 };

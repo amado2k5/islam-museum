@@ -5,7 +5,7 @@ import { mkdirSync, mkdtempSync, readFileSync, readdirSync, writeFileSync } from
 import { tmpdir } from "node:os";
 import { dirname, join } from "node:path";
 import worker, { forget } from "../src/index.js";
-import { CHANNEL_FORMAT, CHANNEL_KEY, parseChannel, releaseKey, resolve } from "../src/route.js";
+import { CHANNEL_FORMAT, CHANNEL_KEY, TONGUES, parseChannel, releaseKey, resolve } from "../src/route.js";
 import { describe as pack, problems } from "../tools/pack.mjs";
 import { publish } from "../publish.mjs";
 import { writeCluster, writeTerms } from "../../../ask/src/engine/codec.js";
@@ -14,10 +14,10 @@ import { hash, nameKey, terms } from "../../../ask/src/engine/text.js";
 const R1 = "20261221-aaaaaaaaaaa", R2 = "20261222-bbbbbbbbbbb";
 const page = (r) => `<!doctype html><link rel="stylesheet" href="/r/${r}/style.css"><script type="module" src="/r/${r}/app.js"></script>`;
 /** An index of one card with two passages. */
-function tiny() {
+function tiny(lang = "en") {
   const t = ["Al-Biruni was a scholar of astronomy born in Khwarazm.", "He wrote a book on India."], label = "Al-Biruni", ids = new Map();
   t.forEach((x, i) => new Set([...terms(x), ...terms(label)]).forEach((w) => ids.set(w, [...(ids.get(w) ?? []), i])));
-  const card = { id: "person/al-biruni", s: "m", p: "/en/person/al-biruni/", l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE" }, f: { parent_of: [4, [["person/a", "Ahmad", "m"], ["person/b", "Bilal", "m"], ["person/c", "Zaynab", "f"], ["person/d", "Nur", ""]]] }, a: 0, b: 1 };
+  const card = { id: "person/al-biruni", s: "m", p: `/${lang}/person/al-biruni/`, l: label, c: "person", r: "published", pop: 9, dt: { born: "973 CE", died: "1048 CE" }, f: { died_in: [1, [["place/ghazna", "Ghazna"]]], parent_of: [4, [["person/a", "Ahmad", "m"], ["person/b", "Bilal", "m"], ["person/c", "Zaynab", "f"], ["person/d", "Nur", ""]]] }, a: 0, b: 1 };
   return { "i/index.json": JSON.stringify({ passages: 2, dim: 2, terms: 1, near: 1, names: 1, perText: 10, perCard: 10, cards: { m: 1, u: 0, s: 0 } }), "i/centres.bin": Buffer.from([127, 0]),
     "i/terms/0.bin": Buffer.from(writeTerms([...ids].map(([term, l]) => ({ term, df: l.length, vec: Int8Array.from([100, 5]), ids: Uint32Array.from(l), imp: Uint8Array.from(l, () => 200) })), 2)),
     "i/near/0.bin": Buffer.from(writeCluster([0, 1], Int8Array.from([127, 0, 120, 9]), 2)),
@@ -25,7 +25,8 @@ function tiny() {
 }
 function release(id) {
   const dir = mkdtempSync(join(tmpdir(), "ask-test-"));
-  const files = { "index.html": page(id), "404.html": "<p>none</p>", "robots.txt": "User-agent: *\nAllow: /\n", "sitemap.xml": "<urlset/>", "llms.txt": "x", "app.js": "1", "style.css": "a{}", "engine/engine.js": "1", ...tiny() };
+  const tongues = Object.fromEntries(TONGUES.flatMap((l) => [[`${l}/index.html`, page(id)], [`text/${l}.js`, "1"], [`engine/lang/${l}.js`, "1"], ...Object.entries(tiny(l)).map(([p, b]) => [p.replace("i/", `i/${l}/`), b])]));
+  const files = { ...tongues, "index.html": page(id), "404.html": "<p>none</p>", "robots.txt": "User-agent: *\nAllow: /\n", "sitemap.xml": "<urlset/>", "llms.txt": "x", "app.js": "1", "style.css": "a{}", "engine/engine.js": "1", ...tiny() };
   for (const [p, b] of Object.entries(files)) { mkdirSync(dirname(join(dir, p)), { recursive: true }); writeFileSync(join(dir, p), b); }
   writeFileSync(join(dir, "deploy-manifest.json"), JSON.stringify({ format: "im.ask.release", version: 1, release: id, ...pack(dir) }));
   return dir;
@@ -60,6 +61,7 @@ test("what must not be published is refused", () => {
 });
 test("paths lead to the live release, a named release, or nowhere", () => {
   assert.deepEqual(resolve("/"), { type: "page", path: "index.html" }); assert.equal(resolve(`/r/${R1}/i/text/0.json`).key, `ask/r/${R1}/i/text/0.json`);
+  assert.deepEqual(resolve("/ur/"), { type: "page", path: "ur/index.html" }); assert.deepEqual(resolve("/tr"), { type: "move", to: "/tr/" }); assert.equal(resolve("/en/").to, "/"); assert.equal(resolve("/de/").type, "missing");
   for (const p of ["/r/x/app.js", `/r/${R1}/../x.js`, `/r/${R1}/deploy-manifest.json`, `/r/${R1}/%2e%2e/a.js`, "/ask/channel.json", "/channel.json"]) assert.equal(resolve(p).type, "missing", p);
   assert.equal(parseChannel(JSON.stringify({ format: CHANNEL_FORMAT, version: 1, current: "../../x", previous: null })), null);
 });
@@ -90,6 +92,16 @@ test("an assistant is told what was answered and what is only related", async ()
   for (const q of ["How many sons did al-Biruni have?", "Who were the sons of al-Biruni?"]) { const t = (await put(q)).facts[0].text; assert.match(t, /2 sons of Al-Biruni: Ahmad and Bilal\. For 1 more child it does not record which/); assert.doesNotMatch(t, /Zaynab|Nur/); }
   assert.match((await put("How many daughters did al-Biruni have?")).facts[0].text, /1 daughter of Al-Biruni: Zaynab\./);
 });
+test("when and where is answered by a date and a place, or said to be answered in part", async () => {
+  const b = live(), put = async (question, language) => (await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question, language } })).json()).result.structuredContent;
+  for (const [l, q] of [["en", "When and where did al-Biruni die?"], ["en", "Where did al-Biruni die, and when?"], ["fr", "Quand et où al-Biruni est-il mort ?"], ["es", "¿Dónde y cuándo murió al-Biruni?"], ["id", "Kapan dan di mana al-Biruni wafat?"]]) {
+    const r = await put(q, l), said = r.facts.map((f) => f.text).join(" "); assert.equal(r.answered, true, q); assert.match(said, /1048/, q); assert.match(said, /Ghazna/, q);
+  }
+  // no birthplace is on record: the date is given, and the question is not called answered
+  const r = await put("Quand et où al-Biruni est-il né ?", "fr"); assert.equal(r.answered, false); assert.match(r.facts[0].text, /973/); assert.ok(r.message);
+  // who and when: the date alone is a part
+  const w = await put("Qui était al-Biruni et quand est-il mort ?", "fr"); assert.equal(w.answered, false); assert.match(w.facts[0].text, /1048/);
+});
 test("a body too large is refused before it is read", async () => {
   const b = live(); let sent = 0; const body = new ReadableStream({ pull(c) { sent++; if (sent > 500) c.close(); else c.enqueue(new Uint8Array(5000).fill(32)); } });
   assert.equal((await ask(b, "/mcp", { method: "POST", body, duplex: "half" })).status, 413); assert.ok(sent < 20, `${sent} pieces were read`);
@@ -109,4 +121,12 @@ test("the host keeps nothing about anybody and calls nobody", () => {
   for (const banned of [/console\./, /set-cookie|["']cookie["']/i, /cf-connecting-ip|x-forwarded-for|get\(["'](user-agent|referer)/i, /(await|return|=)\s*fetch\(/, /request\.cf/, /env\.AI\b/]) assert.doesNotMatch(code, banned);
   const config = readFileSync(new URL("../wrangler.production.toml", import.meta.url), "utf8"); assert.equal((config.match(/enabled = false/g) ?? []).length, 2);
   const [prod, uat] = config.split("[env.uat]"); assert.match(prod, /pattern = "ask\.islam\.museum"/); assert.match(uat, /pattern = "uat-ask\.islam\.museum"/); assert.match(uat, /bucket_name = "islam-museum-uat"/); assert.equal((config.match(/ROBOTS = "allow"/g) ?? []).length, 2, "both hosts are open to crawlers"); assert.doesNotMatch(uat, /bucket_name = "islam-museum-search"/);
+});
+test("a question is answered in its own language, or in the one asked for", async () => {
+  const b = live(), put = async (args, name = "ask_islam_museum") => (await (await rpc(b, "tools/call", { name, arguments: args })).json()).result;
+  assert.equal((await ask(b, "/fr/")).status, 200); const move = await ask(b, "/id"); assert.equal(move.status, 308); assert.equal(move.headers.get("location"), "/id/");
+  const own = (await put({ question: "Qui était Al-Biruni ?" })).structuredContent; assert.equal(own.language, "fr"); assert.equal(own.passages[0].card.url, "https://islam.museum/fr/person/al-biruni/");
+  assert.equal((await put({ question: "Al-Biruni", language: "tr" })).structuredContent.language, "tr"); assert.equal((await put({ question: "Al-Biruni" })).structuredContent.language, "en");
+  assert.equal((await put({ question: "Al-Biruni", language: "de" })).isError, true);
+  const card = (await put({ id: "person/al-biruni", language: "ur" }, "read_card")).structuredContent; assert.equal(card.language, "ur"); assert.equal(card.card.url, "https://islam.museum/ur/person/al-biruni/");
 });
