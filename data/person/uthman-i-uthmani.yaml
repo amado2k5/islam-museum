@@ -1,6 +1,6 @@
 id: person/uthman-i-uthmani
 class: person
-label: { ar: "عثمان بن أرطغرل" }
+label: { ar: "عثمان بن أرطغرل", en: "Osman I", ur: "عثمان اول", fr: "Osman Ier", es: "Osman I", tr: "I. Osman", id: "Osman I" }
 names:
   - { kind: full, lang: ar, value: "عثمان بن أرطغرل" }
 gender: male
@@ -19,6 +19,7 @@ wings: [people]
 periods: [period/mongol-post-mongol]
 regions: [anatolia-balkans]
 relations:
+  - { type: founder_of, target: polity/ottoman-empire, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: child_of, target: person/artughrul, sources: [source/dawlat-uthmaniyya-salabi] }
   - { type: ruler_of, target: place/bursa, sources: [source/dawlat-uthmaniyya-salabi] }
 external_ids: { wikidata: "Q83100", viaf: "41748429" }

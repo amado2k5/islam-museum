@@ -175,6 +175,45 @@ All results, with the questions, are in [`ask/eval/README.md`](../../ask/eval/RE
 - A who, when, where or how-many question with no recorded fact was headed "Answer" over any passage that shared its words ("Who won the 2022 World Cup?" over a cricketer). Such a passage now counts as the answer only when it is on the page of the thing asked about, or on a question card.
 - The founder asked "which wife of mohamed was he married to the longest?" and got Pharaoh's wife first. The index now carries the years a recorded marriage began and ended, and `ask/src/engine/marriage.js` counts from them: the longest or shortest marriage, how long two people were married, the first or last spouse. It says how many of the recorded marriages have years, since only those are compared.
 
+**2,000 questions by ChatGPT, 22 December 2026.** At the founder's request ChatGPT put 2,000 English questions, simple to complicated, to the live site (the first release) and graded the answers from its own knowledge. Its grades were not checked one by one.
+
+| ChatGPT's grade | Questions |
+|---|---|
+| Right | 1,319 (66%) |
+| Missed (no answer shown) | 317 |
+| Weak | 235 |
+| Confident and not right | 68 |
+| Wrong | 47 |
+| Rightly declined | 14 |
+
+Of 902 answers given with confidence, 787 were right (87%). The weakest kinds were places of death (42%), birthplaces (46%), who commissioned a building (48%) and capitals (53%).
+
+What was repaired from it:
+
+- **Wordings.** "Saladin birthplace", "pass away", "year of birth", "who had it built", "sharia vs fiqh", "sujood", "laylatul qadr" (`intent.js`).
+- **Reading a page for a date, a place or a name** when the record holds none (`evidence.js`). Only the named card's own passages are read, and a sentence about somebody else is refused.
+- **Names.** About 140 cards got the names readers use (`tools/names.mjs`). "The battle of Chausa" is no longer taken for Chios, nor Selim I for Selim III.
+- **Honesty.** A page that gives no reason does not answer "why"; one that does not say "first" does not answer "who was the first"; a year in the question must stand in the passage. A page that is only near is offered as the nearest.
+- **Records.** Founders of 13 states, five capitals, the Prophet's tribe and clan, the founder of the Mosque of Amr, and al-Razi's death year.
+
+658 of the 667 faulted questions were put to the repaired engine. Of the 313 missed ones in that set, 84 now have a confident answer, 162 show the nearest or partial pages and 67 still have none. These questions were used for the repairs and the new answers were read only by the agent that made them, so this is not a clean score.
+
+**The clean score: 200 further questions.** ChatGPT then wrote 200 new questions on famous subjects, with the accepted answers. They were run once on the repaired engine before anything was changed for them, and once on the first release. A script looked for the accepted words in what was shown.
+
+| 200 new questions | First release | After the repairs above | After the repairs these questions led to |
+|---|---|---|---|
+| Answered with confidence | 65 | 55 | 79 |
+| of these, the accepted words are in the answer | 40 (62%) | 43 (78%) | 75 (95%) |
+| Nearest or partial pages shown | 111 | 135 | 113 |
+| of these, the accepted words are on one of the first five | 82 | 94 | 86 |
+| Nothing shown as an answer | 24 | 10 | 8 |
+
+Only the middle column is a clean score of the repaired engine; the last one was reached with these questions in view. The middle one shows an engine that is more careful, not one that answers everything: in 137 of the 200 the accepted words were on the screen, and in 43 as a confident answer. The script is strict: "Friday prayer" for "Jumuah" counts as a miss.
+
+What these questions showed is that people who do not know a name ask for it: "What do Muslims call the meal before dawn?", "What is the call to prayer called?". Such questions are now read as "What is the meal before dawn?", and some 60 cards got the plain description as a further name.
+
+Many of those that stay unanswered are subjects the museum has no page on. 53 of them are registered as wanted in `data/_stubs.d/ask-wanted.yaml`.
+
 The questions of the first three rows were written by the agent that built the engine. The Gemini lists were later used for repairs, so running them again is no longer a clean test.
 
 ## 7. Why there is no AI model behind it

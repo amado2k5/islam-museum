@@ -29,6 +29,17 @@ test("how long a marriage lasted is counted from the record", { skip }, async ()
   // the records have two marriages in the last dated year, and no lengths of life: neither may be called the whole answer
   for (const q of ["Who was Muhammad's first wife and who was his last wife?", "Which of Muhammad's wives lived the longest?"]) { const r = await e.ask(q); assert.ok(r.incomplete && !["high", "good"].includes(r.confidence), q); }
 });
+test("birth and death places, founders and builders are found however they are asked", { skip }, async () => {
+  for (const [q, want] of [["Saladin birthplace", /Tikrit/], ["where did Ibn Rushd pass away", /Marrakesh/], ["Where was Mahmud of Ghazni born?", /Ghazn/], ["When did Emir Abdelkader die?", /1883/], ["Who wrote al-Ahkam al-Sultaniyya?", /Mawardi/], ["When was the Battle of Manzikert?", /1071/]]) { const r = await e.ask(q); assert.equal(r.confidence, "high", q); assert.match(plain(r.facts[0].text), want, q); }
+  for (const [q, want] of [["Ibn Battuta birthplace", /Tangier/], ["Where was Taha Hussein born?", /Minya/]]) { const r = await e.ask(q); assert.equal(r.confidence, "good", q); assert.match(r.passages[0].sentences[r.passages[0].key], want, q); }
+});
+test("a page near the question is offered as near, not as the answer", { skip }, async () => {
+  for (const q of ["What is the month before Ramadan called?", "Why is the Alhambra covered in Arabic writing?", "What was Khadija's occupation?", "What is the speed of light?"]) assert.equal((await e.ask(q)).confidence, "partial", q);
+});
+test("a thing is found by what it is, when its name is what is asked for", { skip }, async () => {
+  for (const [q, id] of [["What do Muslims call the declaration of faith?", /shahada/], ["What is the meal before dawn in Ramadan called?", /suhur/], ["what year did saladin recapture jerusalem", /jerusalem-583/]]) assert.match((await e.ask(q)).passages[0].card.id, id, q);
+  const bee = await e.ask("what surah is named after the bee"); assert.ok(!["high", "good"].includes(bee.confidence) || /sura/i.test(bee.passages[0].sentences.join(" ")));
+});
 test("a card can be read in full", { skip }, async () => { const c = await e.read("person/al-shafii"); assert.ok(c.passages.length > 2 && c.relations.teacher_of.count > 1); assert.equal(await e.read("person/nobody-at-all"), null); });
 test("a question in two steps is answered from the records, step by step", { skip }, async () => {
   const r = await e.ask("In which city did the author of Sahih al-Bukhari die?"); assert.equal(r.confidence, "high"); assert.match(plain(r.facts[0].text), /died in Khartank/); assert.match(plain(r.steps[0].text), /Sahih al-Bukhari is by/);

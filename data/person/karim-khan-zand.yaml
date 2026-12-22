@@ -42,6 +42,7 @@ died:
   sources: [source/wikipedia-karim-khan-zand-en, source/wikipedia-karim-khan-zand-ar, source/wikidata-karim-khan-zand]
 
 relations:
+  - { type: founder_of, target: polity/zand-dynasty, sources: [source/encyclopaedia-of-islam-2] }
   - { type: died_in, target: place/shiraz, sources: [source/wikipedia-karim-khan-zand-en, source/wikidata-karim-khan-zand] }
 
 faith:
@@ -72,6 +73,7 @@ sources:
   - source/wikidata-karim-khan-zand
   - source/nomisma
   - source/wikidata
+  - source/encyclopaedia-of-islam-2
 
 provenance:
   layer: own-research

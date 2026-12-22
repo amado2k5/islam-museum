@@ -33,6 +33,8 @@ sensitivity: figurative-prophet
 story_roles:
   - { role: prophet-figure, start: { edtf: "0610~", calendar: julian, precision: year }, status: tradition, sources: [source/ibn-ishaq-guillaume] }
 relations:
+  - { type: member_of, target: group/quraysh, sources: [source/ibn-ishaq-guillaume, source/mubarakpuri-raheeq] }
+  - { type: member_of, target: group/banu-hashim, sources: [source/ibn-ishaq-guillaume, source/watt-1953-mecca] }
   - { type: authored, target: work/prophets-ansar-speech, sources: [source/ibn-hisham-saqqa] }
   - { type: authored, target: work/khutbat-al-nabi-bi-makka, sources: [source/jamharat-khutab-al-arab-safwat-1352] }
   - { type: participated_in, target: event/siege-of-taif, note: "the event record's sides field names this commander (event/siege-of-taif)", sources: [source/ibn-hisham-saqqa, source/ibn-ishaq-guillaume, source/watt-1956-medina, source/lings-1983, source/mubarakpuri-raheeq, source/sahih-muslim, source/sahih-al-bukhari] }
