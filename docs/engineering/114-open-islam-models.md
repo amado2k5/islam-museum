@@ -1,6 +1,6 @@
 # 114 · Open Islam models: what is built, how, and where it is published
 
-Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub (version 1.1.0); model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face, GitHub and Zenodo (version 1.1.0); model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
 
 Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
 
@@ -71,10 +71,10 @@ The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROG
 | Kaggle | *not uploaded* | *not uploaded* |
 | ModelScope | *not uploaded* | *not uploaded* |
 | GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | *not uploaded* |
-| Zenodo (gives a DOI) | *not uploaded* | *not uploaded* |
+| Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | *not uploaded* |
 | Ollama | does not fit | *not uploaded* |
 
-The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle, ModelScope and Zenodo wait for his sign-in or his own upload. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
+The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle and ModelScope wait for his sign-in. On his word, version 1.0.0 was deleted from Hugging Face and GitHub on the same day, release and history included. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
 
 Each upload page says what the model is, what it was made from, links the four sites, gives the counts and the scores (also where it loses to plain word search), shows the tested example questions, names the author with ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2906), and says that the text was written with the help of AI, that no scholar has reviewed it, and that the model gives no religious rulings.
 
