@@ -1,9 +1,236 @@
 {
-  "scenes": [
-    { "caption": "Ask anything about Islam. Even a question inside a question.", "lead": 1.6, "ask": "In which city did the author of Sahih al-Bukhari die?", "look": [["#answer", 0.6, 2.6]] },
-    { "caption": "Every answer comes from the museum's own pages, and shows which one.", "ask": "Who was Fatima al-Fihri?", "look": [["#answer", 0.5, 2.2], ["#answer .from", 0.9, 1.8]] },
-    { "caption": "It can count the years between two events.", "ask": "How many years between the Battle of Badr and the Battle of Karbala?", "look": [["#answer", 0.5, 3.2]] },
-    { "caption": "And when it has no answer, it says so.", "ask": "Who makes the best pizza in Naples?", "look": [["#answer", 0.5, 2.2]] }
-  ],
-  "end": { "title": "Ask islam.museum", "url": "ask.islam.museum", "line": "Free, in English. No account. No AI model runs when you ask.", "seconds": 5, "note": "The pages were prepared with the help of AI, and most have not been read by a scholar. It gives no religious rulings." }
+ "scenes": [
+  {
+   "ask": "In which city did the author of Sahih al-Bukhari die?",
+   "lead": 1.6,
+   "look": [
+    [
+     "#answer",
+     0.6,
+     2.6
+    ]
+   ]
+  },
+  {
+   "ask": "Who was Fatima al-Fihri?",
+   "look": [
+    [
+     "#answer",
+     0.5,
+     2.2
+    ],
+    [
+     "#answer .from",
+     0.9,
+     1.8
+    ]
+   ]
+  },
+  {
+   "ask": "How many years between the Battle of Badr and the Battle of Karbala?",
+   "look": [
+    [
+     "#answer",
+     0.5,
+     3.2
+    ]
+   ]
+  },
+  {
+   "ask": "Who makes the best pizza in Naples?",
+   "look": [
+    [
+     "#answer",
+     0.5,
+     2.2
+    ]
+   ]
+  }
+ ],
+ "url": "ask.islam.museum",
+ "languages": {
+  "en": {
+   "voice": "Cee Well - Deep, Warm Narrator",
+   "cap": [
+    "Ask anything about Islam. Even a question inside a question.",
+    "Every answer comes from the museum's own pages, and shows which one.",
+    "It can count the years between two events.",
+    "And when it has no answer, it says so."
+   ],
+   "say": [
+    "Ask anything about Islam. Even a question inside a question.",
+    "Every answer comes from the museum's own pages, and shows you which one.",
+    "It can count the years between two events, from the dates on record.",
+    "And when it has no answer, it says so.",
+    "Ask dot islam dot museum. It's free, with no account, and no AI model runs when you ask."
+   ],
+   "title": "Ask islam.museum",
+   "line": "Free, in English. No account. No AI model runs when you ask.",
+   "note": "The pages were prepared with the help of AI, and most have not been read by a scholar. It gives no religious rulings. Voice made with AI (ElevenLabs).",
+   "live": "Recorded from the live site, {day}.",
+   "local": "Recorded from a local copy of the site, before its release, {day}."
+  },
+  "ar": {
+   "voice": "Fahad - Warm Arabic & English Narrator",
+   "cap": [
+    "اسأل ما شئت عن الإسلام، حتى سؤالًا داخل سؤال.",
+    "كل إجابة من صفحات المتحف نفسه، ومعها رابط صفحتها.",
+    "ويحسب السنوات بين حدثين.",
+    "وإن لم يجد جوابًا، قال ذلك بصراحة."
+   ],
+   "gloss": [
+    "في أي مدينة توفي مؤلف صحيح البخاري؟",
+    "من هي فاطمة الفهرية؟",
+    "كم سنة بين غزوة بدر ومعركة كربلاء؟",
+    "من يصنع أفضل بيتزا في نابولي؟"
+   ],
+   "say": [
+    "اِسألْ ما شِئتَ عنِ الإسلام، حتّى سُؤالًا داخلَ سُؤال.",
+    "كلُّ إجابةٍ مِن صفَحاتِ المُتحَفِ نفسِه، ومعَها رابطُ صفحتِها.",
+    "ويَحسُبُ السَّنَواتِ بينَ حَدَثَين، مِنَ التواريخِ المُسجَّلة.",
+    "وإنْ لم يَجِدْ جَوابًا، قالَ ذلكَ بِصَراحة.",
+    "اِسألْ مُتحفَ الإسلام. مَجّانيٌّ وبِلا حِساب، والأسئلةُ والأجوبةُ بالإنجليزيّة، ولا يَعمَلُ أيُّ نَموذَجِ ذَكاءٍ اصطِناعيٍّ حينَ تَسأل."
+   ],
+   "title": "اسأل متحف الإسلام",
+   "line": "مجاني وبلا حساب. الأسئلة والأجوبة بالإنجليزية، ولا يعمل أي نموذج ذكاء اصطناعي حين تسأل.",
+   "note": "أُعدّت الصفحات بمساعدة الذكاء الاصطناعي، ومعظمها لم يقرأه عالم. ولا يُصدر الموقع فتاوى. الصوت مولّد بالذكاء الاصطناعي عبر ElevenLabs.",
+   "live": "سُجّل من الموقع المنشور، {day}.",
+   "local": "سُجّل من نسخة محلية قبل النشر، {day}."
+  },
+  "ur": {
+   "voice": "Amjid - Urdu Documentary Narrator",
+   "cap": [
+    "اسلام کے بارے میں جو چاہیں پوچھیں، سوال کے اندر سوال بھی۔",
+    "ہر جواب میوزیم کے اپنے صفحات سے، اور ساتھ اس صفحے کا لنک۔",
+    "یہ دو واقعات کے درمیان سال بھی گنتا ہے۔",
+    "اور جب جواب نہ ہو تو صاف بتا دیتا ہے۔"
+   ],
+   "gloss": [
+    "صحیح بخاری کے مؤلف کا انتقال کس شہر میں ہوا؟",
+    "فاطمہ الفہری کون تھیں؟",
+    "غزوۂ بدر اور واقعۂ کربلا کے درمیان کتنے سال ہیں؟",
+    "نیپلز میں سب سے اچھا پیزا کون بناتا ہے؟"
+   ],
+   "say": [
+    "اسلام کے بارے میں جو چاہیں پوچھیں، سوال کے اندر سوال بھی۔",
+    "ہر جواب میوزیم کے اپنے صفحات سے آتا ہے، اور ساتھ اس صفحے کا لنک بھی ہوتا ہے۔",
+    "یہ درج تاریخوں سے دو واقعات کے درمیان سال بھی گنتا ہے۔",
+    "اور جب جواب نہ ہو، تو صاف بتا دیتا ہے۔",
+    "اسلام میوزیم سے پوچھیں۔ یہ مفت ہے، اکاؤنٹ کی ضرورت نہیں، سوال اور جواب انگریزی میں ہیں، اور پوچھتے وقت کوئی اے آئی ماڈل نہیں چلتا۔"
+   ],
+   "title": "اسلام میوزیم سے پوچھیں",
+   "line": "مفت، بغیر اکاؤنٹ۔ سوال اور جواب انگریزی میں ہیں۔ پوچھتے وقت کوئی اے آئی ماڈل نہیں چلتا۔",
+   "note": "صفحات اے آئی کی مدد سے تیار ہوئے، اور اکثر کسی عالم نے نہیں پڑھے۔ یہ فتویٰ نہیں دیتا۔ آواز اے آئی سے بنی ہے، ElevenLabs۔",
+   "live": "شائع شدہ سائٹ سے ریکارڈ کیا گیا، {day}۔",
+   "local": "اشاعت سے پہلے سائٹ کی مقامی نقل سے ریکارڈ کیا گیا، {day}۔"
+  },
+  "fr": {
+   "voice": "Micha - Warm, Calm Documentary Narrator",
+   "cap": [
+    "Posez vos questions sur l’islam, même une question dans une question.",
+    "Chaque réponse vient des pages du musée, avec le lien vers la page.",
+    "Il compte les années entre deux événements.",
+    "Et quand il n’a pas de réponse, il le dit."
+   ],
+   "gloss": [
+    "Dans quelle ville est mort l’auteur du Sahih al-Bukhari ?",
+    "Qui était Fatima al-Fihri ?",
+    "Combien d’années entre la bataille de Badr et celle de Karbala ?",
+    "Qui fait la meilleure pizza de Naples ?"
+   ],
+   "say": [
+    "Posez vos questions sur l'islam, même une question dans une question.",
+    "Chaque réponse vient des pages du musée, avec le lien vers la page.",
+    "Il compte les années entre deux événements, d'après les dates enregistrées.",
+    "Et quand il n'a pas de réponse, il le dit.",
+    "Interrogez le musée de l'islam. C'est gratuit et sans compte. Les questions et les réponses sont en anglais, et aucun modèle d'IA ne tourne quand vous demandez."
+   ],
+   "title": "Interrogez islam.museum",
+   "line": "Gratuit, sans compte. Questions et réponses en anglais. Aucun modèle d’IA ne tourne quand vous demandez.",
+   "note": "Les pages ont été préparées avec l’aide de l’IA et la plupart n’ont pas été lues par un savant. Le site ne donne pas d’avis religieux. Voix créée par IA (ElevenLabs).",
+   "live": "Enregistré sur le site en ligne, le {day}.",
+   "local": "Enregistré sur une copie locale du site, avant sa mise en ligne, le {day}."
+  },
+  "es": {
+   "voice": "Nestor - Deep Calm Narrator",
+   "cap": [
+    "Pregunte lo que quiera sobre el islam, incluso una pregunta dentro de otra.",
+    "Cada respuesta sale de las páginas del museo, con el enlace a la página.",
+    "Cuenta los años entre dos acontecimientos.",
+    "Y cuando no tiene respuesta, lo dice."
+   ],
+   "gloss": [
+    "¿En qué ciudad murió el autor de Sahih al-Bujari?",
+    "¿Quién fue Fátima al-Fihri?",
+    "¿Cuántos años hay entre la batalla de Badr y la de Kerbala?",
+    "¿Quién hace la mejor pizza de Nápoles?"
+   ],
+   "say": [
+    "Pregunte lo que quiera sobre el islam, incluso una pregunta dentro de otra.",
+    "Cada respuesta sale de las páginas del museo, con el enlace a la página.",
+    "Cuenta los años entre dos acontecimientos, según las fechas registradas.",
+    "Y cuando no tiene respuesta, lo dice.",
+    "Pregunte al museo del islam. Es gratis y sin cuenta. Las preguntas y las respuestas son en inglés, y ningún modelo de inteligencia artificial funciona cuando usted pregunta."
+   ],
+   "title": "Pregunte a islam.museum",
+   "line": "Gratis y sin cuenta. Preguntas y respuestas en inglés. Ningún modelo de IA funciona cuando usted pregunta.",
+   "note": "Las páginas se prepararon con ayuda de la IA y la mayoría no las ha leído un erudito. No da dictámenes religiosos. Voz creada con IA (ElevenLabs).",
+   "live": "Grabado en el sitio publicado, {day}.",
+   "local": "Grabado en una copia local del sitio, antes de su publicación, {day}."
+  },
+  "tr": {
+   "voice": "Latif - Calm, Documentary Narrator",
+   "cap": [
+    "İslam hakkında dilediğinizi sorun; soru içinde soru bile olur.",
+    "Her cevap müzenin kendi sayfalarından gelir ve sayfanın bağlantısını gösterir.",
+    "İki olay arasındaki yılları da sayar.",
+    "Cevabı yoksa bunu açıkça söyler."
+   ],
+   "gloss": [
+    "Sahih-i Buhari’nin yazarı hangi şehirde öldü?",
+    "Fatıma el-Fihri kimdi?",
+    "Bedir Savaşı ile Kerbela arasında kaç yıl var?",
+    "Napoli’de en iyi pizzayı kim yapar?"
+   ],
+   "say": [
+    "İslam hakkında dilediğinizi sorun; soru içinde soru bile olur.",
+    "Her cevap müzenin kendi sayfalarından gelir ve sayfanın bağlantısını gösterir.",
+    "Kayıtlı tarihlerden, iki olay arasındaki yılları da sayar.",
+    "Cevabı yoksa bunu açıkça söyler.",
+    "İslam Müzesi'ne sorun. Ücretsizdir, hesap gerekmez. Sorular ve cevaplar İngilizcedir ve siz sorarken hiçbir yapay zekâ modeli çalışmaz."
+   ],
+   "title": "islam.museum’a sorun",
+   "line": "Ücretsiz, hesapsız. Sorular ve cevaplar İngilizce. Siz sorarken hiçbir yapay zekâ modeli çalışmaz.",
+   "note": "Sayfalar yapay zekâ yardımıyla hazırlandı; çoğunu bir âlim okumadı. Fetva vermez. Ses yapay zekâ ile üretildi (ElevenLabs).",
+   "live": "Yayındaki siteden kaydedildi, {day}.",
+   "local": "Yayından önce sitenin yerel kopyasından kaydedildi, {day}."
+  },
+  "id": {
+   "voice": "Faqih - Indonesian Narrator",
+   "cap": [
+    "Tanyakan apa saja tentang Islam, bahkan pertanyaan di dalam pertanyaan.",
+    "Setiap jawaban berasal dari halaman museum sendiri, lengkap dengan tautannya.",
+    "Ia juga menghitung tahun di antara dua peristiwa.",
+    "Dan bila tidak punya jawaban, ia mengatakannya."
+   ],
+   "gloss": [
+    "Di kota mana penulis Sahih al-Bukhari wafat?",
+    "Siapakah Fatimah al-Fihri?",
+    "Berapa tahun antara Perang Badar dan peristiwa Karbala?",
+    "Siapa pembuat pizza terbaik di Napoli?"
+   ],
+   "say": [
+    "Tanyakan apa saja tentang Islam, bahkan pertanyaan di dalam pertanyaan.",
+    "Setiap jawaban berasal dari halaman museum sendiri, lengkap dengan tautannya.",
+    "Ia juga menghitung tahun di antara dua peristiwa, dari tanggal yang tercatat.",
+    "Dan bila tidak punya jawaban, ia mengatakannya.",
+    "Tanyakan pada museum Islam. Gratis dan tanpa akun. Pertanyaan dan jawabannya dalam bahasa Inggris, dan tidak ada model AI yang berjalan saat Anda bertanya."
+   ],
+   "title": "Tanya islam.museum",
+   "line": "Gratis, tanpa akun. Pertanyaan dan jawaban dalam bahasa Inggris. Tidak ada model AI yang berjalan saat Anda bertanya.",
+   "note": "Halaman-halamannya disiapkan dengan bantuan AI dan sebagian besar belum dibaca ulama. Situs ini tidak memberi fatwa. Suara dibuat dengan AI (ElevenLabs).",
+   "live": "Direkam dari situs yang sudah terbit, {day}.",
+   "local": "Direkam dari salinan lokal situs, sebelum terbit, {day}."
+  }
+ }
 }

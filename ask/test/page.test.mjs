@@ -20,3 +20,9 @@ test("each assistant has its steps and a prompt that names the tool and its limi
     assert.match(page, new RegExp(`data-copy="p-${a}"`)); assert.ok(p.length < 1400, `${a}: fits in custom instructions`);
   }
 });
+
+test("the models section links only to published models and says what they cannot do", () => {
+  const part = page.slice(page.indexOf('id="models"'), page.indexOf("</main>"));
+  for (const must of ["huggingface.co/amado2020/islam-museum-static-en", "github.com/amado2k5/islam-museum-models", "79.2%", "do not write answers", "no Ollama version", 'data-copy="m-code"', 'data-copy="p-model"']) assert.ok(part.includes(must), must);
+  for (const l of ["English", "Arabic", "Urdu", "French", "Spanish", "Turkish", "Indonesian"]) assert.ok(part.includes(l), l);
+});

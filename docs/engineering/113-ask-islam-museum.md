@@ -160,10 +160,14 @@ An assistant that reaches Ask through MCP writes with its own model, paid for by
 - A question about a detail nobody recorded can still bring back pages on the people it names. It then says that no page answers all of it.
 - Most of the text was written with the help of AI and has not been read by a scholar. The page and the MCP server both say so.
 
-## 9. The short film
+## 9. The short films
 
-`marketing/ask-film/make.mjs` records a silent vertical film (1080 x 1920, under 30 seconds) from the real page: `script.json` holds the captions and the questions, and the answers are whatever the page gives. It needs a running copy:
+One vertical film (1080 x 1920, 32 to 37 seconds) in each of the seven languages. `marketing/ask-film/make.mjs` records the real page once and gives each language its captions, voice and last frame; the answers are whatever the page gives. `script.json` holds the questions, the captions, the spoken sentences (Arabic with vowel marks, for the voice) and a translation of each English question. The voices were made with ElevenLabs (Eleven v4), one narrator a language, named in `script.json`. The translations were written by an AI model and no speaker of the language has checked them. The finished films and voices are not in git.
 
-    node marketing/ask-film/make.mjs --site https://ask.islam.museum/ --out <folder> --sound <ambience.mp3>
+    node marketing/ask-film/make.mjs --site https://ask.islam.museum/ --out <folder> --voices <folder with en.mp3 ... id.mp3> --sound <ambience.mp3>
 
-The last frame says where and when it was recorded. A film recorded from a local copy is for checking only: record it again from the live site before it is posted, and post nothing until `ask.islam.museum` answers.
+The last frame says that the voice is made with AI, that the pages were prepared with AI and mostly not read by a scholar, and where and when the film was recorded. Post nothing until `ask.islam.museum` answers.
+
+## 10. The models section
+
+`#models` on the page lists the open models ([doc 114](114-open-islam-models.md)) by language, with the links, the terminal commands, a prompt for a coding agent and sample questions. A model is linked only when its page is public; its score is given beside plain keyword search. A new model is added there, in doc 114 and in the test in `ask/test/page.test.mjs` in one change.

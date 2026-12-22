@@ -94,6 +94,8 @@ mark { background: linear-gradient(var(--mark), var(--mark)) no-repeat 0 60% / 1
 .addr button, .helpers button { min-height: 44px; padding: 0 1.2rem; border: 1px solid var(--link); border-radius: .7rem; background: none; color: var(--link); font: 600 1rem var(--sans); cursor: pointer; }
 .helpers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(100%, 26rem), 1fr)); gap: 2.4rem 3rem; margin: 2.2rem 0; } .helpers section { display: flex; flex-direction: column; align-items: flex-start; } .helpers h3, .more > h3 { margin: 0 0 .4rem; font-size: 1.3rem; } .helpers p { margin: 0 0 .6rem; } .helpers .where { color: var(--muted); font-size: .95rem; }
 blockquote { flex: 1; margin: 0 0 .9rem; padding: 1rem 1.2rem; border-radius: .8rem; background: var(--card); font: 400 1.05rem/1.55 var(--serif); }
+.scroll { overflow-x: auto; margin: 1.4rem 0; } table { border-collapse: collapse; width: 100%; min-width: 40rem; font-size: 1rem; } th, td { text-align: left; vertical-align: top; padding: .7rem 1rem .7rem 0; border-bottom: 1px solid color-mix(in srgb, var(--muted) 35%, transparent); font-weight: 400; } thead th, tbody th { font-weight: 600; }
+.helpers pre { max-width: 100%; margin: 0 0 1rem; padding: 1rem; border-radius: .7rem; background: var(--card); color: var(--fg); font: 400 .9rem/1.55 ui-monospace, Menlo, monospace; white-space: pre-wrap; overflow-wrap: anywhere; }
 .tries { margin: .6rem 0 1.6rem; padding-left: 1.2rem; font: 400 1.1rem/1.5 var(--serif); } .tries li { padding: .25rem 0; }
 footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
 @media (max-width: 30rem) { .box button span { position: absolute; clip-path: inset(50%); width: 1px; overflow: hidden; } .box button { padding: 0 1rem; } }

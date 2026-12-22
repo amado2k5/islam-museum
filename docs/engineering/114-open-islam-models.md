@@ -1,6 +1,6 @@
 # 114 · Open Islam models: what is built, how, and where it is published
 
-Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 21 December 2026: the first two are being trained. Nothing has been uploaded.** The figures and the links below are filled in when they exist, and not before.
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face and GitHub; model 2 is being trained.** The figures and the links below are filled in when they exist, and not before.
 
 Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
 
@@ -8,8 +8,8 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 
 | # | Model | What it does | Ollama | State |
 |---|---|---|---|---|
-| 1 | Word-vector embedding, trained from scratch | Turns a question or a passage into a list of numbers, so that texts close in meaning are close in number. Small and fast; needs no graphics card | No: Ollama does not run this type | Training |
-| 2 | Small neural embedding (BERT type), trained from scratch | The same task, reading the words in order | Yes, as a GGUF file | Code written, starts after model 1 |
+| 1 | Word-vector embedding, trained from scratch | Turns a question or a passage into a list of numbers, so that texts close in meaning are close in number. Small and fast; needs no graphics card | No: Ollama does not run this type | Published 22 December 2026 |
+| 2 | Small neural embedding (BERT type), trained from scratch | The same task, reading the words in order | Yes, as a GGUF file | Training |
 | 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Planned |
 | 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Planned |
 | 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Planned |
@@ -45,7 +45,7 @@ The rest are objects, inventions, jobs, groups, states, quotations, exhibits, fi
 - On the founder's Mac, with open tools that run locally. No cloud service and no other company's model takes part in models 1 and 2.
 - Whole pages are set aside before training, some for choosing settings and some for one final test. A passage repeated word for word in a set-aside page is taken out of the training text.
 - The test: given a question, is its page among the first ten found? The same test is given to plain word search (BM25) and to the 96-number vectors Ask uses, so that a weak model shows as weak.
-- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final scores: *not yet measured*.
+- During the choice of settings, plain word search was ahead of model 1 (81% against about 67% in the first ten). Final test, 3,000 questions kept out of training: model 1 puts the right page in the first ten for 65.8% and first for 23.1%; plain word search 79.2% and 44.5%; the two together 79.2% and 44.2%.
 - Example questions, from simple to very complicated, were written before any answer was seen.
 
 The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROGRESS.md` as its log. It is not in this repository.
@@ -54,16 +54,24 @@ The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROG
 
 | Site | Model 1 | Model 2 |
 |---|---|---|
-| Hugging Face | *not uploaded* | *not uploaded* |
+| Hugging Face | [amado2020/islam-museum-static-en](https://huggingface.co/amado2020/islam-museum-static-en) | *not uploaded* |
 | Kaggle | *not uploaded* | *not uploaded* |
 | ModelScope | *not uploaded* | *not uploaded* |
-| GitHub release | *not uploaded* | *not uploaded* |
+| GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | *not uploaded* |
 | Zenodo (gives a DOI) | *not uploaded* | *not uploaded* |
 | Ollama | does not fit | *not uploaded* |
 
-Before an upload the founder sees the final scores and the licence and says yes, and signs in to each site himself. Agents create no accounts and enter no passwords.
+The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle, ModelScope and Zenodo wait for his sign-in or his own upload. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
 
 Each upload page says what the model is, what it was made from, links the four sites, gives the counts and the scores (also where it loses to plain word search), shows the tested example questions, names the author with ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2906), and says that the text was written with the help of AI, that no scholar has reviewed it, and that the model gives no religious rulings.
+
+### The plan (founder, 22 December 2026)
+
+Quality comes before speed. English first, in small, medium and large, then the other kinds of model; then the same in Arabic; then Urdu, French, Spanish, Turkish and Indonesian. A larger size is published only if it clearly beats the smaller one on the same held-out questions. Each model is also scored by subject (Qur'an, hadith, seerah and history, people, places, books, the explorers, university, school, Theory), and each gets an Ollama version where Ollama can run it. Large starts from an existing open model, whose name, source and size the founder approves before any download. Every published model is linked from [Ask's models section](113-ask-islam-museum.md).
+
+What decides whether a model is published is **retrieval accuracy** (does it find the right page) and **coverage** (does it do so in every subject), measured on questions kept out of training, with several training versions compared. Size on disk is no limit for the large model; what the Mac can train and what a reader's computer can run are. Known gaps in the text to fill first: 5,467 of the 6,236 Qur'an verses have English text in the training set, about 9,600 hadith passages are one-line descriptions, and 13,411 museum cards have no English passage. All model files, downloads, training text and test copies stay on the founder's microSD, never on the Mac's own disk or in this repository.
+
+When the English models are out: a narrated film for LinkedIn (installing them in a terminal, real questions, the parameters and the scores), and an article on dev.to with infographics and worked examples of each parameter. Both link the models section on Ask.
 
 ## 5. Others have done this before
 
