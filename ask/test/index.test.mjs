@@ -22,7 +22,10 @@ test("a passage that only shares the words of a who, when or where question is n
 });
 test("how long a marriage lasted is counted from the record", { skip }, async () => {
   for (const q of ["which wife of mohamed was he married to the longest?", "Which wife of the Prophet Muhammad was he married to the longest?"]) { const r = await e.ask(q); assert.equal(r.confidence, "high", q); assert.match(plain(r.facts[0].text), /the longest was to Khadija bint Khuwaylid: about 24 years/); assert.ok(!r.passages.some((p) => p.card.id === "person/asiya")); }
-  assert.match(plain((await e.ask("How long was Muhammad married to Khadija?")).facts[0].text), /about 24 years/);
+  for (const q of ["How long was Muhammad married to Khadija?", "How long did the marriage between Muhammad and Khadija last?"]) assert.match(plain((await e.ask(q)).facts[0].text), /about 24 years/, q);
+  for (const q of ["Who did Muhammad marry first?", "Who was Muhammad's first wife?"]) { const r = await e.ask(q); assert.equal(r.confidence, "high", q); assert.match(plain(r.facts[0].text), /earliest is to Khadija/, q); }
+  // the records have two marriages in the last dated year, and no lengths of life: neither may be called the whole answer
+  for (const q of ["Who was Muhammad's first wife and who was his last wife?", "Which of Muhammad's wives lived the longest?"]) { const r = await e.ask(q); assert.ok(r.incomplete && !["high", "good"].includes(r.confidence), q); }
 });
 test("a card can be read in full", { skip }, async () => { const c = await e.read("person/al-shafii"); assert.ok(c.passages.length > 2 && c.relations.teacher_of.count > 1); assert.equal(await e.read("person/nobody-at-all"), null); });
 test("a question in two steps is answered from the records, step by step", { skip }, async () => {

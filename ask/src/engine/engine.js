@@ -74,8 +74,8 @@ export function createEngine({ json, bytes, limits = {} }) {
       const m = await marriage(question, { find, byId });
       // a list of marriages does not say how long they lasted, or which came first: without the years it is not the answer
       if (!m) return { ...r, incomplete: true, confidence: ["high", "good"].includes(r.confidence) ? "partial" : r.confidence };
-      const on = new Set(m.cards.map((c) => c.id)), linked = `[[${m.card.id}|`;
-      return { ...r, found: true, confidence: "high", facts: [step(m)], steps: m.steps.map(step), passages: r.passages.filter((p) => on.has(p.card.id) || p.sentences.some((x) => x.includes(linked))), cards: m.cards.map((c) => ({ ...face(c), picked: true })) };
+      const on = new Set(m.cards.map((c) => c.id)), linked = m.facts.map((f) => `[[${f.card.id}|`);
+      return { ...r, found: true, ...(m.missing ? { incomplete: true, confidence: "partial" } : { incomplete: false, confidence: "high" }), facts: m.facts.map(step), steps: m.steps.map(step), passages: r.passages.filter((p) => on.has(p.card.id) || p.sentences.some((x) => linked.some((l) => x.includes(l)))), cards: m.cards.map((c) => ({ ...face(c), picked: true })) };
     }
     if (!nested || r.notes.includes("crisis")) return r;
     const c = await chain(question, { find, byId });
