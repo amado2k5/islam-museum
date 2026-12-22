@@ -33,6 +33,7 @@ jobs:
             ask
             workers/ask
             site/public/shell/theme
+            site/public/brand
       - uses: actions/setup-node@v7
         with:
           node-version: 22

@@ -25,6 +25,7 @@ h1, h2, h3 { font-family: var(--serif); font-weight: 600; line-height: 1.15; tex
 .top a { color: #f7f3e8; text-decoration: none; } .top a:hover { text-decoration: underline; }
 .brand { display: inline-flex; align-items: center; gap: .6rem; font: 600 1.15rem var(--serif); }
 .top nav { display: flex; flex-wrap: wrap; align-items: center; gap: 0 1.3rem; font-size: .95rem; } .top nav a { padding: .4rem 0; }
+@media (max-width: 420px) { .top nav { column-gap: .7rem; font-size: .92rem; } }
 #theme { width: 44px; height: 44px; margin-inline: -.4rem; border: 0; border-radius: 50%; background: none; color: inherit; font-size: 1.35rem; line-height: 1; cursor: pointer; } #theme:hover { background: #ffffff1f; } #theme[hidden] { display: none; }
 .top :focus-visible, .ask :focus-visible { outline-color: var(--sand); }
 .ask { position: relative; isolation: isolate; overflow: hidden; padding: clamp(2.2rem, 9vh, 6rem) 0 clamp(2rem, 6vh, 4rem); text-align: center; }
