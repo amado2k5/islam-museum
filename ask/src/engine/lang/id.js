@@ -23,6 +23,7 @@ export default makePack({
     [/^(.+?)\s+(?:terjadi|dimulai|berlangsung) (?:pada )?tahun berapa(?: .*)?$/iu, "Kapan $1 terjadi?"],
   ],
 
+  span: /berapa\s+(?:lama|tahun)/iu, // "how many years", "how long"
   types: {
     compare: "perbedaan|beda|bedanya|apa perbedaan|apa beda|bandingkan|perbandingan", why: "mengapa|kenapa|apa alasan|alasan|apa sebab|sebab|penyebab|apa penyebab|apa hikmah", when: "kapan|kapankah|tahun berapa|pada tahun berapa|abad berapa|abad ke berapa|tanggal berapa|sejak kapan", where: "di mana|dimana|di manakah|dimanakah|di kota mana|kota mana|di negara mana|negara mana|dari mana|ke mana|di mana letak",
     count: "berapa|berapakah|berapa banyak|berapa jumlah|jumlah", how: "bagaimana|bagaimanakah|cara|gimana", yesno: "^apakah..haram|^apakah..halal|^apakah..boleh|bolehkah|haramkah|halalkah|^apakah benar|benarkah|^apakah..pernah|^apakah..wajib", who: "siapa|siapakah|siapa saja|siapa yang|oleh siapa|siapa itu|dengan siapa", what: "apa|apakah|apa itu|apa saja|apa yang dimaksud|apa arti|arti|pengertian|definisi|jelaskan tentang|jelaskan|ceritakan tentang|sebutkan|manakah|mana",

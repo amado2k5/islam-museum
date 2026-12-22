@@ -9,6 +9,7 @@ const L = (c) => `[[${c.id}|${c.l}]]`;
 const HOP = [
   [/^(father|mother|parents?)$/, ["child_of"], (X, Y, r) => `The ${/^parent/.test(r) ? "recorded parents" : r} of ${X}: ${Y}.`],
   [/^(authors?|writers?|composer|compiler)$/, ["authored_by", "written_by", "composed_by"], (X, Y) => `${X} is by ${Y}.`],
+  [/^(architect)$/, ["built_by"], (X, Y) => `${X} was built by ${Y}, as the record has it.`],
   [/^(founder|builder|patron)$/, ["founded_by", "built_by", "commissioned_by", "patronized_by"], (X, Y) => `${X} was founded or built by ${Y}.`],
   [/^(inventor)$/, ["invented_by"], (X, Y) => `${X}: the record names ${Y}.`],
   [/^(teachers?|instructor)$/, ["student_of"], (X, Y) => `Recorded teachers of ${X}: ${Y}.`],
@@ -27,7 +28,7 @@ const HOP = [
   [/^(site)$/, ["occurred_at", "located_in"], (X, Y) => `${X} is at ${Y}.`],
   [/^(natives)$/, ["birthplace_of"], (X, Y) => `Recorded as born in ${X}: ${Y}.`],
 ];
-const ROLES = "father|mother|parents?|authors?|writers?|composer|compiler|founder|builder|patron|inventor|teachers?|instructor|students?|pupils?|disciple|wife|wives|husband|spouse|sons?|daughters?|child|children|brothers?|sisters?|siblings?|successor|predecessor|capital|birthplace|tomb|grave|mausoleum|rulers?|books?|works?|writings";
+const ROLES = "father|mother|parents?|authors?|writers?|composer|compiler|founder|builder|architect|patron|inventor|teachers?|instructor|students?|pupils?|disciple|wife|wives|husband|spouse|sons?|daughters?|child|children|brothers?|sisters?|siblings?|successor|predecessor|capital|birthplace|tomb|grave|mausoleum|rulers?|books?|works?|writings";
 const VERB = { wrote: "author", authored: "author", composed: "author", compiled: "author", written: "author", founded: "founder", established: "founder", built: "founder", commissioned: "founder", ordered: "founder", invented: "inventor", taught: "teacher", married: "spouse", succeeded: "successor", preceded: "predecessor", ruled: "ruler", governed: "ruler", fathered: "father" };
 const VERBS = Object.keys(VERB).join("|");
 const PLACE = "(?:modern day |present day |modern )?(?:city|town|country|place|region)";
@@ -57,7 +58,7 @@ export function isChained(question) {
   const s = normalize(question).replace(/^(in|on|at|to|under|from|by) /, ""), rest = s.split(" ").slice(2).join(" ");
   if (!/^(who|what) (is|was|were|are)\b/.test(s) && new RegExp(`['’]s (?:\\w+ )?(?:${ROLES})\\b`, "i").test(question)) return true; // "Who founded X's capital"
   // "Who taught the founder of X": a person named only by what they are to someone else
-  if (/\b(father|mother|author|founder|builder|teacher|student|successor|predecessor|son|daughter|wife|husband) (of|to)\b/.test(s.replace(/^(who|what) (is|was|are|were) (the )?(\w+ )?\w+ (of|to) /, ""))) return true;
+  if (/\b(father|mother|author|founder|builder|architect|teacher|student|successor|predecessor|son|daughter|wife|husband) (of|to)\b/.test(s.replace(/^(who|what) (is|was|are|were) (the )?(\w+ )?\w+ (of|to) /, ""))) return true;
   if (/\b(at the same time|contemporar(y|ies)|ever meet)\b/.test(s)) return true;
   return /\b(who|whose|where|when)\b/.test(rest) || new RegExp(`\\b(?:${ROLES}) of (?:the )?(?:\\w+ ){0,3}(?:${ROLES}) of\\b`).test(s) || new RegExp(`\\b(did|was|is|were) the (?:\\w+ ){0,2}(?:${ROLES}) of\\b`).test(s) && !/^(who|what) (is|was|were)/.test(s) || /\bhow many years\b.*\b(between|after|before|separate|separated|passed)\b/.test(s) || /\b(came|happened|was born|died|lived) (first|earlier|later|last)\b/.test(s) || /\b(who|which|where|what|when)\b.*\band (in |under |on )?(who|which|where|what|when)\b/.test(s);
 }

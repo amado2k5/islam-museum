@@ -21,6 +21,7 @@ export default makePack({
     [/^dans quel(?:le)? (?:ville|pays)(?: (?:du|de la|des|de) \S+)? (.+?) est[- ](?:il|elle) (née?|morte?|enterrée?)\s*\?*$/iu, "Où est $2 $1 ?"],
   ],
 
+  span: /combien\s+(?:de\s+temps|d['’]ann[ée]es|d['’]ans)/iu, // "how many years", "how long"
   types: {
     compare: "difference|differences|quelle est la difference|comparer|comparez|comparaison|difference entre|different de", why: "pourquoi|pour quelle raison|quelles sont les raisons|quelle est la raison|quelles sont les causes|quelle est la cause",
     when: "quand|en quelle annee|quelle annee|a quelle date|quelle est la date|en quel siecle|quel siecle|depuis quand|quelle date", where: "dans quelle ville|dans quel pays|quel lieu|en quel lieu|a quel endroit|dans quel lieu|quelle ville|quel pays|ou est|ou se trouve|ou est ne|ou est mort", count: "combien|combien de|quel nombre|nombre de",

@@ -27,6 +27,7 @@ export default makePack({
     [/^(.+?)\s+hangi (?:ilde|şehirde|ilimizde|ülkede)(?: (?:bulunuyor|bulunur|yer alıyor|yer alır))?\s*\?*$/iu, "$1 nerede?"], [/^(.+?)\s+(?:kaç yılında|hangi yıl|kaçta)\s+(oldu|yapıldı)\s*\?*$/iu, "$1 ne zaman oldu?"],
   ],
 
+  span: /(?:kaç\s+(?:yıl|sene)|ne\s+kadar\s+(?:süre|zaman))/iu, // "how many years", "how long"
   types: {
     compare: "fark|farki|farklar|farklari|arasindaki fark|karsilastir|farki nedir", why: "neden|nicin|niye|sebebi nedir|nedenleri|sebepleri|sebebi|hikmeti|nedenleri nelerdir", when: "ne zaman|hangi yil|hangi yilda|hangi tarihte|hangi yuzyilda|kac yilinda|tarihi nedir|hangi sene",
     where: "nerede|nerededir|nereye|nerelidir|hangi sehirde|hangi ulkede|neresi|neresidir|neresiydi|hangi sehir|nerede bulunur|nereli|nerdedir|nerde", count: "kac|kac tane|kac kisi|sayisi|ne kadar", how: "nasil|nasildir|nasil yapilir", yesno: "haram mi|haram midir|helal mi|helal midir|caiz mi|caiz midir|gunah mi|var mi|dogru mu|midir|mudur|olur mu", who: "kim|kimdir|kimdi|kimler|kimlerdir|kimlerdi|kimin|kimi|kimle|kim tarafindan|kime|kimdiler",

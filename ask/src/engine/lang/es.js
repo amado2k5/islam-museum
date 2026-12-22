@@ -19,6 +19,7 @@ export default makePack({
     [/^(¿?\s*qu[eé] (?:significa|quiere decir) .+?) en (?:espa[nñ]ol|[aá]rabe|el islam)(?: .*)?$/iu, "$1?"], [/^¿?\s*en qu[eé] (?:ciudad|pa[ií]s|pueblo) (naci[oó]|muri[oó]|est[aá]n?|fue enterrad[oa])\s+(.+)$/iu, "¿Dónde $1 $2"],
   ],
 
+  span: /cu[áa]nt[oa]s?\s+(?:tiempo|a[ñn]os)/iu, // "how many years", "how long"
   types: {
     compare: "diferencia|diferencias|en que se diferencia|comparar|compara|comparacion|se diferencian", why: "por que|cual es la razon|cuales son las razones|cual es la causa|cuales son las causas|cuales fueron las causas|cual fue la causa|porque motivo|por que motivo",
     when: "cuando|en que año|que año|en que fecha|que fecha|en que siglo|cual es la fecha|que siglo", where: "donde|en que ciudad|en que pais|en que lugar|que ciudad|que pais|adonde", count: "cuantos|cuantas|cuanto|cuanta|que cantidad|numero de", how: "como|de que manera|de que modo",

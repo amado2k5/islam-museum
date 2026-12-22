@@ -73,3 +73,9 @@ test("a question about belief or rules is not answered by a page that only share
 test("spoken language reaches the page of its subject", { skip: skip || !existsSync(new URL("../dist/i/ar/index.json", import.meta.url)) }, async () => {
   for (const [l, q, id] of [["ur", "نماز میں جمائی آ جائے تو کیا کرنا چاہیے؟", /yawn/], ["fr", "On peut faire ses ablutions avec de l'eau de mer ?", /seawater|sea-water/]]) { const r = await localEngine(l).ask(q); assert.ok(r.found, q); assert.match(r.passages[0].card.id, id, q); }
 });
+test("a question left half answered is not headed Answer", { skip }, async () => {
+  const r = await e.ask("Where was the architect of the Suleymaniye Mosque born?"); assert.ok(r.incomplete && !["high", "good"].includes(r.confidence), "who built it is not where he was born");
+});
+test("how many years a marriage lasted is not answered by a list of husbands", { skip: skip || !existsSync(new URL("../dist/i/ur/index.json", import.meta.url)) }, async () => {
+  const r = await localEngine("ur").ask("نبی اور حضرت خدیجہ کی شادی کتنے سال رہی؟"); assert.ok(!["high", "good"].includes(r.confidence)); assert.equal(r.facts.length, 0);
+});

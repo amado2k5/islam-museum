@@ -46,6 +46,8 @@ async function attempt(question, L, { link, cardAt, byId }, apart) {
   let card = cards.sort((a, b) => b.s + wants(b.card) + L.fits(b.card, q) - a.s - wants(a.card) - L.fits(a.card, q))[0].card;
   const met = [card], steps = [], X = (c) => `[[${c.id}|${c.l}]]`, stop = () => (hops.length + (date ? 1 : 0) > 1 ? { complete: false, facts: [], steps, cards: met, nested: true } : null);
 
+  // "How many years were they married?" is not answered by who the husbands were: no relation holds a number of years
+  if (!sup && q.type === "count" && L.span.test(question)) return { complete: false, facts: [], steps: [], cards: met, nested: true };
   if (sup) { if (hops.length !== 1 || hops[0] !== "spouse" || date) return stop(); const m = await ranked(sup, card, L, byId); return m ? { complete: true, facts: [m.fact], steps: m.steps, cards: [card, m.fact.card], nested: false } : { complete: false, facts: [], steps: [], cards: met, nested: true }; }
   for (const [k, role] of hops.entries()) {
     const got = follow(card, role), end = k === hops.length - 1 && !date; if (!got) return stop();
