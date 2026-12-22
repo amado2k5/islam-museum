@@ -13,7 +13,7 @@ const RELATIONS = [
   [/\b(brothers?|sisters?|siblings?)\b/, ["sibling_of"], (X, L, n) => `The museum records ${n > 1 ? "these siblings" : "this sibling"} of ${X}: ${L}.`],
   [/\bwho (wrote|authored|composed|compiled|is the author|was the author|collected|write)|author of|written by whom|compiler of\b/, ["authored_by", "written_by", "composed_by"], (X, L) => `${X} is by ${L}.`],
   [/\b((what|which) (books?|works?|poems?)\b.*|what (did|has|have|had) .*)\b(write|wrote|written|author|authored|compose|composed)\b|\b(books?|works?|writings) (by|of|did)\b/, ["authored", "composed"], (X, L, n) => `The museum records ${n > 1 ? `${n} works` : "this work"} by ${X}: ${L}.`],
-  [/\bwho (built|constructed|commissioned|ordered|erected|made|build)|builder of|architect of\b/, ["built_by", "commissioned_by", "founded_by", "made_by"], (X, L) => `${X}: built, founded or commissioned by ${L}, as the record has it.`],
+  [/\bwho (built|constructed|commissioned|ordered|erected|made|build|designed)|builder of|architect of\b/, ["built_by", "commissioned_by", "founded_by", "made_by"], (X, L) => `${X}: built, founded or commissioned by ${L}, as the record has it.`],
   [/\bwho (founded|established|started|created|found)|founder of\b/, ["founded_by", "built_by"], (X, L) => `${X} was founded by ${L}.`],
   [/\bwho (invented|discovered|improved)|inventor of\b/, ["invented_by", "improved_by"], (X, L) => `The museum's record of ${X} names: ${L}.`],
   [/\b(who (ruled|governed|reigned over)|rulers? of|(kings?|caliphs?|sultans?|emperors?) of)\b/, ["ruled_by", "under_rule_of"], (X, L, n) => `The museum records ${n > 1 ? `${n} rulers` : "this ruler"} of ${X}: ${L}.`],
@@ -29,14 +29,14 @@ const RELATIONS = [
   [/\bwhere .*(die|died|death|killed)\b/, ["died_in"], (X, L) => `${X} died in ${L}, as the museum records it.`],
   [/\bwhere .*(live|lived|home|settle)|home of\b/, ["lived_in"], (X, L) => `${X} is recorded as living in ${L}.`],
   [/\bwhere .*(happen|happened|take place|took place|fought|occur|occurred|battle)\b/, ["occurred_at"], (X, L) => `${X} took place at ${L}.`],
-  [/\bwhere (is|was|are|were)\b/, ["located_in", "occurred_at"], (X, L) => `${X}: ${L}.`],
+  [/\bwhere (is|was|are|were|can|could|might|would|do)\b|\b(which|what) (country|city|town|state)\b.*\b(in|located|situated)\b|\b(located|situated) (in|on)\b/, ["located_in", "occurred_at"], (X, L) => `${X}: ${L}.`],
 ];
 const DATES = [
-  [/\bwhen .*\b(born|birth)|birth (date|year)|year .* born\b/, "born", (X, d) => `${X} was born ${on(d)}.`],
-  [/\bwhen .*\b(die|died|death|killed|martyred|pass away|passed away|assassinated)|death (date|year)|year .* (die|died)\b/, "died", (X, d) => `${X} died ${on(d)}.`],
-  [/\bwhen .*\b(end|ended|fall|fell|collapse|dissolved)\b/, "end", (X, d) => `${X} ended ${on(d)}.`],
-  [/\bwhen .*\b(built|constructed|build|completed)\b/, "built", (X, d) => `${X}: the museum dates its building ${on(d).replace(/^(in|on) /, "to ")}.`],
-  [/\bwhen .*\b(written|composed|compiled|wrote)\b/, "composed", (X, d) => `${X}: the museum dates it ${on(d).replace(/^(in|on) /, "to ")}.`],
+  [/\b(?:when|what year|which year|what date|what century) .*\b(born|birth)|birth (date|year)|year .* born\b/, "born", (X, d) => `${X} was born ${on(d)}.`],
+  [/\b(?:when|what year|which year|what date|what century) .*\b(die|died|death|killed|martyred|pass away|passed away|assassinated)|death (date|year)|year .* (die|died)\b/, "died", (X, d) => `${X} died ${on(d)}.`],
+  [/\b(?:when|what year|which year|what date|what century) .*\b(end|ended|fall|fell|collapsed?|dissolved|abolished|come to an end)\b/, "end", (X, d) => `${X} ended ${on(d)}.`],
+  [/\b(?:when|what year|which year|what date|what century) .*\b(built|constructed|build|completed|finished|erected)\b/, "built", (X, d) => `${X}: the museum dates its building ${on(d).replace(/^(in|on) /, "to ")}.`],
+  [/\b(?:when|what year|which year|what date|what century) .*\b(written|composed|compiled|wrote)\b/, "composed", (X, d) => `${X}: the museum dates it ${on(d).replace(/^(in|on) /, "to ")}.`],
   [/\b(when|what year|which year|what date|in what year)\b/, "start", (X, d) => `${X}: ${d}.`],
 ];
 const on = (d) => (/^(about|between|after|before)/.test(d) ? (/^about/.test(d) ? `in ${d}` : d) : /^\d{1,2} [A-Z]/.test(d) ? `on ${d}` : `in ${d}`);
@@ -44,6 +44,9 @@ const on = (d) => (/^(about|between|after|before)/.test(d) ? (/^about/.test(d) ?
 const RULING = /\b(haram|halal|makruh|permissible|permitted|allowed|forbidden|sinful|a sin|lawful|unlawful|fatwa|can i|may i|should i|must i|do i have to|am i|is it ok|is it okay|is it wrong)\b/;
 const CRISIS = /\b(kill(ing)? myself|suicid\w*|end my life|want to die|hurt(ing)? myself|self harm)\b/;
 
+/** The same question without words that ask for nothing: "is generally regarded as the" is "is the". */
+export const plainer = (question) => String(question).replace(/\bcapitol (?=of\b|city\b)/gi, "capital ")
+  .replace(/\b(is|was|are|were) (?:(?:generally|widely|commonly|often|usually|also|traditionally|best) )?(?:recogni[sz]ed|regarded|considered|known|seen)(?: to be| as)(?= )/gi, "$1");
 export function readQuestion(question) {
   const s = normalize(question);
   const type = /\b(difference|differences|differ|compare|comparison|versus|vs)\b/.test(s) ? "compare"

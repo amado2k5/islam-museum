@@ -20,6 +20,8 @@ const SITE_NAME = { m: "islam.museum", u: "university.islam.museum", s: "school.
 /** How many letters apart two spellings are. */
 function near(a, b) { let r = Array.from({ length: b.length + 1 }, (_, i) => i); for (let i = 1; i <= a.length; i++) { const n = [i]; for (let j = 1; j <= b.length; j++) n[j] = Math.min(r[j] + 1, n[j - 1] + 1, r[j - 1] + (a[i - 1] === b[j - 1] ? 0 : 1)); r = n; } return r[b.length]; }
 
+/** What a question may say beside a name and still ask only for its dates. */
+const WHEN_WORDS = /^(?:when|what|which|year|years|date|dates|exact|exactly|century|period|era|age|time|happen(?:ed)?|take|took|taken|place|occur(?:red)?|fought|held|begin|began|begun|start(?:ed)?|founded|found|establish(?:ed)?|foundation|lay|laid|form(?:ed)?|create[ds]?|made|make|launch(?:ed)?|open(?:ed)?|exist(?:ed)?|last(?:ed)?|live[ds]?|living|alive|active|rule[ds]?|reign(?:ed)?|be|battle|war|siege|treaty|conquest|event|city|dynasty|empire|caliphate|sultanate|kingdom|state|mosque|madrasa|book|imam|sultan|caliph|king|emir|sheikh|shaykh|famous|great|roughly|approximately|about|around)$/;
 /** The number of a ruler: Selim I, Murad II. */
 const NUMERAL = /^(?:i{1,3}|iv|vi{0,3}|ix|xi{0,3}|xiv|xvi{0,3})$/;
 
@@ -50,7 +52,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     // "Mahmud of Ghazni" is Mahmud of Ghazna before he is any other Mahmud: a whole name but for a letter comes before one word of it
     const free = (k) => { const { a, n } = keys.get(k); for (let i = a; i < a + n; i++) if (used.has(i)) return false; return true; };
     const nearly = ordered.filter((k) => { const { a, n } = keys.get(k); return n > 1 && n < 5 && k.length > 8 && !NUMERAL.test(k.split(" ").at(-1)) && free(k) && whole.some((x) => { const y = keys.get(x); return y.n === 1 && y.a >= a && y.a < a + n; }) && skeleton(k); });
-    if (nearly.length) { const f = await get(nearly.map((k) => `~${skeleton(k)}`)); for (const k of nearly) { const l = f.get(`~${skeleton(k)}`)?.filter((x) => near(k, x[2] ?? "") <= Math.max(1, Math.floor(k.length / 9))); if (l?.length) take(k, l, true); } }
+    if (nearly.length) { const f = await get(nearly.map((k) => `~${skeleton(k)}`)); for (const k of nearly) { const l = f.get(`~${skeleton(k)}`)?.filter((x) => { const at = keys.get(k), its = (x[2] ?? "").split(" "); return near(k, x[2] ?? "") <= Math.max(1, Math.floor(k.length / 9)) && whole.every((y) => { const z = keys.get(y); return z.n > 1 || z.other || z.a < at.a || z.a >= at.a + at.n || its.includes(y) || y.length > 5; }); }); if (l?.length) take(k, l, true); } }
     for (const k of whole) if (keys.get(k).n === 1) take(k, hits.get(k), false);
     // a name nobody's list foresaw: try its consonants, for words no exact name has claimed
     const loose = ordered.filter((k) => { const { a, n } = keys.get(k); if (n > 4) return false; for (let i = a; i < a + n; i++) if (used.has(i)) return false; return skeleton(k); });
@@ -109,7 +111,8 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     return { ...a, question, confidence: "partial", facts: [...a.facts, ...b.facts].slice(0, 2), passages };
   }
 
-  async function one(question) {
+  async function one(asked) {
+    const question = L.plainer?.(asked) ?? asked;
     const q = readQuestion(question), empty = { question, found: false, confidence: "none", facts: [], passages: [], cards: [], followups: [], notes: [], unknown: [] };
     if (q.crisis) return { ...empty, notes: ["crisis"] }; // before anything is loaded: this answer must not wait for the index
     const { ix, centres } = await open(), D = ix.dim;
@@ -157,6 +160,8 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     for (const f of subjects) if (f.n === 1 && low.has(w[f.at])) f.options = f.options.filter((o) => o.s >= 38 || !(NAMES.has(o.card.c) || f.fuzzy));
     // "Selim I" with no such card is nobody the museum knows, and not another Selim
     for (const f of subjects) { const i = f.at + f.n, no = NUMERAL.test(w[i] ?? "") && !claimed.has(i) && (w[i] !== "i" || /\bI\b/.test(question)) ? w[i] : null; if (no) f.options = f.options.filter((o) => words(o.card.l).includes(no)); }
+    // "What is X", "what does X mean": a word is asked about, and not someone who has it in their name
+    if (L.english && q.define && q.type === "what") for (const f of subjects) if (f.n === 1) f.options = f.options.filter((o) => o.s >= 38 || !(o.card.c === "person" || (/\bmean\b/.test(q.s) && NAMES.has(o.card.c) && o.card.c !== "job")));
     for (const f of subjects) { f.options = f.options.filter((o) => o.s >= 38 || !f.beside.some((t) => !terms(o.card.l).includes(t))); f.best = pick(f, q); }
     const named = new Set(subjects.map((f) => f.best?.d).filter((x) => x !== undefined));
     const exact = new Set(subjects.filter((f) => f.best?.s >= 38).map((f) => f.best.d)); // a name readers use for just this card
@@ -204,11 +209,9 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
       for (const c of cand) c.score += 0.6 * whole.get(c.d);
     }
     cand.sort((a, b) => b.score - a.score || a.i - b.i);
-    // who founded, who conquered: the named card may not say it where another page that names it says all of it
-    if (!L.english && relational && cand[0] && cand[0].cover < 0.62) { const names = [...linkedWords], b = cand.find((c) => c.cover > 0.95 && c.tight > 0.99 && c.score > 0.55 * cand[0].score && names.some((t) => terms(c.card.l).includes(t))); if (b) { b.score = cand[0].score + 0.01; cand.splice(cand.indexOf(b), 1); cand.unshift(b); } }
 
     // ---- a fact the card holds as data: a date, a relation (in English; the other languages take it from resolve.js)
-    const facts = [];
+    const facts = []; let said = null; // the page that says all of it
     const main = subjects.filter((f) => f.best).sort((a, b) => (b.best.card.c !== "concept") - (a.best.card.c !== "concept") || b.n - a.n || b.best.s - a.best.s);
     if (L.english) for (const f of main) {
       if (f.n === 1 && main.length > 1 && q.relations.length && /^(fathers?|mothers?|parents?|sons?|daughters?|child|children|wife|wives|husbands?|brothers?|sisters?|teachers?|students?|founders?|authors?|rulers?|successors?|predecessors?)$/.test(w[f.at])) continue; // the relation asked for, not a name
@@ -220,8 +223,19 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
       const family = (p, got) => { const word = asked.filter((x) => ({ child_of: /^(father|mother|dad|mum|mom)$/, parent_of: /^(son|daughter)$/, sibling_of: /^(brother|sister)$/ })[p]?.test(x)); return word.length === 1 ? [word[0], kin(word[0], got)] : null; };
       const kinText = (word, v, p) => (p === "child_of" ? `The ${/^(father|dad)$/.test(word) ? "father" : "mother"} of ${X}: ${names(v, 8)}.` : `The museum records ${v[0]} ${word}${v[0] === 1 ? "" : "s"} of ${X}: ${names(v, 12)}.${v[2] ? ` For ${v[2]} more ${p === "parent_of" ? (v[2] === 1 ? "child" : "children") : v[2] === 1 ? "sibling" : "siblings"} it does not record which.` : ""}`);
       if (q.type === "count" && q.relations.length) { for (const r of q.relations) for (const p of r.preds) if (c.f?.[p] && !facts.length) { const k = family(p, c.f[p]); if (k && !k[1][0]) continue; facts.push({ text: `${k ? kinText(k[0], k[1], p) : r.say(X, names(c.f[p], 12), c.f[p][0])} These are the ones the museum has recorded so far, which may not be all.`, card: c }); } continue; }
-      for (const dt of q.dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
+      // "When did the Ottomans surrender?" asks for a date of its own: when it began and ended is no answer to that. And
+      // someone's year of birth is no answer to when they died.
+      const plainWhen = w.every((x, i) => (i >= f.at && i < f.at + f.n) || STOP.has(x) || /\d/.test(x) || WHEN_WORDS.test(x) || subjects.some((o) => o !== f && o.best?.card.c === "place" && c.c === "event" && i >= o.at && i < o.at + o.n));
+      const dates = q.dates.filter((x) => x.field !== "start" || (q.dates.length === 1 && plainWhen));
+      for (const dt of dates) { let field = dt.field; if (field === "start" && !c.dt?.start) field = ["built", "composed", "made", "born"].find((k) => c.dt?.[k]) ?? "start"; if (field === "built" && !c.dt?.built) field = "start"; if (c.dt?.[field] && !facts.length) { const end = field === "start" && c.dt.end && c.dt.end !== c.dt.start ? `${c.dt.start} to ${c.dt.end}` : c.dt[field]; facts.push({ text: field === "born" && dt.field !== "born" ? `${X}: born ${c.dt.born}${c.dt.died ? `, died ${c.dt.died}` : ""}.` : dt.say(X, end), card: c }); } }
       if (!q.dates.length) for (const r of q.relations) { if (r.after && f.at < w.findIndex((x) => r.after.test(x))) continue; for (const p of r.preds) { const v = c.f?.[p], k = v && family(p, v); if ((k ? k[1] : v)?.[0] && !facts.length) facts.push({ text: k ? kinText(k[0], k[1], p) : r.say(X, names(v, 8), v[0]), card: c }); } if (facts.length) break; }
+    }
+
+    // who founded, who conquered: the named card may not say it where another page that names it says all of it
+    if (relational && cand[0] && cand[0].cover < 0.62 && (!L.english || (!facts.length && q.relations.some((r) => r.preds.some((p) => /^(had_capital|founded_by|built_by|invented_by|authored_by|ruled_by)$/.test(p)))))) {
+      const names = [...linkedWords], ids = subjects.filter((f) => f.best).map((f) => `[[${f.best.card.id}|`);
+      const b = cand.find((c) => c.cover > 0.95 && c.tight > 0.99 && c.score > 0.55 * cand[0].score && (names.some((t) => terms(c.card.l).includes(t)) || (L.english && ids.some((x) => c.t.includes(x)))));
+      if (b) { b.score = cand[0].score + 0.01; cand.splice(cand.indexOf(b), 1); cand.unshift(b); if (L.english) said = b; }
     }
 
     // ---- is it an answer?
@@ -236,7 +250,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     // who, when, where or how many asks for one thing. With no recorded fact, a passage that only shares the question's words
     // is something to read and not the answer ("Who won the 2022 World Cup?" finds a cricketer), unless it is on
     // the page of the thing asked about or on a question card
-    if (confidence === "good" && !facts.length && !q.define && ["who", "when", "where", "count"].includes(q.type) && top.card.c !== "question" && !named.has(top.d)) confidence = "partial";
+    if (confidence === "good" && !facts.length && !q.define && ["who", "when", "where", "count"].includes(q.type) && top.card.c !== "question" && !named.has(top.d) && top !== said) confidence = "partial";
     // a long question no page answers whole: the pages that together speak of the most of it, and only if that is most of it
     let line = cand;
     if (confidence === "none" && own.length >= 5 && top) {
@@ -267,7 +281,7 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     const lead = main[0]?.best?.card, followups = [];
     if (lead?.f) for (const [p, say] of L.follow) if (lead.f[p] && !(lead.id === "person/muhammad" && ["authored", "teacher_of", "student_of"].includes(p)) && !q.relations.some((r) => r.preds.includes(p)) && followups.length < 4) followups.push(say(lead.l.replace(/\s*\([^)]*\)$/, "")));
     for (const c of cand.slice(0, 40)) if (c.q && /[?؟]$/.test(c.q) && c.asked < 0.9 && c.cover > 0.5 && c.card.s === "u" && followups.length < 5 && c.q.length < 90 && c.q.length > 24 && !/\b(it|this|these|those|they|its|lesson)\b/i.test(c.q) && !followups.includes(c.q)) followups.push(c.q);
-    return { question, found: confidence !== "none", confidence, type: q.type, facts: facts.map((f) => ({ text: f.text, card: face(f.card) })), passages, cards: cards.slice(0, 6), followups, notes, unknown };
+    return { question: asked, found: confidence !== "none", confidence, type: q.type, facts: facts.map((f) => ({ text: f.text, card: face(f.card) })), passages, cards: cards.slice(0, 6), followups, notes, unknown };
   }
 
   /** Which of the cards that share a name the question means: the best known, unless the question's own words point to a kind. */
