@@ -99,6 +99,45 @@
     </ul>
     <p class="small">An assistant writes its own reply from what it finds here, and it does send us the question it asks. We keep no record of it.</p>
   </section>
+  <section class="more" id="models" aria-labelledby="mod">
+    <h2 id="mod">Open models for your own computer</h2>
+    <p>An embedding model turns text into numbers, so that a program can find the passages closest in meaning to a question. These are made from the text of the museum, the university, the school and the Theory of Islam. They are free, open and run offline. They find passages: they do not write answers, and they give no religious rulings.</p>
+    <div class="scroll" role="region" aria-labelledby="mod" tabindex="0">
+      <table>
+        <thead><tr><th scope="col">Language</th><th scope="col">Model</th><th scope="col">Size</th><th scope="col">Test</th><th scope="col">Get it</th></tr></thead>
+        <tbody>
+          <tr><th scope="row">English</th><td>Small: islam-museum-static-en</td><td>82 MB</td><td>Right page in the first ten for 65.8% of 3,000 questions. Plain keyword search: 79.2%.</td><td><a href="https://huggingface.co/amado2020/islam-museum-static-en">Hugging Face</a><br><a href="https://github.com/amado2k5/islam-museum-models">GitHub</a></td></tr>
+          <tr><th scope="row">English</th><td>Medium and large</td><td colspan="3">In preparation. They come out only if they do better on the same questions.</td></tr>
+          <tr><th scope="row">Arabic</th><td colspan="4">Planned after English.</td></tr>
+          <tr><th scope="row">Urdu, French, Spanish, Turkish, Indonesian</th><td colspan="4">Planned after Arabic.</td></tr>
+        </tbody>
+      </table>
+    </div>
+    <div class="helpers">
+      <section aria-labelledby="m-run">
+        <h3 id="m-run">Set it up in a terminal</h3>
+        <p>You need Python 3. The three commands download the model and compare a question with two passages. The higher number is the closer passage.</p>
+        <pre id="m-code" tabindex="0">python3 -m pip install numpy huggingface_hub
+hf download amado2020/islam-museum-static-en --local-dir islam-museum-static-en
+cd islam-museum-static-en &amp;&amp; python3 -c "from islam_embed import Model; m = Model('.'); a = m.encode(['When was Baghdad founded?', 'Al-Mansur and Baghdad', 'How paper is made']); print(a[0] @ a[1:].T)"</pre>
+        <button type="button" data-copy="m-code" aria-label="Copy the commands">Copy the commands</button>
+      </section>
+      <section aria-labelledby="m-agent">
+        <h3 id="m-agent">Or let your coding agent do it</h3>
+        <p>Paste this into Claude Code, Devin, Codex, Gemini CLI or another agent that can use a terminal:</p>
+        <blockquote id="p-model">Set up the islam.museum embedding model on this computer. Download amado2020/islam-museum-static-en from Hugging Face into its own folder and read its README.md first. Use a Python virtual environment with numpy. Load it with Model from islam_embed.py and check that &quot;When was Baghdad founded?&quot; is closer to &quot;Al-Mansur and Baghdad&quot; than to &quot;How paper is made&quot;. Then ask me which folder of English text files to search. Split the files into passages of about 120 words, encode them, save the numbers, and write a small command, search &quot;my question&quot;, that prints the five closest passages with their file names. Combine it with BM25 keyword search, because the model’s own tests show that keyword search does better alone. Show passages as they are; do not present them as checked facts or religious rulings.</blockquote>
+        <button type="button" data-copy="p-model" aria-label="Copy the prompt for a coding agent">Copy the prompt</button>
+      </section>
+    </div>
+    <h3>Questions to try, from simple to hard</h3>
+    <ul class="tries">
+      <li>In what year was the city of Baghdad founded?</li>
+      <li>How did paper making reach the Muslim world?</li>
+      <li>the man who travelled for almost thirty years from Morocco to China and dictated his journey afterwards</li>
+      <li>Which scholars from Bukhara, Nishapur and Baghdad in the ninth century collected hadith, and who taught them?</li>
+    </ul>
+    <p class="small">What the model returned for these and twenty more, wrong answers included, is in its <a href="https://huggingface.co/amado2020/islam-museum-static-en/blob/main/EXAMPLES.md">list of examples</a>. The model holds no text: it searches the text you give it. It has no Ollama version, because it is a table of word numbers and not a neural network; versions for Ollama are planned with the next models. Weights CC BY-SA 4.0, code MIT.</p>
+  </section>
 </main>
 <footer><p>Text <a href="https://creativecommons.org/licenses/by-sa/4.0/">CC BY-SA 4.0</a>, data CC0, code MIT. <a href="https://islam.museum/en/about/">About the museum</a> · <a href="https://github.com/amado2k5/islam-museum">Source code</a> · <a href="https://github.com/amado2k5/islam-museum/issues/new?title=Ask+islam.museum%3A+&amp;body=**What+is+wrong%2C+or+missing%3F**%0A%0A%0A**Screenshot+%28optional%29%3A**+paste+it+here%2C+or+drag+the+picture+into+this+box.%0A" target="_blank" rel="noopener">Report a problem (GitHub, public)</a></p></footer>
 </body>
