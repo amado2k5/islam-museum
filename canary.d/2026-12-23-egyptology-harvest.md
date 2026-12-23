@@ -8,3 +8,10 @@
   copyright. Nothing from the books is in git.
 - **OCR tool: a language option.** `scripts/harvest/library/ocr_book.py --lang` sets Apple Vision's languages (default
   Arabic, as before), so French and German books keep their accents.
+
+### Fixed
+
+- **Egyptology register entries load cleanly.** Stray control characters copied from the Internet Archive catalogue
+  are dropped, so the register parses again for the book-text index. Each entry's id is now the book's own folder on
+  the harvest drive, so the index finds its OCR. The generator also refuses to run when the harvest drive is missing,
+  instead of emptying the segment.

@@ -17,18 +17,32 @@ REG = "docs/library/harvest-register.yaml"
 BEGIN, END = "  # BEGIN books:egyptology\n", "  # END books:egyptology\n"
 
 
-def jsonl(name):
+def jsonl(name, required=False):
+    """A harvest record. The two inventories (manifest.jsonl, gutenberg.jsonl) are required and must not be empty, so a
+    run against an unmounted drive stops instead of emptying the segment; the progress logs may be absent."""
     path = f"{W}/{name}"
-    return [json.loads(line) for line in open(path, encoding="utf8")] if os.path.exists(path) else []
+    if not os.path.exists(path):
+        if required: sys.exit(f"{path} not found: is the harvest drive mounted and HARVEST set? The register is unchanged.")
+        return []
+    rows = [json.loads(line) for line in open(path, encoding="utf8")]
+    if required and not rows: sys.exit(f"{path} is empty; the register is unchanged.")
+    return rows
+
+
+CONTROL = re.compile(r"[\x00-\x08\x0b-\x1f\x7f-\x9f]")
 
 
 def q(value):
-    """A YAML scalar in double quotes (JSON strings are valid YAML)."""
+    """A YAML scalar in double quotes (JSON strings are valid YAML). Catalogue text sometimes carries C0/C1 control
+    characters (a stray U+0098 in "Trübner"), which YAML forbids, so they are dropped."""
+    if isinstance(value, str): value = CONTROL.sub("", value)
     return json.dumps(value, ensure_ascii=False)
 
 
 def main():
-    manifest = jsonl("manifest.jsonl")
+    manifest = jsonl("manifest.jsonl", required=True)
+    items = [b["item"] for b in manifest]
+    if len(items) != len(set(items)): sys.exit("an item has more than one PDF in manifest.jsonl; give each its own entry first")
     got = {r["id"]: r for r in jsonl("downloaded.jsonl")}
     failed = {r["id"]: r for r in jsonl("download-errors.jsonl") if r["id"] not in got}
     ocr = {}
@@ -44,7 +58,7 @@ def main():
         unverified = ["edition", "physical.offset", "ocr.quality"]
         if not b.get("creator"): unverified.append("author")
         if not b.get("date"): unverified.append("year")
-        lines.append(f"  - id: {q('eg-' + b['id'])}\n")
+        lines.append(f"  - id: {q(b['item'])}\n")  # the folder name under books/egyptology/, as the book index expects
         lines.append(f"    title: {q(b['title'])}\n")
         lines.append(f"    author: {q(b['creator'] or 'unknown')}\n")
         if b.get("volume"): lines.append(f"    volumes: {q(str(b['volume']))}\n")
@@ -77,9 +91,9 @@ def main():
             lines.append(f"    notes: {q('other scans of the same volume on archive.org, not downloaded: ' + ', '.join(b['duplicates'][:6]))}\n")
     # Project Gutenberg: proofread transcriptions of public-domain books, so the text comes without OCR.
     gut_got = {r["pg"]: r for r in jsonl("gutenberg-downloaded.jsonl")}
-    for b in sorted(jsonl("gutenberg.jsonl"), key=lambda b: int(b["pg"])):
+    for b in sorted(jsonl("gutenberg.jsonl", required=True), key=lambda b: int(b["pg"])):
         n, d = b["pg"], gut_got.get(b["pg"])
-        lines.append(f"  - id: {q('eg-gutenberg-' + n)}\n")
+        lines.append(f"  - id: {q('gutenberg-' + n)}\n")
         lines.append(f"    title: {q(b['title'])}\n")
         lines.append(f"    author: {q(b['authors'] or 'unknown')}\n")
         lines.append(f"    language: {q(b['lang'])}\n")
