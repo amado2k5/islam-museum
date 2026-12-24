@@ -1,6 +1,6 @@
 # 114 · Open Islam models: what is built, how, and where it is published
 
-Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 22 December 2026: model 1 is published on Hugging Face, GitHub and Zenodo (version 1.1.0); model 2 is being trained again, from an existing open model.** The figures and the links below are filled in when they exist, and not before.
+Founder's request, 21 December 2026: build open models of the museum's text on his own Mac, with local tools only, and share them on the open-model sites. **State on 24 December 2026: two English models are published, a small one (version 1.1.0) and a medium one (version 1.0.0, with files for Ollama). Work on models stops there.** The founder's words: no other model, and none for other languages, until he says what comes next. Where each file is public is in section 4.
 
 Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) uses no AI model.
 
@@ -9,12 +9,12 @@ Nothing here runs behind a website. [Ask islam.museum](113-ask-islam-museum.md) 
 | # | Model | What it does | Ollama | State |
 |---|---|---|---|---|
 | 1 | Word-vector embedding, trained from scratch | Turns a question or a passage into a list of numbers, so that texts close in meaning are close in number. Small and fast; needs no graphics card | No: Ollama does not run this type | Published 22 December 2026 |
-| 2 | Neural embedding, 0.6 billion parameters, fine-tuned from Microsoft's open Harrier 0.6B (MIT) | The same task, reading the words in order | Yes, as a GGUF file | Training |
-| 2L | Large neural embedding, 4 billion parameters, fine-tuned from Qwen3-Embedding-4B (Apache 2.0) | The same task | Yes, as a GGUF file | After model 2 |
-| 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Planned |
+| 2 | Neural embedding, 0.6 billion parameters, fine-tuned from Microsoft's open Harrier 0.6B (MIT) | The same task, reading the words in order | Yes, as a GGUF file | Published 24 December 2026 as `islam-museum-embed-en-0.6b` |
+| 2L | Large neural embedding, 4 billion parameters, fine-tuned from Qwen3-Embedding-4B (Apache 2.0) | The same task | Yes, as a GGUF file | Stopped 24 December 2026 |
+| 3 | Reranker | Reads a question with each found passage and puts the best first | To be checked | Stopped 24 December 2026 |
 | 4 | Question answering | Marks the words of a passage that answer a question | To be checked | Dropped for now (section 3) |
-| 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Planned |
-| 6 | Chat model | Talks. It needs an existing open model to start from; its name, size and licence go to the founder for approval before any download | Yes, as a GGUF file | Planned |
+| 5 | Smaller tools: topic, names, translation | One small task each | To be checked | Stopped 24 December 2026 |
+| 6 | Chat model | Talks. It needs an existing open model to start from; its name, size and licence go to the founder for approval before any download | Yes, as a GGUF file | Stopped 24 December 2026 |
 
 ## 2. What they learn from
 
@@ -61,7 +61,21 @@ The rest are objects, inventions, jobs, groups, states, quotations, exhibits, fi
 
 So model 2 now starts from Harrier and is fine-tuned on the training pages, with wrong answers picked by word search and by Harrier itself. It is kept only if it beats the untouched Harrier. Qwen's lead of about 2 points could be chance (every 95% interval includes zero), so the large model starts from Qwen but is published only if, once trained, it clearly beats the trained medium one. These figures come from a small pool and cannot be compared with the final test above, which searches every passage.
 
-**22 December 2026: the medium model, so far.** It is not published and its final test has not been run or read. Everything below is measured on validation questions, which are used for choosing between versions, so none of it is the model's final score.
+**24 December 2026: the medium model, finished.** `islam-museum-embed-en-0.6b` 1.0.0 is Harrier 0.6B fine-tuned with LoRA (rank 16) in Apple's MLX and then blended with the untouched Harrier. The final test was run once, on questions kept out of training. The share of questions with the right page in the first ten:
+
+| Questions | This model | With word search (BM25) | Word search alone | Harrier, untouched | Small model |
+|---|---|---|---|---|---|
+| Review cards (3,000) | 83.2% | 87.2% | 79.4% | 64.2% | 66.3% |
+| The same without near copies of training questions (2,734) | 84.7% | 89.0% | 81.5% | 65.6% | 67.6% |
+| Card summaries (1,122) | 95.0% | 98.0% | 97.1% | 97.4% | 96.7% |
+| Dated facts (432) | 98.8% | 98.8% | 96.5% | 97.9% | 84.7% |
+| Site search (116) | 100% | 99.1% | 91.4% | 99.1% | 94.0% |
+
+*Where it is not better.* Alone, on card summaries, it is behind the untouched Harrier (mean reciprocal rank .847 against .895). On 201 questions from real people it is level with Harrier (.666 against .667): the right page is first for 113 against 109, and in the first ten for 163 against 177. Word search did not help there (108 first, 166 in the first ten). Of 24 example questions, read by the agent, the first result answers 9, partly answers 12 and misses 3; 18 have an answer in the first three.
+
+*Ollama.* Two GGUF files, `q8_0` (639 MB) and `f16` (1.2 GB). On 300 validation questions `f16` gives the same scores as the main file and `q8_0` is within half a point. `ollama pull hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0` was tried from the public page on 24 December 2026 and gave the same numbers as the tested copy (cosine .999999 or more). A question needs its instruction in front (`Instruct: …`, a new line, `Query: `); Ollama does not add it. The files for the sentence-transformers library are in the package and were not run.
+
+The notes below were written on 22 December 2026, while it was being trained. They are measured on validation questions, which are used for choosing between versions, so none of them is the model's final score.
 
 - *What the first recipe did.* Practised on lesson passages only, the model found lesson passages better but seemed to find the museum's own pages worse. How high the right passage comes (mean reciprocal rank, 1 is always first), untouched Harrier against our step 1,000: lessons .522 and .670; museum sections .960 and .769; dated facts .937 and .835. The pool of passages it was searched in held only that recipe's own nearest passages, which favours the untouched model, so the size of the loss is not certain and is being measured again in a neutral pool and in all passages.
 - *What was changed because of it.* Three kinds of museum question were added to the practice: headings with their section (20,000), facts written from the records' own dates and relations (8,500), and names in other spellings (5,258). The first sample of 100 fact questions, read by the agent, had about 15 wrong or odd ones; after the rules were tightened a second sample had about 2.
@@ -77,18 +91,20 @@ The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROG
 
 | Site | Model 1 | Model 2 |
 |---|---|---|
-| Hugging Face | [amado2020/islam-museum-static-en](https://huggingface.co/amado2020/islam-museum-static-en) | *not uploaded* |
-| Kaggle | [amado2k5/islam-museum-static-en](https://www.kaggle.com/models/amado2k5/islam-museum-static-en) | *not uploaded* |
-| ModelScope | [islam_museum/islam-museum-static-en](https://www.modelscope.ai/models/islam_museum/islam-museum-static-en) | *not uploaded* |
-| GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | *not uploaded* |
-| Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | *not uploaded* |
-| Ollama | does not fit | *not uploaded* |
+| Hugging Face | [amado2020/islam-museum-static-en](https://huggingface.co/amado2020/islam-museum-static-en) | [amado2020/islam-museum-embed-en-0.6b](https://huggingface.co/amado2020/islam-museum-embed-en-0.6b), 24 December 2026 |
+| Kaggle | [amado2k5/islam-museum-static-en](https://www.kaggle.com/models/amado2k5/islam-museum-static-en) | being uploaded |
+| ModelScope | [islam_museum/islam-museum-static-en](https://www.modelscope.ai/models/islam_museum/islam-museum-static-en) | [page created](https://www.modelscope.ai/models/islam_museum/islam-museum-embed-en-0.6b), large files being uploaded |
+| GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | [release embed-en-0.6b-1.0.0](https://github.com/amado2k5/islam-museum-models/releases/tag/embed-en-0.6b-1.0.0), 24 December 2026 |
+| Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | draft, with 10.5281/zenodo.25607311 reserved |
+| Ollama | does not fit | from the Hugging Face page: `ollama pull hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0` |
 
 The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle and ModelScope were published on the same day, after he signed in to both. Agents can fill in those two pages, but he drags in any file over 10 MB himself, because the browser tool stops there and Kaggle refused our GitHub, Zenodo and Hugging Face links. On his word, version 1.0.0 was deleted from Hugging Face and GitHub on the same day, release and history included. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
 
 Each upload page says what the model is, what it was made from, links the four sites, gives the counts and the scores (also where it loses to plain word search), shows the tested example questions, names the author with ORCID [0009-0000-9215-2906](https://orcid.org/0009-0000-9215-2906), and says that the text was written with the help of AI, that no scholar has reviewed it, and that the model gives no religious rulings.
 
-### The plan (founder, 22 December 2026)
+### The plan (founder, 22 December 2026; stopped by him on 24 December 2026)
+
+**In force since 24 December 2026:** the medium English model and its Ollama files are the last ones until the founder says what comes next. The plan below is kept as a record.
 
 Quality comes before speed. English first, in small, medium and large, then the other kinds of model; then the same in Arabic; then Urdu, French, Spanish, Turkish and Indonesian. A larger size is published only if it clearly beats the smaller one on the same held-out questions. Each model is also scored by subject (Qur'an, hadith, seerah and history, people, places, books, the explorers, university, school, Theory), and each gets an Ollama version where Ollama can run it. Large starts from an existing open model, whose name, source and size the founder approves before any download. Every published model is linked from [Ask's models section](113-ask-islam-museum.md).
 
