@@ -33,7 +33,7 @@ export function pageOf(template, lang, { release, figures }) {
   const values = { ...Object.fromEntries(Object.entries(t).filter(([, v]) => typeof v === "string")), lang, dir: dirOf(lang), path: pathOf(lang), alternates, base: `/r/${release}/`, figures,
     font: RTL.includes(lang) ? "noto-naskh-arabic-600.woff2" : "source-serif-4-600.woff2", noscript: t.noscript.replace("{browse}", `https://islam.museum/${lang}/browse/`),
     tongues: LANGS.map((l) => `<a href="${pathOf(l)}" hreflang="${l}" lang="${l}" dir="${dirOf(l)}"${l === lang ? ' aria-current="page"' : ""}>${NATIVE[l]}</a>`).join(""),
-    tries: li(t.tries), m_tries: li(t.m_tries), th: t.th.map((x) => `<th scope="col">${x}</th>`).join(""), lang_en: t.langs.en, lang_ar: t.langs.ar, lang_rest: t.langs.rest,
+    tries: li(t.tries), m_tries: li(t.m_tries), th: t.th.map((x) => `<th scope="col">${x}</th>`).join(""), lang_en: t.langs.en,
     ...Object.fromEntries(["claude", "chatgpt", "gemini", "devin"].map((a) => [`copyfor_${a}`, t.copyfor.replace("{x}", { claude: "Claude", chatgpt: "ChatGPT", gemini: "Gemini", devin: "Devin" }[a])])) };
   return template.replace(/\{\{([a-z0-9_]+)\}\}/g, (_, k) => { if (values[k] === undefined) throw new Error(`index.html asks for {{${k}}}, which ${lang}.js does not have`); return values[k]; });
 }

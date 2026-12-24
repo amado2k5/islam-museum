@@ -106,13 +106,18 @@
         <thead><tr>{{th}}</tr></thead>
         <tbody>
           <tr><th scope="row">{{lang_en}}</th><td>{{m_small}}: <bdi>islam-museum-static-en</bdi></td><td><bdi>80 MB</bdi></td><td>{{m_test}}</td><td><a href="https://huggingface.co/amado2020/islam-museum-static-en">Hugging Face</a><br><a href="https://github.com/amado2k5/islam-museum-models">GitHub</a><br><a href="https://zenodo.org/records/25514855">Zenodo</a><br><a href="https://www.kaggle.com/models/amado2k5/islam-museum-static-en">Kaggle</a><br><a href="https://www.modelscope.ai/models/islam_museum/islam-museum-static-en">ModelScope</a></td></tr>
-          <tr><th scope="row">{{lang_en}}</th><td>{{m_more}}</td><td colspan="3">{{m_prep}}</td></tr>
-          <tr><th scope="row">{{lang_ar}}</th><td colspan="4">{{m_ar}}</td></tr>
-          <tr><th scope="row">{{lang_rest}}</th><td colspan="4">{{m_rest}}</td></tr>
+          <tr><th scope="row">{{lang_en}}</th><td>{{m_mid}}: <bdi>islam-museum-embed-en-0.6b</bdi></td><td>{{m_midsize}}</td><td>{{m_midtest}}</td><td><a href="https://huggingface.co/amado2020/islam-museum-embed-en-0.6b">Hugging Face</a><br><a href="https://github.com/amado2k5/islam-museum-models/releases/tag/embed-en-0.6b-1.0.0">GitHub</a></td></tr>
         </tbody>
       </table>
     </div>
     <div class="helpers">
+      <section aria-labelledby="m-oll">
+        <h3 id="m-oll">{{m_oll}}</h3>
+        <p>{{m_ollp}}</p>
+        <pre id="m-ocode" tabindex="0" dir="ltr">ollama pull hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0
+curl http://127.0.0.1:11434/api/embed -d '{"model": "hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0", "input": "Instruct: Given a web search query, retrieve relevant passages that answer the query\nQuery: When was Baghdad founded?"}'</pre>
+        <button type="button" data-copy="m-ocode" aria-label="{{copycmds}}">{{copycmds}}</button>
+      </section>
       <section aria-labelledby="m-run">
         <h3 id="m-run">{{m_run}}</h3>
         <p>{{m_runp}}</p>
