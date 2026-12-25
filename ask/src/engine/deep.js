@@ -22,3 +22,9 @@ export function remoteEmbed(call, { timeout = 9000, rest = 60_000, keep = 20, no
     return p;
   };
 }
+
+/** Calls `wake` at most once every `gap`, however often it is asked. A wake that fails is nobody's problem. */
+export function waker(wake, { gap = 45_000, now = Date.now } = {}) {
+  let last = -Infinity;
+  return () => { if (now() - last < gap) return; last = now(); Promise.resolve().then(wake).catch(() => {}); };
+}
