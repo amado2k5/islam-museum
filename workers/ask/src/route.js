@@ -26,6 +26,7 @@ export function resolve(pathname) {
   if (pathname === "/en" || pathname === "/en/") return { type: "move", to: "/" };
   if (pathname === "/_channel") return { type: "channel" };
   if (pathname === "/mcp" || pathname === "/mcp/") return { type: "mcp" };
+  if (pathname === "/embed") return { type: "embed" };
   const m = /^\/r\/([^/]+)\/([A-Za-z0-9_-]+(?:\/[A-Za-z0-9_-]+)*\.[a-z0-9]+)$/.exec(pathname);
   if (m && pathname.length < 200 && RELEASE_ID.test(m[1]) && m[2] !== MANIFEST) return { type: "file", key: releaseKey(m[1], m[2]) };
   return { type: "missing" };

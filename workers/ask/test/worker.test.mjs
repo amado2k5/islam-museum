@@ -130,3 +130,48 @@ test("a question is answered in its own language, or in the one asked for", asyn
   assert.equal((await put({ question: "Al-Biruni", language: "de" })).isError, true);
   const card = (await put({ id: "person/al-biruni", language: "ur" }, "read_card")).structuredContent; assert.equal(card.language, "ur"); assert.equal(card.card.url, "https://islam.museum/ur/person/al-biruni/");
 });
+
+// ---- the model's server (/embed): switched off without its secrets, and never needed
+const post = (b, body, env) => ask(b, "/embed", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body) }, env);
+const SECRETS = { MODAL_EMBED_URL: "https://model.example", MODAL_EMBED_KEY: "test-key" };
+/** A live release that has the larger model's files: two numbers in, two out. */
+function withDeep() {
+  const b = live(), head = Buffer.alloc(8), body = Buffer.from(Float32Array.from([0, 0, 1, 0, 0, 1]).buffer);
+  head.writeUInt32LE(2, 0); head.writeUInt32LE(2, 4);
+  b.o.set(releaseKey(R1, "i/deep/project.bin"), Buffer.concat([head, body]));
+  return b;
+}
+const served = async (answer, run) => {
+  const was = globalThis.fetch, seen = []; globalThis.fetch = async (url, init) => { seen.push([String(url), init]); return answer(); };
+  try { await run(seen); } finally { globalThis.fetch = was; }
+};
+const good = () => new Response(JSON.stringify({ data: [{ embedding: [3, 4] }] }));
+
+test("without the secrets nothing is called", async () => {
+  await served(good, async (seen) => { assert.equal((await post(withDeep(), { q: "Who was al-Biruni?" })).status, 503); assert.equal(seen.length, 0); });
+});
+test("a question is sent with the instruction and the key, and comes back cut to the index's size", async () => {
+  await served(good, async (seen) => {
+    const r = await post(withDeep(), { q: "Who was al-Biruni?", r: R1 }, SECRETS); assert.equal(r.status, 200); assert.equal(r.headers.get("access-control-allow-origin"), null);
+    assert.equal((await r.json()).v.length, 2);
+    assert.equal(seen[0][0], "https://model.example/v1/embeddings"); assert.equal(seen[0][1].headers.authorization, "Bearer test-key"); assert.match(JSON.parse(seen[0][1].body).input, /^Instruct: .*\nQuery: Who was al-Biruni\?$/s);
+  });
+});
+test("a failing model server is a 503, and an assistant is still answered", async () => {
+  await served(() => new Response("down", { status: 500 }), async () => {
+    const b = withDeep(); assert.equal((await post(b, { q: "Who was al-Biruni?" }, SECRETS)).status, 503);
+    const r = await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question: "Who was al-Biruni?" } }, {}, SECRETS)).json();
+    assert.equal(r.result.structuredContent.found, true);
+  });
+});
+test("with the larger model's passages in the release, the engine asks the server; when it fails the answer is the same", async () => {
+  const b = withDeep(), key = releaseKey(R1, "i/index.json");
+  b.write(key, JSON.stringify({ ...JSON.parse(b.read(key)), deep: { dim: 2, near: 1 } }));
+  b.o.set(releaseKey(R1, "i/deep/centres.bin"), Buffer.from([127, 0]));
+  b.o.set(releaseKey(R1, "i/deep/near/0.bin"), Buffer.from(writeCluster([0, 1], Int8Array.from([127, 0, 0, 127]), 2)));
+  const put = async () => (await (await rpc(b, "tools/call", { name: "ask_islam_museum", arguments: { question: "Who was al-Biruni?" } }, {}, SECRETS)).json()).result.structuredContent;
+  let with_;
+  await served(good, async (seen) => { with_ = await put(); assert.equal(seen.length, 1, "the server was asked"); assert.equal(with_.found, true); });
+  forget();
+  await served(() => new Response("down", { status: 500 }), async (seen) => { const r = await put(); assert.equal(seen.length, 1); assert.equal(r.found, true); assert.equal(r.passages[0].card.id, with_.passages[0].card.id); });
+});

@@ -29,3 +29,9 @@ The plan ruled out "ask the museum" because it meant a model answering visitors:
 - The price: a third more to download for the first question in English, 481 MB of tables kept outside git, and a build that needs them.
 - It answers in all seven languages since 22 December 2026, and not only in English.
 - Details: `docs/engineering/113-ask-islam-museum.md`, "Architecture", "Meaning" and "Ranking".
+
+## Amendment, 25 December 2026: a model may be asked when a question is asked
+
+- Founder's request and sign-off in chat, labelled `submission-impacting` (`docs/delegation/ask-modal-proposal.md`).
+- For a question in English, the engine may ask the museum's own embedding model, served on Modal, for the question's numbers. It writes nothing. Any failure or delay falls back to the search without it.
+- **Off until** a release holds `i/deep/` and the Worker has `MODAL_EMBED_URL` and `MODAL_EMBED_KEY`. While off, the decision above stands unchanged. When on, "no model runs at runtime" and "the question is never sent to it" no longer hold for this host, running cost is no longer zero, and the page says what is sent.

@@ -99,6 +99,8 @@ _Second edition, 21 October 2026 (repository state: commit 5cef03793 on `main`, 
 
 **17 December 2026 — Save and load learning progress (founder approval in chat, labelled submission-impacting; live at the founder's next deploy):** two pages gain a first-party script that saves the learning progress kept in the visitor's browser to a file and loads it back. The claim "no servers, no databases, no runtime AI, no accounts, no cookies, no third-party scripts" is unchanged: nothing is sent anywhere.
 
+**25 December 2026 — Ask: an embedding model on a server, off until switched on (founder request in chat, signed off as submission-impacting in chat the same day; merged; not deployed):** the code of `ask.islam.museum` can send a question in English to the museum's own embedding model on a rented service (Modal) to find passages by meaning; it writes no text, and the usual search answers when the model does not. It stays off until a release holds the model's passage numbers and the founder gives the Worker its two secrets. While it is off, everything said about runtime AI, network calls and privacy stands as before. Once it is switched on, "no runtime AI" and "the question is never sent" are no longer true of this one host, and the claims above and the public texts must be changed in the same step. islam.museum itself is unchanged.
+
 What the dossier deliberately does not claim: an institutional partner, a legal entity, a human-reviewed corpus, a user study, a licence for the AI illustrations that has not been written down, or a track record longer than the project has.
 
 ### A.6 Changes since the first edition, and open items

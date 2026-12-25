@@ -117,3 +117,8 @@ footer { padding: 2rem 0 3rem; color: var(--muted); font-size: .92rem; }
 [dir="rtl"] .box button svg { scale: -1 1; }
 .english { margin: 2.2rem 0 0; color: var(--muted); font-size: .95rem; } .english .chip { margin-inline-end: .5rem; }
 [dir="rtl"] .from .url { text-align: right; } [dir="rtl"] [dir="ltr"] .from .url { text-align: left; }
+/* waiting for an answer: a turning ring beside the words; it stands still for a reader who asked for stillness */
+.answer.busy > .wait { opacity: 1; }
+.answer .wait::before { content: ""; display: inline-block; width: .9em; height: .9em; margin-inline-end: .6em; vertical-align: -.1em; border: 2px solid currentColor; border-inline-end-color: transparent; border-radius: 50%; animation: turn .8s linear infinite; }
+@keyframes turn { to { transform: rotate(360deg); } }
+@media (prefers-reduced-motion: reduce) { .answer .wait::before { animation: none; } }

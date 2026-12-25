@@ -14,6 +14,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 import { Worker, isMainThread, parentPort, workerData } from "node:worker_threads";
 import { keyOf, readMeaning } from "./meaning.mjs";
+import { readDeep, writeProjection } from "./deep.mjs";
 import { putFile } from "./files.mjs";
 import { KINDS_IN, NAMES, NAMES_IN } from "./names.mjs";
 
@@ -197,6 +198,28 @@ if (!isMainThread) {
   { const c8 = new Int8Array(N_NEAR * D); for (let i = 0; i < c8.length; i++) c8[i] = Math.round(C[i] * 127); put(".", "centres.bin", new Uint8Array(c8.buffer)); }
   for (let i = 0; i < N; i += PER_TEXT) put("text", `${i / PER_TEXT}.json`, JSON.stringify(chunks.slice(i, i + PER_TEXT)));
 
+  // ---- the larger model's numbers for the passages, asked of its server when a question is asked (English only)
+  rmSync(join(OUT, "deep"), { recursive: true, force: true });
+  let deep;
+  const table = EN ? readDeep(join(CACHE, "deep.bin")) : null;
+  if (table) {
+    const DD = table.dim, Q = shared(Float32Array, N * DD), ids = [];
+    for (let i = 0; i < N; i++) { const known = table.passage(keyOf(docs[chunks[i].d].id, chunks[i])); if (!known) continue; const v = Q.subarray(ids.length * DD, (ids.length + 1) * DD); let n = 0; for (let d = 0; d < DD; d++) n += known[d] * known[d]; n = Math.sqrt(n) || 1; for (let d = 0; d < DD; d++) v[d] = known[d] / n; ids.push(i); }
+    const M = ids.length, K = Math.min(N_NEAR, M), CC = shared(Float32Array, K * DD), AA = shared(Int32Array, M);
+    for (let c = 0; c < K; c++) CC.set(Q.subarray(Math.floor((c * M) / K) * DD).subarray(0, DD), c * DD);
+    const assign = (step) => run("assign", { P: Q, C: CC, A: AA, K, D: DD, step }, M, Math.max(1, Math.floor(M / (step * Math.ceil(M / step / 100)))));
+    const recentre = (step) => { const was = CC.slice(); CC.fill(0); for (let i = 0; i < M; i += step) for (let d = 0; d < DD; d++) CC[AA[i] * DD + d] += Q[i * DD + d]; for (let c = 0; c < K; c++) { let n = 0; for (let d = 0; d < DD; d++) n += CC[c * DD + d] ** 2; if (!n) { CC.set(was.subarray(c * DD, (c + 1) * DD), c * DD); continue; } n = Math.sqrt(n); for (let d = 0; d < DD; d++) CC[c * DD + d] /= n; } };
+    for (const [step, times] of [[8, 8], [1, 2]]) for (let k = 0; k < times; k++) { await assign(step); recentre(step); }
+    await assign(1);
+    mkdirSync(join(OUT, "deep", "near"), { recursive: true });
+    const sets = Array.from({ length: K }, () => []); for (let k = 0; k < M; k++) sets[AA[k]].push(k);
+    sets.forEach((g, c) => { const v = new Int8Array(g.length * DD); g.forEach((k, at) => { for (let d = 0; d < DD; d++) v[at * DD + d] = Math.round(Q[k * DD + d] * 127); }); put("deep/near", `${c}.bin`, writeCluster(g.map((k) => ids[k]), v, DD)); });
+    const c8 = new Int8Array(K * DD); for (let i = 0; i < c8.length; i++) c8[i] = Math.round(CC[i] * 127); put("deep", "centres.bin", new Uint8Array(c8.buffer));
+    put("deep", "project.bin", writeProjection(table));
+    deep = { dim: DD, near: K, passages: M };
+    log(`larger model: ${M} of ${N} passages`);
+  }
+
   // ---- cards and names. A name leads to a card by its full form first, then by parts of it, the best known first.
   const nameMap = new Map(), spelt = new Map(), file = (key, d, w, as) => { if (!key || key.length < 2) return; let m = nameMap.get(key); if (!m) nameMap.set(key, (m = new Map())); if ((m.get(d) ?? 0) < w) { m.set(d, w); if (as) spelt.set(`${key}|${d}`, as); } };
   docs.forEach((d, i) => {
@@ -225,7 +248,7 @@ if (!isMainThread) {
   const first = new Int32Array(docs.length).fill(-1), last = new Int32Array(docs.length).fill(-1); for (let i = 0; i < N; i++) { const d = chunks[i].d; if (first[d] < 0) first[d] = i; last[d] = i; }
   for (let i = 0; i < docs.length; i += PER_CARD) put("cards", `${i / PER_CARD}.json`, JSON.stringify(docs.slice(i, i + PER_CARD).map(({ n, ...d }, k) => ({ ...d, a: first[i + k], b: last[i + k] }))));
   const texts = {}; docs.forEach((d, i) => { if (first[i] >= 0) texts[d.s] = (texts[d.s] ?? 0) + 1; }); // the cards of each site that have a text in this language
-  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: D, ...(meaning ? { meaning: placed } : {}), scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
+  put(".", "index.json", JSON.stringify({ format: "im.ask.index", version: 1, ...(EN ? {} : { lang: LANG }), commit: corpus.commit, passages: N, cards: corpus.cards, texts, docs: docs.length, kinds: corpus.kinds, dim: D, ...(meaning ? { meaning: placed } : {}), ...(deep ? { deep } : {}), scale, terms: N_TERMS, near: N_NEAR, names: N_NAMES, perText: PER_TEXT, perCard: PER_CARD }));
   log(`${files} files, ${(bytes / 1e6).toFixed(0)} MB; ${nameMap.size} names`);
   // a look at what the vectors learned
   for (const q of { en: ["wife", "poem", "astronomy", "plague", "fasting"], ar: ["زوجة", "الفلك", "الصيام"], ur: ["بیوی", "روزہ"], fr: ["épouse", "astronomie", "jeûne"], es: ["esposa", "astronomía", "ayuno"], tr: ["eşi", "astronomi", "oruç"], id: ["istri", "astronomi", "puasa"] }[LANG]) { const [t] = terms(q), k = vi[vocab.get(t)]; if (!(k >= 0)) continue; const s = []; let nk = 0; for (let d = 0; d < D; d++) nk += W[k * D + d] ** 2; for (let i = 0; i < Math.min(V, 20000); i++) { let x = 0, n = 0; for (let d = 0; d < D; d++) { x += W[k * D + d] * W[i * D + d]; n += W[i * D + d] ** 2; } s.push([x / Math.sqrt(n * nk), i]); } s.sort((a, b) => b[0] - a[0]); console.log(`  ${q}: ${s.slice(1, 9).map((x) => names[order[x[1]]]).join(", ")}`); }

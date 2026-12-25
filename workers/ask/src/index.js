@@ -1,17 +1,20 @@
 // The host of ask.islam.museum. For a visitor's browser it only hands out files: the page and the pieces of the index,
 // which the browser searches by itself. For an AI assistant it is an MCP server (/mcp, mcp.js) that runs the same
-// engine here. No AI model is called anywhere, and nothing is billed per answer beyond the hosting.
+// engine here. Where MODAL_EMBED_URL and MODAL_EMBED_KEY are set and the release has i/deep/, an English question is
+// also turned into numbers by our model on Modal (/embed); where not, or when that fails, no model is called.
 //
 // Privacy, held by test/worker.test.mjs: nothing is logged, no cookie is set or read, no address or user agent is
-// looked at, and the only thing reached is the bucket.
+// looked at, and the only things reached are the bucket and, for the above, the model's server.
 import { createEngine } from "../../../ask/src/engine/engine.js";
 import { PACKS } from "../../../ask/src/engine/lang/index.js";
+import { remoteEmbed } from "../../../ask/src/engine/deep.js";
+import { configured, cut, modelVector, readProjection, wake } from "./embed.js";
 import { handle } from "./mcp.js";
-import { CHANNEL_KEY, IMMUTABLE, contentType, parseChannel, releaseKey, resolve, securityHeaders } from "./route.js";
+import { CHANNEL_KEY, IMMUTABLE, RELEASE_ID, contentType, parseChannel, releaseKey, resolve, securityHeaders } from "./route.js";
 
 const TTL = 30_000, RETRY = 5_000, KEEP = 160;
 let pointer = { at: 0, channel: null }, held = { release: null, engines: null };
-export const forget = () => { pointer = { at: 0, channel: null }; held = { release: null, engines: null }; };
+export const forget = () => { pointer = { at: 0, channel: null }; held = { release: null, engines: null }; model = null; };
 
 /** Which release is live. A good pointer in hand is never replaced by one that cannot be read. */
 async function live(bucket) {
@@ -23,15 +26,31 @@ async function live(bucket) {
   return pointer.channel;
 }
 
+// One for all requests, so that a server that is down is waited for once a minute. It keeps no question.
+let model = null;
+const projections = new Map();
+const projection = (bucket, release) => {
+  if (!projections.has(release)) { if (projections.size > 3) projections.clear(); projections.set(release, bucket.get(releaseKey(release, "i/deep/project.bin")).then(async (o) => (o ? readProjection(new Uint8Array(await o.arrayBuffer())) : null)).catch(() => { projections.delete(release); return null; })); }
+  return projections.get(release);
+};
+/** The index-sized numbers of a question, or null. */
+async function deepVector(env, bucket, release, question) {
+  if (!configured(env)) return null;
+  const p = await projection(bucket, release); if (!p) return null;
+  model ??= remoteEmbed((q, signal) => modelVector(env, q, signal), { timeout: 8000, keep: 0 });
+  const v = await model(question, p.inputs);
+  return v && cut(v, p);
+}
+
 /** The engines over the live release's index, one for each language that has been asked in. A few pieces are kept in memory between questions; no question is. */
-function enginesOf(bucket, release) {
+function enginesOf(bucket, release, env) {
   if (held.release === release) return held.engines;
   const kept = new Map(), made = {};
   const piece = (p, read) => {
     if (!kept.has(p)) { if (kept.size >= KEEP) kept.delete(kept.keys().next().value); kept.set(p, bucket.get(releaseKey(release, `i/${p}`)).then((o) => { if (!o) throw new Error(`missing ${p}`); return read(o); }).catch((e) => { kept.delete(p); throw e; })); }
     return kept.get(p);
   };
-  const make = (l) => { const dir = l === "en" ? "" : `${l}/`; return createEngine({ pack: PACKS[l], json: (p) => piece(dir + p, (o) => o.json()), bytes: (p) => piece(dir + p, async (o) => new Uint8Array(await o.arrayBuffer())) }); };
+  const make = (l) => { const dir = l === "en" ? "" : `${l}/`; return createEngine({ pack: PACKS[l], embed: (q) => deepVector(env, bucket, release, q), json: (p) => piece(dir + p, (o) => o.json()), bytes: (p) => piece(dir + p, async (o) => new Uint8Array(await o.arrayBuffer())) }); };
   held = { release, engines: (l) => (made[l] ??= make(l)) };
   return held.engines;
 }
@@ -51,8 +70,23 @@ export default {
       if (request.method === "POST" && env.MCP_LIMIT && !(await env.MCP_LIMIT.limit({ key: "mcp" })).success) return say(429, "Too many questions at once. Try again in a minute.", { ...CORS, "retry-after": "60" });
       const channel = await live(bucket);
       if (!channel) return say(503, "Nothing has been released here yet.", { ...CORS, "retry-after": "60" });
-      const { status, body, headers } = await handle(request, enginesOf(bucket, channel.current));
+      const { status, body, headers } = await handle(request, enginesOf(bucket, channel.current, env));
       return new Response(body === undefined ? null : JSON.stringify(body), { status, headers: { ...(body === undefined ? {} : { "content-type": "application/json" }), "cache-control": "no-store", ...sec, ...CORS, ...headers } });
+    }
+    if (to.type === "embed") {
+      // only this host's own page: no CORS headers, so no other site's page can read it
+      if (request.method !== "POST") return say(405, "Method not allowed", { allow: "POST" });
+      if (!configured(env)) return say(503, "Not switched on.");
+      if (env.EMBED_LIMIT && !(await env.EMBED_LIMIT.limit({ key: "embed" })).success) return say(429, "Too many questions at once.", { "retry-after": "60" });
+      let body; try { body = JSON.parse((await request.text()).slice(0, 2000)); } catch { return say(400, "Bad request"); }
+      if (body?.warm === true) { ctx.waitUntil(wake(env)); return new Response(null, { status: 204, headers: { "cache-control": "no-store", ...sec } }); }
+      const channel = await live(bucket);
+      const release = typeof body?.r === "string" && RELEASE_ID.test(body.r) ? body.r : channel?.current;
+      const q = typeof body?.q === "string" ? body.q.slice(0, 300).trim() : "";
+      if (!release || !q) return say(400, "Bad request");
+      const v = await deepVector(env, bucket, release, q);
+      if (!v) return say(503, "The search model is not answering.");
+      return new Response(JSON.stringify({ v }), { headers: { "content-type": contentType(".json"), "cache-control": "no-store", ...sec } });
     }
     if (request.method !== "GET" && !head) return say(405, "Method not allowed", { allow: "GET, HEAD" });
 
