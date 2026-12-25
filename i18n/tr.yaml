@@ -7,6 +7,7 @@ nav:
   university: Açık İslam Eğitimi
   school: Okul
   theory: Kuram
+  egypt: Mısır
   wings_menu: Süitler
   explore_menu: Keşfet
   more: Daha Fazla
@@ -13207,6 +13208,15 @@ ask_front:
   lede: "Yedi dilden birinde soru sorun; cevabı o dilde, müzenin kendi sözleriyle, alındığı sayfayla birlikte okuyun. Müzede, üniversitede, okulda ve İslam Kuramı’nda aynı anda arar."
   go: "Soru sorun"
   note: "Arapça, İngilizce, Urduca, Fransızca, İspanyolca, Türkçe ve Endonezce. Okul ve üniversite derslerinin çoğu yalnızca İngilizcedir. Metinleri bulur, kendisi bir şey yazmaz: soru sorduğunuzda hiçbir yapay zekâ çalışmaz. Sayfalar yapay zekâ yardımıyla hazırlanmıştır ve çoğu bir âlim tarafından okunmamıştır. Dinî hüküm vermez."
+
+# The Egypt banner on the landing page (EgyptFront.astro) and nothing else. The museum of Egypt is a site of its own
+# (egypt.islam.museum), in English only, so every language says so.
+egypt_front:
+  eyebrow: "Ücretsiz · Herkese açık · İngilizce"
+  title: "Mısır: tüm hikayesi"
+  lede: "Nil Vadisi’ndeki ilk insanlardan bugüne Mısır’ın bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri."
+  go: "Mısır müzesini gezin"
+  note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmıştır ve her kayıt kaynaklarını belirtir."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

@@ -7,6 +7,7 @@ nav:
   university: Enseignement islamique ouvert
   school: École
   theory: Théorie
+  egypt: Égypte
   wings_menu: Ailes
   explore_menu: Explorer
   more: Plus
@@ -13887,6 +13888,15 @@ ask_front:
   lede: "Posez une question dans l’une des sept langues et lisez la réponse dans cette langue, dans les mots mêmes du musée, avec la page d’où elle vient. La recherche porte à la fois sur le musée, l’université, l’école et La théorie de l’islam."
   go: "Poser une question"
   note: "En arabe, anglais, ourdou, français, espagnol, turc et indonésien. L’école et la plupart des leçons de l’université sont uniquement en anglais. L’outil trouve des passages et n’écrit rien lui-même : aucune IA ne fonctionne quand vous posez une question. Les pages ont été préparées avec l’aide de l’IA et la plupart n’ont pas été lues par un savant. Il ne donne aucun avis religieux."
+
+# The Egypt banner on the landing page (EgyptFront.astro) and nothing else. The museum of Egypt is a site of its own
+# (egypt.islam.museum), in English only, so every language says so.
+egypt_front:
+  eyebrow: "Gratuit · Ouvert à tous · En anglais"
+  title: "L’Égypte : toute l’histoire"
+  lede: "Un musée de toute l’histoire de l’Égypte, des premiers habitants de la vallée du Nil jusqu’à nos jours : ses époques, ses gouvernorats, ses villes et ses villages."
+  go: "Visiter le musée de l’Égypte"
+  note: "Un musée d’islam.museum, sur un site à part, uniquement en anglais. Il a été réalisé par des modèles d’IA, et chaque notice indique ses sources."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

@@ -7,6 +7,7 @@ nav:
   university: Open Islamic Education
   school: School
   theory: Theory
+  egypt: Egypt
   wings_menu: Wings
   explore_menu: Explore
   more: More
@@ -13423,6 +13424,15 @@ ask_front:
   lede: "Ask a question in any of seven languages and read the answer in that language, in the museum’s own words, with the page it comes from. It searches the museum, the university, the school and the Theory of Islam together."
   go: "Ask a question"
   note: "In Arabic, English, Urdu, French, Spanish, Turkish and Indonesian. The school and most university lessons are in English only. It finds passages and writes nothing itself: no AI runs when you ask. The pages were prepared with the help of AI, and most have not been read by a scholar. It gives no religious rulings."
+
+# The Egypt banner on the landing page (EgyptFront.astro) and nothing else. The museum of Egypt is a site of its own
+# (egypt.islam.museum), in English only, so every language says so.
+egypt_front:
+  eyebrow: "Free · Open to everyone · In English"
+  title: "Egypt: the whole story"
+  lede: "A museum of the whole history of Egypt, from the first people in the Nile valley to today: its periods, its governorates, its towns and its villages."
+  go: "Visit the museum of Egypt"
+  note: "A museum by islam.museum on a site of its own, in English only. It was made by AI models, and each record names its sources."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
