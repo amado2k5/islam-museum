@@ -92,11 +92,11 @@ The workspace is on the founder's microSD, `islam-museum-embedding/`, with `PROG
 | Site | Model 1 | Model 2 |
 |---|---|---|
 | Hugging Face | [amado2020/islam-museum-static-en](https://huggingface.co/amado2020/islam-museum-static-en) | [amado2020/islam-museum-embed-en-0.6b](https://huggingface.co/amado2020/islam-museum-embed-en-0.6b), 24 December 2026 |
-| Kaggle | [amado2k5/islam-museum-static-en](https://www.kaggle.com/models/amado2k5/islam-museum-static-en) | being uploaded |
-| ModelScope | [islam_museum/islam-museum-static-en](https://www.modelscope.ai/models/islam_museum/islam-museum-static-en) | [page created](https://www.modelscope.ai/models/islam_museum/islam-museum-embed-en-0.6b), large files being uploaded |
+| Kaggle | [amado2k5/islam-museum-static-en](https://www.kaggle.com/models/amado2k5/islam-museum-static-en) | [amado2k5/islam-museum-embed-en-0-6b](https://www.kaggle.com/models/amado2k5/islam-museum-embed-en-0-6b), 25 December 2026 |
+| ModelScope | [islam_museum/islam-museum-static-en](https://www.modelscope.ai/models/islam_museum/islam-museum-static-en) | [islam_museum/islam-museum-embed-en-0.6b](https://www.modelscope.ai/models/islam_museum/islam-museum-embed-en-0.6b), 25 December 2026 |
 | GitHub release | [amado2k5/islam-museum-models](https://github.com/amado2k5/islam-museum-models), a repository of its own | [release embed-en-0.6b-1.0.0](https://github.com/amado2k5/islam-museum-models/releases/tag/embed-en-0.6b-1.0.0), 24 December 2026 |
-| Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | draft, with 10.5281/zenodo.25607311 reserved |
-| Ollama | does not fit | from the Hugging Face page: `ollama pull hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0` |
+| Zenodo (gives a DOI) | [10.5281/zenodo.25514855](https://doi.org/10.5281/zenodo.25514855), published by the founder on 22 December 2026 | [10.5281/zenodo.25607311](https://doi.org/10.5281/zenodo.25607311), 25 December 2026 |
+| Ollama | does not fit | [ahamdy/islam-museum-embed-en-0.6b](https://ollama.com/ahamdy/islam-museum-embed-en-0.6b), or from the Hugging Face page: `ollama pull hf.co/amado2020/islam-museum-embed-en-0.6b:Q8_0` |
 
 The founder approved the upload of model 1 on 22 December 2026 (weights CC BY-SA 4.0, code MIT). Kaggle and ModelScope were published on the same day, after he signed in to both. Agents can fill in those two pages, but he drags in any file over 10 MB himself, because the browser tool stops there and Kaggle refused our GitHub, Zenodo and Hugging Face links. On his word, version 1.0.0 was deleted from Hugging Face and GitHub on the same day, release and history included. No model file is kept in this repository. He signs in to each site himself. Agents create no accounts and enter no passwords.
 
