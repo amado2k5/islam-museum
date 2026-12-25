@@ -244,7 +244,7 @@ Each answer, and the foot of the page, links to a new issue on github.com/amado2
 
 ## 4. What it costs
 
-- **AI: nothing.** No model is called.
+- **AI: nothing**, except for English questions from 25 December 2026: the museum's medium model, served on Modal (CPU, asleep when idle; at most about $92 a month if it never slept, $30 free credit), turns the question into numbers and writes nothing. It falls back to the search without it. Passage numbers: `ask-deep-en.bin` in the draft release, format in `ask/tools/deep.mjs`; passages newer than the table are not found by it.
 - **A release** in seven languages is about 66,000 R2 writes and 2 GB, about 30 cents at $4.50 a million once the free million of the month is used. In English alone it was about 12,000. Old releases stay in the bucket until the founder has them removed; each adds about 3 cents a month of storage.
 - **A question** in a browser is about 64 requests to the Worker, about 110 for the first of a visit, and as many R2 reads at most; pieces already in Cloudflare's cache or the browser are not read again. R2's first 10 million reads a month are free. Worker requests count toward the account's plan.
 - **MCP** needs the paid Workers plan: one question reads more objects than the free plan lets one request read. The ceiling is 300 requests a minute at each Cloudflare location (`wrangler.production.toml`).

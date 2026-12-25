@@ -65,6 +65,8 @@ A second edition of the dossier (21 October 2026) carries the current figures be
 
 **25 December 2026 — Ask: an embedding model on a server, off until switched on (founder request in chat, signed off as submission-impacting in chat the same day; merged; not deployed):** the code of `ask.islam.museum` can send a question in English to the museum's own embedding model on a rented service (Modal) to find passages by meaning; it writes no text, and the usual search answers when the model does not. It stays off until a release holds the model's passage numbers and the founder gives the Worker its two secrets. While it is off, everything said about runtime AI, network calls and privacy stands as before. Once it is switched on, "no runtime AI" and "the question is never sent" are no longer true of this one host, and the claims above and the public texts must be changed in the same step. islam.museum itself is unchanged.
 
+**25 December 2026, later the same day — switched on (founder's instruction in chat: use the medium model in the live Ask):** the next release built from `main` holds the model's passage numbers and the founder has set the Worker's secrets, so from the founder's next deploy of Ask, a question in English is sent to the museum's own model on Modal to find passages (top ten on 201 real questions 84.1% against 80.1% in the test of that day; it writes no text). "No runtime AI" and "the question is never sent" are then no longer true of `ask.islam.museum`; the page says so.
+
 ## Renewal
 
 DPG status lasts one year; the DPGA emails before expiry. Each renewal: refresh this map and the dossier's claims register (`unesco-nomination-dossier.md` A.5), regenerate `docs/coverage.md`, and re-read the current Standard for changed wording.
