@@ -7,7 +7,7 @@
 import { createEngine, urlOf } from "./engine/engine.js";
 import { RTL, languageOf } from "./engine/lang/list.js";
 import { honour } from "./honour.js";
-import { remoteEmbed } from "./engine/deep.js";
+import { remoteEmbed, waker } from "./engine/deep.js";
 
 const $ = (id) => document.getElementById(id), base = new URL(".", import.meta.url);
 const el = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (v !== undefined && v !== false) k === "class" ? (n.className = v) : k === "on" ? n.addEventListener("click", v) : n.setAttribute(k, v === true ? "" : v); n.append(...kids.filter((k) => k !== null && k !== undefined && k !== false)); return n; };
@@ -150,7 +150,7 @@ $("form").addEventListener("submit", (e) => { e.preventDefault(); const q = $("q
   }, 55);
 }
 for (const b of document.querySelectorAll("[data-copy]")) { const said = b.textContent, from = $(b.dataset.copy); b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(from.textContent); b.textContent = P.copied; $("status").textContent = P.copied; } catch { getSelection().selectAllChildren(from); } setTimeout(() => { b.textContent = said; $("status").textContent = ""; }, 2500); }); }
-$("q").addEventListener("focus", () => engineOf(HERE).then(async (e) => {
-  const { ix } = await e.open(); if (ix.deep && HERE === "en") await post({ warm: true }); // wakes the model while the question is typed
-}).catch(() => {}), { once: true });
+// The model's server sleeps when nobody asks. Wake it as the English page opens, and again when the reader comes back to
+// the box after a while. It sends no question, and a release without the model just says no.
+if (HERE === "en") { const rouse = waker(() => post({ warm: true })); rouse(); for (const t of ["focus", "input"]) $("q").addEventListener(t, rouse); }
 show();

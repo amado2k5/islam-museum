@@ -18,8 +18,9 @@ running cost.
    unchanged.
 4. **Fallback:** no `i/deep/`, no key, a refusal, an error, a wrong shape or no answer within 9 seconds: the engine
    uses today's word tables, and does not try again for a minute.
-5. While waiting the page shows a spinner and says the search model is waking. Focusing the question box wakes the
-   model early.
+5. While waiting the page shows a spinner and says the search model is waking. Opening the English page wakes the
+   model early, as does coming back to the question box more than 45 seconds later. The server stays awake for 5 minutes
+   after the last call.
 6. The MCP server uses the same path. The other six languages are unchanged.
 
 The page's privacy words change only in a release whose index holds `i/deep/`; otherwise they stay as they are.
