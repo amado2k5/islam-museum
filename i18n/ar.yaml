@@ -7,6 +7,7 @@ nav:
   university: التعليم الإسلامي المفتوح
   school: المدرسة
   theory: النظرية
+  egypt: مصر
   wings_menu: الأجنحة
   explore_menu: استكشف
   more: المزيد
@@ -12121,6 +12122,15 @@ ask_front:
   lede: "اكتب سؤالك بأي من سبع لغات واقرأ الجواب باللغة نفسها وبكلمات المتحف نفسها، مع الصفحة التي جاء منها. يبحث في المتحف والجامعة والمدرسة ونظرية الإسلام معًا."
   go: "اطرح سؤالًا"
   note: "بالعربية والإنجليزية والأردية والفرنسية والإسبانية والتركية والإندونيسية. صفحات المدرسة وبعض دروس الجامعة بالإنجليزية فقط. يعثر على المقاطع ولا يكتب شيئًا من عنده، فلا يعمل أي ذكاء اصطناعي حين تسأل. أُعدّت الصفحات بمساعدة الذكاء الاصطناعي، ولم يقرأ عالمٌ أكثرها. ولا يصدر أحكامًا شرعية."
+
+# The Egypt banner on the landing page (EgyptFront.astro) and nothing else. The museum of Egypt is a site of its own
+# (egypt.islam.museum), in English only, so every language says so.
+egypt_front:
+  eyebrow: "مجانًا · للجميع · بالإنجليزية"
+  title: "مصر: القصة كاملة"
+  lede: "متحف لتاريخ مصر كله، من أوائل سكان وادي النيل إلى اليوم: عصورها ومحافظاتها ومدنها وقراها."
+  go: "زُر متحف مصر"
+  note: "متحف من islam.museum في موقع خاص به، وصفحاته بالإنجليزية فقط. أعدّته نماذج الذكاء الاصطناعي، ويذكر كل سجل فيه مصادره."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

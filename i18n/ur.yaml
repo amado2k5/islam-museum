@@ -7,6 +7,7 @@ nav:
   university: کھلی اسلامی تعلیم
   school: اسکول
   theory: نظریہ
+  egypt: مصر
   wings_menu: پہلو
   explore_menu: دریافت کریں
   more: مزید
@@ -12803,6 +12804,15 @@ ask_front:
   lede: "سات زبانوں میں سے کسی میں بھی سوال پوچھیں اور اسی زبان میں جواب میوزیم کے اپنے الفاظ میں پڑھیں، اُس صفحے کے ساتھ جہاں سے وہ لیا گیا ہے۔ یہ میوزیم، یونیورسٹی، اسکول اور «اسلام کا نظریہ» چاروں میں ایک ساتھ تلاش کرتا ہے۔"
   go: "سوال پوچھیں"
   note: "عربی، انگریزی، اردو، فرانسیسی، ہسپانوی، ترکی اور انڈونیشیائی میں۔ اسکول کے تمام اور یونیورسٹی کے اکثر اسباق صرف انگریزی میں ہیں۔ یہ عبارتیں تلاش کرتا ہے، خود کچھ نہیں لکھتا: سوال پوچھتے وقت کوئی مصنوعی ذہانت نہیں چلتی۔ صفحات مصنوعی ذہانت کی مدد سے تیار ہوئے ہیں اور اکثر کسی عالم نے نہیں پڑھے۔ یہ کوئی شرعی حکم نہیں دیتا۔"
+
+# The Egypt banner on the landing page (EgyptFront.astro) and nothing else. The museum of Egypt is a site of its own
+# (egypt.islam.museum), in English only, so every language says so.
+egypt_front:
+  eyebrow: "مفت · سب کے لیے · انگریزی میں"
+  title: "مصر: پوری کہانی"
+  lede: "مصر کی پوری تاریخ کا عجائب گھر، وادیِ نیل کے پہلے باشندوں سے آج تک: اس کے ادوار، گورنریٹ، شہر اور گاؤں۔"
+  go: "مصر کا عجائب گھر دیکھیں"
+  note: "islam.museum کا ایک عجائب گھر، اپنی الگ سائٹ پر، صرف انگریزی میں۔ اسے مصنوعی ذہانت کے ماڈلز نے تیار کیا ہے، اور ہر ریکارڈ اپنے مآخذ بتاتا ہے۔"
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

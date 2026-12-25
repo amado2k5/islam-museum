@@ -17,6 +17,7 @@ import { shopForLang } from "../lib/links";
 import Logo from "../components/Logo.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { theoryFor, THEORY_IS_LIVE } from "../lib/theory";
+import { EGYPT, EGYPT_IS_LIVE } from "../lib/egypt";
 // Webfonts sit one hop behind the stylesheet, which delays first paint under throttled networks; the two faces above the fold
 // are preloaded so they fetch in parallel with the CSS instead.
 import naskh400 from "@fontsource/noto-naskh-arabic/files/noto-naskh-arabic-arabic-400-normal.woff2?url";
@@ -123,7 +124,7 @@ const EXPLORE = exploreGroups(lang);
         {!home && <a class="header-search ui" href={`/${lang}/search/`}>{T.nav.search} <span aria-hidden="true">⌕</span></a>}
         <div class="nav-tools ui">
           <a class="chip programme-link" href={`https://university.islam.museum/${lang}/`}>{T.nav.university}</a>{SCHOOL_LINKS_ARE_LIVE && <a class="chip programme-link" href="https://school.islam.museum/">{T.nav.school}</a>}
-          {THEORY_IS_LIVE && <a class="chip programme-link" href={theoryFor(lang)}>{T.nav.theory}</a>}
+          {THEORY_IS_LIVE && <a class="chip programme-link" href={theoryFor(lang)}>{T.nav.theory}</a>}{EGYPT_IS_LIVE && <a class="chip programme-link" href={EGYPT}>{T.nav.egypt}</a>}
           {multilingual && (
             <details class="language-menu">
               <summary class="chip"><span class="sr-only">{T.museum.language}: </span>{T.lang_name}</summary>

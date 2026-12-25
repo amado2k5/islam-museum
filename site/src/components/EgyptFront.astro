@@ -1,0 +1,38 @@
+---
+// "Egypt: the whole story": the full-width banner on the landing page right below Ask islam.museum (founder's instruction,
+// December 2026). It leads to egypt.islam.museum, a museum of its own, built and deployed apart from the website. A plain
+// link, usable without a script; the picture is drawn here, so nothing is fetched: the Nile from Aswan to the sea, lying on
+// its side with the north at the far edge, and a dot for some of the towns on it. It is a sketch, not a map to measure on.
+// Nothing is written in it. For the right-to-left languages it is turned half round, never mirrored, so that the river keeps
+// its true shape. The pages it leads to are in English only, and the banner says so in every language.
+// The styles are written into the landing page only, and the strings are the `egypt_front` block of i18n/<lang>.yaml.
+import css from "./egypt-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+import { EGYPT } from "../lib/egypt";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const S = ui(lang).egypt_front;
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+---
+<section class="egf" aria-labelledby="egf-t">
+  <style is:inline set:html={min}></style>
+  <a class="egf-box" href={EGYPT} hreflang="en" rel="noopener">
+    <svg class="egf-scene" viewBox="0 0 520 270" preserveAspectRatio="xMaxYMid slice" aria-hidden="true" focusable="false">
+      <path d="M426-30C436 0 444 30 452 45Q462 56 468 70 478 88 476 103 477 130 472 148 462 158 456 172 444 190 446 214 446 236 448 252 454 270 466 300H560V-30Z" fill="#1f5f70"/>
+      <g fill="none" stroke-linecap="round" stroke-linejoin="round">
+        <path d="M391 110L452 47 468 70 476 103 472 148 456 170Z" fill="#48613a" stroke="#48613a" stroke-width="10"/>
+        <path d="M25 204C48 208 66 207 79 202 90 198 92 186 100 185 116 184 122 194 135 197 150 199 154 192 150 180 146 168 150 158 160 150 184 134 196 120 211 113 226 104 246 92 266 90 292 92 306 104 324 108 348 114 366 122 383 115L391 110" stroke="#48613a" stroke-width="24"/>
+        <path d="M25 204C48 208 66 207 79 202 90 198 92 186 100 185 116 184 122 194 135 197 150 199 154 192 150 180 146 168 150 158 160 150 184 134 196 120 211 113 226 104 246 92 266 90 292 92 306 104 324 108 348 114 366 122 383 115L391 110C410 102 432 92 448 85L470 69M391 110C408 113 426 118 442 123L474 149" stroke="#a9d3da" stroke-width="6"/>
+      </g>
+      <path d="M25 204h0M79 202h0M122 190h0M150 194h0M174 140h0M211 113h0M266 90h0M324 108h0M383 115h0M429 94h0M452 45h0M423 117h0M442 123h0M456 172h0" stroke="#f0c869" stroke-width="10" stroke-linecap="round"/>
+    </svg>
+    <span class="egf-text">
+      <span class="egf-eyebrow ui">{S.eyebrow}</span>
+      <h2 id="egf-t" class="egf-title display">{S.title}</h2>
+      <span class="egf-lede">{S.lede}</span>
+      <span class="egf-go ui">{S.go} <span class="flip" aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p class="egf-note ui">{S.note}</p>
+</section>

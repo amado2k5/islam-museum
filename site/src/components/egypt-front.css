@@ -1,0 +1,40 @@
+/* "Egypt: the whole story": the full-width banner right below Ask islam.museum on the landing page (EgyptFront.astro).
+   Written into the landing page only, never into the shared stylesheet, which is inlined into every page. It keeps the
+   measures of the banners above it (width, height, radius, type scale, the pill); the ground is the dark earth of the Nile. */
+.egf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.egf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, #4d3820, #21180e 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.egf-scene { position: absolute; inset-block: 0; inset-inline-end: 0; z-index: -2; display: block; width: 48%; height: 100%; mask-image: linear-gradient(90deg, transparent, #000 9%); }
+[dir="rtl"] .egf-scene { transform: rotate(180deg); }
+.egf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 52%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.egf-eyebrow { color: #e3bd68; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .egf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.egf-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .egf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.egf-lede { max-width: 32rem; color: #e9dfcd; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .egf-lede { font-family: var(--ar-body); line-height: 1.7; }
+.egf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #e3bd68; border-radius: 999px; background: #e3bd68; color: #10222b; font-size: 1.08rem; font-weight: 600; }
+.egf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.egf-box:hover, .egf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .16), 0 28px 54px -24px rgba(10, 37, 51, .7); }
+.egf-box:hover .egf-go, .egf-box:focus-visible .egf-go { background: #fff3d6; }
+.egf-box:hover .egf-go .flip, .egf-box:focus-visible .egf-go .flip { translate: 5px 0; }
+[dir="rtl"] .egf-box:hover .egf-go .flip, [dir="rtl"] .egf-box:focus-visible .egf-go .flip { translate: -5px 0; }
+.egf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.egf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the river below them, at one height, so a longer translation makes the box
+     taller and never runs into the picture. */
+  .egf { width: auto; margin: 1.4rem 0 0; }
+  .egf-box { min-height: 0; border-radius: 14px; }
+  .egf-scene { inset: auto 0 0; width: 100%; height: 170px; }
+  .egf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 186px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .egf-box, .egf-go .flip { transition: none; }
+  .egf-box:hover, .egf-box:focus-visible { transform: none; }
+  .egf-box:hover .egf-go .flip, .egf-box:focus-visible .egf-go .flip, [dir="rtl"] .egf-box:hover .egf-go .flip, [dir="rtl"] .egf-box:focus-visible .egf-go .flip { translate: none; }
+}
+html[data-motion="reduce"] :is(.egf-box, .egf-go .flip) { transition: none; }
+html[data-motion="reduce"] .egf-box:hover, html[data-motion="reduce"] .egf-box:focus-visible { transform: none; }
+html[data-motion="reduce"] .egf-box:hover .egf-go .flip, html[data-motion="reduce"] .egf-box:focus-visible .egf-go .flip { translate: none; }
+@media (forced-colors: active) { .egf-box { border: 1px solid CanvasText; } .egf-scene { display: none; } .egf-go { border-color: LinkText; } }
+@media print { .egf { display: none; } }
