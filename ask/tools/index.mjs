@@ -8,7 +8,7 @@
 // (positive pointwise mutual information), reduced to 96 numbers a word by a truncated eigendecomposition (Levy and
 // Goldberg 2014 show this is what word2vec approximates). A question is the weighted sum of its words' vectors, so
 // the browser needs a table lookup and a sum. Every random choice is seeded: the same corpus gives the same index.
-import { mkdirSync, readFileSync, rmSync } from "node:fs";
+import { existsSync, mkdirSync, readFileSync, rmSync } from "node:fs";
 import { cpus } from "node:os";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
@@ -172,7 +172,12 @@ if (!isMainThread) {
   const recentre = (step) => { C.fill(0); for (let i = 0; i < N; i += step) for (let d = 0; d < D; d++) C[A[i] * D + d] += P[i * D + d]; for (let c = 0; c < N_NEAR; c++) { let n = 0; for (let d = 0; d < D; d++) n += C[c * D + d] ** 2; if (!n) { C.set(P.subarray(Math.floor(rnd() * N) * D).subarray(0, D), c * D); continue; } n = Math.sqrt(n); for (let d = 0; d < D; d++) C[c * D + d] /= n; } };
   const each = async (step, times) => { for (let k = 0; k < times; k++) { await runAligned(step); recentre(step); } };
   const runAligned = (step) => run("assign", { P, C, A, K: N_NEAR, D, step }, N, Math.max(1, Math.floor(N / (step * Math.ceil(N / step / 100)))));
-  await each(8, 8); await each(1, 2); await runAligned(1);
+  // the English groups are held from one build to the next where the file is there: groups learned afresh move as a
+  // whole when one passage changes, and answers at the edge of being good moved with them (25 December 2026)
+  const heldAt = join(CACHE, "centres.bin"), held = EN && existsSync(heldAt) ? readFileSync(heldAt) : null;
+  if (held && held.length === C.length) { const h8 = new Int8Array(held.buffer, held.byteOffset, held.length); for (let i = 0; i < h8.length; i++) C[i] = h8[i] / 127; }
+  else await (async () => { await each(8, 8); await each(1, 2); })();
+  await runAligned(1);
   log("passages grouped");
 
   // ---- write
