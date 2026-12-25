@@ -16,8 +16,9 @@ const sum = async (f) => { const h = createHash("sha256"); await pipeline(create
 const right = async (f, sha256) => existsSync(f) && (await sum(f)) === sha256;
 const want = process.argv.slice(2);
 for (const [lang, { name, sha256 }] of Object.entries(files).filter(([l]) => !want.length || want.includes(l))) {
-  // "deep" is the larger model's passage numbers for English (tools/deep.mjs), held the same way
-  const dir = join(ASK, ".cache", ...(lang === "en" || lang === "deep" ? [] : [lang])), at = join(dir, lang === "deep" ? "deep.bin" : "meaning.bin"), held = join(HELD, name);
+  // "deep" is the larger model's passage numbers for English (tools/deep.mjs) and "centres" the English passage groups
+  // (tools/index.mjs), both held the same way
+  const dir = join(ASK, ".cache", ...(["en", "deep", "centres"].includes(lang) ? [] : [lang])), at = join(dir, lang === "deep" ? "deep.bin" : lang === "centres" ? "centres.bin" : "meaning.bin"), held = join(HELD, name);
   if (await right(at, sha256)) { console.log(`${lang}: already here`); continue; }
   mkdirSync(dir, { recursive: true }); mkdirSync(HELD, { recursive: true });
   if (!(await right(held, sha256))) execFileSync("gh", ["release", "download", release, "--repo", repo, "--pattern", name, "--dir", HELD, "--clobber"], { stdio: "inherit" });

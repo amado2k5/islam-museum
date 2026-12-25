@@ -399,3 +399,5 @@ The last frame says that the voice is made with AI, that the pages were prepared
 ## 10. The models section
 
 `#models` on the page lists the open models ([doc 114](114-open-islam-models.md)) by language, with the links, the terminal commands, a prompt for a coding agent and sample questions. A model is linked only when its page is public; its score is given beside plain keyword search. A new model is added there, in doc 114 and in the test in `ask/test/page.test.mjs` in one change.
+
+**Held groups (25 December 2026).** One reworded lesson (one passage fewer) moved every group of the English index, and three test questions with it. The English groups are now `ask-centres-en.bin` in the draft release (`ask/meaning.json`), taken from the index of 22 December; new passages join the nearest held group. Make them afresh (leave the file out of one build) when the tests or the model of meaning change.
