@@ -50,3 +50,15 @@ ROBOTS = "allow"
 name = "MCP_LIMIT"
 namespace_id = "7402"
 simple = { limit = 300, period = 60 }
+
+# The same for /embed, which wakes a rented model server. Its address and key are secrets, set by the founder:
+#   wrangler secret put MODAL_EMBED_URL   and   wrangler secret put MODAL_EMBED_KEY
+[[ratelimits]]
+name = "EMBED_LIMIT"
+namespace_id = "7403"
+simple = { limit = 120, period = 60 }
+
+[[env.uat.ratelimits]]
+name = "EMBED_LIMIT"
+namespace_id = "7404"
+simple = { limit = 120, period = 60 }

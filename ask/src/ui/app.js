@@ -7,14 +7,22 @@
 import { createEngine, urlOf } from "./engine/engine.js";
 import { RTL, languageOf } from "./engine/lang/list.js";
 import { honour } from "./honour.js";
+import { remoteEmbed } from "./engine/deep.js";
 
 const $ = (id) => document.getElementById(id), base = new URL(".", import.meta.url);
 const el = (tag, props = {}, ...kids) => { const n = document.createElement(tag); for (const [k, v] of Object.entries(props)) if (v !== undefined && v !== false) k === "class" ? (n.className = v) : k === "on" ? n.addEventListener("click", v) : n.setAttribute(k, v === true ? "" : v); n.append(...kids.filter((k) => k !== null && k !== undefined && k !== false)); return n; };
 const get = async (p) => { const r = await fetch(new URL(`i/${p}`, base)); if (!r.ok) throw new Error(`${p}: ${r.status}`); return r; };
 const kept = new Map(), keep = (p, read) => { if (!kept.has(p)) { if (kept.size > 400) kept.delete(kept.keys().next().value); kept.set(p, read().catch((e) => { kept.delete(p); throw e; })); } return kept.get(p); };
+// An English question's numbers from the model's server, where the release has them (engine/deep.js falls back if not).
+let waitingOnModel = 0;
+const post = (body, signal) => fetch("/embed", { method: "POST", headers: { "content-type": "application/json" }, body: JSON.stringify(body), signal });
+const embed = remoteEmbed(async (q, signal) => {
+  waitingOnModel++;
+  try { const r = await post({ q, r: base.pathname.split("/")[2] }, signal); if (!r.ok) throw new Error(`/embed: ${r.status}`); return (await r.json()).v; } finally { waitingOnModel--; }
+});
 const HERE = document.documentElement.lang, once = (make) => { const had = new Map(); return (l) => { if (!had.has(l)) had.set(l, make(l).catch((e) => { had.delete(l); throw e; })); return had.get(l); }; };
 const textOf = once(async (l) => (await import(`./text/${l}.js`)).default);
-const engineOf = once(async (l) => { const dir = l === "en" ? "" : `${l}/`, pack = (await import(`./engine/lang/${l}.js`)).default; return createEngine({ pack, json: (p) => keep(dir + p, async () => (await get(dir + p)).json()), bytes: (p) => keep(dir + p, async () => new Uint8Array(await (await get(dir + p)).arrayBuffer())) }); });
+const engineOf = once(async (l) => { const dir = l === "en" ? "" : `${l}/`, pack = (await import(`./engine/lang/${l}.js`)).default; return createEngine({ pack, embed: l === "en" ? embed : undefined, json: (p) => keep(dir + p, async () => (await get(dir + p)).json()), bytes: (p) => keep(dir + p, async () => new Uint8Array(await (await get(dir + p)).arrayBuffer())) }); });
 const P = await textOf(HERE); // the page's own words
 let T = P, lang = HERE; // those of the answer on show
 const speak = (node, l) => { node.lang = l; node.dir = RTL.includes(l) ? "rtl" : "ltr"; return node; };
@@ -97,6 +105,10 @@ async function run(q) {
   const mine = ++turn, box = $("answer"), to = languageOf(q, HERE);
   document.body.classList.add("asked"); box.hidden = false; box.setAttribute("aria-busy", "true"); box.classList.add("busy"); $("status").textContent = P.wait;
   if (!box.childElementCount) box.replaceChildren(el("p", { class: "youasked", dir: "auto" }, q), el("p", { class: "wait" }, P.wait));
+  // a line of its own while waiting, above an earlier answer too; it says more if the model is slow to wake
+  const waiting = (text) => { if (mine !== turn) return; let w = box.querySelector(":scope > .wait"); if (!w) box.prepend((w = el("p", { class: "wait" }))); w.textContent = text; $("status").textContent = text; };
+  waiting(P.wait);
+  const timers = [[1200, P.waking], [6000, P.slow]].map(([ms, text]) => setTimeout(() => { if (waitingOnModel) waiting(text); }, ms));
   try {
     const [words, engine] = await Promise.all([textOf(to), engineOf(to)]), r = await engine.ask(q), before = T; T = words;
     const extra = to === "en" || r.notes.includes("crisis") ? null : await untranslated(r, engine).catch(() => null); if (mine !== turn) { T = before; return; }
@@ -106,6 +118,8 @@ async function run(q) {
     if (mine !== turn) return;
     speak(box, HERE).replaceChildren(el("h2", {}, P.fail), el("p", {}, P.failp), el("div", { class: "chips" }, chip(q))); speak($("status"), HERE).textContent = P.fail;
   }
+  timers.forEach(clearTimeout);
+  box.querySelector(":scope > .wait")?.remove();
   box.removeAttribute("aria-busy"); box.classList.remove("busy");
 }
 const fromHash = () => { try { return new URLSearchParams(location.hash.slice(1)).get("q")?.slice(0, 300).trim() ?? ""; } catch { return ""; } };
@@ -136,5 +150,7 @@ $("form").addEventListener("submit", (e) => { e.preventDefault(); const q = $("q
   }, 55);
 }
 for (const b of document.querySelectorAll("[data-copy]")) { const said = b.textContent, from = $(b.dataset.copy); b.addEventListener("click", async () => { try { await navigator.clipboard.writeText(from.textContent); b.textContent = P.copied; $("status").textContent = P.copied; } catch { getSelection().selectAllChildren(from); } setTimeout(() => { b.textContent = said; $("status").textContent = ""; }, 2500); }); }
-$("q").addEventListener("focus", () => engineOf(HERE).then((e) => e.open()).catch(() => {}), { once: true });
+$("q").addEventListener("focus", () => engineOf(HERE).then(async (e) => {
+  const { ix } = await e.open(); if (ix.deep && HERE === "en") await post({ warm: true }); // wakes the model while the question is typed
+}).catch(() => {}), { once: true });
 show();

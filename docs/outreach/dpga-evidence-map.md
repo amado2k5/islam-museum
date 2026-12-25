@@ -63,6 +63,8 @@ A second edition of the dossier (21 October 2026) carries the current figures be
 
 **17 December 2026 — Save and load learning progress (founder approval in chat, labelled submission-impacting; live at the founder's next deploy):** the passport page and the school courses page gain a first-party script (`/shell/progress-backup.js`) that writes the learning progress kept in the visitor's browser to a JSON file and reads such a file back. Indicators 7 and 9a: unchanged in substance. The file is made and read in the browser; no form, cookie, account or network call is added, and no personal data reaches the project.
 
+**25 December 2026 — Ask: an embedding model on a server, off until switched on (founder request in chat, signed off as submission-impacting in chat the same day; merged; not deployed):** the code of `ask.islam.museum` can send a question in English to the museum's own embedding model on a rented service (Modal) to find passages by meaning; it writes no text, and the usual search answers when the model does not. It stays off until a release holds the model's passage numbers and the founder gives the Worker its two secrets. While it is off, everything said about runtime AI, network calls and privacy stands as before. Once it is switched on, "no runtime AI" and "the question is never sent" are no longer true of this one host, and the claims above and the public texts must be changed in the same step. islam.museum itself is unchanged.
+
 ## Renewal
 
 DPG status lasts one year; the DPGA emails before expiry. Each renewal: refresh this map and the dossier's claims register (`unesco-nomination-dossier.md` A.5), regenerate `docs/coverage.md`, and re-read the current Standard for changed wording.

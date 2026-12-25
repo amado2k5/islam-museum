@@ -41,7 +41,7 @@ const NUMERAL = /^(?:i{1,3}|iv|vi{0,3}|ix|xi{0,3}|xiv|xvi{0,3})$/;
 const CHANCE = new Set(["screen", "group", "listing", "sport"]); // a film called "The Insult" is not what "Why not insult ...?" names
 const ELSEWHERE = { listing: -0.5,  person: -0.45, building: -0.6, place: -0.45, screen: -0.6, sport: -0.6, group: -0.4, object: -0.6, job: -0.4, exhibit: -0.4, invention: -0.5, polity: -0.4, quote: -0.2, figure: -0.2, work: -0.2, course: -0.3, language: -0.3 };
 
-export function createEngine({ json, bytes, limits = {}, pack = en }) {
+export function createEngine({ json, bytes, limits = {}, pack = en, embed }) {
   const L = pack, { same, light: LIGHT, asking: ASKING, generic: GENERIC, cues: CUES, readQuestion, text: { STOP, nameKey, sentences, skeleton, stem, terms, words, core, alts, loose } } = L;
   /** Whether a passage says what the word means: it stands at the head of a sentence that goes on "is", "means", "(". */
   const defines = (c, own) => sentences(c.t).some((s) => { const t = plain(s), m = t.match(/^(.{0,60}?)(?:["”'’)]{0,2},? (?:is|are|was|were|means|refers to|denotes|signifies|is called)\b|: | \()/); return (m && own.every((x) => terms(m[1]).includes(x))) || (own.length > 1 && (() => { const m = t.match(/\b(?:is|are|called|means|named)\b (?:the |a |an )?(.{0,90})/); return m && terms(m[1])[0] === own[0] && own.every((x) => terms(m[1]).includes(x)); })()); });
@@ -183,11 +183,22 @@ export function createEngine({ json, bytes, limits = {}, pack = en }) {
     for (const [t, wt] of weight) { const e = T.get(t); if (wt === 1) ideal += idf(t); if (!e) continue; const g = (wt * idf(t)) / 255; for (let i = 0; i < e.ids.length; i++) sparse.set(e.ids[i], (sparse.get(e.ids[i]) ?? 0) + g * e.imp[i]); }
     const v = new Float32Array(D); for (const [t, wt] of weight) { const e = T.get(t); if (e?.vec) for (let d = 0; d < D; d++) v[d] += wt * e.vec[d]; }
     const len = Math.hypot(...v), cos = new Map();
-    if (len > 0) {
-      for (let d = 0; d < D; d++) v[d] /= len;
-      const near = []; for (let c = 0; c < ix.near; c++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * centres[c * D + d]; near.push([s, c]); }
+    const nearest = async (v, D, count, centres, dir) => {
+      const near = []; for (let c = 0; c < count; c++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * centres[c * D + d]; near.push([s, c]); }
       near.sort((a, b) => b[0] - a[0]);
-      await Promise.all(near.slice(0, lim.near).map(async ([, c]) => { const { ids, vecs } = readCluster(await bytes(`near/${c}.bin`), D); for (let i = 0; i < ids.length; i++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * vecs[i * D + d]; cos.set(ids[i], s / 127); } }));
+      await Promise.all(near.slice(0, lim.near).map(async ([, c]) => { const { ids, vecs } = readCluster(await bytes(`${dir}/${c}.bin`), D); for (let i = 0; i < ids.length; i++) { let s = 0; for (let d = 0; d < D; d++) s += v[d] * vecs[i * D + d]; cos.set(ids[i], s / 127); } }));
+    };
+    // the larger model's numbers for the question, where the index has them and the server answers; else the words' own
+    let deep = false;
+    if (embed && ix.deep && L.english) {
+      try {
+        const [dv, c] = await Promise.all([embed(question, ix.deep.dim), bytes("deep/centres.bin")]);
+        if (dv) { await nearest(dv, ix.deep.dim, ix.deep.near, new Int8Array(c.buffer, c.byteOffset, c.length), "deep/near"); deep = true; }
+      } catch { cos.clear(); }
+    }
+    if (!deep && len > 0) {
+      for (let d = 0; d < D; d++) v[d] /= len;
+      await nearest(v, D, ix.near, centres, "near");
     }
     const first = new Map(); for (const [i, s] of sparse) first.set(i, s / ideal + 0.35 * (cos.get(i) ?? 0)); for (const [i, c] of cos) if (c > 0.45 && !first.has(i)) first.set(i, 0.35 * c);
     const order = [...first].sort((a, b) => b[1] - a[1] || a[0] - b[0]);
