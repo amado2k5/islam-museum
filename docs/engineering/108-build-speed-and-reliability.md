@@ -127,3 +127,19 @@ machine's total, and the runner's processes are protected from the out-of-memory
 runner (the group, the limit, the environment and the exit code). **Not yet tried on a real language build:** whether
 it stops the losses, and how much slower Pagefind is under the limit, will show in the next runs. Look for the line
 `guarded:` in a language job.
+
+## The one-job build repaired (26 December 2026)
+
+`build.yml` last succeeded on 9 December. The seven runs that failed between 23 and 26 December all lost their runner;
+their unit tests passed. The three logs that are whole end one to two minutes after "Building search indexes" (once in
+Arabic, twice in Urdu); the other four end earlier in the text, about an hour or more before GitHub noticed the loss, so
+what they were doing at the end is not known. The founder chose to repair this build rather than retire it (recommendation
+8 above), so it still starts on every push to `main`, and `site-checks.yml` (every internal link) still follows it.
+
+| Change | Why |
+|---|---|
+| 12 GB of swap, and `guarded.sh` around Pagefind, one language at a time | The same protection as `build-fast.yml` |
+| `validate` and `api` are jobs of their own, beside the build | They took about 50 minutes in front of it. The last good run needed 343 of the 360 minutes a job may take |
+| The API is added to `dist/` before the checks of the whole site | No page reads it while it is rendered. A file that a page route wrote (`dist/api/v1/meta/`) is kept |
+
+`scripts/build-full.test.ts` holds that the jobs together still run every step of `npm run build` and its prebuild.
