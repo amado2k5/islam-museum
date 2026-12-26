@@ -12,6 +12,14 @@ const RETENTION_DAYS = Number(process.env.RETENTION_DAYS ?? 30);
 const CONFIRM = process.env.CONFIRM ?? '';
 const MANIFEST_KEY = '_r2-sync/manifest.json';
 const MAX_MANIFEST_AGE_DAYS = 14;
+// Folders of publishers that do not register their files in the museum manifest: never deleted here.
+// A new application or sister museum adds its folder before its first deploy.
+const SEPARATE = new Set(['_r2-sync', '_asset-retention', 'games', 'dive', 'university', 'school', 'ask',
+  'egypt', 'morocco', 'turkey', 'iraq', 'syria', 'indonesia', 'pakistan', 'yemen', 'sudan', 'algeria']);
+// This museum's own folders (OWNED in r2_inventory.py). A folder with a file in the live manifest is its own too.
+const LANGS = ['ar', 'en', 'ur', 'fr', 'es', 'tr', 'id'];
+const OWN = [...LANGS, ...LANGS.map(l => `pagefind-${l}`), 'api', 'media', 'edu', 'timeline-data', 'gift-shop',
+  'brand', 'openapi', 'podcast', '_staging'];
 const API = `https://api.cloudflare.com/client/v4/accounts/${ACCOUNT}/r2/buckets/${BUCKET}/objects`;
 
 if (!BUCKET || !ACCOUNT || !TOKEN) { console.error('Missing R2_BUCKET / CLOUDFLARE_ACCOUNT_ID / CLOUDFLARE_API_TOKEN'); process.exit(1); }
@@ -82,9 +90,13 @@ for (const key of Object.keys(manifest?.files ?? {})) referenced.add(key.replace
 if (referenced.size < 1000) { console.error(`ABORT: manifest yielded only ${referenced.size} referenced keys (<1000) — shape not recognised, refusing to delete.`); process.exit(1); }
 console.log(`Manifest OK: ${referenced.size} referenced keys protected. Bucket=${BUCKET} dry_run=${DRY_RUN} retention=${RETENTION_DAYS}d`);
 
+const topFolder = (key) => (key.includes('/') ? key.slice(0, key.indexOf('/')) : null);
+const own = new Set([...OWN, ...[...referenced].map(topFolder)]);
+
 // 2. List ALL objects (all prefixes), paginated.
 const cutoff = Date.now() - RETENTION_DAYS * 864e5;
 let cursor, total = 0, candidates = [], candBytes = 0, keptRef = 0, keptYoung = 0;
+const unknown = new Map();
 do {
   const url = new URL(API);
   url.searchParams.set('per_page', '1000');
@@ -97,8 +109,10 @@ do {
   for (const o of objs) {
     total++;
     const key = o.key;
-    // These separate publishers do not register their assets in the museum manifest.
-    if (/^(games|dive|university|school|_r2-sync)\//.test(key) || referenced.has(key)) { keptRef++; continue; }
+    const folder = topFolder(key);
+    if (SEPARATE.has(folder) || referenced.has(key)) { keptRef++; continue; }
+    // Young files count too: a forgotten publisher is noticed before its files are old enough to delete.
+    if (folder !== null && !own.has(folder)) { unknown.set(folder, (unknown.get(folder) ?? 0) + 1); continue; }
     const uploaded = Date.parse(o.last_modified ?? o.uploaded ?? o.lastModified ?? '');
     if (!Number.isFinite(uploaded) || uploaded > cutoff) { keptYoung++; continue; }
     if (!key || key.split('/').some(part => part === '.' || part === '..')) throw new Error('ABORT: unsafe object path');
@@ -110,6 +124,13 @@ do {
   if (!j.result_info?.is_truncated && !j.is_truncated) cursor = undefined;
   else if (!cursor || cursor === previous) throw new Error('ABORT: invalid list cursor');
 } while (cursor);
+
+if (unknown.size) {
+  console.error('ABORT: unknown top-level folders, nothing deleted: '
+    + [...unknown].map(([folder, count]) => `${folder}/ (${count} objects)`).join(', ')
+    + '. Add each to SEPARATE (another publisher) or OWN (this museum) in scripts/r2-cleanup.mjs.');
+  process.exit(1);
+}
 
 const gb = (candBytes / 1e9).toFixed(2);
 console.log(`Scanned ${total} objects. Protected(manifest/reserved)=${keptRef} kept(young/unknown-age)=${keptYoung} candidates=${candidates.length} (${gb} GB)`);
