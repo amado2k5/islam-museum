@@ -11,7 +11,7 @@ function cleanup(scenario: string, bucket = 'islam-museum-search') {
     Date.now = () => clock;
     globalThis.setTimeout = (fn, ms) => { clock += Math.ceil(ms); queueMicrotask(fn); };
     const scenario = process.env.SCENARIO;
-    const files = Object.fromEntries(Array.from({length: 1001}, (_, i) => ['live/'+i, 'hash']));
+    const files = Object.fromEntries(Array.from({length: 1001}, (_, i) => [i ? 'live/'+i : 'old/live', 'hash']));
     globalThis.fetch = async (url, {method, headers}) => {
       if (clock - previous < 350 || clock < blockedUntil) process.exit(92);
       previous = clock;
@@ -30,14 +30,16 @@ function cleanup(scenario: string, bucket = 'islam-museum-search') {
         return Response.json({files,partial:scenario === 'partial'}, {headers:{etag:headers['If-None-Match']?'new':'old'}});
       }
       if (!lists++) return new Response(null,{status:503});
-      const keys = ['games/x','university/x','dive/x','school/x','_r2-sync/x','live/0',...Array.from({length:8},(_,i)=>'old/'+i)];
+      const keys = ['games/x','university/x','dive/x','school/x','ask/x','egypt/x','morocco/x','turkey/x','iraq/x',
+        'syria/x','indonesia/x','pakistan/x','yemen/x','sudan/x','algeria/x','_asset-retention/x','_r2-sync/x','live/1','old/live',
+        ...(scenario.startsWith('unknown') ? ['forgotten/x'] : []),...Array.from({length:8},(_,i)=>'old/'+i)];
       return Response.json({result:[{key:'unknown'},{key:'young',uploaded:new Date(clock).toISOString()},
         ...keys.map(key=>({key,size:125,uploaded:'2020-01-01'}))]});
     };
     await import('./scripts/r2-cleanup.mjs');
   `], {encoding:'utf8', env: {
     SCENARIO:scenario, R2_BUCKET:bucket, CLOUDFLARE_ACCOUNT_ID:'mock', CLOUDFLARE_API_TOKEN:'mock',
-    CONFIRM:scenario === 'wrong' ? 'wrong' : 'DELETE-'+bucket, DRY_RUN:String(scenario === 'dry'),
+    CONFIRM:scenario === 'wrong' ? 'wrong' : 'DELETE-'+bucket, DRY_RUN:String(scenario === 'dry' || scenario === 'unknown-dry'),
   }});
   return {status:result.status, output:result.stdout + result.stderr};
 }
@@ -52,6 +54,12 @@ test.each(['islam-museum-search','islam-museum-uat'])('paces and retries lists a
 test.each(['wrong','dry','partial','changed'])('no deletion for %s', scenario => {
   const run = cleanup(scenario);
   expect(run.status).toBe(scenario === 'dry' ? 0 : 1);
+  expect(run.output).not.toContain('attempt ');
+});
+test.each(['unknown','unknown-dry'])('a folder that nobody listed stops the cleanup: %s', scenario => {
+  const run = cleanup(scenario);
+  expect(run.status).toBe(1);
+  expect(run.output).toContain('ABORT: unknown top-level folders, nothing deleted: forgotten/ (1 objects)');
   expect(run.output).not.toContain('attempt ');
 });
 test('persistent throttling stops cleanup and reports only confirmed bytes', () => {
