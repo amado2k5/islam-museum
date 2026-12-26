@@ -8,4 +8,4 @@
   about 50 minutes off its longest job.
 
 ### Tests
-- Four tests hold that the full build still runs every step of the site's own build, in every language.
+- Five tests hold that the full build still runs every step of the site's own build, in every language, with the memory it needs.

@@ -27,6 +27,12 @@ describe("the full build (build.yml)", () => {
     expect(at("Add 12 GB of swap")).toBeLessThan(at("scripts/ci/guarded.sh npm"));
   });
 
+  it("gives the page writer the memory that the root .npmrc gives `npm run build`", () => {
+    const limit = readFileSync(".npmrc", "utf8").match(/^node-options="?(--max-old-space-size=\d+)/m)![1];
+    const step = yml.slice(at("run build:pages"), at("- name: Index the pages for search"));
+    expect(step).toContain(`NODE_OPTIONS: ${limit}`);
+  });
+
   it("adds the API before the site is checked and packed, and never over a file a page wrote", () => {
     const add = at("--skip-old-files -xf prebuild-api/prebuild-api.tar.zst -C dist");
     expect(add).toBeLessThan(at("npm run check:site"));

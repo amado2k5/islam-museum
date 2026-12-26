@@ -299,6 +299,9 @@ jobs:
           npm --prefix site run build:pages
           report
         env:
+          # The limit of .npmrc holds only for scripts of the root package. Without this line Astro gets Node's own 4 GB
+          # and stops near the end of the pages (trial run 51970965243).
+          NODE_OPTIONS: --max-old-space-size=12288
           # Pagefind indexes are uploaded to R2 and served from there.
           # Set PAGEFIND_BASE_URL as a GitHub Actions variable to the R2 public URL.
           PUBLIC_PAGEFIND_BASE: ${{ vars.PAGEFIND_BASE_URL }}
