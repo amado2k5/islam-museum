@@ -100,15 +100,109 @@ jobs:
           echo "**Run cancelled: the unit tests failed.** The build job was stopped so it does not run to the end; this is not a manual stop. No artifact was kept; deploy.yml never selects a cancelled run." >> "$GITHUB_STEP_SUMMARY"
           gh run cancel "${{ github.run_id }}"
 
+  # The content validation and the API export run beside the build since 26 December 2026. In front of it they took
+  # about 50 minutes, and the build job had 17 minutes left of GitHub's six hours at its last success (run of
+  # 9 December, 343 minutes). Nothing is deployable without them all the same: a run with a failed job is not a
+  # success, and the deploy takes only successful runs. No page reads the API files while it is rendered; they are
+  # added to dist/ below, before the checks of the whole site (docs/engineering/108-build-speed-and-reliability.md).
+  validate:
+    name: validate (content rules)
+    runs-on: ubuntu-latest
+    timeout-minutes: 45
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        # Founder's rule of 22 October 2026. Starting a workflow needs write access, which
+        # only the owner has today; this step keeps the rule if collaborators are ever added.
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site
+      - name: Validate the content
+        run: npm run validate
+
+  api:
+    name: api (static API export)
+    runs-on: ubuntu-latest
+    timeout-minutes: 120
+    steps:
+      - name: Only the repository owner or an admin may start this workflow
+        # Founder's rule of 22 October 2026. Starting a workflow needs write access, which
+        # only the owner has today; this step keeps the rule if collaborators are ever added.
+        if: github.event_name == 'workflow_dispatch'
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+          ACTOR: ${{ github.actor }}
+          OWNER: ${{ github.repository_owner }}
+        run: |
+          [ "$ACTOR" = "$OWNER" ] && { echo "started by the owner ($ACTOR)"; exit 0; }
+          perm=$(gh api "repos/$GH_REPO/collaborators/$ACTOR/permission" --jq .permission 2>/dev/null || echo unknown)
+          [ "$perm" = "admin" ] && { echo "started by an admin ($ACTOR)"; exit 0; }
+          echo "::error::$ACTOR ($perm) may not start this workflow: only the repository owner or an admin may."
+          exit 1
+      - name: Checkout
+        uses: actions/checkout@v7
+        with:
+          # Full history, as in the build job: dates and counts come from the log.
+          fetch-depth: 0
+      - uses: actions/setup-node@v7
+        with:
+          node-version: 22
+          cache: npm
+          cache-dependency-path: |
+            package-lock.json
+            site/package-lock.json
+      - name: Install
+        run: npm ci && npm ci --prefix site
+      - name: Compile the graph and export the API
+        run: npm run prebuild:compile && npm run api
+      - name: Pack the API
+        run: |
+          set -euo pipefail
+          test -f site/public/api/v1/index.json
+          tar --use-compress-program='zstd -T0 -3' -cf prebuild-api.tar.zst -C site/public api
+          ls -l prebuild-api.tar.zst
+      - name: Upload the API
+        uses: actions/upload-artifact@v7
+        with:
+          name: prebuild-api
+          path: prebuild-api.tar.zst
+          if-no-files-found: error
+          compression-level: 0
+          retention-days: 1
+
   # The unit tests and the build run in parallel. The build uploads its artifact as
-  # soon as the validation (part of `npm run build`) passed; whether the run counts as
-  # a successful build (the only kind deploy.yml deploys) depends on the tests too.
+  # soon as its own checks passed; whether the run counts as a successful build (the only
+  # kind deploy.yml deploys) depends on the tests, the validation and the API export too.
   # When the tests fail, the test job cancels the whole run (see above): a cancelled run
   # uploads no artifact (the build job is stopped before its upload step, or its upload
   # is cancelled), and the deploy never selects it, since it only takes runs whose
   # conclusion is success.
   build:
     runs-on: ubuntu-latest
+    permissions:
+      contents: read
+      # Download the API artifact of this run.
+      actions: read
     outputs:
       artifact-id: ${{ steps.upload.outputs.artifact-id }}
     steps:
@@ -160,13 +254,29 @@ jobs:
       # disk or less. Nothing reads or writes them differently.
       - name: Mount dist/ on a compressed filesystem
         run: tools/ci/mount-compressed-dist.sh dist
+      # Seven runs in a row (23 to 26 December 2026) lost their runner; the three whose logs are whole stopped one to
+      # two minutes after Pagefind began to build a language's index. Same cure as build-fast.yml: swap for the peak,
+      # and scripts/ci/guarded.sh around Pagefind (below), so the runner's own agent keeps answering.
+      - name: Add 12 GB of swap
+        run: |
+          free -m; sudo swapon --show || true
+          dir=/mnt; { mountpoint -q /mnt && [ "$(df -BG --output=avail /mnt | tail -1 | tr -dc '0-9')" -ge 20 ]; } || dir=/
+          file="${dir%/}/swap-build"
+          if { sudo fallocate -l 12G "$file" || sudo dd if=/dev/zero of="$file" bs=1M count=12288 status=none; } \
+            && sudo chmod 600 "$file" && sudo mkswap "$file" > /dev/null && sudo swapon "$file"; then
+            echo "swap added at $file"
+          else
+            echo "::warning::could not add swap at $file; the build goes on without it"
+            sudo rm -f "$file" || true
+          fi
+          free -m
       # The build of 18 November 2026 on release/spanish (run 44362983867) ended with "the hosted runner lost
       # communication": its log stops in the middle of writing pages, about 462,000 pages in, with no error and no
       # reading of memory or disk, so nobody could tell which one ran out. The step
       # below therefore prints the runner's free disk and memory before the build and every five minutes while it
       # runs, as lines in its own output and as warnings once either is nearly gone, so the last reading before a runner dies shows which one was running
       # out. The reporter only reads, and it is stopped when the build ends, whatever the result.
-      - name: Validate, compile and build (validate → graph → derive → api → astro → pagefind)
+      - name: Compile and render every page (graph → derive → astro)
         run: |
           report() {
             disk=$(df -BM --output=avail "$GITHUB_WORKSPACE" | tail -1 | tr -dc '0-9')
@@ -184,11 +294,62 @@ jobs:
           ( while sleep 300; do report; done ) &
           reporter=$!
           trap 'pkill -P "$reporter" 2>/dev/null || true; kill "$reporter" 2>/dev/null || true' EXIT
-          npm run build
+          npm run prebuild:compile
+          npm --prefix site run build:pages
+          report
         env:
           # Pagefind indexes are uploaded to R2 and served from there.
           # Set PAGEFIND_BASE_URL as a GitHub Actions variable to the R2 public URL.
           PUBLIC_PAGEFIND_BASE: ${{ vars.PAGEFIND_BASE_URL }}
+      - name: Index the pages for search, one language at a time (pagefind, guarded)
+        run: |
+          report() {
+            disk=$(df -BM --output=avail "$GITHUB_WORKSPACE" | tail -1 | tr -dc '0-9')
+            mem=$(free -m | awk '/^Mem:/ {print $7}')
+            swap=$(free -m | awk '/^Swap:/ {print $3}')
+            node=$(ps -eo rss,comm --sort=-rss | awk '$2 ~ /node/ {printf "%d", $1/1024; exit}')
+            distfree=$(df -BM --output=avail "$GITHUB_WORKSPACE/dist" | tail -1 | tr -dc '0-9')
+            distused=$(df -BM --output=used "$GITHUB_WORKSPACE/dist" | tail -1 | tr -dc '0-9')
+            line="runner resources $(date -u +%H:%M) UTC: disk free ${disk} MB, dist on disk ${distused} MB (compressed), memory available ${mem} MB, swap used ${swap} MB, largest node process ${node:-0} MB"
+            # A plain line every time; a warning (kept on the run page, at most ten per step) only when one is nearly gone.
+            if [ "${disk:-0}" -lt 4096 ] || [ "${mem:-0}" -lt 1024 ]; then echo "::warning title=Runner nearly out of disk or memory::${line}"; else echo "$line"; fi
+          }
+          echo "cores: $(nproc)"; df -h "$GITHUB_WORKSPACE" "$GITHUB_WORKSPACE/dist" /mnt; free -m
+          report
+          ( while sleep 15; do report; done ) &
+          reporter=$!
+          trap 'pkill -P "$reporter" 2>/dev/null || true; kill "$reporter" 2>/dev/null || true' EXIT
+          for lang in ar en ur fr es tr id; do
+            echo "::group::search index $lang"
+            rm -rf "dist/pagefind-$lang"
+            BUILD_LANG="$lang" bash scripts/ci/guarded.sh npm --prefix site run build:lang:search
+            test -f "dist/pagefind-$lang/pagefind-entry.json"
+            echo "::endgroup::"
+          done
+          report
+      # The API job of this run normally ends hours before this point. A file that a page route wrote itself
+      # (dist/api/v1/meta) stays as it is, as when Astro copied site/public/ first and rendered after it.
+      - name: Add the API of this run to dist/
+        env:
+          GH_TOKEN: ${{ github.token }}
+          GH_REPO: ${{ github.repository }}
+        run: |
+          set -euo pipefail
+          for try in $(seq 1 30); do
+            gh run download "${{ github.run_id }}" --name prebuild-api --dir prebuild-api && break
+            state=$(gh api "repos/$GH_REPO/actions/runs/${{ github.run_id }}/jobs" --jq '.jobs[] | select(.name | startswith("api")) | .status + " " + (.conclusion // "")')
+            case "$state" in
+              "completed success") ;;
+              completed*) echo "::error::the API export did not succeed ($state)"; exit 1 ;;
+            esac
+            [ "$try" -lt 30 ] || { echo "::error::no API after 30 minutes ($state)"; exit 1; }
+            sleep 60
+          done
+          tar --use-compress-program=unzstd --skip-old-files -xf prebuild-api/prebuild-api.tar.zst -C dist
+          rm -rf prebuild-api
+          test -f dist/api/v1/index.json
+      - name: Check the whole site, its page weights, and make the accessible books
+        run: npm run check:site && npm run check:weight && npm run books
       - name: No runtime AI or compute (guard)
         run: npm run check:static
       - name: Record the build
@@ -231,13 +392,13 @@ jobs:
           # The tar carries the dot-files (dist/.well-known/, the RFC 9727 API catalog) itself.
 
   # Founder's rule, 22 October 2026: the five newest successful builds' artifacts are kept
-  # (rollback copies); every other dist artifact is deleted. This job runs only when both
-  # the tests and the build passed. Artifacts of runs still in progress are never touched,
+  # (rollback copies); every other dist artifact is deleted. This job runs only when the
+  # tests, the validation, the API export and the build all passed. Artifacts of runs still in progress are never touched,
   # and a run whose tests failed neither joins the kept set nor pushes out a good build.
   # The deploy picks the newest successful build by default; build_run_id can name any of
   # the five while its artifact still exists.
   keep-newest:
-    needs: [test, build]
+    needs: [test, validate, api, build]
     runs-on: ubuntu-latest
     permissions:
       # Delete the older dist artifacts.
