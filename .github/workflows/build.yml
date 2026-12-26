@@ -188,7 +188,8 @@ jobs:
           path: prebuild-api.tar.zst
           if-no-files-found: error
           compression-level: 0
-          retention-days: 1
+          # As long as the built site is kept, so that "Re-run failed jobs" finds it on a later day.
+          retention-days: 14
 
   # The unit tests and the build run in parallel. The build uploads its artifact as
   # soon as its own checks passed; whether the run counts as a successful build (the only
