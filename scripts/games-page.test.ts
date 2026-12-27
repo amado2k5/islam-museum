@@ -8,7 +8,9 @@ import { parse } from "yaml";
 
 const root = join(import.meta.dirname, "..");
 const read = (path: string) => readFileSync(join(root, path), "utf8");
-const registry = (JSON.parse(read("gaming/games/registry.json")) as { games: Array<{ id: string; status: string }> }).games;
+const everyGame = (JSON.parse(read("gaming/games/registry.json")) as { games: Array<{ id: string; status: string; listed?: boolean }> }).games;
+// A game marked `listed: false` is still being made: it has an address of its own and the museum does not show it.
+const registry = everyGame.filter((g) => g.listed !== false);
 const page = read("site/src/pages/[lang]/games/index.astro");
 const LANGS = ["ar", "en", "ur", "fr", "es", "tr", "id"];
 
@@ -16,6 +18,13 @@ describe("the Games landing page", () => {
   it("lists every game of the registry that has a page, in the registry's order", () => {
     const listed = page.match(/const GAMES = \[([^\]]*)\]/)![1]!.split(",").map((s) => s.trim().replace(/"/g, ""));
     expect(listed).toEqual(registry.map((g) => g.id));
+  });
+
+  it("does not name a game the registry keeps unlisted", () => {
+    for (const g of everyGame.filter((x) => x.listed === false)) {
+      expect(page, g.id).not.toContain(g.id);
+      expect(read("workers/games/src/route.js"), g.id).not.toContain(g.id);
+    }
   });
 
   it("calls a game a prototype exactly while the registry does", () => {

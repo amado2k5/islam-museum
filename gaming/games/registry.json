@@ -1,5 +1,5 @@
 {
-  "_note": "The games of the platform, in the order every list shows them. Granada is first by the founder's instruction of 25 November 2026. A game is built into a release only if it has a page; `status` says the truth about it (planned, prototype, alpha, candidate, released) and is never raised without the evidence its state page asks for.",
+  "_note": "The games of the platform, in the order every list shows them. Granada is first by the founder's instruction of 25 November 2026. A game is built into a release only if it has a page; `status` says the truth about it (planned, prototype, alpha, candidate, released) and is never raised without the evidence its state page asks for. `listed: false` keeps a game that is still being made off the museum's games page and out of the sitemap: it is built and has its address, and nothing links to it.",
   "games": [
     {
       "id": "granada",
@@ -54,6 +54,13 @@
       "status": "released",
       "page": "games/lamp/index.html",
       "state": "docs/gaming/games/lamp.md"
+    },
+    {
+      "id": "sqoooshiiii",
+      "status": "prototype",
+      "page": "games/sqoooshiiii/index.html",
+      "state": "docs/gaming/games/sqoooshiiii.md",
+      "listed": false
     }
   ]
 }

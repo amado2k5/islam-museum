@@ -1,0 +1,20 @@
+/* The game fills the window: a canvas, a row of fruit dots, the sound button and one line of help. */
+*{box-sizing:border-box}
+html,body{margin:0;height:100%;overflow:hidden;overscroll-behavior:none;position:fixed;inset:0;width:100%;background:#f3a9ad;color:#4a1024;font:700 17px/1.4 system-ui,sans-serif;-webkit-user-select:none;user-select:none;-webkit-touch-callout:none;-webkit-tap-highlight-color:transparent}
+canvas{cursor:pointer;position:absolute;inset:0;width:100%;height:100%;touch-action:none;display:block;outline:0}
+nav{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:calc(6px + env(safe-area-inset-left,0px));display:flex}
+button{width:44px;height:44px;border:0;background:none;padding:0;display:grid;place-items:center;cursor:pointer;color:inherit;touch-action:manipulation}
+button:focus-visible{outline:3px solid currentColor;outline-offset:-4px;border-radius:50%}
+nav button{width:36px}
+nav i{width:20px;height:20px;border-radius:50%;box-shadow:inset -3px -4px 5px #0003,inset 3px 3px 4px #fff7;transition:transform .3s}
+nav [aria-current=true] i{transform:scale(1.5)}
+h1{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));left:190px;right:52px;height:44px;margin:0;display:grid;place-items:center;font:400 clamp(17px,5.4vw,30px)/1 Shrikhand,Georgia,serif;white-space:nowrap;pointer-events:none}
+@media(max-width:345px){h1{display:none}}
+@media(min-width:760px){h1{left:0;right:0}}
+@supports(height:100dvh){html,body{height:100dvh}}
+#snd,#full{position:absolute;top:calc(8px + env(safe-area-inset-top,0px));right:calc(8px + env(safe-area-inset-right,0px))}
+#full{right:calc(50px + env(safe-area-inset-right,0px))}#full[hidden]{display:none}
+@media(max-width:560px){.left h1{display:none}}
+svg{width:26px;height:26px;fill:currentColor;stroke:currentColor;stroke-width:2;stroke-linecap:round;stroke-linejoin:round}
+#snd .off,#snd .shake,#snd[data-mode=none] .on,#snd[data-mode=buzz] .on,#snd[data-mode=buzz] .horn{display:none}#snd[data-mode=none] .off,#snd[data-mode=buzz] .shake{display:inline}
+#hint{position:absolute;left:16px;right:16px;bottom:calc(28px + env(safe-area-inset-bottom,0px));text-align:center;pointer-events:none;transition:opacity .4s;font-size:19px}
