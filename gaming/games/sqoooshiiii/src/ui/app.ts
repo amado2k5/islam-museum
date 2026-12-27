@@ -25,6 +25,7 @@ async function main(): Promise<void> {
     icon.rel = "apple-touch-icon";
     icon.href = `${MEDIA}icon-180.png`;
     document.head.append(icon);
+    document.querySelector<HTMLLinkElement>('link[rel="icon"]')?.setAttribute("href", icon.href);
   }
   sqoooshiiii({
     media: MEDIA,

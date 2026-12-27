@@ -88,10 +88,10 @@ describe("sQoooshiiii", () => {
     expect(manifest.assets.some((a) => a.id === "sqoooshiiii/title-font")).toBe(true);
   });
 
-  it("is unlisted, tells crawlers to stay out, and asks nothing of another address", () => {
+  it("is on the museum's games page as a prototype, may be found by crawlers, and asks nothing of another address", () => {
     const registry = JSON.parse(read("../../registry.json")) as { games: Array<{ id: string; status: string; listed?: boolean }> };
-    expect(registry.games.find((g) => g.id === "sqoooshiiii")).toMatchObject({ status: "prototype", listed: false });
-    expect(read("../index.html")).toContain('<meta name="robots" content="noindex" />');
+    expect(registry.games.find((g) => g.id === "sqoooshiiii")).toEqual({ id: "sqoooshiiii", status: "prototype", page: "games/sqoooshiiii/index.html", state: "docs/gaming/games/sqoooshiiii.md" });
+    expect(read("../index.html")).not.toContain("noindex");
     expect(source.replace(/^\/\/.*$/gm, "")).not.toMatch(/https?:\/\//);
   });
 });

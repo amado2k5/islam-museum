@@ -126,10 +126,10 @@ test("host crawler files + IndexNow key serve only when robots allowed", async (
   assert.match(hostFile("/robots.txt", { ROBOTS: "allow" }).body, /Allow: \//);
   const sitemap = hostFile("/sitemap.xml", { ROBOTS: "allow" }).body;
   assert.match(sitemap, /<urlset/);
-  // Exactly the nine registry game pages: no root stub, no /five/ (never a game address).
+  // Exactly the ten registry game pages: no root stub, no /five/ (never a game address).
   assert.deepEqual(
     [...sitemap.matchAll(/<loc>https:\/\/games\.islam\.museum([^<]+)<\/loc>/g)].map((m) => m[1]),
-    ["/granada/", "/golden-age/", "/atlas/", "/hudhud/", "/five-questions/", "/kalima/", "/thread/", "/lantern/", "/lamp/"],
+    ["/granada/", "/golden-age/", "/atlas/", "/hudhud/", "/five-questions/", "/kalima/", "/thread/", "/lantern/", "/lamp/", "/sqoooshiiii/"],
   );
   assert.match(hostFile("/llms.txt", { ROBOTS: "allow" }).body, /Crawlers/);
   assert.equal(hostFile(`/${INDEXNOW_KEY}.txt`, { ROBOTS: "allow" }).body.trim(), INDEXNOW_KEY);
