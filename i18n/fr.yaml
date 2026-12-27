@@ -9,6 +9,7 @@ nav:
   school: École
   theory: Théorie
   egypt: Égypte
+  sisters: Musées des pays
   wings_menu: Ailes
   explore_menu: Explorer
   more: Plus
@@ -13898,6 +13899,38 @@ egypt_front:
   lede: "Un musée de toute l’histoire de l’Égypte, des premiers habitants de la vallée du Nil jusqu’à nos jours : ses époques, ses gouvernorats, ses villes et ses villages."
   go: "Visiter le musée de l’Égypte"
   note: "Un musée d’islam.museum, sur un site à part, uniquement en anglais. Il a été réalisé par des modèles d’IA, et chaque notice indique ses sources."
+
+# The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
+# "More" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
+# its line in site/src/lib/sisters.ts.
+sisters_front:
+  eyebrow: "Gratuit · Ouvert à tous · En anglais"
+  go: "Visiter le musée"
+  note: "Un musée d’islam.museum, sur un site à part, uniquement en anglais. Il a été réalisé par des modèles d’IA, et chaque notice indique ses sources."
+  turkey:
+    title: "Turquie"
+    lede: "Un musée de toute l’histoire de la Turquie, de ses premiers habitants jusqu’à nos jours : ses époques, ses provinces, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  iraq:
+    title: "Irak"
+    lede: "Un musée de toute l’histoire de l’Irak, de ses premiers habitants jusqu’à nos jours : ses époques, ses gouvernorats, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  syria:
+    title: "Syrie"
+    lede: "Un musée de toute l’histoire de la Syrie, de ses premiers habitants jusqu’à nos jours : ses époques, ses gouvernorats, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  indonesia:
+    title: "Indonésie"
+    lede: "Un musée de toute l’histoire de l’Indonésie, de ses premiers habitants jusqu’à nos jours : ses époques, ses provinces, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  pakistan:
+    title: "Pakistan"
+    lede: "Un musée de toute l’histoire du Pakistan, de ses premiers habitants jusqu’à nos jours : ses époques, ses provinces et territoires, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  yemen:
+    title: "Yémen"
+    lede: "Un musée de toute l’histoire du Yémen, de ses premiers habitants jusqu’à nos jours : ses époques, ses gouvernorats, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  sudan:
+    title: "Soudan"
+    lede: "Un musée de toute l’histoire du Soudan, de ses premiers habitants jusqu’à nos jours : ses époques, ses États, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
+  algeria:
+    title: "Algérie"
+    lede: "Un musée de toute l’histoire de l’Algérie, de ses premiers habitants jusqu’à nos jours : ses époques, ses wilayas, ses villes et ses villages. Il est nouveau et continue de se remplir : l’essentiel n’y est pas encore."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

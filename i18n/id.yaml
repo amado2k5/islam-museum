@@ -9,6 +9,7 @@ nav:
   school: Sekolah
   theory: Teori
   egypt: Mesir
+  sisters: Museum per negara
   wings_menu: Suite
   explore_menu: Jelajahi
   more: Selengkapnya
@@ -13754,6 +13755,38 @@ egypt_front:
   lede: "Museum tentang seluruh sejarah Mesir, dari manusia pertama di Lembah Nil hingga hari ini: periode, kegubernuran, kota, dan desanya."
   go: "Kunjungi museum Mesir"
   note: "Museum dari islam.museum di situs tersendiri, hanya tersedia dalam bahasa Inggris. Museum ini dibuat oleh model AI, dan setiap catatan menyebutkan sumbernya."
+
+# The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
+# "More" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
+# its line in site/src/lib/sisters.ts.
+sisters_front:
+  eyebrow: "Gratis · Terbuka untuk semua · Dalam bahasa Inggris"
+  go: "Kunjungi museum"
+  note: "Museum dari islam.museum di situs tersendiri, hanya tersedia dalam bahasa Inggris. Museum ini dibuat oleh model AI, dan setiap catatan menyebutkan sumbernya."
+  turkey:
+    title: "Turki"
+    lede: "Museum tentang seluruh sejarah Turki, dari penduduk pertamanya hingga hari ini: periode, provinsi, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  iraq:
+    title: "Irak"
+    lede: "Museum tentang seluruh sejarah Irak, dari penduduk pertamanya hingga hari ini: periode, kegubernuran, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  syria:
+    title: "Suriah"
+    lede: "Museum tentang seluruh sejarah Suriah, dari penduduk pertamanya hingga hari ini: periode, kegubernuran, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  indonesia:
+    title: "Indonesia"
+    lede: "Museum tentang seluruh sejarah Indonesia, dari penduduk pertamanya hingga hari ini: periode, provinsi, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  pakistan:
+    title: "Pakistan"
+    lede: "Museum tentang seluruh sejarah Pakistan, dari penduduk pertamanya hingga hari ini: periode, provinsi, wilayah, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  yemen:
+    title: "Yaman"
+    lede: "Museum tentang seluruh sejarah Yaman, dari penduduk pertamanya hingga hari ini: periode, kegubernuran, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  sudan:
+    title: "Sudan"
+    lede: "Museum tentang seluruh sejarah Sudan, dari penduduk pertamanya hingga hari ini: periode, negara bagian, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
+  algeria:
+    title: "Aljazair"
+    lede: "Museum tentang seluruh sejarah Aljazair, dari penduduk pertamanya hingga hari ini: periode, provinsi, kota, dan desanya. Museum ini baru dan masih terus diisi: sebagian besar isinya belum ada."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

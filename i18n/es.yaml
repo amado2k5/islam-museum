@@ -9,6 +9,7 @@ nav:
   school: Escuela
   theory: Teoría
   egypt: Egipto
+  sisters: Museos de los países
   wings_menu: Alas
   explore_menu: Explorar
   more: Más
@@ -13850,6 +13851,38 @@ egypt_front:
   lede: "Un museo de toda la historia de Egipto, desde los primeros habitantes del valle del Nilo hasta hoy: sus épocas, sus gobernaciones, sus ciudades y sus pueblos."
   go: "Visitar el museo de Egipto"
   note: "Un museo de islam.museum, en un sitio propio y solo en inglés. Lo hicieron modelos de IA, y cada registro indica sus fuentes."
+
+# The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
+# "More" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
+# its line in site/src/lib/sisters.ts.
+sisters_front:
+  eyebrow: "Gratis · Abierto a todos · En inglés"
+  go: "Visitar el museo"
+  note: "Un museo de islam.museum, en un sitio propio y solo en inglés. Lo hicieron modelos de IA, y cada registro indica sus fuentes."
+  turkey:
+    title: "Turquía"
+    lede: "Un museo de toda la historia de Turquía, desde sus primeros habitantes hasta hoy: sus épocas, sus provincias, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  iraq:
+    title: "Irak"
+    lede: "Un museo de toda la historia de Irak, desde sus primeros habitantes hasta hoy: sus épocas, sus gobernaciones, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  syria:
+    title: "Siria"
+    lede: "Un museo de toda la historia de Siria, desde sus primeros habitantes hasta hoy: sus épocas, sus gobernaciones, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  indonesia:
+    title: "Indonesia"
+    lede: "Un museo de toda la historia de Indonesia, desde sus primeros habitantes hasta hoy: sus épocas, sus provincias, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  pakistan:
+    title: "Pakistán"
+    lede: "Un museo de toda la historia de Pakistán, desde sus primeros habitantes hasta hoy: sus épocas, sus provincias y territorios, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  yemen:
+    title: "Yemen"
+    lede: "Un museo de toda la historia de Yemen, desde sus primeros habitantes hasta hoy: sus épocas, sus gobernaciones, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  sudan:
+    title: "Sudán"
+    lede: "Un museo de toda la historia de Sudán, desde sus primeros habitantes hasta hoy: sus épocas, sus estados, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
+  algeria:
+    title: "Argelia"
+    lede: "Un museo de toda la historia de Argelia, desde sus primeros habitantes hasta hoy: sus épocas, sus provincias, sus ciudades y sus pueblos. Es nuevo y todavía se está completando: la mayor parte aún no está incluida."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are

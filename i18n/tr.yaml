@@ -9,6 +9,7 @@ nav:
   school: Okul
   theory: Kuram
   egypt: Mısır
+  sisters: Ülke müzeleri
   wings_menu: Süitler
   explore_menu: Keşfet
   more: Daha Fazla
@@ -13218,6 +13219,38 @@ egypt_front:
   lede: "Nil Vadisi’ndeki ilk insanlardan bugüne Mısır’ın bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri."
   go: "Mısır müzesini gezin"
   note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmıştır ve her kayıt kaynaklarını belirtir."
+
+# The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
+# "More" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
+# its line in site/src/lib/sisters.ts.
+sisters_front:
+  eyebrow: "Ücretsiz · Herkese açık · İngilizce"
+  go: "Müzeyi gezin"
+  note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmıştır ve her kayıt kaynaklarını belirtir."
+  turkey:
+    title: "Türkiye"
+    lede: "İlk sakinlerinden bugüne Türkiye’nin bütün tarihini anlatan bir müze: dönemleri, illeri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  iraq:
+    title: "Irak"
+    lede: "İlk sakinlerinden bugüne Irak’ın bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  syria:
+    title: "Suriye"
+    lede: "İlk sakinlerinden bugüne Suriye’nin bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  indonesia:
+    title: "Endonezya"
+    lede: "İlk sakinlerinden bugüne Endonezya’nın bütün tarihini anlatan bir müze: dönemleri, eyaletleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  pakistan:
+    title: "Pakistan"
+    lede: "İlk sakinlerinden bugüne Pakistan’ın bütün tarihini anlatan bir müze: dönemleri, eyaletleri ve bölgeleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  yemen:
+    title: "Yemen"
+    lede: "İlk sakinlerinden bugüne Yemen’in bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  sudan:
+    title: "Sudan"
+    lede: "İlk sakinlerinden bugüne Sudan’ın bütün tarihini anlatan bir müze: dönemleri, eyaletleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
+  algeria:
+    title: "Cezayir"
+    lede: "İlk sakinlerinden bugüne Cezayir’in bütün tarihini anlatan bir müze: dönemleri, vilayetleri, şehirleri ve köyleri. Müze yeni ve hâlâ dolduruluyor: bunların çoğu henüz yok."
 
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
