@@ -52,12 +52,14 @@ export const BUDGETS: Budget[] = [
   // Six near-limit routes account for the shared accessible shell/theme/layout additions;
   // all86 route checks and every JS ceiling stay intact. Exact values and measured
   // byte deltas are documented in docs/engineering/museum-interface.md.
-  { family: "classroom quiz", route: "/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/", html: 166 * KB, js: 15 * KB },
+  // 27 December 2026: raised by 4 KB by the founder's decision; the menu links to the museums of religions add about 0.8 KB to every page.
+  { family: "classroom quiz", route: "/ar/learn/teachers/quiz/g11-chw3m-rise-of-islam/", html: 170 * KB, js: 15 * KB },
   // E3 step 2: the daily challenge (Century Challenge, five rounds a day) at the child-activity ceiling of plan §3
   // 12 November 2026: raised from 120 to 150 KB by the founder's decision for both daily-challenge routes, the same
   // step and the same cause as the classroom quiz above (the pages measured 120.7 KB in build run 43257201121; the page
   // is unchanged, the shared layout grew).
-  { family: "daily challenge", route: "/ar/learn/daily/", html: 162 * KB, js: 12 * KB },
+  // 27 December 2026: raised by 4 KB by the founder's decision; the menu links to the museums of religions add about 0.8 KB to every page.
+  { family: "daily challenge", route: "/ar/learn/daily/", html: 166 * KB, js: 12 * KB },
   { family: "listing", route: "/ar/learn/facts/", html: 600 * KB, js: 10 * KB },
   { family: "printable pack", route: "/ar/learn/facts/poster/", html: 200 * KB, js: 6 * KB },
   { family: "listing", route: "/ar/learn/teachers/packs/", html: 600 * KB, js: 10 * KB },
@@ -82,7 +84,8 @@ export const BUDGETS: Budget[] = [
   { family: "teen hub", route: "/ar/shabab/", html: 200 * KB, js: 30 * KB },
   { family: "teen band", route: "/ar/shabab/scholars/", html: 170 * KB, js: 12 * KB },
   { family: "teen band", route: "/ar/shabab/researchers/", html: 170 * KB, js: 12 * KB },
-  { family: "daily challenge", route: "/ar/shabab/daily/", html: 162 * KB, js: 12 * KB },
+  // 27 December 2026: raised by 4 KB by the founder's decision; the menu links to the museums of religions add about 0.8 KB to every page.
+  { family: "daily challenge", route: "/ar/shabab/daily/", html: 166 * KB, js: 12 * KB },
   { family: "teen activity", route: "/ar/shabab/where/", html: 220 * KB, js: 8 * KB },
   // E4 steps 3–6: the taught wing — topics index, one page per kind, cards and the Journey Map.
   { family: "teen listing", route: "/ar/shabab/topics/", html: 400 * KB, js: 8 * KB },
@@ -93,7 +96,8 @@ export const BUDGETS: Budget[] = [
   { family: "teen activity", route: "/ar/shabab/dilemmas/hijra-leave/", html: 170 * KB, js: 10 * KB },
   { family: "teen listing", route: "/ar/shabab/detective/", html: 300 * KB, js: 8 * KB },
   { family: "teen activity", route: "/ar/shabab/detective/niyya-chain/", html: 170 * KB, js: 10 * KB },
-  { family: "teen map", route: "/ar/shabab/journey/", html: 187 * KB, js: 10 * KB }, // owner-authorized redesign allowance, 18 December
+  // 27 December 2026: raised by 4 KB by the founder's decision; the menu links to the museums of religions add about 0.8 KB to every page.
+  { family: "teen map", route: "/ar/shabab/journey/", html: 191 * KB, js: 10 * KB }, // owner-authorized redesign allowance, 18 December
 ];
 
 /** The listing pages (audit of 13 November 2026, S18), kept apart from the education table above, whose routes a test maps to source files. */

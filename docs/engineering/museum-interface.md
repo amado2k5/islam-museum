@@ -656,7 +656,9 @@ review. Family-specific style extraction and shell minification reduce payload;
 content and functional coverage remain intact.
 
 On 27 December 2026 the founder raised `/ar/modern/figures/` from 716 to 720 KiB, after build run
-52119605011 measured it at 716.6 KiB. No other limit changed.
+52119605011 measured it at 716.6 KiB. The same day the founder raised four more limits by 4 KiB each, because
+the menu and footer links to the museums of religions add about 0.8 KiB to every page: the classroom quiz
+(166 to 170), `/ar/learn/daily/` and `/ar/shabab/daily/` (162 to 166) and `/ar/shabab/journey/` (187 to 191).
 
 When styling descendants created by a client script, Astro's scope marker exists
 only on server-rendered nodes. Anchor the selector to a scoped static ancestor
