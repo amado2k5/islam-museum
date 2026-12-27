@@ -16,9 +16,12 @@ const HOST = "https://games.islam.museum";
 /** Each game's painted emblem, served by the games host with the games' media (gaming/art/emblems.py makes it). It is a
  * background, not an <img>, so that a card whose emblem is not yet on the host shows a plain tile, never a broken one. */
 const emblem = (id: string) => `background-image: url("${HOST}/media/models/emblems/${id}-128.webp"); background-image: image-set(url("${HOST}/media/models/emblems/${id}-128.webp") 1x, url("${HOST}/media/models/emblems/${id}-256.webp") 2x);`;
+/** sQoooshiiii has no painted emblem: its card shows the picture its page gives a phone's Home Screen, which is already
+ * among the games' media (gaming/art/manifest.json, "sqoooshiiii/pictures"; 180 px, for a 72 px tile). */
+const PICTURE: Record<string, string> = { sqoooshiiii: `background-image: url("${HOST}/media/models/sqoooshiiii/icon-180.png");` };
 /** In the registry's order. Each is labelled a prototype unless it is released (gaming/games/registry.json). */
 const RELEASED = new Set<string>(["atlas", "five-questions", "granada", "hudhud", "kalima", "lamp", "lantern", "thread"]);
-const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "kalima", "thread", "lantern", "lamp"] as const;
+const GAMES = ["granada", "golden-age", "atlas", "hudhud", "five-questions", "kalima", "thread", "lantern", "lamp", "sqoooshiiii"] as const;
 /** Each game's walkthrough film on the museum's YouTube channel, where one has been posted. A copy of the games' own
  * table (gaming/packages/platform/src/walkthrough.ts), kept equal to it by scripts/games-page.test.ts. */
 const WALKTHROUGHS: Record<string, { en?: string; ar?: string }> = {
@@ -44,7 +47,8 @@ const paren = (text: string) => (lang === "ar" || lang === "ur" ? `\u2066(${text
  * letters of the name). Only the script this page's language needs is named; until a font has loaded, or if it is not
  * on the host, the name keeps the site's own font. */
 const SCRIPT = lang === "ar" ? "arabic" : lang === "ur" ? "urdu" : "latin";
-const titleFaces = GAMES.map((id) => `@font-face { font-family: "im-title-${id}"; src: url("${HOST}/media/models/fonts/${id}-${SCRIPT}.woff2") format("woff2"); font-display: swap; }`).join("\n");
+/** sQoooshiiii has no title font under fonts/, the one folder other sites may load from, so its name keeps the site's own. */
+const titleFaces = GAMES.filter((id) => !PICTURE[id]).map((id) => `@font-face { font-family: "im-title-${id}"; src: url("${HOST}/media/models/fonts/${id}-${SCRIPT}.woff2") format("woff2"); font-display: swap; }`).join("\n");
 ---
 <BaseLayout lang={lang} title={G.title} description={G.lede} path={`/${lang}/games/`}>
   <style is:inline set:html={titleFaces}></style>
@@ -60,7 +64,7 @@ const titleFaces = GAMES.map((id) => `@font-face { font-family: "im-title-${id}"
           const item = G.items[id];
           return (
             <li class="g-card">
-              <span class="g-emblem" style={emblem(id)} aria-hidden="true"></span>
+              <span class="g-emblem" style={PICTURE[id] ?? emblem(id)} aria-hidden="true"></span>
               <h3><span class="g-name" style={`font-family: "im-title-${id}", inherit;`}>{item.name}</span>{!RELEASED.has(id) && <> <span class="g-tag ui">{G.prototype}</span></>}</h3>
               {item.tagline && <p class="ui muted g-tagline">{item.tagline}</p>}
               <p>{item.blurb}</p>
