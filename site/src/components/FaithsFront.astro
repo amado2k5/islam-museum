@@ -1,0 +1,32 @@
+---
+// The museums of religions: one full-width banner with a button for each museum whose switch is on in ../lib/faiths.ts, below
+// the banners of the country museums (founder's instruction, 27 December 2026: "four buttons on one line representing one
+// banner"). The buttons are plain links of one size and one colour. The drawing is four equal leaves of text: no sign of any
+// religion, no figure, and nothing written, so it is mirrored for the right-to-left languages.
+// The styles are written into the landing page only, and the strings are the `faiths_front` block of i18n/<lang>.yaml.
+import css from "./faiths-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+import { faithUrl, liveFaiths } from "../lib/faiths";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const S = ui(lang).faiths_front;
+const open = liveFaiths();
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+const LEAVES = [0, 1, 2, 3].map((i) => `<g transform="translate(${26 + i * 122} 34)"><rect width="100" height="202" rx="8" fill="none" stroke="currentColor" stroke-width="4"/><path d="${[0, 1, 2, 3, 4, 5, 6].map((r) => `M18 ${29 + r * 24}h64`).join("")}" stroke="#a9bcc4" stroke-width="6" stroke-linecap="round"/></g>`).join("");
+---
+{open.length > 0 && <section class="fai" aria-labelledby="fai-t">
+  <style is:inline set:html={min}></style>
+  <div class="fai-box">
+    <svg class="fai-scene" viewBox="0 0 520 270" preserveAspectRatio="xMidYMid slice" aria-hidden="true" focusable="false" set:html={LEAVES} />
+    <div class="fai-text">
+      <span class="fai-eyebrow ui">{S.eyebrow}</span>
+      <h2 id="fai-t" class="fai-title display">{S.title}</h2>
+      <p class="fai-lede">{S.lede}</p>
+    </div>
+    <nav class="fai-doors ui" aria-label={S.label}>
+      {open.map(({ slug }) => <a class="fai-go" href={faithUrl(slug)} hreflang="en" rel="noopener">{S.names[slug]}</a>)}
+    </nav>
+  </div>
+  <p class="fai-note ui">{S.note}</p>
+</section>}

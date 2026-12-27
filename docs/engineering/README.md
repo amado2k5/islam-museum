@@ -216,3 +216,4 @@ the time of writing; live counts are always in `docs/coverage.md` and
 - [111. The board game: Islam-o-polee](111-board-game-islam-o-polee.md): the printed game, its state at The Game Crafter, and the printed addresses that never change.
 - [112. Islam-o-polee as a 3D digital game: analysis and plan](112-islam-o-polee-3d-digital-game-plan.md): the rules engine, the engine choice (Unity 6), the store-by-store plan, the first vertical slice and the separate game repository (a plan; nothing built or published).
 - [115. The doors to the country museums](115-country-museum-doors.md): the banners, the group in the header menu and the footer links to the sister museums, their switches, and how to add one.
+- [116. The doors to the museums of religions](116-religion-museum-doors.md): the one banner with four buttons, the group in the header menu and the footer links, and their switches.

@@ -47,6 +47,7 @@ import AskFront from "./AskFront.astro";
 import { ASK_IS_LIVE } from "../lib/ask";
 import EgyptFront from "./EgyptFront.astro";
 import SistersFront from "./SistersFront.astro";
+import FaithsFront from "./FaithsFront.astro";
 import CompareFront from "./CompareFront.astro";
 import { EGYPT_IS_LIVE } from "../lib/egypt";
 import { COMPARE, COMPARE_IS_LIVE } from "../lib/compare";
@@ -193,7 +194,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
         {UNIVERSITY_IS_LIVE && <UniversityFront lang={lang} />}
         {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
         {THEORY_IS_LIVE && <TheoryFront lang={lang} />}
-        {ASK_IS_LIVE && <AskFront lang={lang} />}{EGYPT_IS_LIVE && <EgyptFront lang={lang} />}<SistersFront lang={lang} />
+        {ASK_IS_LIVE && <AskFront lang={lang} />}{EGYPT_IS_LIVE && <EgyptFront lang={lang} />}<SistersFront lang={lang} /><FaithsFront lang={lang} />
         {COMPARE_IS_LIVE && <CompareFront lang={lang} />}
       </div>
     </MuseumScene>

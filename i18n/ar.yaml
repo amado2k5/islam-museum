@@ -10,6 +10,7 @@ nav:
   theory: النظرية
   egypt: مصر
   sisters: متاحف البلدان
+  faiths: متاحف الأديان
   wings_menu: الأجنحة
   explore_menu: استكشف
   more: المزيد
@@ -12169,6 +12170,17 @@ sisters_front:
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.
+faiths_front:
+  eyebrow: "مجانًا · للجميع · بالإنجليزية"
+  title: "أربعة أديان، أربعة متاحف"
+  lede: "لكلٍّ من البوذية والمسيحية والهندوسية واليهودية متحف: نصوصها وأماكنها وأيامها ومقتنياتها، مع ذكر المصادر. وهي متاحف جديدة ما زالت قيد الاستكمال، ومعظم ذلك ليس فيها بعد."
+  label: "افتح متحف أحد الأديان"
+  note: "متاحف من islam.museum في مواقع خاصة بها، وصفحاتها بالإنجليزية فقط. أعدّتها نماذج الذكاء الاصطناعي، ويذكر كل سجل فيها مصادره."
+  names:
+    buddhism: "البوذية"
+    christianity: "المسيحية"
+    hinduism: "الهندوسية"
+    judaism: "اليهودية"
 views_guide:
   heading: "كيف تستعمل هذا العرض"
   intro: "ثلاثة أمثلة سهلة للتجربة. يقول كل منها ماذا تختار، وماذا سترى، وماذا يخبرك. التُقطت الصور من شبكة المتحف في 10 ديسمبر 2026، وقد ترى أنت سجلات أكثر، لأن المتحف يكبر باستمرار."

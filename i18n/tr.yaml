@@ -10,6 +10,7 @@ nav:
   theory: Kuram
   egypt: Mısır
   sisters: Ülke müzeleri
+  faiths: Din müzeleri
   wings_menu: Süitler
   explore_menu: Keşfet
   more: Daha Fazla
@@ -13255,6 +13256,17 @@ sisters_front:
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.
+faiths_front:
+  eyebrow: "Ücretsiz · Herkese açık · İngilizce"
+  title: "Dört din, dört müze"
+  lede: "Budizm, Hristiyanlık, Hinduizm ve Yahudiliğin her biri için bir müze: metinleri, yerleri, günleri ve eserleri, kaynakları belirtilerek. Bu müzeler yenidir ve hâlâ doldurulmaktadır: bunların çoğu henüz orada değildir."
+  label: "Bir dinin müzesini açın"
+  note: "islam.museum’un ayrı sitelerde yer alan müzeleri; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmışlardır ve her kayıt kaynaklarını belirtir."
+  names:
+    buddhism: "Budizm"
+    christianity: "Hristiyanlık"
+    hinduism: "Hinduizm"
+    judaism: "Yahudilik"
 views_guide:
   heading: "Bu görünüm nasıl kullanılır"
   intro: "Denemeniz için üç kolay örnek. Her biri neyi seçeceğinizi, ne göreceğinizi ve bunun size ne anlattığını söyler. Resimler 10 Aralık 2026'da müzenin grafiğinden alındı; müze büyümeye devam ettiği için siz daha fazla kayıt görebilirsiniz."
