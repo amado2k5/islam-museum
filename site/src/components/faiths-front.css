@@ -1,0 +1,32 @@
+/* The museums of religions: one full-width banner with four equal buttons on one line, below the banners of the country
+   museums (FaithsFront.astro). Written into the landing page only, never into the shared stylesheet. It keeps the measures
+   of the banners above it (width, radius, type scale, the pill). Every button has the same width and the same colour. */
+.fai { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.fai-box { position: relative; overflow: hidden; isolation: isolate; border-radius: 18px; box-sizing: border-box; padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem) 2.1rem; color: #f7f3e8; background: linear-gradient(160deg, #37454d, #141b1f 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); }
+.fai-scene { position: absolute; inset-block: 0 auto; inset-inline-end: 0; z-index: -1; display: block; width: 44%; height: calc(100% - 6.4rem); color: #dfe6e2; mask-image: linear-gradient(90deg, transparent, #000 9%); opacity: .75; }
+[dir="rtl"] .fai-scene { transform: scaleX(-1); }
+.fai-text { display: flex; flex-direction: column; align-items: flex-start; gap: .55rem; max-width: min(41rem, 54%); }
+.fai-eyebrow { color: #dfe6e2; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .fai-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.fai-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .fai-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.fai-lede { max-width: 34rem; margin: 0; color: #e9e4da; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .fai-lede { font-family: var(--ar-body); line-height: 1.7; }
+.fai-doors { display: grid; grid-auto-flow: column; grid-auto-columns: minmax(0, 1fr); gap: .8rem; margin-top: 1.6rem; }
+.fai-go { display: flex; align-items: center; justify-content: center; box-sizing: border-box; min-height: 52px; padding: .3rem .9rem; border: 1.5px solid #dfe6e2; border-radius: 999px; background: #dfe6e2; color: #10222b; font-size: 1.08rem; font-weight: 600; line-height: 1.2; text-align: center; text-decoration: none; transition: background .2s, translate .2s; }
+.fai-go:hover, .fai-go:focus-visible { background: #fff; translate: 0 -2px; }
+.fai-go:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; box-shadow: 0 0 0 3px #fffaf0; }
+.fai-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone four words of up to fourteen letters do not fit one line at a size that can be read and touched: two and two. */
+  .fai { width: auto; margin: 1.4rem 0 0; }
+  .fai-box { border-radius: 14px; padding-bottom: 1.5rem; }
+  .fai-scene { display: none; }
+  .fai-text { max-width: none; }
+  .fai-doors { grid-auto-flow: row; grid-template-columns: repeat(2, minmax(0, 1fr)); }
+}
+@media (prefers-reduced-motion: reduce) { .fai-go { transition: none; } .fai-go:hover, .fai-go:focus-visible { translate: none; } }
+html[data-motion="reduce"] .fai-go { transition: none; }
+html[data-motion="reduce"] :is(.fai-go:hover, .fai-go:focus-visible) { translate: none; }
+@media (forced-colors: active) { .fai-box { border: 1px solid CanvasText; } .fai-scene { display: none; } .fai-go { border-color: LinkText; } }
+@media print { .fai { display: none; } }

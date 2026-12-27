@@ -10,6 +10,7 @@ nav:
   theory: Teori
   egypt: Mesir
   sisters: Museum per negara
+  faiths: Museum agama-agama
   wings_menu: Suite
   explore_menu: Jelajahi
   more: Selengkapnya
@@ -13791,6 +13792,17 @@ sisters_front:
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.
+faiths_front:
+  eyebrow: "Gratis · Terbuka untuk semua · Dalam bahasa Inggris"
+  title: "Empat agama, empat museum"
+  lede: "Satu museum masing-masing untuk Buddhisme, Kekristenan, Hinduisme, dan Yudaisme: teks, tempat, hari raya, dan bendanya, dengan sumber yang disebutkan. Semuanya masih baru dan masih diisi: sebagian besar isinya belum ada di sana."
+  label: "Buka museum sebuah agama"
+  note: "Museum dari islam.museum di situs tersendiri, hanya tersedia dalam bahasa Inggris. Semuanya dibuat oleh model AI, dan setiap catatan menyebutkan sumbernya."
+  names:
+    buddhism: "Buddhisme"
+    christianity: "Kekristenan"
+    hinduism: "Hinduisme"
+    judaism: "Yudaisme"
 views_guide:
   heading: "Cara memakai tampilan ini"
   intro: "Tiga contoh mudah untuk dicoba. Masing-masing menyebut apa yang dipilih, apa yang akan Anda lihat, dan apa artinya. Gambar diambil dari graf museum pada 10 Desember 2026; Anda mungkin melihat lebih banyak catatan, karena museum terus bertambah."

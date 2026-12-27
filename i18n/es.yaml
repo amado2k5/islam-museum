@@ -10,6 +10,7 @@ nav:
   theory: Teoría
   egypt: Egipto
   sisters: Museos de los países
+  faiths: Museos de las religiones
   wings_menu: Alas
   explore_menu: Explorar
   more: Más
@@ -13887,6 +13888,17 @@ sisters_front:
 # How to use each view of the graph (/<lang>/graph/views/<view>/): three worked examples per view, each with
 # steps, what you will see, what it tells you and a screenshot (site/public/media/graph-views/guide/). {braces} are
 # filled from the views block above, so a step names a control exactly as the page labels it.
+faiths_front:
+  eyebrow: "Gratis · Abierto a todos · En inglés"
+  title: "Cuatro religiones, cuatro museos"
+  lede: "Un museo para cada una: el budismo, el cristianismo, el hinduismo y el judaísmo, con sus textos, sus lugares, sus días y sus objetos, y con las fuentes indicadas. Son nuevos y todavía se están completando: la mayor parte aún no está allí."
+  label: "Abrir el museo de una religión"
+  note: "Museos de islam.museum, en sitios propios y solo en inglés. Los hicieron modelos de IA, y cada registro indica sus fuentes."
+  names:
+    buddhism: "Budismo"
+    christianity: "Cristianismo"
+    hinduism: "Hinduismo"
+    judaism: "Judaísmo"
 views_guide:
   heading: "Cómo usar esta vista"
   intro: "Tres ejemplos sencillos para probar. Cada uno dice qué elegir, qué verá y qué le cuenta. Las imágenes se tomaron del grafo del museo el 10 de diciembre de 2026; puede que usted vea más registros, porque el museo no deja de crecer."
