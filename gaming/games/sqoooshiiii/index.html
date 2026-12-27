@@ -1,0 +1,28 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, maximum-scale=1, user-scalable=no, viewport-fit=cover" />
+    <meta name="theme-color" content="#f3a9ad" />
+    <meta name="robots" content="noindex" />
+    <meta name="mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <meta name="apple-mobile-web-app-status-bar-style" content="black-translucent" />
+    <meta name="apple-mobile-web-app-title" content="sQoooshiiii" />
+    <link rel="icon" href="data:," />
+    <title>sQoooshiiii</title>
+    <meta name="description" content="A calm touch game: push a fruit until it opens, then press the pieces and hear each one splash." />
+    <link rel="canonical" href="https://games.islam.museum/sqoooshiiii/" />
+    <link rel="stylesheet" href="./src/ui/sqoooshiiii.css" />
+  </head>
+  <body>
+    <canvas id="c" tabindex="0" aria-label="sQoooshiiii"></canvas>
+    <nav id="nav" dir="ltr"></nav>
+    <button id="snd" type="button" data-mode="all"><svg viewBox="0 0 24 24" aria-hidden="true"><path class="horn" d="M3 9.5h4l5-4v13l-5-4H3z" /><path class="on" fill="none" d="M15.5 9a4.5 4.5 0 0 1 0 6M18 6.5a8 8 0 0 1 0 11" /><path class="off" fill="none" d="M16 9.5l5 5M21 9.5l-5 5" /><path class="shake" fill="none" d="M8 4h8v16H8zM4.5 8v8M19.5 8v8M1.5 10v4M22.5 10v4" /></svg></button>
+    <button id="full" type="button" hidden><svg viewBox="0 0 24 24" aria-hidden="true"><path fill="none" d="M4 9V4h5M15 4h5v5M20 15v5h-5M9 20H4v-5" /></svg></button>
+    <h1 dir="ltr">sQoooshiiii</h1>
+    <div id="hint" aria-live="polite"></div>
+    <noscript><p>This game needs JavaScript.</p></noscript>
+    <script type="module" src="./src/ui/app.ts"></script>
+  </body>
+</html>
