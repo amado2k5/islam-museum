@@ -655,6 +655,9 @@ claim faster loading from a larger allowance. Future growth requires measured
 review. Family-specific style extraction and shell minification reduce payload;
 content and functional coverage remain intact.
 
+On 27 December 2026 the founder raised `/ar/modern/figures/` from 716 to 720 KiB, after build run
+52119605011 measured it at 716.6 KiB. No other limit changed.
+
 When styling descendants created by a client script, Astro's scope marker exists
 only on server-rendered nodes. Anchor the selector to a scoped static ancestor
 and use `:global(...)` only for its dynamic descendants (for example,
