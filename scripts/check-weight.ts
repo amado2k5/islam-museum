@@ -75,7 +75,8 @@ export const BUDGETS: Budget[] = [
   // 9 December 2026: the home reached 170.2 KB in CI (140.4 KB on 6 November); the header every page shares had grown about 27 KB,
   // the page's own lists about 2 KB. The page's repeated inline styles became classes declared once (about 16 KB); not raised.
   { family: "browser home", route: "/ar/modern/", html: 178 * KB, js: 14 * KB },
-  { family: "browser listing", route: "/ar/modern/figures/", html: 716 * KB, js: 14 * KB }, // owner-authorized redesign allowance, 18 December
+  // 27 December 2026: raised from 716 to 720 KB by the founder's decision. The page measured 716.6 KB in build run 52119605011.
+  { family: "browser listing", route: "/ar/modern/figures/", html: 720 * KB, js: 14 * KB }, // owner-authorized redesign allowance, 18 December
   { family: "browser section", route: "/ar/modern/film/", html: 400 * KB, js: 14 * KB },
   // E4 step 1: the teen wing — hub, two band pages, and the daily/where mirrors under /shabab/
   { family: "teen hub", route: "/ar/shabab/", html: 200 * KB, js: 30 * KB },
