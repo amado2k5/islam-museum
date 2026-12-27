@@ -46,7 +46,9 @@ import { THEORY_IS_LIVE } from "../lib/theory";
 import AskFront from "./AskFront.astro";
 import { ASK_IS_LIVE } from "../lib/ask";
 import EgyptFront from "./EgyptFront.astro";
+import CompareFront from "./CompareFront.astro";
 import { EGYPT_IS_LIVE } from "../lib/egypt";
+import { COMPARE, COMPARE_IS_LIVE } from "../lib/compare";
 import { festRegistry, festPath } from "../../../scripts/festivities";
 const { lang, path } = Astro.props as { lang: Lang; path: string };
 // The "Dive in" banner (DiveFront) is shown only once DIVE's own host answers. DIVE is deployed apart from the
@@ -179,6 +181,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
       <p class="eyebrow">{T.landing.eyebrow}</p>
       <p class="ui" style="margin:1rem auto 0;font-size:1.2rem"><a style="color:inherit;text-decoration:underline;text-underline-offset:.24em" href={viewpointPath(lang, "curious")}><strong>{labelOf(intro, lang)}</strong></a></p>
       <HomeAnswers lang={lang} />
+      {COMPARE_IS_LIVE && <p class="ui" style="margin:1.25rem 0 0"><a class="btn btn-lapis" href={COMPARE} hreflang="en">{T.nav.compare}</a></p>}
       {TOUR_LANGS.includes(lang) && <p class="ui" style="margin:1.5rem 0 0"><a class="btn btn-lapis" style="display:inline-block;border-radius:999px;text-align:center;max-width:100%" href={tourPath(lang)}>{fmt(T.grand_tour.entry, { n: num(tourStops.length, lang) })} <span class="flip" style="display:inline-block" aria-hidden="true">→</span></a></p>}
     </div>
   </section>
@@ -190,6 +193,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
         {SCHOOL_IS_LIVE && <SchoolFront lang={lang} />}
         {THEORY_IS_LIVE && <TheoryFront lang={lang} />}
         {ASK_IS_LIVE && <AskFront lang={lang} />}{EGYPT_IS_LIVE && <EgyptFront lang={lang} />}
+        {COMPARE_IS_LIVE && <CompareFront lang={lang} />}
       </div>
     </MuseumScene>
     <MuseumScene {lang} id="museum-today" label={T.nav.today} next="museum-time-browser" nextLabel={T.time_browser.x_name}>
