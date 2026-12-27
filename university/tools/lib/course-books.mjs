@@ -21,6 +21,469 @@ export const COURSE_BOOKS = {
       ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb102-arabic-ii-complete-course/paperback/product-95rwwe4.html'],
     ],
   },
+  ETH101: {
+    title: 'ETH101 Ethics, Character and Spiritual Literature',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/eth101-ethics-character-and-spiritual-literature/ebook/product-e7gqnj8.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/eth101-ethics-character-and-spiritual-literature/paperback/product-dy24ed7.html'],
+    ],
+  },
+  FIQ101: {
+    title: 'FIQ101 Fiqh I: Worship, Purification and Prayer',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq101-fiqh-i-worship-purification-and-prayer/ebook/product-57mqdyk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq101-fiqh-i-worship-purification-and-prayer/paperback/product-dy24eg7.html'],
+    ],
+  },
+  HAD101: {
+    title: 'HAD101 Hadith I: Sunna, Collections, Isnad and Matn',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/had101-hadith-i-sunna-collections-isnad-matn/ebook/product-84gme6e.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/had101-hadith-i-sunna-collections-isnad-matn/paperback/product-q6mqeky.html'],
+    ],
+  },
+  QUR102: {
+    title: "QUR102 Qur'an II: Introductory Tafsir and Thematic Reading",
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur102-quran-ii-introductory-tafsir-and-thematic-reading/ebook/product-45z47kq.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur102-quran-ii-introductory-tafsir-and-thematic-reading/paperback/product-p6z4r28.html'],
+    ],
+  },
+  SIR101: {
+    title: 'SIR101 Seerah I: Sources, Arabia and the Makkan Period',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/sir101-seerah-i-sources-arabia-and-the-makkan-period/ebook/product-2mynkjy.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/sir101-seerah-i-sources-arabia-and-the-makkan-period/paperback/product-84gmv9v.html'],
+    ],
+  },
+  SIR102: {
+    title: 'SIR102 Seerah II: Madinan Period',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/sir102-seerah-ii-madinan-period/ebook/product-45z428w.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/sir102-seerah-ii-madinan-period/paperback/product-95r7yjn.html'],
+    ],
+  },
+  SKL101: {
+    title: 'SKL101 Learning and Research Skills',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/skl101-learning-and-research-skills/ebook/product-v8e26dm.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/skl101-learning-and-research-skills/paperback/product-m29ej87.html'],
+    ],
+  },
+  THE101: {
+    title: 'THE101 Islamic Beliefs I: Foundations and Terminology',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/the101-islamic-beliefs-i-foundations-and-terminology/ebook/product-v8e266m.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/the101-islamic-beliefs-i-foundations-and-terminology/paperback/product-rm72ddp.html'],
+    ],
+  },
+  BRG001: {
+    title: 'BRG001 Arabic Script and Pronunciation',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg001-arabic-script-and-pronunciation/ebook/product-q6m7y5z.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg001-arabic-script-and-pronunciation/paperback/product-7k25yew.html'],
+    ],
+  },
+  BRG002: {
+    title: 'BRG002 Reading and Note-Taking',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg002-reading-and-note-taking/ebook/product-gje5n4y.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg002-reading-and-note-taking/paperback/product-e7g2eqj.html'],
+    ],
+  },
+  BRG003: {
+    title: 'BRG003 Digital Literacy and Weighing Sources',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg003-digital-literacy-weighing-sources/ebook/product-yv4q76r.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg003-digital-literacy-weighing-sources/paperback/product-je48544.html'],
+    ],
+  },
+  BRG004: {
+    title: 'BRG004 Orientation to Islamic Terms',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg004-orientation-to-islamic-terms/ebook/product-q6m7ypg.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/brg004-orientation-to-islamic-terms/paperback/product-2myg2kp.html'],
+    ],
+  },
+  ARB202: {
+    title: 'ARB202 Arabic IV: Applied Syntax, Morphology and Reading',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb202-arabic-iv-applied-syntax-morphology-and-reading/ebook/product-45zen57.html'],
+    ],
+  },
+  HAD201: {
+    title: 'HAD201 Hadith II: Terminology and the Methods of Transmission',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/had201-hadith-ii-terminology-and-the-methods-of-transmission/ebook/product-2my7gyw.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/had201-hadith-ii-terminology-and-the-methods-of-transmission/paperback/product-657e87g.html'],
+    ],
+  },
+  HAD202: {
+    title: 'HAD202 Hadith III: Narrator Studies and the Major Collections',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/had202-hadith-iii-narrator-studies-and-the-major-collections/ebook/product-q6m44yj.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/had202-hadith-iii-narrator-studies-and-the-major-collections/paperback/product-84g8845.html'],
+    ],
+  },
+  HIS201: {
+    title: 'HIS201 Islamic History I: The Caliphates and the Histories of the Regions',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/his201-islamic-history-i-the-caliphates-and-the-histories-of-the-regions/ebook/product-rm7q7yz.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/his201-islamic-history-i-the-caliphates-and-the-histories-of-the-regions/paperback/product-657e7pz.html'],
+    ],
+  },
+  HIS202: {
+    title: 'HIS202 Islamic History II: Medieval Societies and Exchanges',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/his202-islamic-history-ii-medieval-societies-and-exchanges/ebook/product-45zgpz4.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/his202-islamic-history-ii-medieval-societies-and-exchanges/paperback/product-57m5pkp.html'],
+    ],
+  },
+  LOG201: {
+    title: 'LOG201 Logic I: Argumentation and Reasoning',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/log201-logic-i-argumentation-and-reasoning/ebook/product-nvyyz9j.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/log201-logic-i-argumentation-and-reasoning/paperback/product-p6zz772.html'],
+    ],
+  },
+  QUR201: {
+    title: "QUR201 Qur'anic Sciences I: Revelation, Compilation and Context",
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur201-quranic-sciences-i-revelation-compilation-and-context/ebook/product-kvqqw7e.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur201-quranic-sciences-i-revelation-compilation-and-context/paperback/product-2myyqe2.html'],
+    ],
+  },
+  QUR202: {
+    title: "QUR202 Qur'anic Sciences II: Methods of Tafsir and an Overview of the Readings",
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur202-quranic-sciences-ii-methods-of-tafsir-and-an-overview-of-the-readings/ebook/product-v8eegk5.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur202-quranic-sciences-ii-methods-of-tafsir-and-an-overview-of-the-readings/paperback/product-nvyyzky.html'],
+    ],
+  },
+  THE201: {
+    title: 'THE201 Theology II: Sunni Traditions and Historical Debates',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/the201-theology-ii-sunni-traditions-and-historical-debates/ebook/product-yv445kr.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/the201-theology-ii-sunni-traditions-and-historical-debates/paperback/product-je44wd4.html'],
+    ],
+  },
+  ARB301: {
+    title: 'ARB301 Arabic V: Rhetoric, Semantics and Classical Literature',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb301-arabic-v-rhetoric-semantics-and-classical-literature/ebook/product-45zz9zk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb301-arabic-v-rhetoric-semantics-and-classical-literature/paperback/product-45zz9gn.html'],
+    ],
+  },
+  ARB302: {
+    title: 'ARB302 Arabic VI: Advanced Text Seminar and Translation',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb302-arabic-vi-advanced-text-seminar-and-translation/ebook/product-dy226yk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb302-arabic-vi-advanced-text-seminar-and-translation/paperback/product-nvyy9dr.html'],
+    ],
+  },
+  ART301: {
+    title: 'ART301 Islamic Art, Architecture and Material Culture',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/art301-islamic-art-architecture-and-material-culture/ebook/product-gjeepyj.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/art301-islamic-art-architecture-and-material-culture/paperback/product-kvqq6we.html'],
+    ],
+  },
+  FIQ301: {
+    title: 'FIQ301 Fiqh IV: Transactions, Property and Contracts',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq301-fiqh-iv-transactions-property-and-contracts/ebook/product-e7gg6zj.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq301-fiqh-iv-transactions-property-and-contracts/paperback/product-6577wzq.html'],
+    ],
+  },
+  FIQ302: {
+    title: 'FIQ302 Fiqh V: Family and Inheritance Studies',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq302-fiqh-v-family-and-inheritance-studies/ebook/product-84ggdk6.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/fiq302-fiqh-v-family-and-inheritance-studies/paperback/product-p6zzn6q.html'],
+    ],
+  },
+  HAD301: {
+    title: 'HAD301 Hadith IV: Takhrij and Variant Reports',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/had301-hadith-iv-takhrij-and-variant-reports/ebook/product-gjee4yw.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/had301-hadith-iv-takhrij-and-variant-reports/paperback/product-84ggd64.html'],
+    ],
+  },
+  HIS301: {
+    title: 'HIS301 Intellectual History: Schools, Libraries and Transmission',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/his301-intellectual-history-schools-libraries-and-transmission/ebook/product-je44m8q.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/his301-intellectual-history-schools-libraries-and-transmission/paperback/product-gjee445.html'],
+    ],
+  },
+  QUR301: {
+    title: 'QUR301 Tafsir Seminar I: Selected Classical Texts',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur301-tafsir-seminar-i-selected-classical-texts/ebook/product-7k22d26.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur301-tafsir-seminar-i-selected-classical-texts/paperback/product-6577de2.html'],
+    ],
+  },
+  SCI301: {
+    title: 'SCI301 History of Science and Mathematics in Islamic Civilization',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/sci301-history-of-science-and-mathematics-in-islamic-civilization/ebook/product-q6mm894.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/sci301-history-of-science-and-mathematics-in-islamic-civilization/paperback/product-gjee4md.html'],
+    ],
+  },
+  SOC301: {
+    title: 'SOC301 Muslim Societies, Sociology and Diaspora Studies',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/soc301-muslim-societies-sociology-and-diaspora-studies/ebook/product-v8ee7ve.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/soc301-muslim-societies-sociology-and-diaspora-studies/paperback/product-84ggd2m.html'],
+    ],
+  },
+  USL301: {
+    title: 'USL301 Usul al-Fiqh I: Sources and Interpretive Principles',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/usl301-usul-al-fiqh-i-sources-and-interpretive-principles/ebook/product-nvyynv7.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/usl301-usul-al-fiqh-i-sources-and-interpretive-principles/paperback/product-57mmdrz.html'],
+    ],
+  },
+  USL302: {
+    title: 'USL302 Usul al-Fiqh II: Legal Maxims, Maqasid and Disagreement',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/usl302-usul-al-fiqh-ii-legal-maxims-maqasid-and-disagreement/ebook/product-m299ewd.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/usl302-usul-al-fiqh-ii-legal-maxims-maqasid-and-disagreement/paperback/product-e7ggqp5.html'],
+    ],
+  },
+  ARB401: {
+    title: 'ARB401 Arabic VII: Advanced Primary-Source Reading',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb401-arabic-vii-advanced-primary-source-reading/ebook/product-7k22zqp.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/arb401-arabic-vii-advanced-primary-source-reading/paperback/product-gjeezg6.html'],
+    ],
+  },
+  CMP401: {
+    title: 'CMP401 Comparative Religion and Interfaith Literacy',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed/cmp401-comparative-religion-and-interfaith-literacy/ebook/product-w4nngk7.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed/cmp401-comparative-religion-and-interfaith-literacy/paperback/product-kvqqgw2.html'],
+    ],
+  },
+  ECO401: {
+    title: 'ECO401 Economic Thought, Waqf and Islamic Finance Studies',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/eco401-economic-thought-waqf-and-islamic-finance-studies/ebook/product-m299ezg.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/eco401-economic-thought-waqf-and-islamic-finance-studies/paperback/product-dy22468.html'],
+    ],
+  },
+  EDU401: {
+    title: 'EDU401 Islamic Education, Pedagogy and Communication',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/edu401-islamic-education-pedagogy-and-communication/ebook/product-6577kwr.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/edu401-islamic-education-pedagogy-and-communication/paperback/product-p6zz4j9.html'],
+    ],
+  },
+  ETH401: {
+    title: 'ETH401 Contemporary Ethical Questions and Professional Boundaries',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/eth401-contemporary-ethical-questions-and-professional-boundaries/ebook/product-nvyynr4.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/eth401-contemporary-ethical-questions-and-professional-boundaries/paperback/product-v8ee27r.html'],
+    ],
+  },
+  HAD401: {
+    title: 'HAD401 Advanced Hadith Research Seminar',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/had401-advanced-hadith-research-seminar/ebook/product-w4nng89.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/had401-advanced-hadith-research-seminar/paperback/product-rm77kk7.html'],
+    ],
+  },
+  HER401: {
+    title: 'HER401 Manuscripts, Codicology and Digital Preservation',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/her401-manuscripts-codicology-and-digital-preservation/ebook/product-p6zz4qk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/her401-manuscripts-codicology-and-digital-preservation/paperback/product-w4nng69.html'],
+    ],
+  },
+  QUR401: {
+    title: "QUR401 Advanced Qur'anic Interpretation Seminar",
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur401-advanced-quranic-interpretation-seminar/ebook/product-6577km7.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qur401-advanced-quranic-interpretation-seminar/paperback/product-7k22zpv.html'],
+    ],
+  },
+  RES401: {
+    title: 'RES401 Research Methods I: Historiography and Qualitative Evidence',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/res401-research-methods-i-historiography-and-qualitative-evidence/ebook/product-p6zz42p.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/res401-research-methods-i-historiography-and-qualitative-evidence/paperback/product-6577kg7.html'],
+    ],
+  },
+  RES402: {
+    title: 'RES402 Research Methods II: Quantitative and Computational Humanities',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/res402-research-methods-ii-quantitative-and-computational-humanities/ebook/product-45zzenr.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/res402-research-methods-ii-quantitative-and-computational-humanities/paperback/product-6577847.html'],
+    ],
+  },
+  THE401: {
+    title: 'THE401 Philosophy, Kalam and Epistemology',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/the401-philosophy-kalam-and-epistemology/ebook/product-65778rw.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/the401-philosophy-kalam-and-epistemology/paperback/product-95rrvz9.html'],
+    ],
+  },
+  ASP410: {
+    title: 'ASP410 Advanced Grammar',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/asp410-advanced-grammar/ebook/product-v8eeny8.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/asp410-advanced-grammar/paperback/product-gjee52r.html'],
+    ],
+  },
+  CSP410: {
+    title: 'CSP410 Regional Historiography',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/csp410-regional-historiography/ebook/product-7k225j5.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/csp410-regional-historiography/paperback/product-p6zzm55.html'],
+    ],
+  },
+  DSP410: {
+    title: 'DSP410 Instructional Design',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/dsp410-instructional-design/ebook/product-p6zzm4e.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/dsp410-instructional-design/paperback/product-e7gg26z.html'],
+    ],
+  },
+  ESP410: {
+    title: 'ESP410 Sociology of Muslim Societies',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/esp410-sociology-of-muslim-societies/ebook/product-m299vry.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/esp410-sociology-of-muslim-societies/paperback/product-p6zzmme.html'],
+    ],
+  },
+  FSP410: {
+    title: 'FSP410 School-Specific Classical Reading',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/fsp410-school-specific-classical-reading/ebook/product-nvyy58m.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/fsp410-school-specific-classical-reading/paperback/product-57mmnme.html'],
+    ],
+  },
+  HSP410: {
+    title: 'HSP410 Collection Methods: How the Hadith Compilers Worked',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/hsp410-collection-methods-how-the-hadith-compilers-worked/ebook/product-kvqq4pn.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/hsp410-collection-methods-how-the-hadith-compilers-worked/paperback/product-gjee572.html'],
+    ],
+  },
+  MSP410: {
+    title: 'MSP410 Palaeography: Reading Arabic-Script Hands',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/msp410-palaeography-reading-arabic-script-hands/ebook/product-v8eenv2.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/msp410-palaeography-reading-arabic-script-hands/paperback/product-je448pp.html'],
+    ],
+  },
+  QSP410: {
+    title: "QSP410 Exegetical Schools: The History and Currents of Qur'an Commentary",
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/qsp410-exegetical-schools-the-history-and-currents-of-quran-commentary/ebook/product-2myygkk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/qsp410-exegetical-schools-the-history-and-currents-of-quran-commentary/paperback/product-m299vj4.html'],
+    ],
+  },
+  SSP410: {
+    title: 'SSP410 Historical Mathematics: Reckoning, Algebra, Geometry and Trigonometry from the Sources',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/ssp410-historical-mathematics-reckoning-algebra-geometry-and-trigonometry-from-the-sources/ebook/product-6577e5d.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/ssp410-historical-mathematics-reckoning-algebra-geometry-and-trigonometry-from-the-sources/paperback/product-kvqq2nr.html'],
+    ],
+  },
+  TSP410: {
+    title: 'TSP410 Classical Creed Texts',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/tsp410-classical-creed-texts/ebook/product-dy22qm4.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/tsp410-classical-creed-texts/paperback/product-45zzgnq.html'],
+    ],
+  },
+  CAP501: {
+    title: 'CAP501 Capstone I: Question, Proposal and Pilot',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/cap501-capstone-i-question-proposal-and-pilot/ebook/product-dy22qg6.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/cap501-capstone-i-question-proposal-and-pilot/paperback/product-kvqq2m7.html'],
+    ],
+  },
+  CAP502: {
+    title: 'CAP502 Capstone II: Research, Writing and Defence',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/cap502-capstone-ii-research-writing-and-defence/ebook/product-v8ee5qk.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/cap502-capstone-ii-research-writing-and-defence/paperback/product-rm77q6y.html'],
+    ],
+  },
+  HER501: {
+    title: 'HER501 Public Heritage, Museum Scholarship and Open Education',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/her501-public-heritage-museum-scholarship-and-open-education/ebook/product-zmqqjey.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/her501-public-heritage-museum-scholarship-and-open-education/paperback/product-je4476n.html'],
+    ],
+  },
+  HIS501: {
+    title: 'HIS501 Global Islamic Civilization: Comparative Synthesis',
+    author: 'Ahmed Abdel Aal',
+    lulu: [
+      ['ebook', 'https://www.lulu.com/shop/ahmed-abdel-aal/his501-global-islamic-civilization-comparative-synthesis/ebook/product-yv446qm.html'],
+      ['paperback', 'https://www.lulu.com/shop/ahmed-abdel-aal/his501-global-islamic-civilization-comparative-synthesis/paperback/product-gjeekz4.html'],
+    ],
+  },
 };
 
 // Interface translations generated by Codex; not human reviewed. Bibliographic titles stay as published.
