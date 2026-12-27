@@ -13,6 +13,9 @@ substantially revised.
 
 - Three books are reviewed in parallel, one each by Gemini, Claude Duet and
   ChatGPT; while fixes are applied, the next three reviews start.
+- The ledger is raised as a PR and merged after every three completed books
+  (Ahmad, 27 Dec 2026); a still-pending review in the batch is noted as
+  pending rather than holding the merge.
 - Only **high** and **critical** findings are fixed. Medium and low findings
   are recorded as ignored and are not acted on.
 - Reviewer claims are verified against the book before any fix; extraction
@@ -33,7 +36,7 @@ substantially revised.
 | --- | --- | --- | --- | --- |
 | ASP512 Translation Seminar (Lulu paperback + ebook) | Gemini | 27 Dec 2026 | Complete | No confirmed high or critical findings. Full coverage achieved in chunks (see below). Medium/low findings ignored per rules. No fix, no reupload. |
 | CSP512 Comparative Global History (Lulu paperback + ebook) | Claude Duet | 27 Dec 2026 | Pending | Review requested; outcome to be recorded here. |
-| DSP511 Assessment Research (Lulu paperback + ebook) | ChatGPT | 27 Dec 2026 | Pending | Review requested; outcome to be recorded here. |
+| DSP511 Assessment Research (Lulu paperback + ebook) | ChatGPT | 27 Dec 2026 | Complete | 28 high findings reported. Claims to be verified against the book; verified high/critical fixes (and original-course fixes where the defect originates there) then Lulu reupload replacing the older edition. Medium/low ignored. |
 
 ## Review notes
 
@@ -55,3 +58,14 @@ substantially revised.
   answer-key mismatch at Lesson 10.2 q1 needing the full exercise page.
 - Outcome: **no confirmed high/critical findings; no fix; no reupload.**
   This book does not need re-review unless substantially revised.
+
+### DSP511 Assessment Research — ChatGPT, 27 Dec 2026
+
+- ChatGPT reported **28 high findings**.
+- Next step per rules: verify each claim against the book (extraction
+  artefacts / unconfirmed claims are not defects), fix verified
+  high/critical items only — including the original university course where
+  a defect originates there — then rebuild and reupload to Lulu replacing
+  the older edition. Medium/low findings are ignored.
+- Fix/reupload status to be recorded here when done. This book does not
+  need re-review unless substantially revised beyond those fixes.
