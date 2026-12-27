@@ -154,6 +154,7 @@ const EXPLORE = exploreGroups(lang);
           <details class="dd" data-dd>
             <summary>{T.nav.explore_menu}</summary>
             <ul class="dd-menu" role="list">
+              {liveSisters().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.sisters}</span></li>{liveSisters().map((s) => <li><a href={sisterUrl(s.slug)} hreflang="en"><span class="t">{T.sisters_front[s.slug].title}</span></a></li>)}</>}
               {EXPLORE.map((g) => (
                 <>
                   <li class="dd-group" role="presentation"><span class="ui">{T.explore.groups[g.id]}</span></li>
@@ -184,8 +185,7 @@ const EXPLORE = exploreGroups(lang);
           <details class="dd" data-dd>
             <summary>{T.nav.more}</summary>
             <ul class="dd-menu" role="list">
-              {liveFaiths().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.faiths}</span></li>{liveFaiths().map((f) => <li><a href={faithUrl(f.slug)} hreflang="en"><span class="t">{T.faiths_front.names[f.slug]}</span></a></li>)}{liveSisters().length === 0 && <li class="dd-group" role="presentation"><span class="ui">{T.explore.groups.more}</span></li>}</>}
-              {liveSisters().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.sisters}</span></li>{liveSisters().map((s) => <li><a href={sisterUrl(s.slug)} hreflang="en"><span class="t">{T.sisters_front[s.slug].title}</span></a></li>)}<li class="dd-group" role="presentation"><span class="ui">{T.explore.groups.more}</span></li></>}
+              {liveFaiths().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.faiths}</span></li>{liveFaiths().map((f) => <li><a href={faithUrl(f.slug)} hreflang="en"><span class="t">{T.faiths_front.names[f.slug]}</span></a></li>)}<li class="dd-group" role="presentation"><span class="ui">{T.explore.groups.more}</span></li></>}
               {[["screen", "screen"], ["exhibits", "exhibits"], ["questions", "questions"], ["themes", "themes"], ["references", "references"], ["coverage", "coverage"], ["foundation", "foundation"]].map(([seg, key]) => <li><a href={`/${lang}/${seg}/`}><span class="t">{T.nav[key]}</span></a></li>)}
               <li><a href={`/${lang}/support/`}><span class="t">{T.support.title}</span></a></li>
             </ul>

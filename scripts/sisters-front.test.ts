@@ -1,5 +1,5 @@
 // The museum's doors to the country museums (founder's instruction, 27 December 2026): a banner for each on the landing page,
-// right below the museum of Egypt's, and a link to each in the "More" menu of the header and in the footer of every page. Each is a
+// right below the museum of Egypt's, and a link to each in the "Explore" menu of the header and in the footer of every page. Each is a
 // site of its own with a switch of its own in site/src/lib/sisters.ts. The museums are read from that file, so a new one needs
 // its line there and its texts, and no change here.
 //
@@ -55,6 +55,7 @@ describe("the banners of the country museums, rendered", () => {
       expect(html.match(/<section\b/g)?.length ?? 0).toBe(on.length);
       expect(html.match(/<style\b/g)?.length ?? 0).toBe(on.length > 0 ? 1 : 0);
       expect(html).not.toMatch(/undefined|<img|<picture|<script|<image\b|<text\b|<tspan\b|url\(/);
+      expect(html, "a broken path").not.toMatch(/ d="[^"]*(?:--|NaN)/);
     }
   });
 });
@@ -68,10 +69,10 @@ describe("the country museums, in the source", () => {
     expect(read("tools/deploy/shell-paths.list")).toContain("site/src/lib/sisters.ts");
   });
 
-  it("stands right after Egypt's banner and Egypt's footer link, and in a group of its own, first in the header menu More", () => {
+  it("stands right after Egypt's banner and Egypt's footer link, and in a group of its own, first in the header menu Explore", () => {
     expect(landing.split("{EGYPT_IS_LIVE && <EgyptFront lang={lang} />}<SistersFront lang={lang} />")).toHaveLength(2);
     expect(footer.split('{T.nav.egypt}</a>}{liveSisters().map((s) => <a href={sisterUrl(s.slug)} hreflang="en">{T.sisters_front[s.slug].title}</a>)}')).toHaveLength(2);
-    expect(layout.split('{liveSisters().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.sisters}</span></li>{liveSisters().map((s) => <li><a href={sisterUrl(s.slug)} hreflang="en"><span class="t">{T.sisters_front[s.slug].title}</span></a></li>)}<li class="dd-group" role="presentation"><span class="ui">{T.explore.groups.more}</span></li></>}')).toHaveLength(2);
+    expect(layout.split('{liveSisters().length > 0 && <><li class="dd-group" role="presentation"><span class="ui">{T.nav.sisters}</span></li>{liveSisters().map((s) => <li><a href={sisterUrl(s.slug)} hreflang="en"><span class="t">{T.sisters_front[s.slug].title}</span></a></li>)}</>}')).toHaveLength(2);
   });
 
   it("fetches nothing, answers the keyboard as the pointer, keeps still when asked, and stays out of the shared styles", () => {

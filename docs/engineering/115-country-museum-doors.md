@@ -10,11 +10,12 @@ navigation menus", with the switches on. The museum of Egypt came first and keep
 
 - **A banner for each museum** on the landing page, right below Egypt's, in the order of the list. Each is one plain link
   that needs no script. It carries the same words as Egypt's banner: free, in English only, made by AI models.
-- **A group in the header's "More" menu**, "Country museums", with a link to each. It stands first in the menu. The links are
-  not in the open row for want of room: measured on 27 December 2026 at 1280 pixels, even one more menu of its own made
-  the French and the Indonesian header one row taller (158 pixels in place of 112), and the browser check of the home page
-  (`tools/site-audit/browser-regressions.mjs`) needs the first screen to fit 1280 by 720. In the compact header (up to 1100
-  pixels) "More" stands behind the menu button.
+- **A group in the header's "Explore" menu**, "Country museums", with a link to each. It stands first in the menu. The
+  links are not in the open row for want of room: measured on 27 December 2026 at 1280 pixels, even one more menu of its
+  own made the French and the Indonesian header one row taller (158 pixels in place of 112), and the browser check of the
+  home page (`tools/site-audit/browser-regressions.mjs`) needs the first screen to fit 1280 by 720. They are not in the
+  "More" menu either: it stands at the end of the row, and at 1280 pixels it opens past the edge of the window in every
+  language but Arabic. In the compact header (up to 1100 pixels) "Explore" stands behind the menu button.
 - **A link to each in the footer**, right after Egypt's.
 
 ## Where it is
