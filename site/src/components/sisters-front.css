@@ -10,6 +10,7 @@
 .sis-yemen { --sis-a: #4c3546; --sis-b: #1b1119; --sis-c: #f0dfbf; }
 .sis-sudan { --sis-a: #1c4864; --sis-b: #091a26; --sis-c: #f2cf7c; }
 .sis-algeria { --sis-a: #3b3272; --sis-b: #141030; --sis-c: #f4c791; }
+.sis-morocco { --sis-a: #385564; --sis-b: #14263d; --sis-c: #f4d38c; }
 .sis { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
 .sis-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, var(--sis-a, #1d4a52), var(--sis-b, #0b2126) 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
 .sis-scene { position: absolute; inset-block: 0; inset-inline-end: 0; z-index: -2; display: block; color: var(--sis-c, #e3bd68); width: 48%; height: 100%; mask-image: linear-gradient(90deg, transparent, #000 9%); }
@@ -35,6 +36,7 @@ html:is([lang="ar"], [lang="ur"]) .sis-lede { font-family: var(--ar-body); line-
   .sis { width: auto; margin: 1.4rem 0 0; }
   .sis-box { min-height: 0; border-radius: 14px; }
   .sis-scene { inset: auto 0 0; width: 100%; height: 170px; }
+  .sis-morocco .sis-scene { mask-image: none; }
   .sis-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 186px; }
 }
 @media (prefers-reduced-motion: reduce) {
