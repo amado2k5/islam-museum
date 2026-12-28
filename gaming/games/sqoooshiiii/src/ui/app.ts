@@ -5,8 +5,15 @@ import { sqoooshiiii } from "../game.js";
 
 type Words = Omit<typeof en, "_meta">;
 
+/** Every item, by the game's own name for it, and its key in the string tables. */
+const ITEMS = [
+  ["Pomegranate", "pomegranate"], ["Apple", "apple"], ["Orange", "orange"], ["Pear", "pear"], ["Watermelon", "watermelon"],
+  ["Honeycomb", "honeycomb"], ["Egg", "egg"], ["Jelly", "jelly"], ["Chocolate", "chocolate"], ["Geode", "geode"],
+  ["Bubble wrap", "bubble_wrap"], ["Butter", "butter"], ["Candy", "candy"], ["Soap", "soap"], ["Balloons", "balloons"],
+] as const;
+
 // The pictures are media (gaming/art/manifest.json "sqoooshiiii/pictures"), served beside the release like the other
-// games' models. Without them the game draws every fruit in code.
+// games' models. Without them the game draws every item in code.
 const ENV = (import.meta as unknown as { env?: Record<string, string | undefined> }).env;
 const BASE = ENV?.VITE_MODELS_BASE ?? "/media/models/";
 const MEDIA = BASE === "off" || BASE === "" ? null : `${BASE.endsWith("/") ? BASE : `${BASE}/`}sqoooshiiii/`;
@@ -17,7 +24,7 @@ async function main(): Promise<void> {
   document.documentElement.lang = lang;
   document.getElementById("hint")!.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
   document.getElementById("c")!.setAttribute("aria-label", t.canvas);
-  document.getElementById("nav")!.setAttribute("aria-label", t.fruits);
+  document.getElementById("nav")!.setAttribute("aria-label", t.choose);
   document.getElementById("full")!.setAttribute("aria-label", t.full);
   if (MEDIA) {
     document.fonts?.add(new FontFace("Shrikhand", `url(${MEDIA}shrikhand-latin.woff2) format("woff2")`, { display: "swap" }));
@@ -29,13 +36,7 @@ async function main(): Promise<void> {
   }
   sqoooshiiii({
     media: MEDIA,
-    fruits: {
-      Pomegranate: { name: t.pomegranate, hint: [t.pomegranate_open, t.pomegranate_press] },
-      Apple: { name: t.apple, hint: [t.apple_open, t.apple_press] },
-      Orange: { name: t.orange, hint: [t.orange_open, t.orange_press] },
-      Pear: { name: t.pear, hint: [t.pear_open, t.pear_press] },
-      Watermelon: { name: t.watermelon, hint: [t.watermelon_open, t.watermelon_press] },
-    },
+    fruits: Object.fromEntries(ITEMS.map(([name, key]) => [name, { name: t[key], hint: [t[`${key}_open`], t[`${key}_press`]] }])),
     ui: { on: t.sound_on, off: t.sound_off, all: t.both_on, buzz: t.vibration_only, none: t.both_off },
   });
 }
