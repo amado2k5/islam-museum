@@ -41,6 +41,9 @@ export function makeRoot({ menus = false, extras = false } = {}) {
   editYaml(root, "content/catalog.yaml", (c) => { c.courses = ["is-g06"]; });
   const course = YAML.parse(readFileSync(join(SCHOOL, COURSE, "course.yaml"), "utf8"));
   course.units = ["is-g06.u1"];
+  // The temporary school starts with no recording, whatever the real course links today
+  // (since 28 December 2026 every course links its published School Podcast episode).
+  delete course.podcast_video;
   // The temporary school starts as a draft, whatever the real records say today (since 16 December
   // 2026 they say `released`, with their review log). Each test then takes the route it is about:
   // `aiRelease` or `approveEverything`. The real course's own release is tested in release.stest.mjs.
