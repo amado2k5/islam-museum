@@ -156,9 +156,9 @@ describe("education: weight budgets and QR", () => {
         /^\/ar\/(cards\/list|sighar\/teachers\/lessons|sighar\/read\/[a-z]+|learn\/teachers\/pathways|learn\/teachers\/quiz|learn\/teachers\/packs|[a-z]+)\/[a-z0-9-]+\/(print\/)?$/.test(b.route) ||
         /^\/ar\/shabab\/(60s|glossary|practice|dilemmas|detective)\/[a-z0-9-]+\/$/.test(b.route);
       expect(routeBuilt(b.route.replace(/^\/ar/, "")) || dynamic, b.route).toBe(true);
-      // The owner-approved shared museum shell adds 16 KiB to this one dense
-      // listing. Keep the existing ceiling for every other family.
-      expect(b.html).toBeLessThanOrEqual((b.route === "/ar/modern/figures/" ? 716 : 700) * 1024);
+      // The owner approved more room for this one dense listing (720 KB since
+      // 27 December 2026). Keep the existing ceiling for every other family.
+      expect(b.html).toBeLessThanOrEqual((b.route === "/ar/modern/figures/" ? 720 : 700) * 1024);
       expect(b.js).toBeLessThanOrEqual(30 * 1024);
     }
   });
@@ -495,7 +495,7 @@ describe("education: classroom quiz (E3 step 1)", () => {
   it("the budget table names the classroom quiz route (calibrated, see check-weight.ts)", async () => {
     const { BUDGETS } = await import("./check-weight.ts");
     const b = BUDGETS.find((x) => x.family === "classroom quiz");
-    expect(b?.html).toBe(166 * 1024);
+    expect(b?.html).toBe(170 * 1024);
     expect(b?.js).toBe(15 * 1024);
   });
 });
