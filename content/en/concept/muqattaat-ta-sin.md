@@ -22,3 +22,7 @@ This page is about one of the disjoined-letter openings. The museum does not typ
 - **Rashid Rida's modern reading**: Rashid Rida preferred the view that the openings alert the listener to what follows and observed that most of these surahs are connected with proving the message and the Book. {cite:tafsir-manar-v08 p.261} {cite:tafsir-manar-v08 p.262}
 - **Modern academic theories**: Western researchers have proposed textual-historical explanations, including scribal marks or old abbreviations; James Bellamy proposed that some letters are corrupted abbreviations of the basmalah. These are contested research hypotheses, not transmitted tafsir. {cite:bellamy-mysterious-letters-jaos-1973} {cite:massey-mysterious-letters-eq}
 - **Modern numerical claims**: in the twentieth century the letters became central to Rashad Khalifa's number-19 claims, and later to numerical-miracle writing by authors such as Abd al-Daim Kaheel. Such claims are presented as their authors' positions; every count requires a defined corpus and method, and the museum does not adopt them. {cite:facebook-engkaheel-reels}
+
+## Reports specific to this opening
+
+Few unique early reports survive for ta-sin; most explanations treat it within the shared possibilities of names, oaths, attention, challenge or restraint. It also appears in the Shadhili liturgical sequence. {cite:nguyen-exegesis-muqattaat pp.13-14}

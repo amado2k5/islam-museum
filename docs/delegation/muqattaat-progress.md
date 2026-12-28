@@ -29,3 +29,4 @@ inference remains Kaheel's claim, not a museum verdict. Validation passes with 0
 new `muqattaat` tests pass. Remaining translation debt: Urdu, French, Spanish, Turkish and Indonesian prose;
 remaining editorial debt: richer combination-specific prose for alif-lam-mim, alif-lam-mim-sad, ha-mim,
 ain-sin-qaf, ta-sin and ya-sin, plus finer page anchors for individual reports.
+Reconstruction note, 10 December 2026: the uncommitted follow-up worktree in /tmp was lost when temporary storage disappeared after the hotfix. The follow-up was reconstructed from main on devin/muqattaat-catalog-2: 69 attributed entries, combination-specific prose for the six openings that lacked it, fixed frame ordering, and the same honest limits (translation debt in Urdu, French, Spanish, Turkish and Indonesian; finer page anchors remain). PR #10097 repaired the Nguyen YAML regression and is merged; its remaining build failure was an unrelated 0.2 KB weight-budget overflow on /ar/modern/.

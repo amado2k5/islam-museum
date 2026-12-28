@@ -14,7 +14,7 @@ describe("muqattaat interpretation catalogue", () => {
     const combos = new Set(MUQATTAAT_COMBINATIONS.map((c) => c.slug));
     const frames = new Set(["early", "classical", "sufi", "modern-muslim", "academic", "numerical"]);
     expect(new Set(ids).size).toBe(ids.length);
-    expect(ids.length).toBeGreaterThanOrEqual(56);
+    expect(ids.length).toBeGreaterThanOrEqual(69);
     for (const entry of MUQATTAAT_INTERPRETATIONS) {
       expect(frames.has(entry.frame)).toBe(true);
       expect(entry.who.ar.length).toBeGreaterThan(0);
@@ -30,7 +30,8 @@ describe("muqattaat interpretation catalogue", () => {
   it("puts combination-specific reports before the general chronological catalogue", () => {
     const qaf = muqattaatInterpretationsFor("qaf");
     const khy = muqattaatInterpretationsFor("kaf-ha-ya-ain-sad");
-    expect(qaf[0].id).toBe("kaheel-qaf");
+    expect(qaf[0].id).toBe("qaf-emerald-mountain");
+    expect(qaf.some((i) => i.id === "kaheel-qaf")).toBe(true);
     expect(khy.some((i) => i.id === "dahhak-kaf-ha-ya")).toBe(true);
     expect(khy.some((i) => i.id === "kaheel-kaf-ha-ya")).toBe(true);
     for (const entries of [qaf, khy]) {
