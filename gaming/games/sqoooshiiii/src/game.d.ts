@@ -2,7 +2,7 @@ export interface FruitWords { name: string; hint: [string, string] }
 export interface Options {
   /** Folder of the pictures, ending in "/"; null draws every part in code. */
   media?: string | null;
-  /** The words for each fruit, by the game's own name for it. */
+  /** The words for each item, by the game's own name for it. */
   fruits?: Record<string, FruitWords>;
   /** The sound button's labels. */
   ui?: { on: string; off: string; all: string; buzz: string; none: string };
