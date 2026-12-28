@@ -10,8 +10,11 @@
 .sis-yemen { --sis-a: #4c3546; --sis-b: #1b1119; --sis-c: #f0dfbf; }
 .sis-sudan { --sis-a: #1c4864; --sis-b: #091a26; --sis-c: #f2cf7c; }
 .sis-algeria { --sis-a: #3b3272; --sis-b: #141030; --sis-c: #f4c791; }
+.sis-morocco { --sis-a: #385564; --sis-b: #14263d; --sis-c: #f4d38c; }
 .sis { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
 .sis-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(240px, 21vw, 320px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, var(--sis-a, #1d4a52), var(--sis-b, #0b2126) 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+/* Keep the offscreen illustrations out of the first paint. Reserve room for the text and art until each banner comes into view. */
+.sis-box { content-visibility: auto; contain-intrinsic-block-size: auto clamp(240px, 21vw, 320px); }
 .sis-scene { position: absolute; inset-block: 0; inset-inline-end: 0; z-index: -2; display: block; color: var(--sis-c, #e3bd68); width: 48%; height: 100%; mask-image: linear-gradient(90deg, transparent, #000 9%); }
 [dir="rtl"] .sis-scene { transform: scaleX(-1); }
 .sis-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 52%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
@@ -19,6 +22,7 @@
 html:is([lang="ar"], [lang="ur"]) .sis-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
 .sis-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
 html:is([lang="ar"], [lang="ur"]) .sis-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+html[lang="ur"] .sis-morocco .sis-title { margin-block-start: .85em; }
 .sis-lede { max-width: 32rem; color: #e9dfcd; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
 html:is([lang="ar"], [lang="ur"]) .sis-lede { font-family: var(--ar-body); line-height: 1.7; }
 .sis-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid var(--sis-c, #e3bd68); border-radius: 999px; background: var(--sis-c, #e3bd68); color: #10222b; font-size: 1.08rem; font-weight: 600; }
@@ -30,11 +34,13 @@ html:is([lang="ar"], [lang="ur"]) .sis-lede { font-family: var(--ar-body); line-
 .sis-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
 .sis-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
 @media (max-width: 720px) {
+  .sis-box { contain-intrinsic-block-size: auto 440px; }
   /* On a phone the words stand above and the picture below them, at one height, so a longer translation makes the box
      taller and never runs into the picture. */
   .sis { width: auto; margin: 1.4rem 0 0; }
   .sis-box { min-height: 0; border-radius: 14px; }
   .sis-scene { inset: auto 0 0; width: 100%; height: 170px; }
+  .sis-morocco .sis-scene { mask-image: none; }
   .sis-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 186px; }
 }
 @media (prefers-reduced-motion: reduce) {

@@ -547,6 +547,12 @@ try {
 
   const languages = ['ar', 'en', 'ur', 'fr', 'es', 'tr', 'id'];
   const egyptIsLive = /^export const EGYPT_IS_LIVE = true;$/m.test(await fs.readFile(new URL('../../site/src/lib/egypt.ts', import.meta.url), 'utf8'));
+  const compareIsLive = /^export const COMPARE_IS_LIVE = true;$/m.test(await fs.readFile(new URL('../../site/src/lib/compare.ts', import.meta.url), 'utf8'));
+  const sisters = await fs.readFile(new URL('../../site/src/lib/sisters.ts', import.meta.url), 'utf8');
+  const countries = [...sisters.matchAll(/\{ slug: "([a-z-]+)", live: (true|false) \}/g)];
+  const countryUrl = ([, slug]) => `https://${slug}.islam.museum/`;
+  const allCountries = countries.map(countryUrl);
+  const countryLinks = countries.filter(([, , live]) => live === 'true').map(countryUrl);
   for (const lang of languages) for (const theme of ['light', 'dark', 'white']) {
     await test(`home-${lang}-${theme}`, {}, async ({ page, check, shot }) => {
       await goto(page, `/${lang}/`); await appearance(page, theme); await settleScroll(page);
@@ -560,8 +566,21 @@ try {
       check('viewpoint_arcade_and_title_are_unique_in_entrance', home.viewpointCount === 1 && home.viewpointTitleCount === 1 && home.viewpointInEntrance && home.keys === viewpointKeys.join(','), { viewpointCount: home.viewpointCount, viewpointTitleCount: home.viewpointTitleCount, keys: home.keys });
       check('all_nine_wings_and_104_explorers_remain_below_entrance', home.wings.length === 9 && new Set(home.wings.map(e => e.href)).size === 9 && home.explorers.length === 104 && home.wings.concat(home.explorers).every(e => e.href?.startsWith(`/${lang}/`) && e.text), { wings: home.wings, explorers: home.explorers });
       check('correct_page_direction', await page.locator('html').getAttribute('dir') === (['ar','ur'].includes(lang) ? 'rtl' : 'ltr'));
-      // The Egypt link is expected only while its switch is on (site/src/lib/egypt.ts).
-      check('programmes_keep_order_and_independent_school_origin', await page.locator('.nav-tools .programme-link').evaluateAll((es, hrefs) => es.length === hrefs.length && es.every((e, i) => e.getAttribute('href') === hrefs[i] && (i === 0 || es[i - 1].nextElementSibling === e)), [`https://university.islam.museum/${lang}/`, 'https://school.islam.museum/', `https://theory.islam.museum/${lang}/`, ...(egyptIsLive ? ['https://egypt.islam.museum/'] : [])]));
+      const programmes = [
+        `https://university.islam.museum/${lang}/`,
+        'https://school.islam.museum/',
+        `https://theory.islam.museum/${lang}/`,
+        ...(egyptIsLive ? ['https://egypt.islam.museum/'] : []),
+        ...(compareIsLive ? ['https://compare.islam.museum/'] : []),
+      ];
+      check('programmes_keep_order_and_independent_school_origin', await page.locator('.nav-tools .programme-link').evaluateAll((es, hrefs) => es.length === hrefs.length && es.every((e, i) => e.getAttribute('href') === hrefs[i] && (i === 0 || es[i - 1].nextElementSibling === e)), programmes));
+      check('country_museums_follow_the_live_order_in_all_three_places', await page.evaluate(({ urls, all }) => {
+        const ordered = (selector) => {
+          const links = [...document.querySelectorAll(selector)].filter((a) => all.includes(a.href));
+          return links.length === urls.length && links.every((a, i) => a.href === urls[i]);
+        };
+        return ordered('.sis-box') && ordered('#site-nav a') && ordered('#museum-footer a');
+      }, { urls: countryLinks, all: allCountries }));
       const followed = await programmeLinksFollowed(page);
       check('links_to_school_and_university_carry_this_appearance_only_while_followed', followed.length >= 2 && followed.every(l => l.during === `${l.plain}#theme=${theme}` && l.after === l.plain), followed);
       check('no_horizontal_overflow', home.entrance.scrollWidth <= home.entrance.width + 1, home.entrance);
