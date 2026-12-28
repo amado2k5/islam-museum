@@ -1,0 +1,2 @@
+### Changed
+- Book review ledger at `university/book-reviews/README.md` updated with completed 27 Dec 2026 reviews for CSP512, DSP511, ESP510, ESP511, ESP512, FSP510, FSP511, FSP512, HSP510, HSP511, HSP512, MSP510, MSP511, MSP512, QSP510, QSP511, QSP512, SSP510, SSP511, SSP512, TSP510, TSP511 and TSP512, including reviewer, verified high/critical outcome, course/book fixes and Lulu replacement state. ESP510/FSP510 Lulu project mistake recorded as frozen awaiting Ahmad's decision.
