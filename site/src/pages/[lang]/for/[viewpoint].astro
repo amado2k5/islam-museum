@@ -82,7 +82,7 @@ const dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
         <h2 id="sig-t">{V.block_title}</h2>
         <p class="v-sub ui">{V.block_sub}</p>
         {kind === "timeline" && (
-          <ul class="v-tl">{V.items.map((it: any) => <li><b class="ui">{it.t}</b>{it.x}</li>)}</ul>
+          <ul class="v-tl">{V.items.map((it: any) => <li><b class="ui">{it.t}</b>{" — "}{it.x}</li>)}</ul>
         )}
         {kind === "cards" && (
           <div class="v-grid">{V.items.map((it: any, i: number) => (

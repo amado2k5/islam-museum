@@ -1,0 +1,45 @@
+---
+// Muqatta‘at Explorer home (docs/plan/99-muqattaat-browser.md): a static catalogue of the fourteen
+// disjoined-opening combinations over the one graph. Complete HTML without JavaScript.
+import BaseLayout from "../../../layouts/BaseLayout.astro";
+import { ui, LANGS, type Lang } from "../../../lib/i18n";
+import { labelOf, summaryOf } from "../../../lib/graph";
+import { num } from "../../../lib/nav";
+import { muqattaat } from "../../../lib/muqattaat";
+export function getStaticPaths() { return LANGS.map((lang) => ({ params: { lang }, props: { lang } })); }
+const { lang } = Astro.props as { lang: Lang };
+const T = ui(lang); const M = (T as any).muqattaat;
+const surahCount = new Set(muqattaat.flatMap((c) => c.surahs)).size;
+---
+<BaseLayout lang={lang} title={M.title} description={M.lede} path={`/${lang}/muqattaat/`}>
+  <div class="wrap" style="padding-block:2rem">
+    <header style="max-width:var(--measure)">
+      <p class="ui muted" style="margin:0 0 .3rem">{M.badge}</p>
+      <h1 style="margin:.1rem 0 .4rem">{M.title}</h1>
+      <p style="font-size:1.12rem">{M.lede}</p>
+      <p class="panel ui" style="border:1px solid var(--gold)">{M.status.replace('{c}', num(muqattaat.length, lang)).replace('{s}', num(surahCount, lang))}</p>
+    </header>
+    <section aria-labelledby="muq-grid" style="margin-top:1.5rem" data-pagefind-body>
+      <h2 id="muq-grid">{M.combinations_title}</h2>
+      <ol role="list" style="list-style:none;padding:0;margin:0;display:grid;grid-template-columns:repeat(auto-fill,minmax(min(100%,250px),1fr));gap:14px">
+        {muqattaat.map((c) => (
+          <li>
+            <a class="card" href={`/${lang}/muqattaat/${c.slug}/`} style="display:block;height:100%;text-decoration:none">
+              <h3 lang="ar" dir="rtl" style="font-size:2.2rem;margin:.1rem 0 .2rem">{c.letters}</h3>
+              <p class="ui" style="margin:0;font-weight:650">{labelOf(c.node as any, lang)}</p>
+              <p class="muted" style="font-size:.9rem">{c.transliteration}</p>
+              <p style="font-size:.92rem">{summaryOf(c.node as any, lang)}</p>
+              <p class="ui muted" style="font-size:.85rem">{M.surah_count.replace('{n}', num(c.surahs.length, lang))}</p>
+            </a>
+          </li>
+        ))}
+      </ol>
+    </section>
+    <section style="max-width:var(--measure);margin-top:2rem" data-pagefind-body>
+      <h2>{M.method_title}</h2>
+      <p>{M.method}</p>
+      <p>{M.neutral}</p>
+      <p class="ui muted">{M.api} <a href="/api/v1/muqattaat.json"><bdi dir="ltr">/api/v1/muqattaat.json</bdi></a></p>
+    </section>
+  </div>
+</BaseLayout>

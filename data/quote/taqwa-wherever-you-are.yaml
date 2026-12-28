@@ -49,18 +49,28 @@ attributions:
 delivery:
   mode: spoken
   occasion:
-    ar: "رواه الترمذي"
-    en: "Narrated by al-Tirmidhi"
+    ar: "لا يذكر الإسناد الأولي مناسبة أو مكانًا محددًا."
+    en: "The primary narration does not record a specific occasion or setting."
+    ur: "بنیادی روایت میں کوئی خاص موقع یا مقام درج نہیں ہے۔"
+    fr: "La narration principale ne précise ni occasion ni lieu."
+    es: "La narración principal no registra una ocasión ni un lugar concretos."
+    tr: "Ana rivayette belirli bir vesile veya yer kaydedilmemiştir."
+    id: "Riwayat utama tidak mencatat kesempatan atau tempat tertentu."
 attestations:
 - source: source/arbaun-nawawi
   locator: "hadith 18"
   form: verbatim
   excerpt: "اتق الله حيثما كنت"
+- source: source/jami-al-tirmidhi
+  locator: "hadith 1987"
+  form: verbatim
+  excerpt: "اتق الله حيثما كنت، وأتبع السيئة الحسنة تمحها، وخالق الناس بخلق حسن"
 sources:
 - source/arbaun-nawawi
+- source/jami-al-tirmidhi
 provenance:
   layer: own-research
-  source: "source/arbaun-nawawi — Nawawi's Forty hadith 18"
+  source: "source/arbaun-nawawi — Nawawi's Forty hadith 18; source/jami-al-tirmidhi — hadith 1987"
   generated_by: "Devin (SWE-2 High)"
   model: "SWE-2 High"
   run: quotes-pilot-person-muhammad-2026-12-07

@@ -109,7 +109,7 @@ test("production and UAT name different Workers, hosts and buckets, and neither 
   // Both environments keep the same binding and variable, so the same code runs in each; no music origin exists.
   for (const name of ["DIVE_BUCKET", "ROBOTS"]) assert.equal(text.split(name).length - 1 >= 2, true, name);
   assert.ok(!text.includes("MUSIC_ORIGIN"));
-  assert.match(text, /^\[vars\]\nROBOTS = "disallow"|^\[vars\]\n(#.*\n)+ROBOTS = "disallow"/m);
+  assert.match(text, /^\[vars\]\nROBOTS = "allow"|^\[vars\]\n(#.*\n)+ROBOTS = "allow"/m);
 });
 
 test("media has its own place under dive/, outside every release", () => {

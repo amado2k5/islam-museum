@@ -12,8 +12,10 @@ import { Store } from "./data/store";
 import { Terrain } from "./data/terrain";
 import { ECOS, LANGS, type Chunk, type Lang, type WorldIndex, type WorldManifest } from "./data/types";
 import { Diver, touches, type Kick, type Solid, type Waters } from "./ui/diver";
+import { InputState } from "./ui/input";
 import { Plaques, type Strings } from "./ui/plaques";
 import { Sound } from "./ui/sound";
+import { TouchControls } from "./ui/touch-controls";
 import { GROUND_PHOTOGRAPHS } from "./view/floor";
 import { Media } from "./view/media";
 import { Life } from "./view/life/life";
@@ -55,6 +57,7 @@ document.documentElement.dir = lang === "ar" || lang === "ur" ? "rtl" : "ltr";
 const boot = document.getElementById("boot")!;
 const bootText = document.getElementById("boot-text")!;
 const canvas = document.getElementById("sea") as HTMLCanvasElement;
+const coarsePointer = globalThis.matchMedia?.("(pointer: coarse)").matches ?? false;
 /** Where the compiled ocean is served from: beside the page while developing, a snapshot folder in a release. */
 /** where the hoard lies, from the middle of the court (metres east, metres south): on the open sand before the portico */
 const HOARD: readonly [number, number] = [2.5, 10.5];
@@ -64,7 +67,7 @@ async function start(): Promise<void> {
   bootText.textContent = "…";
   const world = (await (await fetch(`${DATA}world.json`)).json()) as WorldManifest;
   const terrain = new Terrain(world.seed, world.clusters);
-  const tier = (query.get("q") as Tier | null) ?? "high";
+  const tier = (query.get("q") as Tier | null) ?? (coarsePointer ? "mobile" : "high");
   const quality = QUALITY[tier] ?? QUALITY.high;
   // the photographs and scans, when this host has them (?media=off draws the fallback on purpose)
   const media = await Media.open(quality.tier === "ultra" || quality.tier === "high" ? "2k" : "1k", quality.tier === "mobile" ? 2 : 8, query.get("media") === "off" ? "about:blank/" : undefined);
@@ -113,6 +116,22 @@ async function start(): Promise<void> {
   const store = new Store(DATA, world, index);
   await store.setLang(lang);
   const plaques = court && withHud ? new Plaques(store, hud, live, t, court.plaques()) : undefined;
+  const input = new InputState();
+  let touchControls: TouchControls | undefined;
+  const showTouchControls = (): void => {
+    if (!withHud || touchControls) return;
+    touchControls = new TouchControls(hud, input, t);
+    hud.classList.add("with-touch");
+  };
+  if (coarsePointer) showTouchControls();
+  else {
+    const firstTouch = (e: PointerEvent): void => {
+      if (e.pointerType !== "touch") return;
+      showTouchControls();
+      removeEventListener("pointerdown", firstTouch, true);
+    };
+    addEventListener("pointerdown", firstTouch, { capture: true, passive: true });
+  }
   const sound = new Sound();
   const bar = document.createElement("div");
   bar.className = "hud-bar";
@@ -178,26 +197,38 @@ async function start(): Promise<void> {
   let frozen: number | null = query.has("t") ? Number(query.get("t")) : null;
   let heard = 0;
   let last = performance.now();
-  const keys = new Set<string>();
   addEventListener("keydown", (e: KeyboardEvent) => {
-    keys.add(e.code);
+    input.keyDown(e.code);
     // (only from the sea itself: in the card, Enter is the card's own)
     if (e.target === canvas || e.target === document.body) {
       if (e.code === "Enter" || e.code === "KeyF") plaques?.toggle();
       if (e.code === "KeyM") toggleSound();
     }
   });
-  addEventListener("keyup", (e: KeyboardEvent) => keys.delete(e.code));
-  // (a key held when the window loses the keyboard is never seen to rise)
-  addEventListener("blur", () => keys.clear());
-  let drag: { x: number; y: number } | null = null;
-  canvas.addEventListener("pointerdown", (e) => { drag = { x: e.clientX, y: e.clientY }; canvas.setPointerCapture(e.pointerId); });
-  canvas.addEventListener("pointerup", () => (drag = null));
+  addEventListener("keyup", (e: KeyboardEvent) => input.keyUp(e.code));
+  let drag: { id: number; x: number; y: number } | null = null;
+  // (input held when the window loses the keyboard or the touch is never seen to end)
+  addEventListener("blur", () => {
+    input.reset();
+    drag = null;
+  });
+  canvas.addEventListener("pointerdown", (e) => {
+    if (drag || (e.pointerType === "mouse" && e.button !== 0)) return;
+    e.preventDefault();
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
+    canvas.setPointerCapture(e.pointerId);
+  });
+  const endDrag = (e: PointerEvent): void => {
+    if (drag?.id === e.pointerId) drag = null;
+  };
+  canvas.addEventListener("pointerup", endDrag);
+  canvas.addEventListener("pointercancel", endDrag);
+  canvas.addEventListener("lostpointercapture", endDrag);
   canvas.addEventListener("pointermove", (e) => {
-    if (!drag) return;
+    if (!drag || e.pointerId !== drag.id) return;
     pose.yaw += (e.clientX - drag.x) * 0.004;
     pose.pitch = Math.max(-1.5, Math.min(1.5, pose.pitch - (e.clientY - drag.y) * 0.004));
-    drag = { x: e.clientX, y: e.clientY };
+    drag = { id: e.pointerId, x: e.clientX, y: e.clientY };
   });
   addEventListener("resize", () => stage.resize());
   // The diver is a body in the water (ui/diver.ts): it gathers speed and glides, and the seabed, the rock of the
@@ -219,10 +250,7 @@ async function start(): Promise<void> {
     diver.step(pose, kick, dt, waters);
   };
   const step = (dt: number) => {
-    const f = (keys.has("KeyW") || keys.has("ArrowUp") ? 1 : 0) - (keys.has("KeyS") || keys.has("ArrowDown") ? 1 : 0);
-    const s = (keys.has("KeyD") || keys.has("ArrowRight") ? 1 : 0) - (keys.has("KeyA") || keys.has("ArrowLeft") ? 1 : 0);
-    const u = (keys.has("Space") || keys.has("KeyE") ? 1 : 0) - (keys.has("KeyC") || keys.has("KeyQ") ? 1 : 0);
-    move({ f, s, u, fast: keys.has("ShiftLeft") || keys.has("ShiftRight") }, dt);
+    move(input.kick(), dt);
   };
   const frame = (now: number) => {
     const dt = Math.min(0.1, (now - last) / 1000);

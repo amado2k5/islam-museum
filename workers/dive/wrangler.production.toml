@@ -18,8 +18,8 @@ binding = "DIVE_BUCKET"
 bucket_name = "islam-museum-search"
 
 [vars]
-# DIVE is a prototype, so no page here is offered to a search engine until the founder releases it.
-ROBOTS = "disallow"
+# The founder has opened production to search engines; UAT below still refuses them.
+ROBOTS = "allow"
 
 # ---------------------------------------------------------------------------------------------
 # UAT: the same Worker code and the same release, deployed with the --env uat option as a second, independent

@@ -202,7 +202,7 @@ const ownFile = ownFileRel && existsSync(repoPath("site", "public", ownFileRel))
     </dl>
     {d.reception?.length > 0 && <>
       <h3 style="font-size:.95rem;margin:14px 0 6px">{T.screen.reception}</h3>
-      <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem">
+      <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem;line-height:1.9">
         {d.reception.map((r: any) => <li><b>{T.screen.reception_values[r.kind] ?? r.kind}</b>{r.by ? ` — ${Array.isArray(r.by) ? r.by.join(", ") : r.by}` : ""}{r.where ? ` (${r.where.join(", ").toUpperCase()})` : ""}{r.date ? `, ${formatDate(r.date, lang).text}` : ""}{r.note ? `. ${r.note}` : ""}{r.status ? <span class="chip" style="margin-inline-start:6px">{T.claim[r.status]}</span> : null}</li>)}
       </ul></>}
     <p class="muted" style="margin:12px 0 0;font-size:.9rem">{T.screen.watch}: {(d.watch ?? []).length ? (d.watch as any[]).map((w) => <a href={w.url} rel="noopener" style="margin-inline-end:10px">{w.kind}</a>) : T.screen.no_watch} · {T.screen.not_endorsed}</p>
@@ -213,13 +213,13 @@ const ownFile = ownFileRel && existsSync(repoPath("site", "public", ownFileRel))
 {(d.story_roles?.length > 0 || d.labelled?.length > 0 || faithText.length > 0) && (
   <section class="panel ui" style="margin-bottom:1.2rem" aria-labelledby="story">
     <h2 id="story" style="font-size:1rem;margin:0 0 8px">{T.story.title}</h2>
-    <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem">
-      {(d.story_roles ?? []).map((r: any) => <li><b>{T.roles[r.role] ?? r.role}</b>{r.toward ? <> {T.story.toward} <a href={href(lang, r.toward)}>{lab(r.toward)}</a></> : null}{range(r.start, r.end) ? <span class="muted"> · {range(r.start, r.end)}</span> : null}{r.status ? <span class="chip" style="margin-inline-start:6px">{T.claim[r.status]}</span> : null}{r.perspective ? <span class="muted"> · {traditionLabel(r.perspective, lang)}</span> : null}</li>)}
+    <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem;line-height:1.9">
+      {(d.story_roles ?? []).map((r: any) => <li><b>{T.roles[r.role] ?? r.role}</b>{r.toward ? <> {" "}{T.story.toward}{" "} <a href={href(lang, r.toward)}>{lab(r.toward)}</a></> : null}{range(r.start, r.end) ? <span class="muted"> · {range(r.start, r.end)}</span> : null}{r.status ? <span class="chip" style="margin-inline-start:6px">{T.claim[r.status]}</span> : null}{r.perspective ? <span class="muted"> · {traditionLabel(r.perspective, lang)}</span> : null}</li>)}
     </ul>
     {faithText.length > 0 && <p class="muted" style="margin:8px 0 0;font-size:.88rem">{faithText.map((f) => `${T.faith[f.value] ?? f.value} (${T.basis[f.basis] ?? f.basis})`).join(" · ")}</p>}
     {d.labelled?.length > 0 && <>
       <h3 style="font-size:.95rem;margin:12px 0 6px">{T.story.others}</h3>
-      <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem">{d.labelled.map((l: any) => <li lang={lang}>“{l.label[lang] ?? l.label.en}” <span class="muted">— {typeof l.by === "string" && l.by.includes("/") ? lab(l.by) : (T.by_values?.[l.by] ?? l.by)}</span></li>)}</ul></>}
+      <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem;line-height:1.9">{d.labelled.map((l: any) => <li lang={lang}>“{l.label[lang] ?? l.label.en}” <span class="muted">— {typeof l.by === "string" && l.by.includes("/") ? lab(l.by) : (T.by_values?.[l.by] ?? l.by)}</span></li>)}</ul></>}
     <p class="muted" style="margin:8px 0 0;font-size:.82rem">{T.story.stance_note}</p>
   </section>
 )}
@@ -254,7 +254,7 @@ const ownFile = ownFileRel && existsSync(repoPath("site", "public", ownFileRel))
 {screens.length > 0 && (
   <section class="panel ui" style="margin-bottom:1.2rem" aria-labelledby="onscreen">
     <h2 id="onscreen" style="font-size:1rem;margin:0 0 8px">{T.screen.on_screen}</h2>
-    <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem">
+    <ul style="margin:0;padding-inline-start:1.2rem;font-size:.92rem;line-height:1.9">
       {screens.map(({ node: s, how }) => <li><a href={href(lang, s.id)}>{labelOf(s, lang)}</a> <span class="muted">· {T.screen.format_values[s.data.format] ?? s.data.format}{s.data.released?.edtf ? `, ${s.data.released.edtf.slice(0, 4)}` : ""} · {T.screen[how]}{s.data.approach ? ` · ${T.screen.approach_values?.[s.data.approach] ?? s.data.approach}` : ""}</span></li>)}
     </ul>
   </section>

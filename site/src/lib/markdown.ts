@@ -48,6 +48,20 @@ const markedSafe = new Marked({
       if (title) out += ` title="${escTitle(title)}"`;
       return out + ">";
     },
+    table(token) {
+      let header = "";
+      let body = "";
+      let cell = "";
+      for (const head of token.header) cell += this.tablecell(head);
+      header += this.tablerow({ text: cell });
+      for (const row of token.rows) {
+        cell = "";
+        for (const col of row) cell += this.tablecell(col);
+        body += this.tablerow({ text: cell });
+      }
+      if (body) body = `<tbody>${body}</tbody>`;
+      return `<div class="data-table-wrap"><table class="data-table">\n<thead>\n${header}</thead>\n${body}</table></div>\n`;
+    },
   },
 });
 

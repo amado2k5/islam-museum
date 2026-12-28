@@ -34,7 +34,7 @@ All commands from `gaming/`.
 |---|---|
 | Compile the world from the museum's graph (output git-ignored, `games/dive/data/generated/`) | `npm run dive:compile -- --cache <a cache folder>` |
 | Types | `npx tsc -p tsconfig.json --noEmit` |
-| DIVE's tests (176 on 9 December 2026: data, life, court, reef, crust, diver, room, arrival, light) | `npx vitest run games/dive` |
+| DIVE's tests (184 on 11 December 2026: data, life, court, reef, crust, diver, input, room, arrival, light) | `npx vitest run games/dive` |
 | The whole games suite | `npm test` |
 | The strings in seven languages | `npm run strings` |
 | The release: build, check, serve on the local host, open in Chrome | `npm run dive:build`, `npm run dive:check`, `npm run dive:serve`, `npm run dive:smoke` (`release-and-deploy.md`) |
@@ -80,6 +80,8 @@ What the directive asked of the slice, and where each stands (8 December 2026, t
 
 Built since the first version of this record: the diver moves as a body in water (inertia, glide) and the seabed, the reef's rocks, the court's masonry, the passage's spans and every coral colony from 0.3 m up are solid (`src/ui/diver.ts`, `src/view/reef/thicket.ts`; tried in the running page, `docs/gaming/evidence/dive/swim-check.json`). A rock or a wall stops the diver; a coral colony is swum over (a diver pressing into one is carried up its side), because a reef top that stopped a swimmer at every coral would be a maze. The fallen column and the loose rubble are not yet solid.
 
+On 11 December 2026 the first touch controls were built: on a phone whose primary pointer is coarse, and on another touch screen after its first touch, a stick at the lower left swims forward, back and sideways with analog speed, buttons at the lower right ascend, descend and tow, and a second finger dragging open water turns the view. Such a phone opens at the `mobile` quality tier unless the address says `q=` otherwise. Tried in Chrome's phone emulation against the built release on that day: the mobile tier opened, the stick carried the diver 1.87 m in one hold, the ascend button lifted it 1.3 m, and a drag turned the view 0.36 radians. Nothing has yet been tried on a physical phone or in Safari.
+
 The hoard (`src/view/court/hoard.ts`) holds from the distance the banner shows it at. At arm's length it is a first version: the ewers are plain turned shapes, the stones read as cut glass, the covers' tooling is one simple pattern, the chests are plain planks and bands. Two liberties are taken and stated in the code: gold's reflected light is brought part of the way to white (true reflection of this water turns gold silver-blue), and each stone keeps a little of its own colour at depth (true only of ruby's fluorescence).
 
 Not built at all yet: the four diver characters, click-to-swim, labels, the inspector and evidence panel, search, settings, the full accessibility pass.
@@ -96,9 +98,9 @@ Not built at all yet: the four diver characters, click-to-swim, labels, the insp
 - `src/view/reef/`: `reef.ts` (the assembly), `rocks.ts`, `arch.ts`, `corals.ts`, `forms.ts`, `scatter.ts`, `thicket.ts` (the bodies of the coral colonies, for the diver), `crust.ts` (the rock of the reef's walls and rims as a solid over the ground: shelves that overhang, the corals' footing on a wall, what stops a diver there). The plan of the fore-reef (spurs as lobes, grooves between them) is in `src/data/terrain.ts` (`spurAt`, `grooveAt`); `tools/relief.ts` draws it as a map and in section.
 - `src/view/court/`: `court.ts` (the assembly, the arcade and its arches), `capital.ts` (the capital's profile and carving), `muqarnas.ts` (the cornices' prisms), `patterns.ts` (tilework, the plaster's diaper and pierced work), `astrolabe.ts`, `hoard.ts`. The first three and `astrolabe.ts` name in their headers the documents they follow and what in them is DIVE's own.
 - `src/view/life/`: fish, schools, turtle, manta, jellies and their behaviour.
-- `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
+- `src/ui/`: `diver.ts` (how the diver moves and what is solid to them), `input.ts` and `touch-controls.ts` (keyboard, stick, buttons and multi-touch look), `plaques.ts` (the cards), `sound.ts`, `dive.css`.
 - `i18n/`: seven tables. They are drafted by an AI agent and say so in `_meta`.
-- `test/`: `data`, `life`, `court`, `reef`, `diver`, `crust`, `arrival`, `room`.
+- `test/`: `data`, `life`, `court`, `reef`, `diver`, `input`, `crust`, `arrival`, `room`.
 - `tools/`: `compile.ts`, `shot.ts` (pictures, sequences, frame rates, `--swim` to have the diver kick from a viewpoint, `--beside` to go to an animal), `room.ts` (pictures of the test room), `hear.ts`; the release: `build.ts`, `check-release.mjs`, `local-host.ts`, `release-smoke.ts`.
 
 Outside that folder: the host Worker and the publisher (`workers/dive/`), the five workflows (`.github/workflows/dive-*.yml`), the media pack's scripts and manifest (`gaming/art/dive/`), and the landing page's banner (`site/src/components/DiveFront.astro`, `dive-front.css`, the `dive:` block of the seven `i18n/*.yaml`).

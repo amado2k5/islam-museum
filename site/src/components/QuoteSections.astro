@@ -33,7 +33,7 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 
 <section aria-labelledby="quote-attribution">
   <h2 id="quote-attribution">{T.quote.attribution}</h2>
-  <div class="table-wrap"><table>
+  <div class="data-table-wrap"><table class="data-table">
     <thead><tr><th>{T.wings.people.title}</th><th>{T.quote.attribution}</th><th>{T.entity.sources}</th></tr></thead>
     <tbody>
       {(d.attributions ?? []).map((a) => (
@@ -59,12 +59,12 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
     {delivery.event && <><dt>{T.quote.event}</dt><dd>{<RefLink id={delivery.event} lang={lang} />}</dd></>}
     {mode && <><dt>{T.quote.mode_label}</dt><dd>{mode}</dd></>}
   </dl>
-  {delivery.occasion && <><h3>{T.quote.occasion}</h3><p>{local(delivery.occasion)}</p></>}
-  {delivery.background && <><h3>{T.quote.background}</h3><p>{local(delivery.background)}</p></>}
+  {delivery.occasion && <div class="circ-note"><h3>{T.quote.occasion}</h3><p>{local(delivery.occasion)}</p></div>}
+  {delivery.background && <div class="circ-note"><h3>{T.quote.background}</h3><p>{local(delivery.background)}</p></div>}
   {audience.length > 0 && (
     <>
       <h3>{T.quote.audience}</h3>
-      <ul>
+      <ul class="audience">
         {audience.map((a) => (
           <li>
             {a.entity ? <RefLink id={a.entity} lang={lang} /> : local(a.label)}
@@ -105,3 +105,94 @@ const originalRtl = ARABIC_SCRIPT.includes(original.lang as Lang);
 )}
 
 {d.significance && <section><h2>{T.quote.significance}</h2><p>{local(d.significance)}</p></section>}
+
+<style>
+  .quote-original, .quote-translation {
+    position: relative;
+    max-width: var(--measure);
+    margin: .6rem 0 1.4rem;
+    padding: 1.15rem 1.55rem;
+    border-inline-start: 5px solid var(--gold);
+    border-radius: 14px;
+    background: color-mix(in srgb, var(--panel) 68%, transparent);
+    box-shadow: inset 0 1px 0 rgba(255, 255, 255, .24);
+  }
+  .quote-original {
+    font-family: var(--ar-display);
+    font-size: clamp(1.45rem, 2.7vw, 1.9rem);
+    line-height: 2.05;
+  }
+  .quote-translation {
+    font-family: var(--serif);
+    font-size: clamp(1.2rem, 2.1vw, 1.45rem);
+    font-style: italic;
+    line-height: 1.8;
+  }
+  .quote-translation[dir="rtl"] {
+    font-family: var(--ar-body);
+    font-style: normal;
+    line-height: 2;
+  }
+  .facts {
+    display: grid;
+    grid-template-columns: minmax(7.5rem, 11rem) minmax(0, 1fr);
+    gap: .45rem 1.2rem;
+    max-width: var(--measure);
+    margin: .6rem 0 1.4rem;
+    padding: 1rem 1.25rem;
+    border: 1px solid var(--line);
+    border-radius: 14px;
+    background: var(--card);
+  }
+  .facts dt {
+    margin: 0;
+    color: var(--muted);
+    font-family: var(--sans);
+    font-size: .78rem;
+    font-weight: 600;
+    letter-spacing: .07em;
+    text-transform: uppercase;
+  }
+  .facts dd { margin: 0; font-weight: 600; }
+  .circ-note {
+    max-width: var(--measure);
+    margin: .8rem 0 1rem;
+    padding: .8rem 1.1rem;
+    border-inline-start: 3px solid var(--gold);
+    border-radius: 10px;
+    background: color-mix(in srgb, var(--panel) 42%, transparent);
+  }
+  .circ-note h3 { margin-top: 0; }
+  .circ-note p { margin-bottom: 0; }
+  .audience {
+    display: flex;
+    flex-wrap: wrap;
+    gap: .45rem;
+    margin: .4rem 0 1.2rem;
+    padding: 0;
+    list-style: none;
+  }
+  .audience li {
+    padding: .28rem .72rem;
+    border: 1px solid var(--line);
+    border-radius: 999px;
+    background: var(--card);
+    font-family: var(--sans);
+    font-size: .9rem;
+  }
+  @media (max-width: 640px) {
+    .facts { grid-template-columns: 1fr; gap: .12rem 0; }
+    .facts dd { margin-bottom: .65rem; }
+  }
+  .quote-original::before, .quote-original::after,
+  .quote-translation::before, .quote-translation::after {
+    color: var(--gold-text);
+    font-family: var(--ar-display);
+    font-size: 1.35em;
+    line-height: 1;
+  }
+  .quote-original[dir="rtl"]::before, .quote-translation[dir="rtl"]::before { content: "«"; margin-inline-end: .18em; }
+  .quote-original[dir="rtl"]::after, .quote-translation[dir="rtl"]::after { content: "»"; margin-inline-start: .18em; }
+  .quote-original:not([dir="rtl"])::before, .quote-translation:not([dir="rtl"])::before { content: "“"; margin-inline-end: .08em; }
+  .quote-original:not([dir="rtl"])::after, .quote-translation:not([dir="rtl"])::after { content: "”"; margin-inline-start: .08em; }
+</style>

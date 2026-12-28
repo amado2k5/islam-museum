@@ -119,6 +119,7 @@ Founder decision of 3 December 2026 (ADR 0003, `docs/delegation/neo4j-graph-api-
 
 | Queue | Command | Contents | Size |
 |---|---|---|---|
+| Muqatta‘at Explorer (plan 99): fourteen disjoined-letter openings, the history of their interpretation, and Kaheel video claims as attributed claims | Lane `muqattaat` (Devin) | `docs/plan/99-muqattaat-browser.md`, `scripts/muqattaat.ts`, `site/src/pages/[lang]/muqattaat/**`, `data/concept/muqattaat-*.yaml`, `content/{ar,en}/concept/muqattaat-*.md` | Founder approved submission-impacting scope 9 Dec 2026; first slice landed locally, validation next; ur/fr/es/tr/id prose debt recorded |
 | Wikimedia dumps | `cd scripts/harvest && source ../../.venv-harvest/bin/activate && python download_dumps.py` | first-ring Wikipedias (en fr ar fa id tr bn ur ms), the 96 GiB Wikidata JSON dump, 26 second-ring Wikipedias; five files per language: article dump, its index, `page`, `categorylinks` and **`linktarget`** (added: categorylinks now stores `cl_target_id`, so category names live in linktarget) | about 195 GiB, about 10 MB/s |
 | Small sources | `python download_misc.py [source ...]` | **openiti-corpus** 2025.1.9 (Zenodo 17767721, the real text corpus, 5.9 GB, CC BY-NC-SA, md5 verified), openiti-makhzan 2026.1.2 (Zenodo 19861912: manuscript/print data for text recognition, NOT the corpus; kept for catalogue metadata), Met, Pleiades, GeoNames, Natural Earth, ETOPO1 | about 20 GiB |
 
