@@ -70,6 +70,10 @@ test("no other workflow builds, tests or deploys the school, and the school is i
     for (const line of code(read(name)).split("\n")) {
       if (!/school/i.test(line)) continue;
       // The one thing another workflow may say about the school is that it leaves the school's paths alone.
+      // One named exception (28 December 2026): ask-build.yml gathers the school's text for
+      // ask.islam.museum, so it installs the school's dependencies to read its content. It builds,
+      // tests and deploys nothing of the school; only those two lines may name it.
+      if (name === "ask-build.yml" && /^\s*(school\/package-lock\.json|- run: npm ci && npm ci --prefix university && npm ci --prefix school)\s*$/.test(line)) continue;
       assert.match(line, /^\s*- "!?(school\/\*\*|workers\/school\/\*\*|\.github\/workflows\/school-\*\.yml)"\s*$/, `${name} mentions the school: ${line.trim()}`);
     }
   }
