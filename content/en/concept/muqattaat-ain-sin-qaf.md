@@ -22,3 +22,7 @@ This page is about one of the disjoined-letter openings. The museum does not typ
 - **Rashid Rida's modern reading**: Rashid Rida preferred the view that the openings alert the listener to what follows and observed that most of these surahs are connected with proving the message and the Book. {cite:tafsir-manar-v08 p.261} {cite:tafsir-manar-v08 p.262}
 - **Modern academic theories**: Western researchers have proposed textual-historical explanations, including scribal marks or old abbreviations; James Bellamy proposed that some letters are corrupted abbreviations of the basmalah. These are contested research hypotheses, not transmitted tafsir. {cite:bellamy-mysterious-letters-jaos-1973} {cite:massey-mysterious-letters-eq}
 - **Modern numerical claims**: in the twentieth century the letters became central to Rashad Khalifa's number-19 claims, and later to numerical-miracle writing by authors such as Abd al-Daim Kaheel. Such claims are presented as their authors' positions; every count requires a defined corpus and method, and the museum does not adopt them. {cite:facebook-engkaheel-reels}
+
+## Reports specific to this opening
+
+Commentators discussed whether Surah al-Shura opens with one sequence or two, ha-mim then ain-sin-qaf. The sequence is also invoked in the Shadhili litany; Kaheel’s separate qaf count is mechanically checkable but his miracle inference remains his claim. {cite:nguyen-exegesis-muqattaat pp.14,20} {cite:facebook-engkaheel-reels}
