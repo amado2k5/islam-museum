@@ -1,0 +1,38 @@
+id: listing/amanah
+class: listing
+kind: brand
+label:
+  ar: "أمانة"
+  en: "Amanah"
+  ur: "امانہ"
+  fr: "Amanah"
+  es: "Amanah"
+  tr: "Amanah"
+  id: "Amanah"
+summary:
+  ar: "علامة حجاب تنشر دليلًا للمبتدئات في ارتداء الحجاب."
+  en: "A hijab brand that publishes a beginner's guide to wearing hijab."
+  ur: "حجاب کا برانڈ جو حجاب پہننے کے لیے ابتدائی رہنما شائع کرتا ہے۔"
+  fr: "Une marque de hijabs qui publie un guide du hijab pour débutantes."
+  es: "Una marca de hiyabs que publica una guía para principiantes sobre cómo usar el hiyab."
+  tr: "Başörtüsü takmaya yeni başlayanlar için bir rehber yayımlayan bir başörtüsü markası."
+  id: "Merek hijab yang menerbitkan panduan memakai hijab untuk pemula."
+wings: [made]
+categories:
+- fashion
+regions:
+- europe
+status_business: active
+location: { online_only: true, serves: [global] }
+links: { official: "https://amanah.world/pages/beginner-s-guide-to-wearing-hijab" }
+external_ids:
+  official: "https://amanah.world/pages/beginner-s-guide-to-wearing-hijab"
+made: { by_muslims: true, basis: self-identified, sources: [source/official-website] }
+sources: [source/official-website]
+provenance:
+  layer: own-research
+  source: "The organisation's own beginner's guide page, linked at the founder's direction on 30 December 2026 after Amanah wrote to the museum. Its self-description is restated, not endorsed; verify before you rely on it."
+  generated_by: "Muse"
+  model: "Muse Spark"
+  run: amanah-hijab-guide-2026-12-30
+status: { review: published, completeness: 2, generated_by: "Muse" }

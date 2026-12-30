@@ -32,7 +32,7 @@ export const SHELVES: Record<Viewpoint, { key: string; ids: string[] }[]> = {
     { key: "support", ids: ["new-muslim-care", "newmuslim-net", "convert-muslim-foundation", "rabata-convert-care", "mcc-east-bay-convert-care", "iera"] },
     { key: "places", ids: ["zabihah", "halaltrip", "muslim-pro", "islamicfinder", "halalbooking"] },
     { key: "books", ids: ["mecca-books", "dar-us-salam-usa", "islamic-bookstore-com", "kube-publishing", "goodword-books", "white-thread-press"] },
-    { key: "dress", ids: ["haute-hijab", "modanisa", "verona-collection"] },
+    { key: "dress", ids: ["amanah", "haute-hijab", "modanisa", "verona-collection"] },
     { key: "learn", ids: ["almaghrib", "yaqeen", "quran-com", "islamqa"] },
     { key: "help", ids: ["cair", "mend", "tell-mama"] },
   ],
