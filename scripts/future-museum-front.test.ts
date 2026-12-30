@@ -1,7 +1,7 @@
 // The museum's door to future.islam.museum (founder's instruction, 30 December 2026): one banner on the landing page, right
 // below the doors. That museum is a site of its own, built and deployed from its own repository. This guards the website's
 // side: one address and one switch, one banner in one place, a picture this site serves itself and loads late, no motion for
-// a reader who asks for none, and strings in seven languages that say that the site is in English and its pictures are by AI.
+// a reader who asks for none, the reader's own language carried along, and strings that say that the pictures are by AI.
 import { describe, expect, it } from "vitest";
 import { readFileSync, statSync } from "node:fs";
 import { join } from "node:path";
@@ -9,7 +9,7 @@ import { parse } from "yaml";
 
 const path = (file: string) => join(import.meta.dirname, "..", file);
 const read = (file: string) => readFileSync(path(file), "utf8").replace(/\r\n/g, "\n");
-const ENGLISH: Record<string, RegExp> = { ar: /بالإنجليزية فقط/, en: /in English only/, ur: /صرف انگریزی میں/, fr: /uniquement en anglais/, es: /solo en inglés/, tr: /yalnızca İngilizcedir/, id: /hanya tersedia dalam bahasa Inggris/ };
+const SEVEN: Record<string, RegExp> = { ar: /بسبع لغات/, en: /in seven languages/, ur: /سات زبانوں میں/, fr: /en sept langues/, es: /en siete idiomas/, tr: /yedi dildedir/, id: /dalam tujuh bahasa/ };
 const AI: Record<string, RegExp> = { ar: /الذكاء الاصطناعي/, en: /AI image tools/, ur: /مصنوعی ذہانت/, fr: /IA/, es: /IA/, tr: /yapay zekâ/i, id: /AI/ };
 const lib = read("site/src/lib/future-museum.ts"), banner = read("site/src/components/FutureMuseumFront.astro"), css = read("site/src/components/future-museum-front.css");
 const landing = read("site/src/components/Landing.astro");
@@ -28,7 +28,7 @@ describe("the future museum's banner on the landing page", () => {
 
   it("is one plain link with one decorative picture that this site serves, loads late and never mirrors", () => {
     expect(banner.match(/<a\b/g)).toHaveLength(1);
-    expect(banner).toContain('<a class="fmf-box" href={FUTURE_MUSEUM} hreflang="en" rel="noopener">');
+    expect(banner).toContain('<a class="fmf-box" href={`${FUTURE_MUSEUM}?lang=${lang}`} hreflang={lang} rel="noopener">');
     expect(banner.match(/<img\b/g)).toHaveLength(1);
     expect(banner).toMatch(/<img class="fmf-scene"[^>]* width="1600" height="897" alt="" loading="lazy" decoding="async" \/>/);
     expect(banner).not.toMatch(/<script|https?:/);
@@ -44,11 +44,11 @@ describe("the future museum's banner on the landing page", () => {
     expect(css).toMatch(/@media \(forced-colors: active\) \{ \.fmf-box \{ border: 1px solid CanvasText; \}/);
   });
 
-  it("says in all seven languages that the site is in English only and its pictures are made with AI, and claims no number", () => {
-    for (const lang of Object.keys(ENGLISH)) {
+  it("says in all seven languages that the site is in seven languages and its pictures are made with AI, and claims no number", () => {
+    for (const lang of Object.keys(SEVEN)) {
       const s = (parse(read(`i18n/${lang}.yaml`)) as Record<string, Record<string, string>>).future_museum_front!;
       expect(Object.keys(s), lang).toEqual(["eyebrow", "title", "lede", "go", "note"]);
-      expect(s.note, lang).toMatch(ENGLISH[lang]!); expect(s.note, lang).toMatch(AI[lang]!); expect(s.note, lang).toContain("islam.museum");
+      expect(s.note, lang).toMatch(SEVEN[lang]!); expect(s.note, lang).toMatch(AI[lang]!); expect(s.note, lang).toContain("islam.museum");
       expect(Object.values(s).join(" "), lang).not.toMatch(/\p{Nd}/u);
     }
   });

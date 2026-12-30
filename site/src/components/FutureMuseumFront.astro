@@ -18,7 +18,7 @@ const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replac
 ---
 <section class="fmf" aria-labelledby="fmf-t">
   <style is:inline set:html={min}></style>
-  <a class="fmf-box" href={FUTURE_MUSEUM} hreflang="en" rel="noopener">
+  <a class="fmf-box" href={`${FUTURE_MUSEUM}?lang=${lang}`} hreflang={lang} rel="noopener">
     <img class="fmf-scene" src={pic(1600)} srcset={`${pic(800)} 800w, ${pic(1600)} 1600w`} sizes="(max-width: 720px) 100vw, 70vw" width="1600" height="897" alt="" loading="lazy" decoding="async" />
     <span class="fmf-text">
       <span class="fmf-eyebrow ui">{S.eyebrow}</span>
