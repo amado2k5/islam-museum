@@ -1,0 +1,43 @@
+/* "Muslim futures, imagined": the full-width banner right below the doors on the landing page (FutureMuseumFront.astro).
+   Written into the landing page only, never into the shared stylesheet, which is inlined into every page. It keeps the
+   measures of the other banners (width, radius, type scale, the pill) and stands a little taller, for the picture; the
+   ground is the dusk of the picture itself. */
+.fmf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.fmf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(300px, 27vw, 420px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, #2b2a52, #14142c 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.fmf-scene { position: absolute; inset-block: 0; inset-inline-end: 0; z-index: -2; display: block; width: 70%; height: 100%; object-fit: cover; object-position: 50% 68%; mask-image: linear-gradient(90deg, transparent 4%, rgba(0, 0, 0, .3) 32%, #000 58%); }
+[dir="rtl"] .fmf-scene { mask-image: linear-gradient(270deg, transparent 4%, rgba(0, 0, 0, .3) 32%, #000 58%); }
+.fmf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 54%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.fmf-eyebrow { color: #f2c078; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .fmf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.fmf-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .fmf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.fmf-lede { max-width: 32rem; color: #e2def0; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .fmf-lede { font-family: var(--ar-body); line-height: 1.7; }
+.fmf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #f2c078; border-radius: 999px; background: #f2c078; color: #1a1836; font-size: 1.08rem; font-weight: 600; }
+.fmf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.fmf-box:hover, .fmf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .16), 0 28px 54px -24px rgba(10, 37, 51, .7); }
+.fmf-box:hover .fmf-go, .fmf-box:focus-visible .fmf-go { background: #ffe6c4; }
+.fmf-box:hover .fmf-go .flip, .fmf-box:focus-visible .fmf-go .flip { translate: 5px 0; }
+[dir="rtl"] .fmf-box:hover .fmf-go .flip, [dir="rtl"] .fmf-box:focus-visible .fmf-go .flip { translate: -5px 0; }
+.fmf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.fmf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the picture below them, at one height, so a longer translation makes the box
+     taller and never runs into the picture. */
+  .fmf { width: auto; margin: 1.4rem 0 0; }
+  .fmf-box { min-height: 0; border-radius: 14px; }
+  .fmf-scene { inset: auto 0 0; width: 100%; height: 230px; object-position: 100% 70%; }
+  .fmf-scene, [dir="rtl"] .fmf-scene { mask-image: linear-gradient(180deg, transparent, #000 22%); }
+  [dir="rtl"] .fmf-scene { object-position: 0 70%; }
+  .fmf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 226px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .fmf-box, .fmf-go .flip { transition: none; }
+  .fmf-box:hover, .fmf-box:focus-visible { transform: none; }
+  .fmf-box:hover .fmf-go .flip, .fmf-box:focus-visible .fmf-go .flip, [dir="rtl"] .fmf-box:hover .fmf-go .flip, [dir="rtl"] .fmf-box:focus-visible .fmf-go .flip { translate: none; }
+}
+html[data-motion="reduce"] :is(.fmf-box, .fmf-go .flip) { transition: none; }
+html[data-motion="reduce"] .fmf-box:hover, html[data-motion="reduce"] .fmf-box:focus-visible { transform: none; }
+html[data-motion="reduce"] .fmf-box:hover .fmf-go .flip, html[data-motion="reduce"] .fmf-box:focus-visible .fmf-go .flip { translate: none; }
+@media (forced-colors: active) { .fmf-box { border: 1px solid CanvasText; } .fmf-scene { display: none; } .fmf-go { border-color: LinkText; } }
+@media print { .fmf { display: none; } }

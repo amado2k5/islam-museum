@@ -1,0 +1,31 @@
+---
+// "Muslim futures, imagined": the full-width banner on the landing page right below the doors (founder's instruction,
+// 30 December 2026). It leads to future.islam.museum, a museum of its own, built and deployed apart from the website. A plain
+// link, usable without a script. The picture is one of that museum's own works (FIM-1028, "The Night the Sea Leaves the
+// Floating City"), made with an AI image tool; it is served by this site from /media/, loads only when it comes near the
+// screen, and is decoration, so it has no alternative text. It carries the museum's signature, so it is never mirrored: in
+// the right-to-left languages the other side of the picture shows instead.
+// The styles are written into the landing page only, and the strings are the `future_museum_front` block of i18n/<lang>.yaml.
+import css from "./future-museum-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+import { FUTURE_MUSEUM } from "../lib/future-museum";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const S = ui(lang).future_museum_front;
+const pic = (width: number) => `/media/future-museum/floating-city-${width}.webp`;
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+---
+<section class="fmf" aria-labelledby="fmf-t">
+  <style is:inline set:html={min}></style>
+  <a class="fmf-box" href={`${FUTURE_MUSEUM}?lang=${lang}`} hreflang={lang} rel="noopener">
+    <img class="fmf-scene" src={pic(1600)} srcset={`${pic(800)} 800w, ${pic(1600)} 1600w`} sizes="(max-width: 720px) 100vw, 70vw" width="1600" height="897" alt="" loading="lazy" decoding="async" />
+    <span class="fmf-text">
+      <span class="fmf-eyebrow ui">{S.eyebrow}</span>
+      <h2 id="fmf-t" class="fmf-title display">{S.title}</h2>
+      <span class="fmf-lede">{S.lede}</span>
+      <span class="fmf-go ui">{S.go} <span class="flip" aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p class="fmf-note ui">{S.note}</p>
+</section>
