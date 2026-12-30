@@ -12821,6 +12821,14 @@ egypt_front:
   go: "مصر کا عجائب گھر دیکھیں"
   note: "islam.museum کا ایک عجائب گھر، اپنی الگ سائٹ پر، صرف انگریزی میں۔ اسے مصنوعی ذہانت کے ماڈلز نے تیار کیا ہے، اور ہر ریکارڈ اپنے مآخذ بتاتا ہے۔"
 
+# The banner of the future museum (future.islam.museum) on the landing page, right below the doors (FutureMuseumFront.astro).
+future_museum_front:
+  eyebrow: "مفت · سب کے لیے · انگریزی میں"
+  title: "مسلمانوں کا مستقبل، تخیل کی نظر سے"
+  lede: "تخیلاتی فن پاروں کا عجائب گھر: مسلمان آنے والے چند برسوں سے لے کر اُن دنیاؤں تک، جہاں ابھی کوئی نہیں پہنچا، کیسے رہیں گے، تعمیر کریں گے، سفر کریں گے اور نماز پڑھیں گے۔"
+  go: "مستقبل کا عجائب گھر دیکھیں"
+  note: "islam.museum کا ایک عجائب گھر، اپنی الگ سائٹ پر، صرف انگریزی میں۔ اس کی تصویریں مصنوعی ذہانت کے آلات سے بنائی گئی ہیں: یہ تخیل کے کام ہیں، ریکارڈ یا پیش گوئیاں نہیں۔"
+
 # The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
 # "Explore" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
 # its line in site/src/lib/sisters.ts.

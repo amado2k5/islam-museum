@@ -13225,6 +13225,14 @@ egypt_front:
   go: "Mısır müzesini gezin"
   note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmıştır ve her kayıt kaynaklarını belirtir."
 
+# The banner of the future museum (future.islam.museum) on the landing page, right below the doors (FutureMuseumFront.astro).
+future_museum_front:
+  eyebrow: "Ücretsiz · Herkese açık · İngilizce"
+  title: "Hayal edilen Müslüman gelecekleri"
+  lede: "Hayal ürünü eserlerden oluşan bir müze: Müslümanlar önümüzdeki yıllardan henüz kimsenin ulaşmadığı dünyalara kadar nasıl yaşayabilir, inşa edebilir, yolculuk edebilir ve namaz kılabilir?"
+  go: "Gelecek müzesini gezin"
+  note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Görselleri yapay zekâ araçlarıyla yapılmıştır: kayıt ya da kehanet değil, hayal gücünün eserleridir."
+
 # The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
 # "Explore" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
 # its line in site/src/lib/sisters.ts.

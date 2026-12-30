@@ -13441,6 +13441,14 @@ egypt_front:
   go: "Visit the museum of Egypt"
   note: "A museum by islam.museum on a site of its own, in English only. It was made by AI models, and each record names its sources."
 
+# The banner of the future museum (future.islam.museum) on the landing page, right below the doors (FutureMuseumFront.astro).
+future_museum_front:
+  eyebrow: "Free · Open to everyone · In English"
+  title: "Muslim futures, imagined"
+  lede: "A museum of imagined artworks: how Muslims might live, build, travel and pray, from the next few years to worlds nobody has reached yet."
+  go: "Visit the museum of the future"
+  note: "A museum by islam.museum on a site of its own, in English only. Its pictures are made with AI image tools: works of imagination, not records or predictions."
+
 # The banners of the country museums on the landing page (SistersFront.astro), and the names of the museums in the header's
 # "Explore" menu and the footer. eyebrow, go and note stand on every banner; a museum has its title and lede under its slug, which is
 # its line in site/src/lib/sisters.ts.
