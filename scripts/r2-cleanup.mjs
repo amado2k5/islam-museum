@@ -15,7 +15,8 @@ const MAX_MANIFEST_AGE_DAYS = 14;
 // Folders of publishers that do not register their files in the museum manifest: never deleted here.
 // A new application or sister museum adds its folder before its first deploy.
 const SEPARATE = new Set(['_r2-sync', '_asset-retention', 'games', 'dive', 'university', 'school', 'ask',
-  'egypt', 'morocco', 'turkey', 'iraq', 'syria', 'indonesia', 'pakistan', 'yemen', 'sudan', 'algeria']);
+  'egypt', 'morocco', 'turkey', 'iraq', 'syria', 'indonesia', 'pakistan', 'yemen', 'sudan', 'algeria',
+  'lebanon', 'bahrain']);
 // This museum's own folders (OWNED in r2_inventory.py). A folder with a file in the live manifest is its own too.
 const LANGS = ['ar', 'en', 'ur', 'fr', 'es', 'tr', 'id'];
 const OWN = [...LANGS, ...LANGS.map(l => `pagefind-${l}`), 'api', 'media', 'edu', 'timeline-data', 'gift-shop',
