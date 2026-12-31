@@ -150,3 +150,6 @@ Umm al-Qura (the Mother of Cities) and the holiest sanctuary in Islam, situated 
 
 ## In the iDAI.gazetteer
 The iDAI.gazetteer lists this place under no. 2283160 with the preferred name «Mekka», classed as populated place; its parent in the hierarchy is «Saudi-Arabien», classed as administrative unit. Recorded names include «Makkah», «Macoraba» and «Mecca». {cite:idai-gazetteer 2283160}
+
+## In the Qur’an
+[[passage/quran-48-24|Al-Fath 48:24]] names Mecca in a passage about the two sides being held back from fighting. {cite:tanzil-quran 48:24} The city’s name is the ninth word, preceded by a noun with the root بطن. {cite:noorbayan-quranic 48:24:8:2 48:24:9:1}

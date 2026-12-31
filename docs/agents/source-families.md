@@ -18,6 +18,7 @@ Citation form for every family: `{cite:<family-id> <anchor>}`, where the anchor 
 
 | Family | Id | What it gives | Limits |
 |---|---|---|---|
+| NoorBayan Quranic Treebank | `source/noorbayan-quranic` | Word position and grammatical analysis | Cite corpus/Quranic.rar!Quranic.csv by surah, verse, word and segment. Text from Tanzil only. |
 | Wikidata | `source/wikidata` | Identifiers, labels, dates, capitals, succession — the graph's skeleton | Pointer tier: locates and disambiguates; never the preferred citation where a real source exists |
 | GeoNames | `source/geonames-gazetteer` | Place names, coordinates | Pointer tier, same rule |
 | Met Open Access | `source/met-open-access` | CC0 object records (kind: reference_data) | Cite by object id |

@@ -10,6 +10,7 @@ import {
   resolvePredicate, Predicate, Range, ROOT,
 } from "./lib.js";
 import { gitDates } from "./git-dates.js";
+import { deriveQuranicEdges } from "./harvest/quran/quranic-links.js";
 import { writeBigJson } from "./lib/graph-file.mjs";
 
 export interface Edge {
@@ -384,6 +385,7 @@ export function compile(opts: { prose?: boolean } = {}): Compiled {
     }
   }
   const nodeIds = new Set(nodes.keys());
+  for (const edge of deriveQuranicEdges(nodes, predicates)) add(edge);
   for (const edge of deriveInventionEdges(entities, predicates, nodeIds)) add(edge);
   for (const edge of deriveQuoteEdges(entities, predicates, nodeIds)) add(edge);
   for (const edge of deriveTravelerEdges(entities, predicates, nodeIds, canon)) add(edge);

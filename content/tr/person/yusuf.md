@@ -24,3 +24,6 @@ Kralın maiyetinin bunun aptalca bir rüya olduğunu ve yorumundan habersiz oldu
 
 ## Al-Manjiyat programından (Omar Abdelkafi)
 Üzgün olan Ömer Abdul Kafi, Yusuf suresini okumasını tavsiye eder ve Yusuf'un yaşadıklarını anlatır: kardeşlerine imrenmesi, mezara atması, hapsedilmesi, ardından Mısır kralı olması ve kardeşleri ile babasının gelişi. {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:17:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:18:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:19:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:20:30} Hapisteki yoldaşına kendisini Rab'biyle anmasını söylediğini anlatır; bu yüzden birkaç yıl hapiste kaldığını, Tanrı'nın onu sınavlarla yetiştirdiğine inanarak, kıtlık krizini yöneten ve şu anda kriz yönetimi bilimini okuyan biri olarak tanımlar. {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:30}
+
+## Kur’an’da
+[[passage/quran-12-4|Yûsuf suresinin 4. ayetinde]] Yusuf babasına seslenir. {cite:tanzil-quran 12:4} Adı üçüncü kelimedir. Görme fiili yedinci ve on üçüncü kelimelerde geçer. {cite:noorbayan-quranic 12:4:3:1 12:4:7:1 12:4:13:1}

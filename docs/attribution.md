@@ -4,6 +4,7 @@ The museum's structured data is CC0 and its prose CC BY-SA 4.0 (see `LICENSE-CON
 
 | Source | Licence | Used for |
 |---|---|---|
+| [NoorBayan Quranic Treebank](https://github.com/NoorBayan/Quranic/tree/e791af79b8e4f853610da455b87442cedec49118/corpus) | MIT (repository LICENSE) | Grammatical observations cited by location in corpus/Quranic.rar!Quranic.csv. Original prose and links to existing Tanzil passages. |
 | [Tanzil Project](https://tanzil.net), Qur'an text v1.1 | Tanzil terms of use: verbatim copies only, source indicated, link to tanzil.net, notice kept | The text of every `passage/quran-*` record, byte for byte (`data/work/quran-source/`) |
 | [GeoNames](https://www.geonames.org) | [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/) | Place identifiers (`external_ids.geonames`), coordinates and alternate names used for reconciliation |
 | [Pleiades](https://pleiades.stoa.org) gazetteer of ancient places | [CC BY 3.0](https://creativecommons.org/licenses/by/3.0/) | Place identifiers (`external_ids.pleiades`) and ancient names used for reconciliation |
