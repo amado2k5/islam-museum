@@ -67177,6 +67177,81 @@ websites:
 
 datasets:
   # BEGIN datasets
+  - id: noorbayan-quranic
+    title: NoorBayan/Quranic
+    kind: clone
+    source:
+      name: NoorBayan/Quranic
+      url: https://github.com/NoorBayan/Quranic
+      release: e791af79b8e4f853610da455b87442cedec49118
+    licence: MIT
+    lane: quranic-pilot-2026-12-31
+    location: raw/noorbayan-quranic/
+    files:
+    - name: raw/noorbayan-quranic/corpus/Quranic.rar
+      bytes: 4120767
+      sha256: 5ad7bdda8bd67bedaa4fd30a4a118d7c588250b7055f43e85f91390ac2ba7813
+    acquisition:
+      method: Git clone
+      date: '2026-12-31'
+      by: Codex
+    completion: ingested
+    state_note: Three cited records.
+  - id: quranic-corpus-api
+    title: kaisdukes/quranic-corpus-api
+    kind: clone
+    source:
+      name: kaisdukes/quranic-corpus-api
+      url: https://github.com/kaisdukes/quranic-corpus-api
+      release: 17a9062416eccc332111ef3e84f74072d709e187
+    licence: unverified, Tanzil XML has a separate notice
+    lane: quranic-pilot-2026-12-31
+    location: raw/quranic-corpus-api/
+    files:
+    - name: raw/quranic-corpus-api/src/main/resources/data/morphology.txt
+      bytes: 2617763
+      sha256: f1d3417be9aac22d54fff9ddc34db0818d7f490d836471a0d9163b3a2c11c065
+    - name: raw/quranic-corpus-api/src/main/resources/data/translation/word-by-word.txt
+      bytes: 858475
+      sha256: f732efe12ed56c36c2f94525ed28f4b4e9a4290bdf31a2640bc210d6a9e015d5
+    - name: raw/quranic-corpus-api/src/main/resources/data/quran-uthmani.xml
+      bytes: 1522044
+      sha256: caeeb8784961f66183efaf7ec86448c65e7a1536ca4204158a972a897b8420be
+    acquisition:
+      method: Git clone
+      date: '2026-12-31'
+      by: Codex
+    completion: downloaded
+    state_note: Private positional comparison only.
+  - id: noorbayan-basair
+    title: NoorBayan/Basair
+    kind: clone
+    source:
+      name: NoorBayan/Basair
+      url: https://github.com/NoorBayan/Basair
+      release: 18c5165a84be0cd56604864dff47c41312ed4490
+    licence: Apache-2.0
+    lane: quranic-pilot-2026-12-31
+    location: raw/noorbayan-basair/
+    files:
+    - name: raw/noorbayan-basair/README.md
+      bytes: 4050
+      sha256: 75be16265e0bb9cd63448476c56a6c1e1fb2023f2610a7a66b1ad01e45b62df2
+    - name: raw/noorbayan-basair/maps.py
+      bytes: 8285
+      sha256: d8e49eb5e6c5ba3743d7d1ac781faadc6f45cab9c1d4a03ff99173e616d40db7
+    - name: raw/noorbayan-basair/corpus/story.rar
+      bytes: 79336
+      sha256: 6040e2b85dd2e31fb4da7f7e85227ad2f03ce04d5897ffc0d842991ad4e42002
+    - name: raw/noorbayan-basair/corpus/QuranTopics.rar
+      bytes: 5042
+      sha256: 2416caae09c845a42aee09c35b2939e076298b4becedeefcc472ba7b2b30f433
+    acquisition:
+      method: Git clone
+      date: '2026-12-31'
+      by: Codex
+    completion: downloaded
+    state_note: Schema inspection only. Encrypted archives.
   - id: wikidata-dump-latest-all
     title: Wikidata JSON dump (latest-all.json.bz2)
     kind: dump

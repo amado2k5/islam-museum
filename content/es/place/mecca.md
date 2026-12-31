@@ -152,3 +152,6 @@ Umm al-Qura (la Madre de las Ciudades) y el santuario más santo del Islam, situ
 
 ## En el iDAI.gazetteer
 El iDAI.gazetteer registra este lugar con el n.º 2283160 y el nombre preferido «Mekka», clasificado como lugar poblado; su superior en la jerarquía es «Saudi-Arabien», clasificado como unidad administrativa. Los nombres registrados incluyen «Makkah», «Macoraba» y «Mecca». {cite:idai-gazetteer 2283160}
+
+## En el Corán
+[[passage/quran-48-24|Al-Fath 48:24]] menciona La Meca al hablar de cómo se impidió a ambos bandos luchar. {cite:tanzil-quran 48:24} El nombre de la ciudad es la novena palabra. El sustantivo anterior tiene la raíz بطن. {cite:noorbayan-quranic 48:24:8:2 48:24:9:1}

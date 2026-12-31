@@ -151,3 +151,6 @@ Mekke, İslam'ın en kutsal şehri, Hz. Muhammed'in doğum yeri ve Kur'an'ın va
 
 ## Alman Arkeoloji Enstitüsü kataloğunda
 Alman Arkeoloji Enstitüsü'nün Coğrafi Kataloğu bu yeri 2283160 numarasıyla, tercih edilen adı "Mekke" olarak, yerleşim yeri olarak sınıflandırıyor; sıralamada en yüksek referansı "Suudi Arabistan" ve idari birim olarak belirtiliyor. Kaydedilen diğer isimler arasında "Makkah", "Macoraba" ve "Mecca" yer alıyor. {cite:idai-gazetteer 2283160}
+
+## Kur’an’da
+[[passage/quran-48-24|Fetih suresinin 24. ayetinde]] iki tarafın savaşmaktan alıkonulması anlatılırken Mekke’nin adı geçer. {cite:tanzil-quran 48:24} Şehrin adı dokuzuncu kelimedir. Önceki ismin kökü بطن şeklindedir. {cite:noorbayan-quranic 48:24:8:2 48:24:9:1}

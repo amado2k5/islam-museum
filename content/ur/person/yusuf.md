@@ -23,3 +23,6 @@ translators: ["Claude Haiku 5.5 (claude-haiku-5-5), draft translation"]
 
 ## عمر عبد الکافی کے پروگرام المنجیات سے
 عمر عبد الکافی پریشان حال کو سورہ یوسف پڑھنے کی نصیحت کرتے ہیں اور یوسف پر گزرنے والے حالات بیان کرتے ہیں: بھائیوں کا حسد اور کنویں میں ڈالا جانا، پھر قید، پھر مصر کی حکومت اور بھائیوں اور والد کا آنا۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:17:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:18:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:19:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:20:30} وہ بیان کرتے ہیں کہ یوسف نے قید کے ساتھی سے کہا کہ اپنے آقا کے پاس ان کا ذکر کرے، تو وہ کئی سال قید میں رہے؛ ان کے نزدیک اللہ نے انہیں آزمائش سے تربیت دی، اور وہ انہیں قحط کا منتظم کہتے ہیں جیسے آج بحران کے انتظام کا علم پڑھایا جاتا ہے۔ {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:30}
+
+## قرآن میں
+[[passage/quran-12-4|سورۂ یوسف کی آیت 4]] میں یوسف اپنے والد سے بات کرتے ہیں۔ {cite:tanzil-quran 12:4} ان کا نام تیسرا لفظ ہے۔ دیکھنے کا فعل ساتویں اور تیرہویں لفظ میں آتا ہے۔ {cite:noorbayan-quranic 12:4:3:1 12:4:7:1 12:4:13:1}

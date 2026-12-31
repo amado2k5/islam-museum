@@ -23,3 +23,6 @@ translators: []
 
 ## من برنامج المنجيات ⁦(عمر عبد الكافي)⁩
 يوصي عمر عبد الكافي المهموم بقراءة سورة يوسف، ويقصّ ما مرّ به يوسف: حسد إخوته وإلقاءه في الجب، ثم السجن، ثم ملك مصر ومجيء إخوته وأبيه. {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:17:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:18:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:19:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep04 00:20:30} ويروي أنه قال لصاحبه في السجن أن يذكره عند ربه فلبث في السجن بضع سنين، ويرى أن الله ربّاه بالابتلاء، ويصفه بأنه أدار أزمة المجاعة كما يُدرَّس اليوم علم إدارة الأزمات. {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:06:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:07:30} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:00} {cite:assabile-omar-abdelkafy al-manjeyat/ep05 00:11:30}
+
+## في القرآن
+في [[passage/quran-12-4|سورة يوسف، الآية 4]]، يخاطب يوسف أباه. {cite:tanzil-quran 12:4} يأتي اسمه في الكلمة الثالثة، ويتكرر فعل الرؤية في الكلمتين السابعة والثالثة عشرة. {cite:noorbayan-quranic 12:4:3:1 12:4:7:1 12:4:13:1}

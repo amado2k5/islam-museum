@@ -1,0 +1,35 @@
+id: source/noorbayan-quranic
+class: source
+kind: reference_data
+type: dataset
+label:
+  ar: المدوّنة النحوية للقرآن من نور بيان
+  en: NoorBayan Quranic Treebank
+  ur: نور بیان کا قرآنی نحوی ذخیرہ
+  fr: Corpus syntaxique coranique de NoorBayan
+  es: Corpus sintáctico coránico de NoorBayan
+  tr: NoorBayan Kur’an Sözdizimi Derlemi
+  id: Korpus Sintaksis Al-Qur’an NoorBayan
+summary:
+  ar: تحدّد المدونة موضع كل جزء من الكلمة برقم السورة والآية والكلمة والجزء، وتسجّل تحليله الصرفي والنحوي.
+  en: The treebank identifies each segment by surah, verse, word and segment number and records its grammatical analysis.
+  ur: یہ ذخیرہ ہر جزو کی جگہ سورت، آیت، لفظ اور جزو کے نمبر سے بتاتا ہے اور اس کا صرفی و نحوی تجزیہ درج کرتا ہے۔
+  fr: Le corpus repère chaque segment par les numéros de la sourate, du verset, du mot et du segment et en consigne l’analyse grammaticale.
+  es: El corpus identifica cada segmento por los números de la sura, la aleya, la palabra y el segmento, y registra su análisis gramatical.
+  tr: Derlem, her parçayı sure, ayet, kelime ve parça numarasıyla tanımlar ve dil bilgisi çözümlemesini kaydeder.
+  id: Korpus ini menandai setiap segmen dengan nomor surah, ayat, kata, dan segmen serta mencatat analisis tata bahasanya.
+title: The Quranic Treebank
+publisher: NoorBayan
+URL: https://github.com/NoorBayan/Quranic/tree/e791af79b8e4f853610da455b87442cedec49118/corpus
+language: ar
+open_access: true
+reliability_note: 'Inspected 31 December 2026. corpus/Quranic.rar!Quranic.csv is a UTF-16 tab-separated table. Locate rows by surah:verse:word:segment. The museum cites the analysis at e791af79b8e4f853610da455b87442cedec49118 (repository LICENSE: MIT), with the frozen Tanzil passage as the text witness. Unlocated rows are excluded.'
+provenance:
+  generated_by: Codex (AI assisted)
+  model: GPT-6
+  run: quranic-pilot-2026-12-31
+  source: NoorBayan/Quranic e791af79b8e4f853610da455b87442cedec49118 corpus/Quranic.rar!Quranic.csv, MIT
+status:
+  review: published
+  completeness: 2
+  generated_by: Codex (AI assisted)

@@ -151,3 +151,6 @@ Ibu dari desa-desa dan tempat paling suci di bumi dalam kepercayaan Islam, terle
 
 ## Dalam katalog Institut Arkeologi Jerman
 Katalog geografis Institut Arkeologi Jerman mencantumkan situs ini dengan nomor 2283160 dengan nama pilihan 'Mekka,' mengklasifikasikannya sebagai tempat berpenghuni dan referensi tertinggi dalam urutan 'Saudi-Arabien,' serta mengklasifikasikannya sebagai unit administratif. Di antara nama yang terdaftar adalah 'Makkah,' 'Macoraba,' dan 'Mekah.' {cite:idai-gazetteer 2283160}
+
+## Dalam Al-Qur’an
+[[passage/quran-48-24|Surah Al-Fath ayat 24]] menyebut Makkah ketika kedua pihak ditahan agar tidak bertempur. {cite:tanzil-quran 48:24} Nama kota itu merupakan kata kesembilan. Kata benda sebelumnya berakar بطن. {cite:noorbayan-quranic 48:24:8:2 48:24:9:1}

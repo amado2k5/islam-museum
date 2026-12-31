@@ -1,5 +1,14 @@
 user_agent: islam-museum-harvest/0.1 (https://github.com/amado2k5/islam-museum)
 sources:
+  noorbayan-quranic:
+    name: NoorBayan Quranic Treebank
+    url: https://github.com/NoorBayan/Quranic/tree/e791af79b8e4f853610da455b87442cedec49118/corpus
+    licence: MIT (repository LICENSE), facts only
+    layer: copyrighted-reference
+    method: Local inspection of the pinned corpus archive with scripts/harvest/quran/quranic.py
+    limits:
+      note: Original prose and cited observations only. Passage text comes from the museum Tanzil records.
+    status: enabled
   wikidata-query:
     name: Wikidata Query Service
     url: https://query.wikidata.org/sparql
