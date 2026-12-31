@@ -31,7 +31,8 @@ function cleanup(scenario: string, bucket = 'islam-museum-search') {
       }
       if (!lists++) return new Response(null,{status:503});
       const keys = ['games/x','university/x','dive/x','school/x','ask/x','egypt/x','morocco/x','turkey/x','iraq/x',
-        'syria/x','indonesia/x','pakistan/x','yemen/x','sudan/x','algeria/x','_asset-retention/x','_r2-sync/x','live/1','old/live',
+        'syria/x','indonesia/x','pakistan/x','yemen/x','sudan/x','algeria/x','lebanon/x','bahrain/x',
+        '_asset-retention/x','_r2-sync/x','live/1','old/live',
         ...(scenario.startsWith('unknown') ? ['forgotten/x'] : []),...Array.from({length:8},(_,i)=>'old/'+i)];
       return Response.json({result:[{key:'unknown'},{key:'young',uploaded:new Date(clock).toISOString()},
         ...keys.map(key=>({key,size:125,uploaded:'2020-01-01'}))]});
