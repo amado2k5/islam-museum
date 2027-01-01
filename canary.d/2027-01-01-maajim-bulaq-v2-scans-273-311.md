@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 273 to 275, 278 to 282, 286 to 291, 293, 295, 297, 299, 301 to 303, 306, 307, 310 and 311. The root index now finds roots the machine reading had missed or misnamed, among them عظم, عقم, ضرغم, شبرم, شأم, سلم, زلم, دلهم and خثعم, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
