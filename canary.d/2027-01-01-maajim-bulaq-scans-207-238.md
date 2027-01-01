@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 1 of al-Sihah against the Bulaq page images: scans 207, 208, 211, 212, 214 to 216, 218 to 226, 228 to 232 and 235 to 238. The root index now finds roots the machine reading had missed or misnamed, among them شهرز, رعز, جربز, برغز, يعر, نهبر, وشر and وبر, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
