@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 1 of al-Sihah against the Bulaq page images: scans 417 to 421, 429, 431 to 437, 439, 440, 442, 444, 445, 447 to 451, 454 and 457. The root index now finds roots the machine reading had missed or misnamed, among them جلمد, جمد, نوخ, فرفخ, بربخ, صملخ, نكح, متح and مذح, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
