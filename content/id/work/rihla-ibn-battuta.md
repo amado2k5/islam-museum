@@ -4,7 +4,7 @@ lang: id
 source_lang: ar
 translators: ['Microsoft Translator (Translate Document in Word for Mac, 2026-11-22), draft translation']
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (turkish-indonesian lane, Word for Mac Translate Document)', model: microsoft-translator, run: word-docs-id-2026-11-22, source: content/ar/work/rihla-ibn-battuta.md}
-enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79" }
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01; atlas-rihla-east-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79, 109–209 (selected pages)" }
 ---
 ## Ringkasan
 "Tuhfat al-Nuzar fi Ghara'ib al-Amsar wa Aja'ib al-Asfar," yang dikenal sebagai Rihlah Ibn Battuta, adalah apa yang [[person/ibn-battuta-muhammad|didikte oleh pengembara Abu Abdullah Muhammad ibn Abdullah al-Lawati al-Tanji]] dari pengamatannya, dan dicatat [[person/ibn-juzayy-muhammad|oleh Muhammad ibn Muhammad ibn Juzay al-Kalbi]] atas perintah Sultan Marinid [[person/abu-inan-faris|Abu 'Anan]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.14} Pencatatannya selesai pada tanggal ketiga Dhu al-Hijjah, 756 H. {cite:rihla-ibn-battuta-khayriyya-1904 p.566}
@@ -47,13 +47,59 @@ Ia menyebut Masjid Putih di [[place/ramla|Ramla]] dan menjelaskan cara membuat p
 
 Dari Tirus ia pergi ke [[place/sidon|Sidon]]. Ia mencatat bahwa buah ara, kismis, dan minyak dikirim dari sana ke Mesir. Ia menggambarkan [[place/bayrut|Beirut]] sebagai kota kecil dengan pasar yang bagus. {cite:rihla-ibn-battuta-1958 p.36}
 
-Di [[place/hama|Hama]] perhatiannya tertuju pada kincir air di Sungai Orontes. {cite:rihla-ibn-battuta-1958 p.38} Dalam uraian tentang [[place/aleppo|Aleppo]] ia mengutip deskripsi Ibnu Jubair tentang kota dan bentengnya. {cite:rihla-ibn-battuta-1958 p.39}
+Di [[place/tabariyya|Tiberias]] ia menggambarkan danau. {cite:rihla-ibn-battuta-1958 p.36} Di [[place/tripoli-al-sham|Tripoli al-Sham]] ia menyebut kebun dan sungai. {cite:rihla-ibn-battuta-1958 p.37} Ia kemudian tiba di [[place/homs|Homs]] dan menggambarkan masjid jami di sana. {cite:rihla-ibn-battuta-1958 p.38}
+
+Di [[place/hama|Hama]] perhatiannya tertuju pada kincir air di Sungai Orontes. {cite:rihla-ibn-battuta-1958 p.38}
+
+Di [[place/maarrat-al-numan|Maarrat al-Numan]] ia menyebut Abu al-Ala al-Maarri dan menjelaskan asal nama kota itu. {cite:rihla-ibn-battuta-1958 p.39}
+
+Dalam uraian tentang [[place/aleppo|Aleppo]] ia mengutip deskripsi Ibnu Jubair tentang kota dan bentengnya. {cite:rihla-ibn-battuta-1958 p.39}
 
 Ia menyebut pepohonan di tepi laut di [[place/jabala|Jableh]], {cite:rihla-ibn-battuta-1958 p.46} lalu menggambarkan kota pesisir [[place/ladhiqiyya|Latakia]]. {cite:rihla-ibn-battuta-1958 p.48} Dari Gunung Lebanon ia sampai di [[place/baalbek|Baalbek]] {cite:rihla-ibn-battuta-1958 p.49} dan tiba di [[place/damascus|Damaskus]] pada Kamis, 9 Ramadan. {cite:rihla-ibn-battuta-1958 p.50}
 
 Ia berangkat dari Damaskus bersama kafilah Hijaz menuju [[place/busra|Bosra]] dan menggambarkan benteng [[place/al-karak|Karak]]. {cite:rihla-ibn-battuta-1958 p.67} Ia melanjutkan perjalanan ke [[place/maan|Ma’an]] lalu [[place/tabuk|Tabuk]], tempat ia menggambarkan mata air yang memasok air bagi kafilah. {cite:rihla-ibn-battuta-1958 p.68}
 
-Di [[place/medina|Madinah]] ia menceritakan saat memasuki masjid dan mengunjungi Raudah. {cite:rihla-ibn-battuta-1958 p.69} Ia mulai berihram di [[place/dhu-al-hulayfa|Dhu al-Hulayfah]] dan melewati [[place/badr|Badr]] dan [[place/rabigh|Rabigh]] dalam perjalanan ke [[place/khulays|Khulays]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79} Dari sana ia meneruskan perjalanan hingga tiba di [[place/mecca|Mekah]] pada pagi hari. {cite:rihla-ibn-battuta-1958 p.79}
+Lima hari setelah meninggalkan Tabuk, kafilah tiba di sumur [[place/hijr|al-Hijr]]. Ibnu Battutah menggambarkan rumah-rumah yang dipahat pada batu merah. {cite:rihla-ibn-battuta-1958 p.68}
+
+Di [[place/medina|Madinah]] ia menceritakan saat memasuki masjid dan mengunjungi Raudah. {cite:rihla-ibn-battuta-1958 p.69} Ia mulai berihram di [[place/dhu-al-hulayfa|Dhu al-Hulayfah]] dan melewati [[place/badr|Badr]] dan [[place/rabigh|Rabigh]] dalam perjalanan ke [[place/khulays|Khulays]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79}
+
+Setelah Khulays ia melewati [[place/usfan|Asfan]] dan menyebut sumur serta sisa bangunan lama di sana. {cite:rihla-ibn-battuta-1958 p.79}
+
+Dari sana ia meneruskan perjalanan hingga tiba di [[place/mecca|Mekah]] pada pagi hari. {cite:rihla-ibn-battuta-1958 p.79}
+
+## Dari Irak ke Laut Hitam
+
+Sekembalinya dari Mekah ia menggambarkan [[place/najaf|Najaf]] dan pasar-pasarnya. {cite:rihla-ibn-battuta-1958 p.109} Ia melewati [[place/al-khawarnaq|al-Khawarnaq]], yang disebutnya sebagai kediaman al-Numan bin al-Mundzir, lalu tiba di [[place/wasit|Wasit]]. {cite:rihla-ibn-battuta-1958 p.113} Ia memuji kebun-kebun di sana dan berangkat untuk mengunjungi makam Ahmad al-Rifai di [[place/umm-bidh|Umm Ubayda]]. {cite:rihla-ibn-battuta-1958 p.114}
+
+Ia menggambarkan pasar kurma di [[place/basra|Basra]] {cite:rihla-ibn-battuta-1958 p.115} dan naik perahu menuju [[place/abadan|Abadan]]. {cite:rihla-ibn-battuta-1958 p.118} Di [[place/tustar|Tutupi]] ia mencatat sungai yang mengelilingi kota dan jembatan yang ditopang perahu. {cite:rihla-ibn-battuta-1958 p.119}
+
+Ia menyebut buah-buahan di [[place/isfahan|Isfahan]] {cite:rihla-ibn-battuta-1958 p.124} serta kebun dan masjid jami di [[place/shiraz|Shiraz]]. {cite:rihla-ibn-battuta-1958 p.126} Ia berangkat ke [[place/kazarun|Kazeroon]] untuk mengunjungi makam Syekh Abu Ishaq. {cite:rihla-ibn-battuta-1958 p.136}
+
+Ia menggambarkan masjid di [[place/kufa|Kufa]] {cite:rihla-ibn-battuta-1958 p.137} lalu tempat ziarah di [[place/karbala|Karbala]]. Dari sana ia pergi ke [[place/baghdad|Bagdad]] dan menggambarkan Sungai Tigris di antara kedua bagian kota. {cite:rihla-ibn-battuta-1958 p.139}
+
+Ia memasuki [[place/tabriz|Tabriz]] melalui Gerbang Bagdad dan menggambarkan pasarnya. Ia kembali ke Bagdad lalu berangkat ke [[place/tikrit|Tikrit]]. {cite:rihla-ibn-battuta-1958 p.147} Kemudian ia tiba di [[place/mosul|Mosul]] di tepi Sungai Tigris. {cite:rihla-ibn-battuta-1958 p.148}
+
+Dari Mosul ia pergi ke [[place/jazirat-ibn-umar|Jazirat Ibnu Umar]] dan menggambarkan tembok batunya. Ia melanjutkan perjalanan ke [[place/nasibin|Nasibin]] dan menyebut air yang mengalir melalui kota. {cite:rihla-ibn-battuta-1958 p.149} Di [[place/sinjar|Sinjar]] ia menggambarkan pepohonan dan mata air, sedangkan di [[place/mardin|Mardin]] ia menyebut benteng dan pasar. {cite:rihla-ibn-battuta-1958 p.150}
+
+Dalam perjalanan lain ia berangkat dari Mekah ke [[place/jeddah|Jeddah]] dan menyebut penampungan air di luar kota. {cite:rihla-ibn-battuta-1958 p.153} Ia menggambarkan [[place/suakin|Suakin]] sebagai pulau yang menerima pasokan air dengan perahu. {cite:rihla-ibn-battuta-1958 p.155} Ia kemudian tiba di [[place/hulay|Hali]] dan menulis tentang penguasanya. {cite:rihla-ibn-battuta-1958 p.155} {cite:rihla-ibn-battuta-1958 p.156} Dari sana ia pergi ke [[place/zabid|Zubayd]] dan menggambarkan pohon-pohon kurma. {cite:rihla-ibn-battuta-1958 p.156}
+
+Ia menggambarkan bangunan dan hujan di [[place/sanaa|Sana'a]] {cite:rihla-ibn-battuta-1958 p.158} {cite:rihla-ibn-battuta-1958 p.159} serta kapal yang tiba di [[place/aden|Aden]]. Dari Aden ia berlayar ke [[place/zeila|Zeila]] {cite:rihla-ibn-battuta-1958 p.159} lalu tiba di [[place/mogadishu|Mogadishu]], tempat ia menceritakan cara penduduk menyambut pedagang ketika kapal tiba. {cite:rihla-ibn-battuta-1958 p.160}
+
+Dari Mogadishu ia berlayar ke [[place/kulwa|Kilwa]] {cite:rihla-ibn-battuta-1958 p.162} dan menggambarkan bangunannya. {cite:rihla-ibn-battuta-1958 p.163} Ia kemudian berlayar ke [[place/zafar-yemen|Dhofar]] di pesisir Samudra Hindia. {cite:rihla-ibn-battuta-1958 p.164}
+
+Di [[place/qalhat|Qalhat]] ia menggambarkan masjid yang menghadap laut. {cite:rihla-ibn-battuta-1958 p.171} Ia membedakan Hormuz di daratan dengan [[place/hormuz-island|Pulau Hormuz]] yang dicapainya dengan perahu. {cite:rihla-ibn-battuta-1958 p.173} Ia menyebut pohon kurma di [[place/al-qatif|Qatif]] dan tiba di [[place/hajr-yamama|Hajr al-Yamamah]], yang disebutnya kota al-Yamamah. {cite:rihla-ibn-battuta-1958 p.177}
+
+Dalam perjalanan berikutnya ia berlayar dari Latakia ke [[place/alanya|Alanya]], {cite:rihla-ibn-battuta-1958 p.179} {cite:rihla-ibn-battuta-1958 p.180} lalu menggambarkan benteng dan perdagangannya. Ia mengunjungi [[place/antaliya|Antalya]] dan menggambarkan kawasan-kawasan kota itu, {cite:rihla-ibn-battuta-1958 p.180} lalu melanjutkan perjalanan ke [[place/isparta|Isparta]]. {cite:rihla-ibn-battuta-1958 p.182}
+
+Ia menginap di sebuah zawiyah di [[place/mu-la|Muğla]] dan menggambarkan pasar-pasar [[place/konya|Konya]]. {cite:rihla-ibn-battuta-1958 p.186} Ia menyebut mata air dan kebun di [[place/aksaray-q182025|Aksaray]], lalu pergi ke [[place/kayseri|Kayseri]] dan kemudian ke [[place/sivas|Sivas]], {cite:rihla-ibn-battuta-1958 p.188} tempat ia menggambarkan jalan-jalan yang lebar. {cite:rihla-ibn-battuta-1958 p.189}
+
+Di [[place/erzincan|Erzincan]] ia mencatat pembuatan wadah tembaga. {cite:rihla-ibn-battuta-1958 p.190} Ia tiba di [[place/manisa|Manisa]], {cite:rihla-ibn-battuta-1958 p.194} menggambarkan kebun-kebunnya dan menyebut benteng [[place/bergama|Bergama]]. {cite:rihla-ibn-battuta-1958 p.195}
+
+Ia menggambarkan pasar dan pemandian di [[place/bursa|Bursa]] {cite:rihla-ibn-battuta-1958 p.196} sebelum tiba di [[place/iznik|Iznik]], tempat ia menyebut danau dan tembok kota. {cite:rihla-ibn-battuta-1958 p.197}
+
+Ia menginap di sebuah zawiyah di [[place/mudurnu|Mudurnu]], {cite:rihla-ibn-battuta-1958 p.200} menggambarkan jalan-jalan di [[place/gerede|Gerede]] {cite:rihla-ibn-battuta-1958 p.201} dan melewati [[place/bolu|Bolu]] dalam perjalanan ke [[place/kastamonu|Kastamonu]]. {cite:rihla-ibn-battuta-1958 p.202}
+
+Ia tiba di [[place/sinop|Sinop]] dan menggambarkan letaknya di pesisir. {cite:rihla-ibn-battuta-1958 p.204} Setelah menyeberangi laut ia sampai di [[place/azak|Azak]] dan menyebut kedatangan para pedagang di pelabuhan. {cite:rihla-ibn-battuta-1958 p.209}
 
 ## Kesimpulan dan Penerimaan Buku oleh Ibn Juzayy
 Ibn Juzayy menyimpulkan bahwa apa yang ia capai adalah apa yang ia rangkum dalam catatan Sheikh, dan bahwa Ibn Battuta adalah 'pengembara pada zamannya' dan siapa pun yang mengatakan 'pelancong bangsa ini' tidak pergi jauh, dan bahwa ia memilih Fez sebagai pemukiman setelah dua puluh lima tahun perjalanan. {cite:rihla-ibn-battuta-khayriyya-1904 p.566} Di akhir jilid pertama, editor edisi mengutip kata-kata Ibn Khaldun dalam pengantar tentang hadits Ibn Battuta tentang keajaiban India dan permohonan rakyat untuk menolaknya. Lihat [[question/credibility-of-ibn-battuta|masalah mempercayai laporan Ibn Battuta]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.313} {cite:rihla-ibn-battuta-khayriyya-1904 p.314}

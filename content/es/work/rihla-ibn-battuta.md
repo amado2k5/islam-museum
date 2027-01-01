@@ -5,7 +5,7 @@ source_lang: en
 translators: ['Google Translate (document translation on translate.google.com, 2026-11-19), draft translation']
 status: {review: published}
 provenance: {generated_by: 'scripts/local-mt/import_gt.py (spanish lane, Google Translate document pilot, managed by Claude Code)', model: google-translate, run: gt-docs-es-2026-11-19, source: content/en/work/rihla-ibn-battuta.md}
-enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79" }
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01; atlas-rihla-east-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79, 109–209 (selected pages)" }
 ---
 ## Resumen
 *Tuhfat al-nuzzar fi ghara'ib al-amsar wa-'aja'ib al-asfar* ("Un regalo para los espectadores sobre las curiosidades de las ciudades y las maravillas de los viajes"), conocido como la Rihla de Ibn Battuta, es lo que el viajero [[person/ibn-battuta-muhammad|Abu Abd Allah Muhammad ibn Abd Allah al-Lawati al-Tanji]] dictó de lo que había visto, escrito por [[person/ibn-juzayy-muhammad|Muhammad ibn Muhammad ibn Juzayy al-Kalbi]] por orden del sultán mariní [[person/abu-inan-faris|Abu Inan]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.14} La redacción se terminó el 3 de Dhu al-Hijja 756 AH. {cite:rihla-ibn-battuta-khayriyya-1904 p.566}
@@ -48,13 +48,59 @@ Mencionó la Mezquita Blanca de [[place/ramla|al-Ramla]] y explicó cómo se ela
 
 De Tiro viajó a [[place/sidon|Sidón]], desde donde se enviaban higos, pasas y aceite a Egipto. Describió [[place/bayrut|Beirut]] como una pequeña ciudad con buenos mercados. {cite:rihla-ibn-battuta-1958 p.36}
 
-En [[place/hama|Hama]] le llamaron la atención las norias del Orontes. {cite:rihla-ibn-battuta-1958 p.38} Al hablar de [[place/aleppo|Alepo]] citó la descripción de la ciudad y su ciudadela que hizo Ibn Yubayr. {cite:rihla-ibn-battuta-1958 p.39}
+En [[place/tabariyya|Tiberíades]] describió el lago. {cite:rihla-ibn-battuta-1958 p.36} En [[place/tripoli-al-sham|Trípoli en el Levante]] mencionó los jardines y los ríos. {cite:rihla-ibn-battuta-1958 p.37} Llegó después a [[place/homs|Homs]] y describió su mezquita mayor. {cite:rihla-ibn-battuta-1958 p.38}
+
+En [[place/hama|Hama]] le llamaron la atención las norias del Orontes. {cite:rihla-ibn-battuta-1958 p.38}
+
+En [[place/maarrat-al-numan|Ma'arrat al-Nu'man]] mencionó a Abu al-Ala al-Maarri y explicó el origen del nombre de la ciudad. {cite:rihla-ibn-battuta-1958 p.39}
+
+Al hablar de [[place/aleppo|Alepo]] citó la descripción de la ciudad y su ciudadela que hizo Ibn Yubayr. {cite:rihla-ibn-battuta-1958 p.39}
 
 En [[place/jabala|Jabala]] observó árboles junto al mar. {cite:rihla-ibn-battuta-1958 p.46} Luego describió la ciudad costera de [[place/ladhiqiyya|Latakia]]. {cite:rihla-ibn-battuta-1958 p.48} Desde el monte Líbano llegó a [[place/baalbek|Baalbek]] {cite:rihla-ibn-battuta-1958 p.49} y entró en [[place/damascus|Damasco]] el jueves 9 de ramadán. {cite:rihla-ibn-battuta-1958 p.50}
 
 Salió de Damasco con la caravana del Hiyaz rumbo a [[place/busra|Busra]] y describió la fortaleza de [[place/al-karak|al-Karak]]. {cite:rihla-ibn-battuta-1958 p.67} Continuó hasta [[place/maan|Ma'an]] y luego a [[place/tabuk|Tabuk]], donde describió el manantial que abastecía a la caravana. {cite:rihla-ibn-battuta-1958 p.68}
 
-En [[place/medina|Medina]] narró su entrada en la mezquita y su visita a la Rawda. {cite:rihla-ibn-battuta-1958 p.69} Entró en estado de ihram en [[place/dhu-al-hulayfa|Dhu al-Hulayfa]] y pasó por [[place/badr|Badr]] y [[place/rabigh|Rabigh]] camino de [[place/khulays|Khulays]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79} Desde allí continuó hasta [[place/mecca|La Meca]], adonde llegó por la mañana. {cite:rihla-ibn-battuta-1958 p.79}
+Cinco días después de salir de Tabuk, la caravana llegó al pozo de [[place/hijr|al-Hijr]]. Ibn Battuta describió las viviendas excavadas en la roca roja. {cite:rihla-ibn-battuta-1958 p.68}
+
+En [[place/medina|Medina]] narró su entrada en la mezquita y su visita a la Rawda. {cite:rihla-ibn-battuta-1958 p.69} Entró en estado de ihram en [[place/dhu-al-hulayfa|Dhu al-Hulayfa]] y pasó por [[place/badr|Badr]] y [[place/rabigh|Rabigh]] camino de [[place/khulays|Khulays]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79}
+
+Después de Khulays pasó por [[place/usfan|Usfan]] y mencionó sus pozos y los restos de antiguas construcciones. {cite:rihla-ibn-battuta-1958 p.79}
+
+Desde allí continuó hasta [[place/mecca|La Meca]], adonde llegó por la mañana. {cite:rihla-ibn-battuta-1958 p.79}
+
+## De Irak al mar Negro
+
+A su regreso de La Meca describió [[place/najaf|Nayaf]] y sus mercados. {cite:rihla-ibn-battuta-1958 p.109} Pasó por [[place/al-khawarnaq|al-Khawarnaq]], que identificó como residencia de al-Numan ibn al-Mundir, y llegó a [[place/wasit|Wasit]]. {cite:rihla-ibn-battuta-1958 p.113} Elogió sus jardines y salió de allí para visitar la tumba de Ahmad al-Rifai en [[place/umm-bidh|Umm Ubayda]]. {cite:rihla-ibn-battuta-1958 p.114}
+
+Describió los mercados de dátiles de [[place/basra|Basora]] {cite:rihla-ibn-battuta-1958 p.115} y tomó una embarcación hacia [[place/abadan|Abadán]]. {cite:rihla-ibn-battuta-1958 p.118} En [[place/tustar|Tustar]] observó el río que rodeaba la ciudad y un puente de barcos. {cite:rihla-ibn-battuta-1958 p.119}
+
+Habló de las frutas de [[place/isfahan|Isfahán]] {cite:rihla-ibn-battuta-1958 p.124} y de los jardines y la mezquita mayor de [[place/shiraz|Shiraz]]. {cite:rihla-ibn-battuta-1958 p.126} Partió hacia [[place/kazarun|Kazarún]] para visitar la tumba del jeque Abu Ishaq. {cite:rihla-ibn-battuta-1958 p.136}
+
+Describió la mezquita de [[place/kufa|Kufa]] {cite:rihla-ibn-battuta-1958 p.137} y después el santuario de [[place/karbala|Karbala]]. De allí viajó a [[place/baghdad|Bagdad]] y describió el Tigris entre las dos partes de la ciudad. {cite:rihla-ibn-battuta-1958 p.139}
+
+Entró en [[place/tabriz|Tabriz]] por la puerta de Bagdad y describió su mercado. Regresó a Bagdad y salió hacia [[place/tikrit|Tikrit]]. {cite:rihla-ibn-battuta-1958 p.147} Después llegó a [[place/mosul|Mosul]], a orillas del Tigris. {cite:rihla-ibn-battuta-1958 p.148}
+
+Desde Mosul viajó a [[place/jazirat-ibn-umar|Yazirat Ibn Umar]] y describió sus murallas de piedra. Continuó hasta [[place/nasibin|Nisibis]] y mencionó el agua que recorría la ciudad. {cite:rihla-ibn-battuta-1958 p.149} En [[place/sinjar|Sinjar]] describió árboles y manantiales, y en [[place/mardin|Mardin]] la ciudadela y los mercados. {cite:rihla-ibn-battuta-1958 p.150}
+
+En otro viaje salió de La Meca hacia [[place/jeddah|Yeda]] y mencionó las cisternas de las afueras. {cite:rihla-ibn-battuta-1958 p.153} Describió [[place/suakin|Suakin]] como una isla que recibía agua en barcos. {cite:rihla-ibn-battuta-1958 p.155} Llegó luego a [[place/hulay|Hulay]] y habló de su gobernante. {cite:rihla-ibn-battuta-1958 p.155} {cite:rihla-ibn-battuta-1958 p.156} De allí viajó a [[place/zabid|Zabid]] y describió sus palmeras. {cite:rihla-ibn-battuta-1958 p.156}
+
+Describió los edificios y las lluvias de [[place/sanaa|Saná]] {cite:rihla-ibn-battuta-1958 p.158} {cite:rihla-ibn-battuta-1958 p.159} y los barcos que llegaban a [[place/aden|Adén]]. Desde Adén navegó hasta [[place/zeila|Zeila]] {cite:rihla-ibn-battuta-1958 p.159} y después llegó a [[place/mogadishu|Mogadisio]], donde explicó cómo recibían a los comerciantes al llegar los barcos. {cite:rihla-ibn-battuta-1958 p.160}
+
+Desde Mogadiscio navegó a [[place/kulwa|Kilwa]] {cite:rihla-ibn-battuta-1958 p.162} y describió sus edificios. {cite:rihla-ibn-battuta-1958 p.163} Después embarcó rumbo a [[place/zafar-yemen|Dhofar]], en la costa del océano Índico. {cite:rihla-ibn-battuta-1958 p.164}
+
+En [[place/qalhat|Qalhat]] describió la mezquita que daba al mar. {cite:rihla-ibn-battuta-1958 p.171} Distinguió la Ormuz continental de [[place/hormuz-island|la isla de Ormuz]], a la que llegó en barco. {cite:rihla-ibn-battuta-1958 p.173} Mencionó las palmeras de [[place/al-qatif|al-Qatif]] y llegó a [[place/hajr-yamama|Hayr de al-Yamama]], a la que llamó ciudad de al-Yamama. {cite:rihla-ibn-battuta-1958 p.177}
+
+En un viaje posterior navegó desde Latakia hasta [[place/alanya|Alanya]], {cite:rihla-ibn-battuta-1958 p.179} {cite:rihla-ibn-battuta-1958 p.180} donde describió la ciudadela y el comercio. Visitó [[place/antaliya|Antalya]] y describió sus barrios, {cite:rihla-ibn-battuta-1958 p.180} luego siguió hasta [[place/isparta|Isparta]]. {cite:rihla-ibn-battuta-1958 p.182}
+
+Se alojó en una zagüía de [[place/mu-la|Mugla]] y describió los mercados de [[place/konya|Konya]]. {cite:rihla-ibn-battuta-1958 p.186} Mencionó los manantiales y jardines de [[place/aksaray-q182025|Aksaray]] y viajó a [[place/kayseri|Kayseri]] y luego a [[place/sivas|Sivas]], {cite:rihla-ibn-battuta-1958 p.188} donde describió las calles anchas. {cite:rihla-ibn-battuta-1958 p.189}
+
+En [[place/erzincan|Erzincan]] destacó la fabricación de recipientes de cobre. {cite:rihla-ibn-battuta-1958 p.190} Llegó a [[place/manisa|Manisa]], {cite:rihla-ibn-battuta-1958 p.194} describió sus jardines y mencionó la fortaleza de [[place/bergama|Bergama]]. {cite:rihla-ibn-battuta-1958 p.195}
+
+Describió los mercados y baños de [[place/bursa|Bursa]] {cite:rihla-ibn-battuta-1958 p.196} antes de llegar a [[place/iznik|Iznik]], donde mencionó el lago y las murallas. {cite:rihla-ibn-battuta-1958 p.197}
+
+Se alojó en una zagüía de [[place/mudurnu|Mudurnu]], {cite:rihla-ibn-battuta-1958 p.200} describió las calles de [[place/gerede|Gerede]] {cite:rihla-ibn-battuta-1958 p.201} y pasó por [[place/bolu|Bolu]] camino de [[place/kastamonu|Kastamonu]]. {cite:rihla-ibn-battuta-1958 p.202}
+
+Llegó a [[place/sinop|Sinop]] y describió su ubicación costera. {cite:rihla-ibn-battuta-1958 p.204} Tras cruzar el mar llegó a [[place/azak|Azak]], donde observó el movimiento de comerciantes en el puerto. {cite:rihla-ibn-battuta-1958 p.209}
 
 ## La conclusión de Ibn Juzayy y la recepción del libro
 Ibn Juzayy concluye diciendo que lo que precede es su resumen del relato del shaykh, que Ibn Battuta es "el viajero de la época", y que quien lo llamara "el viajero de esta comunidad" no estaría equivocado, y que eligió Fez como su hogar después de veinticinco años de viaje. {cite:rihla-ibn-battuta-khayriyya-1904 p.566} En un apéndice de la primera parte, el corrector de la edición cita el *Muqaddima* de Ibn Khaldun sobre los relatos de Ibn Battuta sobre la India y los susurros en la corte de que mentía; véase [[question/credibility-of-ibn-battuta|la cuestión de creer los informes de Ibn Battuta]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.313} {cite:rihla-ibn-battuta-khayriyya-1904 p.314}

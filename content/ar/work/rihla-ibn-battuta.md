@@ -8,7 +8,7 @@ provenance:
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
   source: "source/rihla-ibn-battuta-khayriyya-1904 scan pp. 7-15, 20-21, 312-315, 354-355, 378, 385, 412, 547-567"
-enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79" }
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01; atlas-rihla-east-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 37, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79, 109–209 (selected pages)" }
 ---
 ## موجز
 «تحفة النظار في غرائب الأمصار وعجائب الأسفار»، المعروفة برحلة ابن بطوطة، هي ما أملاه الرحالة [[person/ibn-battuta-muhammad|أبو عبد الله محمد بن عبد الله اللواتي الطنجي]] من مشاهداته، ودوّنه [[person/ibn-juzayy-muhammad|محمد بن محمد بن جزي الكلبي]] بأمر السلطان المريني [[person/abu-inan-faris|أبي عنان]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.14} وانتهى تقييدها في الثالث من ذي الحجة سنة 756هـ. {cite:rihla-ibn-battuta-khayriyya-1904 p.566}
@@ -51,13 +51,59 @@ enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-pass
 
 ومن صور سافر إلى [[place/sidon|صيدا]]، وذكر ما يُحمل منها إلى مصر من التين والزبيب والزيت. ووصف [[place/bayrut|بيروت]] بأنها مدينة صغيرة حسنة الأسواق. {cite:rihla-ibn-battuta-1958 p.36}
 
-في [[place/hama|حماة]] لفتت نظره النواعير على نهر العاصي. {cite:rihla-ibn-battuta-1958 p.38} وفي [[place/aleppo|حلب]] نقل وصف ابن جبير للمدينة وقلعتها. {cite:rihla-ibn-battuta-1958 p.39}
+وفي [[place/tabariyya|طبرية]] وصف البحيرة، {cite:rihla-ibn-battuta-1958 p.36} وفي [[place/tripoli-al-sham|طرابلس الشام]] ذكر البساتين والأنهار. {cite:rihla-ibn-battuta-1958 p.37} ثم بلغ [[place/homs|حمص]] وذكر جامعها. {cite:rihla-ibn-battuta-1958 p.38}
+
+في [[place/hama|حماة]] لفتت نظره النواعير على نهر العاصي. {cite:rihla-ibn-battuta-1958 p.38}
+
+وفي [[place/maarrat-al-numan|معرة النعمان]] ذكر أبا العلاء المعري وبيّن سبب تسمية البلدة بمعرّة النعمان. {cite:rihla-ibn-battuta-1958 p.39}
+
+وفي [[place/aleppo|حلب]] نقل وصف ابن جبير للمدينة وقلعتها. {cite:rihla-ibn-battuta-1958 p.39}
 
 ذكر في [[place/jabala|جبلة]] أشجارًا على شاطئ البحر، {cite:rihla-ibn-battuta-1958 p.46} ووصف [[place/ladhiqiyya|اللاذقية]] بأنها على ساحل البحر. {cite:rihla-ibn-battuta-1958 p.48} ثم بلغ [[place/baalbek|بعلبك]] من جبل لبنان، {cite:rihla-ibn-battuta-1958 p.49} ووصل إلى [[place/damascus|دمشق]] يوم الخميس التاسع من رمضان. {cite:rihla-ibn-battuta-1958 p.50}
 
 خرج مع ركب الحجاز من دمشق إلى [[place/busra|بصرى]]، ثم ذكر حصن [[place/al-karak|الكرك]]. {cite:rihla-ibn-battuta-1958 p.67} ومن هناك اتجه إلى [[place/maan|مَعَان]] ثم [[place/tabuk|تبوك]]، حيث وصف العين التي يردها الركب. {cite:rihla-ibn-battuta-1958 p.68}
 
-وفي [[place/medina|المدينة المنورة]] وصف دخوله المسجد وزيارته الروضة. {cite:rihla-ibn-battuta-1958 p.69} ثم أحرم عند [[place/dhu-al-hulayfa|ذي الحليفة]] ومرّ بـ[[place/badr|بدر]] و[[place/rabigh|رابغ]] في طريقه إلى [[place/khulays|خليص]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79} ومن هناك تابع طريقه حتى دخل [[place/mecca|مكة المكرمة]] صباحًا. {cite:rihla-ibn-battuta-1958 p.79}
+وبعد خمسة أيام من الرحيل عن تبوك بلغ الركب بئر [[place/hijr|الحجر]]، حيث وصف ابن بطوطة البيوت المنحوتة في الصخر الأحمر. {cite:rihla-ibn-battuta-1958 p.68}
+
+وفي [[place/medina|المدينة المنورة]] وصف دخوله المسجد وزيارته الروضة. {cite:rihla-ibn-battuta-1958 p.69} ثم أحرم عند [[place/dhu-al-hulayfa|ذي الحليفة]] ومرّ بـ[[place/badr|بدر]] و[[place/rabigh|رابغ]] في طريقه إلى [[place/khulays|خليص]]. {cite:rihla-ibn-battuta-1958 p.78} {cite:rihla-ibn-battuta-1958 p.79}
+
+وبعد خليص مرّ بـ[[place/usfan|عسفان]]، وذكر آبارها وآثار عمارة قديمة فيها. {cite:rihla-ibn-battuta-1958 p.79}
+
+ومن هناك تابع طريقه حتى دخل [[place/mecca|مكة المكرمة]] صباحًا. {cite:rihla-ibn-battuta-1958 p.79}
+
+## من العراق إلى سواحل البحر الأسود
+
+في طريقه من مكة وصف [[place/najaf|النجف]] وأسواقها. {cite:rihla-ibn-battuta-1958 p.109} ومرّ بـ[[place/al-khawarnaq|الخورنق]]، الذي ذكر أنه كان مسكن النعمان بن المنذر، ثم وصل إلى [[place/wasit|واسط]]. {cite:rihla-ibn-battuta-1958 p.113} وأثنى على بساتينها، وخرج منها لزيارة قبر أحمد الرفاعي في [[place/umm-bidh|أم عبيدة]]. {cite:rihla-ibn-battuta-1958 p.114}
+
+وفي [[place/basra|البصرة]] وصف أسواق التمور، {cite:rihla-ibn-battuta-1958 p.115} ثم ركب إلى [[place/abadan|عبادان]]. {cite:rihla-ibn-battuta-1958 p.118} وفي [[place/tustar|تستر]] وصف النهر المحيط بالمدينة والجسر القائم على القوارب. {cite:rihla-ibn-battuta-1958 p.119}
+
+ذكر الفاكهة في [[place/isfahan|أصفهان]]، {cite:rihla-ibn-battuta-1958 p.124} ثم وصف بساتين [[place/shiraz|شيراز]] وجامعها. {cite:rihla-ibn-battuta-1958 p.126} وخرج منها إلى [[place/kazarun|كازرون]] لزيارة قبر الشيخ أبي إسحاق. {cite:rihla-ibn-battuta-1958 p.136}
+
+وصف مسجد [[place/kufa|الكوفة]]، {cite:rihla-ibn-battuta-1958 p.137} ثم ذكر الروضة في [[place/karbala|كربلاء]]، ومنها رحل إلى [[place/baghdad|بغداد]] ووصف دجلة بين جانبيها. {cite:rihla-ibn-battuta-1958 p.139}
+
+دخل [[place/tabriz|تبريز]] من باب بغداد ووصف سوقها، ثم عاد إلى بغداد ورحل منها إلى [[place/tikrit|تكريت]]. {cite:rihla-ibn-battuta-1958 p.147} وبعدها بلغ [[place/mosul|الموصل]] على دجلة. {cite:rihla-ibn-battuta-1958 p.148}
+
+ومن الموصل قصد [[place/jazirat-ibn-umar|جزيرة ابن عمر]]، ووصف سورها الحجري، ثم بلغ [[place/nasibin|نصيبين]] وذكر المياه الجارية فيها. {cite:rihla-ibn-battuta-1958 p.149} وفي [[place/sinjar|سنجار]] وصف الأشجار والعيون، وفي [[place/mardin|ماردين]] ذكر القلعة والأسواق. {cite:rihla-ibn-battuta-1958 p.150}
+
+وفي رحلة أخرى خرج من مكة إلى [[place/jeddah|جدة]]، وذكر صهاريج الماء خارجها. {cite:rihla-ibn-battuta-1958 p.153} ووصف [[place/suakin|سواكن]] بأنها جزيرة يُجلب إليها الماء في القوارب. {cite:rihla-ibn-battuta-1958 p.155} ثم بلغ [[place/hulay|حلي]] وذكر سلطانها، {cite:rihla-ibn-battuta-1958 p.155} {cite:rihla-ibn-battuta-1958 p.156} ومنها سافر إلى [[place/zabid|زبيد]] ووصف نخيلها. {cite:rihla-ibn-battuta-1958 p.156}
+
+ووصف بناء [[place/sanaa|صنعاء]] ومطرها، {cite:rihla-ibn-battuta-1958 p.158} {cite:rihla-ibn-battuta-1958 p.159} ثم ذكر السفن التي تصل إلى [[place/aden|عدن]]. ومن عدن أبحر إلى [[place/zeila|زيلع]]، {cite:rihla-ibn-battuta-1958 p.159} ثم بلغ [[place/mogadishu|مقديشو]] ووصف استقبال التجار عند وصول المراكب. {cite:rihla-ibn-battuta-1958 p.160}
+
+ومن مقدشو أبحر إلى [[place/kulwa|كلوا]]، {cite:rihla-ibn-battuta-1958 p.162} وذكر عمارة المدينة. {cite:rihla-ibn-battuta-1958 p.163} ثم ركب البحر إلى [[place/zafar-yemen|ظفار]] على ساحل البحر الهندي. {cite:rihla-ibn-battuta-1958 p.164}
+
+وفي [[place/qalhat|قلهات]] وصف المسجد المطلّ على البحر. {cite:rihla-ibn-battuta-1958 p.171} ثم ميّز بين هرمز في البرّ و[[place/hormuz-island|هرمز]] التي عبر إليها. {cite:rihla-ibn-battuta-1958 p.173} وذكر نخيل [[place/al-qatif|القطيف]]، ثم وصل إلى [[place/hajr-yamama|حجر اليمامة]] التي سمّاها مدينة اليمامة. {cite:rihla-ibn-battuta-1958 p.177}
+
+وفي رحلة لاحقة أبحر من اللاذقية إلى [[place/alanya|العلايا]]، {cite:rihla-ibn-battuta-1958 p.179} {cite:rihla-ibn-battuta-1958 p.180} ووصف قلعتها وتجارتها. ثم زار [[place/antaliya|أنطالية]] وذكر أحياءها، {cite:rihla-ibn-battuta-1958 p.180} ومن هناك تابع إلى [[place/isparta|إسبرطة]]. {cite:rihla-ibn-battuta-1958 p.182}
+
+وذكر نزوله في زاوية بـ[[place/mu-la|مغلة]]، ثم وصف أسواق [[place/konya|قونية]]. {cite:rihla-ibn-battuta-1958 p.186} وفي [[place/aksaray-q182025|أقصرا]] ذكر العيون والبساتين، ثم رحل إلى [[place/kayseri|قيسارية]]، ومنها إلى [[place/sivas|سيواس]]. {cite:rihla-ibn-battuta-1958 p.188} ووصف شوارعها الواسعة. {cite:rihla-ibn-battuta-1958 p.189}
+
+وفي [[place/erzincan|أرزنجان]] ذكر صناعة الأواني من النحاس. {cite:rihla-ibn-battuta-1958 p.190} ثم وصل إلى [[place/manisa|مانيسا]]، {cite:rihla-ibn-battuta-1958 p.194} ووصف بساتينها، وذكر قلعة [[place/bergama|برغمة]]. {cite:rihla-ibn-battuta-1958 p.195}
+
+وفي [[place/bursa|برصى]] وصف الأسواق والحمّامات، {cite:rihla-ibn-battuta-1958 p.196} ثم بلغ [[place/iznik|إزنيق]] وذكر البحيرة والأسوار. {cite:rihla-ibn-battuta-1958 p.197}
+
+وذكر نزوله في زاوية بـ[[place/mudurnu|مطرني]]، {cite:rihla-ibn-battuta-1958 p.200} ثم وصف شوارع [[place/gerede|كردي بولي]]، {cite:rihla-ibn-battuta-1958 p.201} ومرّ بـ[[place/bolu|بولي]] ومنها رحل إلى [[place/kastamonu|قصطمونية]]. {cite:rihla-ibn-battuta-1958 p.202}
+
+ثم بلغ [[place/sinop|صنوب]] وذكر موضعها على الساحل. {cite:rihla-ibn-battuta-1958 p.204} وبعد عبور البحر وصل إلى [[place/azak|أزاق]]، حيث وصف حركة التجّار في الميناء. {cite:rihla-ibn-battuta-1958 p.209}
 
 ## خاتمة ابن جزي وتلقّي الكتاب
 يختم ابن جزي بأن ما انتهى إليه هو ما لخّصه من تقييد الشيخ، وأن ابن بطوطة «رحّال العصر» ومن قال «رحّال هذه الملة» لم يبعد، وأنه اختار فاس مستوطناً بعد رحلة خمسة وعشرين عاماً. {cite:rihla-ibn-battuta-khayriyya-1904 p.566} وفي ذيل الجزء الأول ينقل مصحح الطبعة كلام ابن خلدون في مقدمته عن تحديث ابن بطوطة بعجائب الهند وتناجي الناس بتكذيبه، وانظر [[question/credibility-of-ibn-battuta|مسألة تصديق أخبار ابن بطوطة]]. {cite:rihla-ibn-battuta-khayriyya-1904 p.313} {cite:rihla-ibn-battuta-khayriyya-1904 p.314}
