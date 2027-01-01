@@ -1,2 +1,2 @@
 ### Fixed
-- The Blue Mosque in Istanbul now links to the Wikidata entry for the Sultan Ahmed Mosque. The previous link led to a mosque in Mazar-i-Sharif, Afghanistan.
+- Removed a link from Istanbul’s Blue Mosque that led to a different mosque in Mazar-i-Sharif, Afghanistan.
