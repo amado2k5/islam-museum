@@ -15,6 +15,49 @@ below, the older way, is still accepted while the scripts that do so are moved o
 
 ---
 
+## v4.3.0 — 2027-01-01
+
+### Added
+- The Morocco museum now follows Algeria on the landing page, in the country museums group of the Explore menu and in the footer. Its banner shows the Atlas ridges. The links appear in all seven languages and lead to the English museum.
+- Added listing/amanah and placed it first in the dress resources shelf of the New to Islam viewpoint page (/for/new/), linking to Amanah's beginner's guide to wearing hijab at the founder's direction.
+- The landing page has a banner, right below the doors, that leads to future.islam.museum, a museum of imagined artworks of Muslim futures on a site of its own. It opens that museum in the reader's language and says that its pictures are made with AI image tools: works of imagination, not records or predictions.
+- A landing-page banner in all seven languages links to the separate 3D museum. It sits between the future museum and the discovery section.
+- A harbour scene on the home page links to the museum of Lebanon. You can also find it under Explore and in the footer in all seven languages.
+
+### Changed
+- Course pages: added School Podcast Ep41–53 YouTube links to Grade 9–11 course records (53/60 school podcasts linked; Ep54–60 not yet published) and Lulu ebook+paperback links for RES501/SKL501/SYN501 plus the 36 remaining verified university titles and the ARB202 paperback to the university course-book registry (101/102 university books linked; FSP510 deliberately excluded pending correction of its frozen Lulu edition).
+- School course page: added the School Podcast Ep54-Ep60 YouTube links to Grade 11 Qur'an, Grade 11 Arabic and the five Grade 12 courses (60/60 school podcasts linked; every school course page now carries its podcast and Lulu book links, and every university unit carries its podcast link with book links for 101/102 units, FSP510 held).
+
+### Fixed
+- ASP511, CAP501, CAP502 and SKL501 lesson sources: applied the verified critical/high findings from the rolling book reviews, matching the corrected Lulu editions.
+- CSP510 and CSP511 lesson sources: applied the verified critical/high findings from the rolling book reviews, matching the corrected Lulu editions.
+- School and university builds: the school test fixture starts unrecorded again now that every course links its published podcast, and 25 university lessons pass the curriculum check (em dashes replaced, one Arabic parenthetical wrapped for direction, parentheses included), so both sites can build and deploy with all podcast and book links. The school workflow-isolation test now names its one exception: ask-build.yml installs the school dependencies only to gather its text for ask.islam.museum.
+- The Mecca stop in the museum tour now lists the same sources as the city record, including the new Qur’anic grammar reference.
+- The main museum’s storage cleanup now preserves files published by the Lebanon and Bahrain museums.
+- The storage cleanup now protects the Afghanistan museum’s files so its own publisher can manage them.
+- Corrected the Arabic in five excerpts from Tarikh Baghdad and Wafayat al-A'yan against the scans. The names of transmitters, dates and accounts of study are now readable. The seven language editions also describe two biographical sketches as portraits of character and companionship.
+- Fourteen excerpts from Ihya’ ‘Ulum al-Din and al-Itqan now use readable Arabic in place of missing glyphs and scrambled words. The corrected descriptions and topic links distinguish a report on usury from a report on faith and identify a passage about pride that had appeared under correspondence.
+- Dictionary pages and verse passages now show their Arabic text once, with the original line breaks. The al-Sihah reading notice appears only on that dictionary, and the page heading and notice follow the chosen language.
+- Corrected the Arabic in volume 1 scans 11 and 12 of al-Sihah. Restored the ودع entry to the root index and updated the seven language editions to identify the pages checked against the scans.
+- Corrected volume 1 scans 13 and 14 of al-Sihah. The root index now points to the start of نقع on scan 14 and identifies وبع on scan 13. Updated the reading notice in all seven languages.
+- Corrected the Arabic on volume 1 scans 5 and 6 of al-Sihah, including the verse that continues across the two pages. The root index now directs readers to يرع and includes همسع. The reading notice in all seven languages identifies the newly checked pages.
+- Corrected the Arabic in volume 1 scans 7 and 8 of al-Sihah. The index now links to هع, هبلع and هبنقع, and readers can follow the definition of هجعة across the page break. Updated the reading notice in seven languages.
+- Corrected the Bulaq transcription of al-Sihah volume 1 scans 9 and 10. The root index now includes وكع, and the entry for وقع continues across the page break. Updated the reading notice in all seven languages.
+- The Arabic text of three pages of al-Sihah now follows the Bulaq scans. On volume 1 scans 18–20, readers can follow the definitions and verse without the broken words and misplaced marginal notes. The root index links to the corrected entries, and the reading notice in all seven languages identifies the pages checked against the images.
+
+### Tests
+- The country museum tests check the banner order, the link and the switch in all seven languages.
+- 5 new tests hold the banner to one address and one switch, one place on the page, a picture this site serves itself, and the wording in all seven languages.
+- Check the position, link, local artwork and translated labels.
+
+### Data
+- The traffic page and status log now carry the 28 December 2026 rankings: Tranco #197,333 (list X8L4N, up 1,445 places in a day), Cisco Umbrella absent from its Top 1M for a second consecutive day, and Cloudflare Radar Top 100K.
+- The traffic page and status log now carry the 29 December 2026 rankings: Tranco #195,751 (list 797ZX, up 1,582 places in a day) and Cisco Umbrella absent from its Top 1M for a third consecutive day.
+- The traffic page and status log now carry the 30 December 2026 rankings: Tranco #196,393 (list WNVV9, down 642 places in a day) and Cisco Umbrella absent from its Top 1M for a fourth consecutive day.
+- The pages on Yusuf, Mecca and praise now link to the relevant verses and explain how the words are analysed. Readers can follow the noun for praise across 41 passages, including the opening of Al-Fatiha.
+- The traffic page and status log now carry the 31 December 2026 rankings: Tranco #197,327 (list Q3JJ4, down 934 places in a day) and Cisco Umbrella absent from its Top 1M for a fifth consecutive day.
+- Al-Maqrizi’s Khitat now links to four mosques and explains what he wrote about each. The new section is available in all seven languages.
+
 ## v4.2.0 — 2026-12-28
 
 ### Added
