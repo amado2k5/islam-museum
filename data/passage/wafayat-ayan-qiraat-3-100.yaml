@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "3:100"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 3، ص 100 — قراءات القرآن", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 3, p. 100 — the readings of the Qur'an", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 3، ص 100 — قرآن کی قراءتیں", es: "Wafayat al-A'yan de Ibn Khallikan, escaneo del volumen 3, pág. 100 — las lecturas del Corán", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 3, p. 100 — les lectures du Coran", tr: "Vefayat el-A'yan, İbn Hallikan, Resimli Cilt 3, s. 100 — Kur'an Okumaları", id: "Wafayat al-A'yan karya Ibnu Khallikan, Illustrated Volume 3, hal. 100 — Bacaan Al-Qur'an" }
-text: "… بدمشق وحفظ القرآن سنة أربع وستين وصلى به سنة خس وسمين وسمع الحديث من صاعة وافرد القسراات على بعض الشبوخ وجع السبعة فى سمة عمان رسمين وج فى هذه السنة بم ر-ل الى الديار المصرية فى سنة تسع ورجع القراآت …"
+text: "… بدمشق وحفظ القرآن سنة أربع وستين وصلى به سنة خمس وستين وسمع الحديث من جماعة وأفرد القراءات على بعض الشيوخ وجمع السبعة في سنة ثمان وستين وحج في هذه السنة ثم رحل إلى الديار المصرية …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 3، ص 100، يذكر قراءات القرآن؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 3, p. 100, that mentions the readings of the Qur'an; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari \"Wafayat al-A'yan\" (Biografi Tokoh-Tokoh Terkemuka) karya Ibn Khallikan, Jilid 3, halaman 100, menyebutkan berbagai macam bacaan Al-Quran; diambil dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 100; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 100; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR corrected by Codex against https://archive.org/details/AAlexandrina-154776/page/n99", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
