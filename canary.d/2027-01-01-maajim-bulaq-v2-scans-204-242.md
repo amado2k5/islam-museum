@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 204, 206, 208 to 211, 213 to 215, 218, 220 to 222, 224, 226, 230 to 232, 234 to 238, 240 and 242. The root index now finds roots the machine reading had missed or misnamed, among them سخن, زبن, رفهن, رجن, درخمن, جمن, جنن, برثن and هلم, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
