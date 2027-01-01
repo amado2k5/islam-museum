@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 1 of al-Sihah against the Bulaq page images: scans 239, 241, 242, 244 to 246, 249 to 253, 255 to 258, 261 to 266, 268 to 270 and 272. The root index now finds roots the machine reading had missed or misnamed, among them نثر, كتر, كمتر, كير, قير, قمطر, مأر and غضفر, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
