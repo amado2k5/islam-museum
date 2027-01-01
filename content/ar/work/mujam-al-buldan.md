@@ -8,6 +8,7 @@ provenance:
   model: claude-opus-5-5
   run: ocr-harvest-2026-11-04
   source: "source/mujam-al-buldan-yaqut vol. 1 scan pp. 5-55; entries cited pp. 106-823"
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/mujam-al-buldan-yaqut, vol. 1 PDF pp. 194, 252–253" }
 ---
 ## موجز
 «معجم البلدان» معجم جغرافي لـ[[person/yaqut-al-hamawi|ياقوت الحموي]] في أسماء البلدان والجبال والأودية والقيعان والقرى والمحالّ والبحار والأنهار والغدران والأصنام والأوثان، مرتب على حروف المعجم. {cite:mujam-al-buldan-yaqut p.6} {cite:mujam-al-buldan-yaqut p.13} يقول ياقوت إنه سمّاه «معجم البلدان» اسماً مطابقاً لمعناه، وإنه شرع في تبييضه ليلة الحادي والعشرين من المحرم سنة 625هـ. {cite:mujam-al-buldan-yaqut p.17}
@@ -32,7 +33,9 @@ provenance:
 - **الخامس** في جمل من أخبار البلدان، كقول زادان فروخ للحجاج في طباع أهل الأمصار، وسؤال معاوية لابن الكوّاء عن أهل البلدان. {cite:mujam-al-buldan-yaqut p.52}
 
 ## نماذج من مواده
-من مواد المجلدين الأولين التي استُخرجت في المتحف: [[place/bukhara|بخارى]] وأسوارها ونقودها وفتحها، {cite:mujam-al-buldan-yaqut p.485} و[[place/balkh|بلخ]]، {cite:mujam-al-buldan-yaqut p.667} و[[place/barqa|برقة]] وصلحها، {cite:mujam-al-buldan-yaqut p.537} و[[place/aswan|أسوان]] وتمرها ومقاطع عمدها، {cite:mujam-al-buldan-yaqut p.252} و[[place/bamiyan|باميان]] وصنماها، {cite:mujam-al-buldan-yaqut p.453} و[[place/bardhaa|برذعة]] وخرابها في زمانه، {cite:mujam-al-buldan-yaqut p.525} و[[place/bayhaq|بيهق]]، {cite:mujam-al-buldan-yaqut p.750} و[[place/bayrut|بيروت]] بين الفرنج وصلاح الدين، {cite:mujam-al-buldan-yaqut p.733} و[[place/tikrit|تكريت]]، {cite:mujam-al-buldan-yaqut p.803} و[[place/tinnis|تنيس]]، {cite:mujam-al-buldan-yaqut p.823} و[[place/abiward|أبيورد]]، {cite:mujam-al-buldan-yaqut p.106} و[[place/tiflis|تفليس]] وأخذ الكرج لها سنة 515هـ، {cite:mujam-al-buldan-yaqut p.801} و[[place/tirmidh|ترمذ]]. {cite:mujam-al-buldan-yaqut p.786}
+من مواد المجلدين الأولين التي استُخرجت في المتحف: [[place/bukhara|بخارى]] وأسوارها ونقودها وفتحها، {cite:mujam-al-buldan-yaqut p.485} و[[place/balkh|بلخ]]، {cite:mujam-al-buldan-yaqut p.667} و[[place/barqa|برقة]] وصلحها، {cite:mujam-al-buldan-yaqut p.537} و[[place/aswan|أسوان]] على الضفة الشرقية للنيل وتمرها ومقاطع عمدها، {cite:mujam-al-buldan-yaqut p.252} و[[place/bamiyan|باميان]] وصنماها، {cite:mujam-al-buldan-yaqut p.453} و[[place/bardhaa|برذعة]] وخرابها في زمانه، {cite:mujam-al-buldan-yaqut p.525} و[[place/bayhaq|بيهق]]، {cite:mujam-al-buldan-yaqut p.750} و[[place/bayrut|بيروت]] بين الفرنج وصلاح الدين، {cite:mujam-al-buldan-yaqut p.733} و[[place/tikrit|تكريت]]، {cite:mujam-al-buldan-yaqut p.803} و[[place/tinnis|تنيس]]، {cite:mujam-al-buldan-yaqut p.823} و[[place/abiward|أبيورد]]، {cite:mujam-al-buldan-yaqut p.106} و[[place/tiflis|تفليس]] وأخذ الكرج لها سنة 515هـ، {cite:mujam-al-buldan-yaqut p.801} و[[place/tirmidh|ترمذ]]. {cite:mujam-al-buldan-yaqut p.786}
+
+ويذكر ياقوت أن أهل [[place/erzincan|أرزنجان]] ينطقون اسم بلدهم بالكاف، ويصفها بأنها كثيرة الخيرات. {cite:mujam-al-buldan-yaqut p.194}
 
 ## الطبعة المقروءة
 الطبعة المقروءة هي الطبعة الأولى بمطبعة السعادة بالقاهرة، المؤرخة في صفحة العنوان «اختتام سنة 1323 هجرية وافتتاح سنة 1906م»، عُني بتصحيحها وترتيبها وكتابة المستدرك عليها محمد أمين الخانجي بقراءتها على الشيخ أحمد بن الأمين الشنقيطي، في عشرة مجلدات، ومعها مستدرك سماه «منجم العمران في المستدرك على معجم البلدان». {cite:mujam-al-buldan-yaqut p.5} والمقروء منها المجلدان الأول والثاني، من المقدمة إلى حرف التاء.

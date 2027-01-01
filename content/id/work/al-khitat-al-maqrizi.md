@@ -20,3 +20,13 @@ Ia menjelaskan bahwa [[building/al-azhar|Masjid Al-Azhar]] disiapkan untuk tempa
 Ia menceritakan perkembangan permukiman di sekitar [[building/al-jami-al-jadid-al-nasiri|Masjid Baru al-Nasiri]] setelah al-Nasir Muhammad bin Qalawun membangunnya. {cite:khitat-maqrizi-1998 p.831}
 
 Ia mencatat bahwa Sultan Hasan mulai membangun [[building/masjid-sultan-hasan|masjid dan madrasahnya]] pada tahun 757 Hijriah. {cite:khitat-maqrizi-1998 p.2111}
+
+## Bangunan lain di Kairo
+
+Al-Maqrizi mencatat bahwa Amir Baha al-Din Aslam al-Silahdar mendirikan [[building/aslam-al-silahdar-mosque|Masjid Aslam]] di bagian dalam Bab al-Mahruq pada 746 H. Di sampingnya ia membangun bak air untuk masyarakat. {cite:khitat-maqrizi-1998 p.2092}
+
+Ia menggambarkan [[building/jami-al-qarafa-mosque-cairo|Masjid Qarafa]] di Qarafa Besar, yang juga dikenal sebagai Masjid Para Wali. Di sebelah baratnya terdapat kebun dan penampungan air. {cite:khitat-maqrizi-1998 p.2116}
+
+Di Bayn al-Qasrayn ia menyebut [[building/madrasah-al-kamiliya-cairo|Madrasah Kamiliya]], yang juga dikenal sebagai Dar al-Hadis Kamiliya. Menurutnya, al-Malik al-Kamil mendirikannya pada 622 H. {cite:khitat-maqrizi-1998 p.2258}
+
+Ia menyebut [[building/khan-al-khalili|Khan al-Khalili]] di kawasan lama para penyulam benang emas dan menyatakan bahwa Amir Jaharkas al-Khalili mendirikannya. {cite:khitat-maqrizi-1998 p.1554}

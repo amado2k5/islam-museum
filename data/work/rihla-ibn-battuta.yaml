@@ -29,8 +29,55 @@ relations:
   - { type: mentions, target: person/muhammad-ibn-tughluq, sources: [source/rihla-ibn-battuta-khayriyya-1904] }
   - { type: mentions, target: person/mansa-sulayman, sources: [source/rihla-ibn-battuta-khayriyya-1904] }
   - { type: mentions, target: place/maldives, sources: [source/rihla-ibn-battuta-ihya-al-ulum-1987] }
+  - { type: mentions, target: place/tanja, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 4" }
+  - { type: mentions, target: place/tlemcen, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 5" }
+  - { type: mentions, target: place/miliana, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 5" }
+  - { type: mentions, target: place/algiers, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 5" }
+  - { type: mentions, target: place/bejaia, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 5" }
+  - { type: mentions, target: place/constantine, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 6" }
+  - { type: mentions, target: place/bunah, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 6" }
+  - { type: mentions, target: place/tunis, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 6" }
+  - { type: mentions, target: place/sousse, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 7" }
+  - { type: mentions, target: place/sfax, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 7" }
+  - { type: mentions, target: place/gabes, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 8" }
+  - { type: mentions, target: place/alexandria, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 8" }
+  - { type: mentions, target: place/damanhur, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 14" }
+  - { type: mentions, target: place/asyut, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 28" }
+  - { type: mentions, target: place/akhmim, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 28" }
+  - { type: mentions, target: place/qina, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 29" }
+  - { type: mentions, target: place/qus, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 29" }
+  - { type: mentions, target: place/aydhab, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 30" }
+  - { type: mentions, target: place/bilbays, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 31" }
+  - { type: mentions, target: place/gaza, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 31" }
+  - { type: mentions, target: place/al-khalil, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 31" }
+  - { type: mentions, target: place/bayt-lahm, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 33" }
+  - { type: mentions, target: place/jerusalem, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 33" }
+  - { type: mentions, target: place/askalan, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 34" }
+  - { type: mentions, target: place/ramla, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 35" }
+  - { type: mentions, target: place/nablus, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 35" }
+  - { type: mentions, target: place/ajlun, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 35" }
+  - { type: mentions, target: place/akka, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 35" }
+  - { type: mentions, target: place/tyre, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 35" }
+  - { type: mentions, target: place/sidon, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 36" }
+  - { type: mentions, target: place/bayrut, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 36" }
+  - { type: mentions, target: place/hama, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 38" }
+  - { type: mentions, target: place/aleppo, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 39" }
+  - { type: mentions, target: place/jabala, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 46" }
+  - { type: mentions, target: place/ladhiqiyya, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 48" }
+  - { type: mentions, target: place/baalbek, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 49" }
+  - { type: mentions, target: place/damascus, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 50" }
+  - { type: mentions, target: place/busra, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 67" }
+  - { type: mentions, target: place/al-karak, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 67" }
+  - { type: mentions, target: place/maan, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 68" }
+  - { type: mentions, target: place/tabuk, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 68" }
+  - { type: mentions, target: place/medina, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 69" }
+  - { type: mentions, target: place/dhu-al-hulayfa, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 78" }
+  - { type: mentions, target: place/badr, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 78" }
+  - { type: mentions, target: place/rabigh, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 78" }
+  - { type: mentions, target: place/khulays, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed pp. 78–79" }
+  - { type: mentions, target: place/mecca, sources: [source/rihla-ibn-battuta-1958], note: "Vol. 1, printed p. 79" }
 external_ids:
   wikidata: Q60797163
 sources: [source/rihla-ibn-battuta-1958, source/rihla-ibn-battuta-khayriyya-1904, source/rihla-ibn-battuta-ihya-al-ulum-1987]
-provenance: { layer: own-research, source: "Wikidata pointer (S8); source/rihla-ibn-battuta-khayriyya-1904 scan pp. 7-15, 20-21, 312-315, 354-355, 378, 385, 412, 547-567", generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); prose by Claude Code (OCR-harvest worker J); Beirut 1987 edition and Maldives edge added by Claude Code (OCR-harvest worker L)", model: "claude-opus-5-5", run: "wikidata-insertion-s8; ocr-harvest-2026-11-04" }
+provenance: { layer: own-research, source: "Wikidata pointer (S8); source/rihla-ibn-battuta-khayriyya-1904 scan pp. 7-15, 20-21, 312-315, 354-355, 378, 385, 412, 547-567", generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); prose by Claude Code (OCR-harvest worker J); Beirut 1987 edition and Maldives edge added by Claude Code (OCR-harvest worker L)", model: "claude-opus-5-5", run: "wikidata-insertion-s8; ocr-harvest-2026-11-04", enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/rihla-ibn-battuta-1958, printed pp. 4, 5, 6, 7, 8, 14, 28, 29, 30, 31, 33, 34, 35, 36, 38, 39, 46, 48, 49, 50, 67, 68, 69, 78, 78–79, 79" } }
 status: { review: published, completeness: 3, generated_by: "Claude Haiku 5.5 (Wikidata insertion S8); Claude Code (OCR-harvest worker J)" }

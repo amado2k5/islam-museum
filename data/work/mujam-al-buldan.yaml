@@ -30,6 +30,9 @@ provenance:
   generated_by: "Devin (SWE-2 Medium); prose by Claude Code (OCR-harvest worker J)"
   model: "SWE-2 Medium; claude-opus-5-5"
   run: "explorer-yaqut-1; ocr-harvest-2026-11-04"
+  enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/mujam-al-buldan-yaqut, vol. 1 PDF pp. 194, 252–253" }
 status: { review: published, completeness: 3, generated_by: "Devin (SWE-2 Medium); Claude Code (OCR-harvest worker J)" }
 relations:
   - { type: wrote_in, target: language/arabic, sources: [source/encyclopaedia-of-islam-2] }
+  - { type: mentions, target: place/erzincan, sources: [source/mujam-al-buldan-yaqut], note: "Vol. 1, PDF p. 194" }
+  - { type: mentions, target: place/aswan, sources: [source/mujam-al-buldan-yaqut], note: "Vol. 1, PDF pp. 252–253" }
