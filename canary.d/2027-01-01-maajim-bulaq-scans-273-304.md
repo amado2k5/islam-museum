@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 1 of al-Sihah against the Bulaq page images: scans 273, 275 to 279, 281 to 287, 290, 292 to 294, 296 to 298 and 300 to 304. The root index now finds roots the machine reading had missed or misnamed, among them شزر, شهدر, صهر, طير, ظأر, عذر, عصر and عطر, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
