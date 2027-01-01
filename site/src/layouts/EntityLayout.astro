@@ -385,11 +385,13 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
         {n.id === INTRO && <IslamGuide lang={lang} />}
 
         {n.class === "passage" && d.unit === "other" && d.text && (
-          <section data-role="main" class="sec" id="page-text" aria-labelledby="page-text-h" lang="ar" dir="rtl">
+          <section data-role="main" class="sec" id="page-text" aria-labelledby="page-text-h">
             <h2 id="page-text-h">{(T as any).maajim?.page_text}</h2>
-            <p class="ui muted draft-note" role="note" style="font-size:.92rem">{(T as any).maajim?.sihah_quality}</p>
+            {n.tags.includes("maajim-sihah-bulaq") && (
+              <p class="ui muted draft-note" role="note" style="font-size:.92rem">{(T as any).maajim?.sihah_quality}</p>
+            )}
             {pageEntries.length > 0 ? (
-              <ol role="list" class="ui-page-entries" style="list-style:none;padding:0;margin:0;max-width:var(--measure)">
+              <ol lang="ar" dir="rtl" role="list" class="ui-page-entries" style="list-style:none;padding:0;margin:0;max-width:var(--measure)">
                 {pageEntries.map((e, i) => (
                   <li id={`e${i}`} style="margin:0 0 .9rem;line-height:2;font-size:1.15rem;white-space:pre-line">
                     {e.root ? <span class="ui chip" dir="rtl" lang="ar" style="margin-inline-end:.5rem" title={(T as any).maajim?.entry_root}>{e.root}</span> : null}{e.text.trim()}
@@ -397,7 +399,7 @@ const showGraph = n.degree > 0 && !(n.class === "passage" && d.unit === "ayah" &
                 ))}
               </ol>
             ) : (
-              <div class="ui-page-text" style="white-space:pre-line;line-height:2;font-size:1.15rem;max-width:var(--measure)">{d.text}</div>
+              <div lang="ar" dir="rtl" class="ui-page-text" style="white-space:pre-line;line-height:2;font-size:1.15rem;max-width:var(--measure)">{d.text}</div>
             )}
           </section>
         )}

@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "4:4840"
 label: { ar: "إحياء علوم الدين، المجلد المصوَّر 4، ص 4840 — خبر من أخبار الظرفاء والمغفلين", en: "Ihya' 'Ulum al-Din, scan volume 4, p. 4840 — a report of the wits and the fools", ur: "احیاء علوم الدین، اسکین جلد 4، ص 4840 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Ihya' 'Ulum al-Din, volume numérisé 4, p. 4840 — un récit des beaux esprits et des sots", es: "Ihya' 'Ulum al-Din, volumen escaneado 4, p. 4840 — un relato de ingeniosos y necios", tr: "İhya Ulum el-Din, Resimli Cilt 4, s. 4840 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Ihya Ulum al-Din, Jilid Bergambar 4, hlm. 4840 — Sebuah kisah dari kumpulan cerita tentang orang-orang yang cerdas dan orang-orang yang bodoh" }
-text: "… ْأ ُخ لهلق َوو وللأخرى نحملك على ولد البع ير وما أشبهه وأما الكذب الصريح كما فعله نعمان الأنصاري مع عثمان في قصة الضرير إذ قال له إنه نعيمان وكما يعتاده الناس من ملاعبة الحمقى بتغريرهم بأن امرأة قد رغبت …"
+text: "… وقوله للأخرى الذي في عين زوجك بياض وللأخرى نحملك على ولد البعير وما أشبهه وأما الكذب الصريح كما فعله نعمان الأنصاري مع عثمان في قصة الضرير إذ قال له إنه نعيمان وكما يعتاده الناس من ملاعبة الحمقى بتغريرهم …"
 summary:
   ar: "مقطع من إحياء علوم الدين، المجلد المصوَّر 4، ص 4840، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ihya' 'Ulum al-Din, scan volume 4, p. 4840, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Ihya Ulum al-Din, Jilid Bergambar 4, hlm. 4840, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 4840; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 4840; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR corrected by Codex against the source PDF", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

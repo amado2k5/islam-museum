@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "4:6377"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 6377 — أركان الإسلام", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 6377 — the pillars of Islam", ur: "احیاء علوم الدین، غزالی، اسکین جلد 4، ص 6377 — ارکانِ اسلام", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 4, pág. 6377 — Los pilares del Islam", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 4, p. 6377 — les piliers de l'islam", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 4. cildi, s. 6377 — İslam'ın Temelleri", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid Bergambar 4, hlm. 6377 — Pilar-Pilar Islam" }
-text: "… فمن أصحاب اية لدرجا لا اليمين ودرجته دون درجة المقربين وهم أيضا ً على درجات فالأعلى من درجات أصحاب اليمين تقارب رتبته رتبة الأدنى من درجات المقربين هذا حال من اجتنب كل الكبائر وأدى الفرائض كلها أعني الأركان الخمسة التي …"
+text: "… فمن أصحاب اليمين ودرجته دون درجة المقربين وهم أيضًا على درجات فالأعلى من درجات أصحاب اليمين تقارب رتبته رتبة الأدنى من درجات المقربين. هذا حال من اجتنب كل الكبائر وأدى الفرائض كلها أعني الأركان الخمسة …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 6377، يذكر أركان الإسلام؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 6377, that mentions the pillars of Islam; from the machine-read scan, quoted within forty words per the sources policy. The Pillars and Branches of Faith Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab Ihya Ulum al-Din karya Al-Ghazali, Volume 4, halaman 6377, yang menyebutkan rukun Islam; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan pedoman sumber. Teks tersebut mencakup informasi tentang rukun Islam, rukun iman, cabang-cabang iman, dan karakteristik seorang mukmin."
 relations:
   - { type: mentions, target: concept/five-pillars, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 6377; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 6377; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR corrected by Codex against the source PDF", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
-status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }
+status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt was corrected against the source PDF" }

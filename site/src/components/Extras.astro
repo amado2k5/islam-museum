@@ -149,7 +149,7 @@ const ownFile = ownFileRel && existsSync(repoPath("site", "public", ownFileRel))
     )}
   </section>
 )}
-{n.class === "passage" && d.text && d.work !== "work/quran" && (
+{n.class === "passage" && d.text && d.work !== "work/quran" && d.unit !== "other" && (
   <section class="panel" style="margin-bottom:1.2rem" aria-label={n.label[lang] ?? n.label.en}>
     <p lang="ar" dir="rtl" style="font-size:clamp(1.15rem,2.5vw,1.45rem);line-height:2;margin:0">«{d.text}»</p>
     <p class="ui muted" style="margin:10px 0 0;font-size:.85rem">{T.passage.excerpt}</p>

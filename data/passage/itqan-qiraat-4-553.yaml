@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-itqan-fi-ulum-al-quran
 ref: "4:553"
 label: { ar: "الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 4، ص 553 — قراءات القرآن، جمع القرآن والمصاحف", en: "al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 4, p. 553 — the readings of the Qur'an; the collection of the Qur'an and the codices", ur: "الاتقان فی علوم القرآن، سیوطی، اسکین جلد 4، ص 553 — قرآن کی قراءتیں، جمعِ قرآن اور مصاحف", es: "Al-Itqan fi 'Ulum al-Qur'an de al-Suyuti, escaneo del volumen 4, pág. 553: las lecturas del Corán; la colección del Corán y los códices.", fr: "al-Itqan fi 'Ulum al-Qur'an d'al-Suyuti, scan volume 4, p. 553 — les lectures du Coran; le recueil du Coran et les codex", tr: "El-Suyuti'nin \"El-İtkan fi Ulum el-Kur'an\" adlı eserinin resimli 4. cildinin 553. sayfası — Kur'an Okumaları, Kur'an Derlemesi ve Kur'an Kopyaları", id: "Al-Itqan fi Ulum al-Qur'an karya al-Suyuti, Jilid Bergambar 4, hlm. 553 — Bacaan Al-Qur'an, Kompilasi Al-Qur'an dan Salinan Al-Qur'an" }
-text: "… حروفه، ولا يخلط به ما ليس منه كعدد الآيات والسجدات والعشرات والوقوف واختلاف القراءات ومعاني الآيات. وقد أخرج ابن أبي داود عن الحسن وابن ما قالاسيرين أ :لا بأس بنقط المصاحف.وأخرج عن ربيعة بن أبي عبد ال رحمن أنه قال …"
+text: "… ولا يخلط به ما ليس منه كعدد الآيات والسجدات والعشرات والوقوف واختلاف القراءات ومعاني الآيات. وقد أخرج ابن أبي داود عن الحسن وابن سيرين أنهما قالا لا بأس بنقط المصاحف. وأخرج عن ربيعة بن أبي عبد الرحمن أنه …"
 summary:
   ar: "مقطع من الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 4، ص 553، يذكر قراءات القرآن، وجمع القرآن والمصاحف، ونقط المصحف وشكله؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 4, p. 553, that mentions the readings of the Qur'an, the collection of the Qur'an and the codices, the dotting and vowel marks of the mushaf; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -17,6 +17,6 @@ relations:
   - { type: mentions, target: concept/qiraat, sources: [source/itqan-suyuti] }
   - { type: mentions, target: concept/mushaf, sources: [source/itqan-suyuti] }
   - { type: mentions, target: concept/rasm-al-quran, sources: [source/itqan-suyuti] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/alfirdwsiy2018_gmail_1110_201809, page 553; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/alfirdwsiy2018_gmail_1110_201809, page 553; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR corrected by Codex against the source PDF", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/itqan-suyuti]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

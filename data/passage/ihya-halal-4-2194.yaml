@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "4:2194"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 2194 — ما أُحل، ما لا يحل", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 2194 — what was made lawful; what is not lawful", ur: "احیاء علوم الدین، غزالی، اسکین جلد 4، ص 2194 — جو حلال کیا گیا، جو حلال نہیں", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 4, pág. 2194: lo que se hizo lícito; lo que no es lícito.", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 4, p. 2194 — ce qui a été rendu licite; ce qui ne l'est pas", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 4. cildi, s. 2194 — Neler caizdir, neler caiz değildir", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid 4 Bergambar, hlm. 2194 — Apa yang diperbolehkan, apa yang tidak diperbolehkan" }
-text: "… النكاح فلا يجوز أن يجمع بينهما الرابع عشر أن يكون هذا الناكح قد طلقها ثلاثا ً فهي لا تحل له ما لم يطأها زوج غيره في نكاح صحيح ا تحرم عليه الخامس عشر أن يكون الناكح قد لاعنها فإ أبدا …"
+text: "… الرابع عشر أن يكون هذا الناكح قد طلقها ثلاثًا فهي لا تحل له ما لم يطأها زوج غيره في نكاح صحيح. الخامس عشر أن يكون الناكح قد لاعنها فإنها تحرم عليه أبدًا بعد اللعان …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 2194، يذكر ما أُحل، وما لا يحل، وما حُرّم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 2194, that mentions what was made lawful, what is not lawful, what was made unlawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab Ihya Ulum al-Din karya Al-Ghazali, Volume 4, halaman 2194, yang menyebutkan apa yang diperbolehkan, tidak diperbolehkan, dan dilarang; dari versi pindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 2194; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 2194; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR corrected by Codex against the source PDF", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
