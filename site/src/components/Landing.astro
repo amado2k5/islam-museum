@@ -426,13 +426,38 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
   <script src="../scripts/hijri-widget.ts"></script>
   <script src="../scripts/landing-random.ts"></script>
   <script src="../scripts/museum-sequence.ts"></script>
-  <!-- On a phone the faded background picture waits for the page to load, so it does not compete with the text for
-       the first paint. It is decoration only; without JavaScript it loads as before. -->
+  <!-- On a phone the faded background waits for the page and the intro. The Dive artwork is further
+       down the page, so ask for it as the reader approaches it. Both are decorative. -->
   <style is:inline slot="head">
-    @media (max-width: 680px) { html.js:not([data-art-ready]) .museum-atmosphere-art { background-image: none !important; } }
+    @media (max-width: 680px) {
+      /* One preloaded face covers the intro and the entrance. Keep the reader's sans setting. */
+      html:is([lang="ar"], [lang="ur"]):not([data-font="sans"]) {
+        --ar-body: "Noto Naskh Arabic", serif;
+        --ar-display: var(--ar-body);
+        --serif: var(--ar-body);
+        --sans: system-ui, sans-serif;
+      }
+      html.js:not([data-art-ready]) .museum-atmosphere-art,
+      html[data-intro] .museum-atmosphere-art,
+      html.js:not([data-dive-ready]) .dvf-pic { background-image: none !important; }
+    }
   </style>
   <script>
-    const ready = () => document.documentElement.setAttribute("data-art-ready", "");
+    const ready = () => {
+      const root = document.documentElement;
+      root.setAttribute("data-art-ready", "");
+      const dive = document.querySelector(".dvf");
+      if (!dive || !("IntersectionObserver" in window)) {
+        root.setAttribute("data-dive-ready", "");
+        return;
+      }
+      const observer = new IntersectionObserver(([entry]) => {
+        if (!entry.isIntersecting) return;
+        root.setAttribute("data-dive-ready", "");
+        observer.disconnect();
+      }, { rootMargin: "600px" });
+      observer.observe(dive);
+    };
     if (document.readyState === "complete") ready(); else addEventListener("load", ready, { once: true });
   </script>
 </BaseLayout>
