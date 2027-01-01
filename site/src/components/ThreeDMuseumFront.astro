@@ -1,0 +1,19 @@
+---
+import css from "./three-d-museum-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const copy = ui(lang).three_d_museum_front;
+---
+<section class="tdm" aria-labelledby="tdm-title">
+  <style is:inline set:html={css}></style>
+  <a href="https://3d.islam.museum/" class="tdm-link">
+    <div class="tdm-copy">
+      <h2 class="display" id="tdm-title">{copy.title}</h2>
+      <p>{copy.lede}</p>
+      <span class="tdm-go ui">{copy.go} <span class="flip" aria-hidden="true">→</span></span>
+    </div>
+    <img src="/media/three-d-museum/masjid-al-haram.webp" width="1500" height="1000" alt={copy.alt} loading="lazy" decoding="async" />
+  </a>
+</section>

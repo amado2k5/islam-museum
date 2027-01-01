@@ -45,6 +45,7 @@ import TheoryFront from "./TheoryFront.astro";
 import { THEORY_IS_LIVE } from "../lib/theory";
 import AskFront from "./AskFront.astro";
 import { ASK_IS_LIVE } from "../lib/ask";
+import ThreeDMuseumFront from "./ThreeDMuseumFront.astro";
 import FutureMuseumFront from "./FutureMuseumFront.astro";
 import { FUTURE_MUSEUM_IS_LIVE } from "../lib/future-museum";
 import EgyptFront from "./EgyptFront.astro";
@@ -166,6 +167,7 @@ const arrivalExplorers = EXPLORE.filter(x => x.ready && arrivalExplorerKeys.has(
   </MuseumScene>
   <div class="museum-sequence" id="museum-directory">
     {FUTURE_MUSEUM_IS_LIVE && <div class="wrap"><FutureMuseumFront lang={lang} /></div>}
+    <div class="wrap"><ThreeDMuseumFront lang={lang} /></div>
     <MuseumScene {lang} id="museum-discovery" label={T.museum.discovery} next="museum-start-here" nextLabel={T.landing.eyebrow}>
       <VisitDiscovery {lang} {discoveries} explorers={arrivalExplorers} />
       <div class="wrap museum-directory-tools ui">
