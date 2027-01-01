@@ -47,8 +47,8 @@
       try { if (m.sr) history.scrollRestoration = m.sr; } catch (e) { /* left as it is */ }
     };
     var l = m.css = d.createElement("link");
-    l.rel = "stylesheet"; l.href = "/shell/intro/intro.css?v=" + V; d.head.appendChild(l);
-    ["core", pick].forEach(function (n) { var s = d.createElement("script"); s.src = "/shell/intro/" + n + ".js?v=" + V; s.async = false; s.onerror = bail; d.head.appendChild(s); });
+    l.rel = "stylesheet"; l.fetchPriority = "high"; l.href = "/shell/intro/intro.css?v=" + V; d.head.appendChild(l);
+    ["core", pick].forEach(function (n) { var s = d.createElement("script"); s.src = "/shell/intro/" + n + ".js?v=" + V; s.async = false; s.fetchPriority = "high"; s.onerror = bail; d.head.appendChild(s); });
     setTimeout(bail, 4000);
   } catch (e) { r.removeAttribute("data-intro"); }
 })();
