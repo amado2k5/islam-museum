@@ -14,9 +14,15 @@ wings: []
 authors: [person/al-maqrizi]
 sources: [source/khitat-maqrizi-1998]
 genre: [history, geography]
+relations:
+  - { type: mentions, target: building/masjid-ibn-tulun, sources: [source/khitat-maqrizi-1998], note: "PDF p. 882" }
+  - { type: mentions, target: building/al-azhar, sources: [source/khitat-maqrizi-1998], note: "PDF p. 1033" }
+  - { type: mentions, target: building/al-jami-al-jadid-al-nasiri, sources: [source/khitat-maqrizi-1998], note: "PDF p. 831" }
+  - { type: mentions, target: building/masjid-sultan-hasan, sources: [source/khitat-maqrizi-1998], note: "PDF p. 2111" }
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Flash High)" }
 provenance:
   layer: own-research
   source: "title page of the Muhammad Zaynah/Madiha al-Sharqawi edition on the harvest shelf"
   generated_by: "Devin (SWE-2 Flash High)"
   run: mukatabat-books-mining-2
+  enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: khitat-atlas-2027-01-01, source: "source/khitat-maqrizi-1998, PDF pp. 882, 1033, 831, 2111" }
