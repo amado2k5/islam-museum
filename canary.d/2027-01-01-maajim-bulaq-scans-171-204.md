@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 1 of al-Sihah against the Bulaq page images: scans 171, 174 to 177, 180, 181, 183, 185, 187, 189 to 191 and 193 to 204. The root index now finds roots the machine reading had missed or misnamed, among them فأس, فدكس, طملس, دردبس, حلبس, بيس, أسس and هبرز, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
