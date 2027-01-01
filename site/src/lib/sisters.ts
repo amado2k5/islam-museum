@@ -16,6 +16,7 @@ export const SISTERS = [
   { slug: "sudan", live: true },
   { slug: "algeria", live: true },
   { slug: "morocco", live: true },
+  { slug: "lebanon", live: true },
 ];
 
 /** The museums whose switch is on, in the order above. */

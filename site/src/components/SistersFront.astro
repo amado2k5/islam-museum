@@ -37,6 +37,17 @@ const SCENES: Record<string, string> = {
   algeria: `<g fill="none" stroke-linecap="round"><path d="M-10 135H190" stroke="#86b9cf" stroke-width="40"/><path d="M214 135C300 135 300 25 540 25M214 135C310 135 320 80 540 80M214 135H540M214 135C310 135 320 190 540 190M214 135C300 135 300 245 540 245" stroke="#86b9cf" stroke-width="13"/><path d="M202 66V204" stroke="currentColor" stroke-width="16"/><path d="M202 94h26M202 121h26M202 149h26M202 176h26" stroke="currentColor" stroke-width="9"/></g>`,
   // The ridges of the Atlas from the Morocco museum’s banner.
   morocco: `<g transform="scale(0.4333333333 0.4285714286)"><path fill="#f7f3ea" d="M0 0h1200v630H0z"/><path fill="#d9cfbb" d="M0 630L0 300L60 270L85 282.5L270 190L320 215L450 150L635 242.5L920 100L1105 192.5L1130 180L1200 215L1200 630z"/><path fill="#7a705d" d="M0 630L0 340L20 330L140 390L340 290L475 357.5L510 340L520 345L690 260L865 347.5L880 340L925 362.5L1030 310L1140 365L1190 340L1200 345L1200 630z"/><path fill="#14263d" d="M0 630L0 495L110 440L230 500L270 480L295 492.5L460 410L590 475L620 460L680 490L800 430L920 490L960 470L970 475L1120 400L1200 440L1200 630z"/></g>`,
+  // A sail in the harbour below the mountains.
+  lebanon: `<circle cx="352" cy="67" r="44" fill="#f1ce99"/>
+    <path fill="#507a75" d="M0 120L115 48 175 92 252 40 322 103 422 64 520 109V270H0Z"/>
+    <path fill="#275452" d="M0 102L98 83 209 141 348 119 471 91 520 117V270H0Z"/>
+    <path fill="#103c47" d="M0 160H520V270H0Z"/>
+    <path fill="#c79560" d="M0 155H80V138H121V117H157V138H185V159H205V175H0Z"/>
+    <path fill="#eed19b" d="M0 159H80V143H121V124H157V143H185V159H205V165H0Z"/>
+    <g fill="none" stroke="#6caaa9" stroke-width="4"><path d="${[187,215,243].map(y => wave(y,8)).join("")}"/></g>
+    <path fill="#fff1cc" d="M314 68Q302 135 249 174L314 178ZM325 81Q382 119 392 170L325 178Z"/>
+    <path fill="#e5b673" d="M244 185Q321 200 410 180L388 206H268Z"/>
+    <path d="M319 83V195M288 224H362M311 239H336" stroke="#f1ce99" stroke-width="5"/>`,
 };
 ---
 {liveSisters().map(({ slug }, i) => <section class={`sis sis-${slug}`} aria-labelledby={`sis-${slug}-t`}>
