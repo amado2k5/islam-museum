@@ -23,7 +23,7 @@ describe("the future museum's banner on the landing page", () => {
 
   it("stands once, behind its switch, between the doors and the first scene after them", () => {
     expect(landing.match(/<FutureMuseumFront\b/g)).toHaveLength(1);
-    expect(landing).toMatch(/id="museum-directory">\n\s*\{FUTURE_MUSEUM_IS_LIVE && <div class="wrap"><FutureMuseumFront lang=\{lang\} \/><\/div>\}\n\s*<MuseumScene \{lang\} id="museum-discovery"/);
+    expect(landing).toMatch(/id="museum-directory">\n\s*\{FUTURE_MUSEUM_IS_LIVE && <div class="wrap"><FutureMuseumFront lang=\{lang\} \/><\/div>\}\n\s*<div class="wrap"><ThreeDMuseumFront lang=\{lang\} \/><\/div>\n\s*<MuseumScene \{lang\} id="museum-discovery"/);
   });
 
   it("is one plain link with one decorative picture that this site serves, loads late and never mirrors", () => {
