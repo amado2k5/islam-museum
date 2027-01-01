@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "4:1831"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 1831 — شعب الإيمان", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 1831 — the branches of faith", ur: "احیاء علوم الدین، غزالی، اسکین جلد 4، ص 1831 — ایمان کی شاخیں", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 4, pág. 1831 — las ramas de la fe", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 4, p. 1831 — les branches de la foi", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 4. cildi, s. 1831 — İnanç Dalları", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid Bergambar 4, hlm. 1831 — Cabang-cabang Keimanan" }
-text: "… شعرة في جسده حسنة وانقلب بحجة مبرورة فإن جلس حتى يركع كتب له بكل ركعة ألفا ألف حسنة ومن صلى العتمة فله مثل ذلك ذا السياق وفي  وانقلب بحجة مبرورة لم أجد له أصلا شعب الإيمان للبيهقي من حديث …"
+text: "… وانقلب بحجة مبرورة لم أجد له أصلًا بهذا السياق وفي شعب الإيمان للبيهقي من حديث أنس بسند ضعيف ومن صلى المغرب في جماعة كان له كحجة مبرورة وعمرة …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 4، ص 1831، يذكر شعب الإيمان؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 4, p. 1831, that mentions the branches of faith; from the machine-read scan, quoted within forty words per the sources policy. The Pillars and Branches of Faith Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab Ihya Ulum al-Din karya Al-Ghazali, Volume 4, halaman 1831, yang menyebutkan cabang-cabang iman; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan pedoman sumber. Teks ini disusun oleh peramban yang mencakup bagian-bagian tentang rukun Islam, rukun iman, cabang-cabang iman, dan karakteristik seorang mukmin."
 relations:
   - { type: mentions, target: concept/shuab-al-iman, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 1831; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/phptop_gmail, page 1831; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR corrected by Codex against the source PDF", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
-status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }
+status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt was corrected against the source PDF" }
