@@ -43666,7 +43666,7 @@ books:
     ocr: {state: complete, date: '2026-10-18', unzipped_location: books/geography/khitat-maqrizi/}
     ocr_archive: {state: none}
     mining: {state: in_progress}
-    ingestion: {state: none, ledger: [docs/delegation/lane-ledgers/microsd-books.md]}
+    ingestion: {state: partial, ledger: [docs/delegation/lane-ledgers/microsd-books.md], graph_ids: [source/khitat-maqrizi-1998, work/al-khitat-al-maqrizi]}
     completion: mining
     unverified:
     - author
@@ -43678,7 +43678,7 @@ books:
     - physical.offset
     - publisher
     - year
-    notes: needs OCR zip (ocr_archive none)
+    notes: 'needs OCR zip (ocr_archive none); 2027-01-01: Added four cited mentions to work/al-khitat-al-maqrizi from source/khitat-maqrizi-1998, PDF pages 2092, 2116, 2258 and 1554.'
   - id: masalik-al-absar-umari
     title: مسالك الأبصار في ممالك الأمصار
     author: ابن فضل الله العمري; Ibn Fadl Allah al-Umari
@@ -43777,7 +43777,7 @@ books:
     - ocr.quality
     - physical.offset
     - year
-    notes: 'needs OCR zip (ocr_archive none); other source ids: mujam-al-buldan'
+    notes: 'needs OCR zip (ocr_archive none); other source ids: mujam-al-buldan; 2027-01-01: Added two cited mentions to work/mujam-al-buldan from volume 1, scan pages 194 and 252–253.'
   - id: mujam-ma-istaajam-bakri-1876
     title: معجم ما استعجم من أسماء البلاد والمواضع
     author: أبو عبيد عبد الله بن عبد العزيز البكري
@@ -43883,7 +43883,7 @@ books:
     - physical.offset
     - publisher
     - year
-    notes: 'needs OCR zip (ocr_archive none); ocr_pages 3343 of 4095 pages (pages without text may be blank); other source ids: rihla-ibn-battuta-1958'
+    notes: 'needs OCR zip (ocr_archive none); ocr_pages 3343 of 4095 pages (pages without text may be blank); other source ids: rihla-ibn-battuta-1958; 2027-01-01: Added 47 cited mentions to work/rihla-ibn-battuta from the 1958 edition, volume 1, selected printed pages 4–79.'
   - id: rihla-ibn-jubayr
     title: ابن جبير رحلة (+1 more scans)
     category: geography
@@ -69552,4 +69552,17 @@ datasets:
     completion: downloaded
     state_note: the 30 IslamHouse-API repos hold only LICENSE and README (no data); they are signposts to the IslamHouse, QuranEnc and HadeethEnc APIs
   # END datasets:gh-harvest
+  - id: islamic-civilization-atlas
+    title: Atlas of Islamic History
+    kind: clone
+    source:
+      name: Ali Çetinkaya and Hüseyin Gökalp
+      url: https://github.com/alicetinkaya76/islamic-civilization-atlas
+      commit: a9f9b155be2d3534648031e372f5a7cc662008e8
+    licence: CC BY-SA 4.0
+    lane: atlas-passages
+    location: work/atlas-repo/
+    acquisition: {method: git clone, date: '2027-01-01', by: Codex}
+    completion: mining
+    state_note: Discovery and comparison of the Khitat, Ibn Battuta and Yaqut layers. Museum links and prose cite the original books. The comparison tables remain separate under CC BY-SA 4.0.
   # END datasets

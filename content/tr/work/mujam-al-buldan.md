@@ -4,6 +4,7 @@ lang: tr
 source_lang: ar
 translators: ['Claude (Anthropic), model translation, 2026-11-24, not read by a human']
 provenance: {generated_by: 'Claude Code (model translation)', model: claude-sonnet-5-5, run: model-tr-id-fr-es-2026-11-24, source: content/ar/work/mujam-al-buldan.md}
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/mujam-al-buldan-yaqut, vol. 1 PDF pp. 194, 252–253" }
 ---
 
 ## Özet
@@ -35,7 +36,9 @@ Yâkût, sözlüğe beş bâb ile giriş yapmıştır: {cite:mujam-al-buldan-yaq
 
 ## Maddelerinden örnekler
 
-Müzede ilk iki ciltten çıkarılan maddeler arasında şunlar vardır: [[place/bukhara|Buhara]], surları, sikkeleri ve fethi, {cite:mujam-al-buldan-yaqut p.485} [[place/balkh|Belh]], {cite:mujam-al-buldan-yaqut p.667} [[place/barqa|Berka]] ve sulhu, {cite:mujam-al-buldan-yaqut p.537} [[place/aswan|Asvan]], hurması ve sütun ocakları, {cite:mujam-al-buldan-yaqut p.252} [[place/bamiyan|Bâmiyân]] ve iki heykeli, {cite:mujam-al-buldan-yaqut p.453} [[place/bardhaa|Berde']] ve kendi zamanındaki harabesi, {cite:mujam-al-buldan-yaqut p.525} [[place/bayhaq|Beyhak]], {cite:mujam-al-buldan-yaqut p.750} Haçlılar ile Selâhaddin arasında [[place/bayrut|Beyrut]], {cite:mujam-al-buldan-yaqut p.733} [[place/tikrit|Tikrit]], {cite:mujam-al-buldan-yaqut p.803} [[place/tinnis|Tinnîs]], {cite:mujam-al-buldan-yaqut p.823} [[place/abiward|Ebîverd]], {cite:mujam-al-buldan-yaqut p.106} [[place/tiflis|Tiflis]] ve Gürcülerin 515'te onu almaları, {cite:mujam-al-buldan-yaqut p.801} ve [[place/tirmidh|Tirmiz]]. {cite:mujam-al-buldan-yaqut p.786}
+Müzede ilk iki ciltten çıkarılan maddeler arasında şunlar vardır: [[place/bukhara|Buhara]], surları, sikkeleri ve fethi, {cite:mujam-al-buldan-yaqut p.485} [[place/balkh|Belh]], {cite:mujam-al-buldan-yaqut p.667} [[place/barqa|Berka]] ve sulhu, {cite:mujam-al-buldan-yaqut p.537} [[place/aswan|Asvan]] Nil’in doğu kıyısındaki konumu, hurmaları ve sütun taşı çıkarılan ocakları, {cite:mujam-al-buldan-yaqut p.252} [[place/bamiyan|Bâmiyân]] ve iki heykeli, {cite:mujam-al-buldan-yaqut p.453} [[place/bardhaa|Berde']] ve kendi zamanındaki harabesi, {cite:mujam-al-buldan-yaqut p.525} [[place/bayhaq|Beyhak]], {cite:mujam-al-buldan-yaqut p.750} Haçlılar ile Selâhaddin arasında [[place/bayrut|Beyrut]], {cite:mujam-al-buldan-yaqut p.733} [[place/tikrit|Tikrit]], {cite:mujam-al-buldan-yaqut p.803} [[place/tinnis|Tinnîs]], {cite:mujam-al-buldan-yaqut p.823} [[place/abiward|Ebîverd]], {cite:mujam-al-buldan-yaqut p.106} [[place/tiflis|Tiflis]] ve Gürcülerin 515'te onu almaları, {cite:mujam-al-buldan-yaqut p.801} ve [[place/tirmidh|Tirmiz]]. {cite:mujam-al-buldan-yaqut p.786}
+
+Yâkût, [[place/erzincan|Erzincan]] halkının şehir adını kâf harfiyle telaffuz ettiğini kaydeder. Şehri bolluk içinde bir yer olarak tanıtır. {cite:mujam-al-buldan-yaqut p.194}
 
 ## Okunan baskı
 

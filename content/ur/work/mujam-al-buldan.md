@@ -11,6 +11,7 @@ provenance:
   run: ocr-harvest-2026-11-04
   source: "source/mujam-al-buldan-yaqut vol. 1 scan pp. 5-55; entries cited pp. 106-823"
   translator_of: content/ar/work/mujam-al-buldan.md
+enrichment: { generated_by: "Codex (AI assisted)", model: GPT-6, run: atlas-passages-2027-01-01, source: "source/mujam-al-buldan-yaqut, vol. 1 PDF pp. 194, 252–253" }
 ---
 ## خلاصہ
 «معجم البلدان» [[person/yaqut-al-hamawi|یاقوت حموی]] کی جغرافیائی لغت ہے جس میں ممالک، پہاڑوں، وادیوں، میدانوں، دیہات، محلوں، سمندروں، دریاؤں، تالابوں، بتوں اور استھانوں کے نام حروفِ تہجی کی ترتیب سے ہیں۔ {cite:mujam-al-buldan-yaqut p.6} {cite:mujam-al-buldan-yaqut p.13} یاقوت کہتے ہیں کہ انہوں نے اسے اس کے مضمون کے مطابق نام دیا اور 21 محرم 625 ہجری کی رات اس کا صاف نسخہ لکھنا شروع کیا۔ {cite:mujam-al-buldan-yaqut p.17}
@@ -35,7 +36,9 @@ provenance:
 - **پانچواں** ملکوں کے بارے میں عمومی خبریں، جیسے حجاج کو چھاؤنی والے شہروں کے مزاج پر زادان فروخ کا جواب اور ابن الکواء سے معاویہ کے سوالات۔ {cite:mujam-al-buldan-yaqut p.52}
 
 ## چند مثالیں
-پہلی دو جلدوں کے وہ مقالے جن سے میوزیم نے استفادہ کیا: [[place/bukhara|بخارا]]، اس کی فصیلیں، سکے اور فتح؛ {cite:mujam-al-buldan-yaqut p.485} [[place/balkh|بلخ]]؛ {cite:mujam-al-buldan-yaqut p.667} [[place/barqa|برقہ]] اور اس کی صلح؛ {cite:mujam-al-buldan-yaqut p.537} [[place/aswan|اسوان]]، اس کی کھجوریں اور ستونوں کی کانیں؛ {cite:mujam-al-buldan-yaqut p.252} [[place/bamiyan|بامیان]] اور اس کے دو بت؛ {cite:mujam-al-buldan-yaqut p.453} [[place/bardhaa|برذعہ]] اور ان کے زمانے میں اس کی ویرانی؛ {cite:mujam-al-buldan-yaqut p.525} [[place/bayhaq|بیہق]]؛ {cite:mujam-al-buldan-yaqut p.750} [[place/bayrut|بیروت]] فرنگیوں اور صلاح الدین کے درمیان؛ {cite:mujam-al-buldan-yaqut p.733} [[place/tikrit|تکریت]]؛ {cite:mujam-al-buldan-yaqut p.803} [[place/tinnis|تنیس]]؛ {cite:mujam-al-buldan-yaqut p.823} [[place/abiward|ابیورد]]؛ {cite:mujam-al-buldan-yaqut p.106} [[place/tiflis|تفلیس]] اور 515 ہجری میں جارجیائیوں کا اس پر قبضہ؛ {cite:mujam-al-buldan-yaqut p.801} اور [[place/tirmidh|ترمذ]]۔ {cite:mujam-al-buldan-yaqut p.786}
+پہلی دو جلدوں کے وہ مقالے جن سے میوزیم نے استفادہ کیا: [[place/bukhara|بخارا]]، اس کی فصیلیں، سکے اور فتح؛ {cite:mujam-al-buldan-yaqut p.485} [[place/balkh|بلخ]]؛ {cite:mujam-al-buldan-yaqut p.667} [[place/barqa|برقہ]] اور اس کی صلح؛ {cite:mujam-al-buldan-yaqut p.537} [[place/aswan|اسوان]]، دریائے نیل کے مشرقی کنارے پر اس کا محل وقوع، وہاں کی کھجوریں اور ستونوں کے لیے پتھر کی کانیں، {cite:mujam-al-buldan-yaqut p.252} [[place/bamiyan|بامیان]] اور اس کے دو بت؛ {cite:mujam-al-buldan-yaqut p.453} [[place/bardhaa|برذعہ]] اور ان کے زمانے میں اس کی ویرانی؛ {cite:mujam-al-buldan-yaqut p.525} [[place/bayhaq|بیہق]]؛ {cite:mujam-al-buldan-yaqut p.750} [[place/bayrut|بیروت]] فرنگیوں اور صلاح الدین کے درمیان؛ {cite:mujam-al-buldan-yaqut p.733} [[place/tikrit|تکریت]]؛ {cite:mujam-al-buldan-yaqut p.803} [[place/tinnis|تنیس]]؛ {cite:mujam-al-buldan-yaqut p.823} [[place/abiward|ابیورد]]؛ {cite:mujam-al-buldan-yaqut p.106} [[place/tiflis|تفلیس]] اور 515 ہجری میں جارجیائیوں کا اس پر قبضہ؛ {cite:mujam-al-buldan-yaqut p.801} اور [[place/tirmidh|ترمذ]]۔ {cite:mujam-al-buldan-yaqut p.786}
+
+یاقوت لکھتے ہیں کہ [[place/erzincan|ارزنجان]] کے باشندے اپنے شہر کا نام کاف کے ساتھ ادا کرتے تھے۔ وہ اسے خوش حال شہر بتاتے ہیں۔ {cite:mujam-al-buldan-yaqut p.194}
 
 ## پڑھا گیا ایڈیشن
 پڑھا گیا ایڈیشن پہلا ہے، قاہرہ کے مطبعۃ السعادۃ میں چھپا، سرورق پر تاریخ «1323 ہجری کا اختتام اور 1906 عیسوی کا آغاز»، جس کی تصحیح، ترتیب اور تکملہ محمد امین خانجی نے شیخ احمد بن الامین شنقیطی سے پڑھ کر کیا، دس جلدوں میں، «منجم العمران فی المستدرک علی معجم البلدان» نامی تکملے کے ساتھ۔ {cite:mujam-al-buldan-yaqut p.5} جلد 1 اور 2، مقدمے سے حرف تاء تک، پڑھی گئیں۔
