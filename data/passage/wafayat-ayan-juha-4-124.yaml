@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "4:124"
 label: { ar: "وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 4، ص 124 — خبر من أخبار الظرفاء والمغفلين", en: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 4, p. 124 — a report of the wits and the fools", ur: "وفایت الاعیان و انبا ابنا الزمان، اسکین جلد 4، ص 124 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volume numérisé 4, p. 124 — un récit des beaux esprits et des sots", es: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volumen escaneado 4, p. 124 — un relato de ingeniosos y necios", tr: "Ünlülerin Ölümleri ve Dönemin İnsanlarından Haberler, Resimli Cilt 4, s. 124 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Kematian Tokoh Terkemuka dan Berita tentang Orang-orang pada Masa Itu, Volume Bergambar 4, hlm. 124 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "… اللّٰه عنم حنى قتاوهما ورأى الرشيد مع ذلك أنس النعمبهم وكثرة حد الناس لهم ورميهم با مالهم دونه والوا تتناقس بأقل من هذاقت مشت عليهم وتجنى وطلب مساويهم ووقع منهم بعض الادلال ماصة جعفر والفضل دون يعي فانه كان أحكم …"
+text: "… حتى قتلوهما ورأى الرشيد مع ذلك أنس النعمة بهم وكثرة حمد الناس لهم ورميهم بآمالهم دونه والملوك تتنافس بأقل من هذا فتعنت عليهم وتجنى وطلب مساويهم ووقع منهم بعض الإدلال خاصة جعفر والفضل دون يحيى فإنه كان أحكم …"
 summary:
   ar: "مقطع من وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 4، ص 124، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 4, p. 124, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Wafayat al-A'yan wa Anba' Abna' al-Zaman\" (Biografi Tokoh Terkemuka dan Berita tentang Orang-orang pada Zamannya), Jilid Bergambar 4, hlm. 124, berisi kisah tentang individu yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 124; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 124; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

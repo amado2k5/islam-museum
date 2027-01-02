@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "5:413"
 label: { ar: "الاستيعاب لابن عبد البر، المجلد المصوَّر 5، ص 413 — الحلال، الحرام", en: "Ibn 'Abd al-Barr's al-Isti'ab, scan volume 5, p. 413 — the lawful; the unlawful", ur: "الاستیعاب، ابن عبد البر، اسکین جلد 5، ص 413 — حلال، حرام", es: "Al-Isti'ab de Ibn 'Abd al-Barr, escaneo del volumen 5, pág. 413: lo lícito; lo ilícito", fr: "Ibn 'Abd al-Barr, al-Isti'ab, scan volume 5, p. 413 — le licite; l'illicite", tr: "İbn Abdülbarr'ın \"İsti'ab\" adlı eserinin resimli 5. cildi, s. 413 — Helal, Haram", id: "Al-Isti`ab karya Ibn Abd al-Barr, jilid bergambar 5, hlm. 413 — Halal, Haram" }
-text: "… أبو ابن الأعرابي، قال كعب الأحبار : أسماء محمد لي في الكتب السالفة:... والمتوكل والمختار وحمياطى وفار قليطا وماذماذ والحاشر والماحي والمقفي والخاتم والحاتم، قال أبو العباس: يقال: وحمياطى: يحمى الحرم ويمنع الحرام ويوطئ الحلال، وماذماذ : طيب، والحاشر: يحشر …"
+text: "… ابن الأعرابي، قال كعب الأحبار: أسماء محمد صلى الله عليه وسلم في الكتب السالفة: والمتوكل والمختار وحمياطى وفارقليطا وماذماذ والحاشر والماحي والمقفي والخاتم والحاتم، قال أبو العباس: يقال: وحمياطى: يحمي الحرم ويمنع الحرام ويوطئ الحلال، وماذماذ: طيب، والحاشر: …"
 summary:
   ar: "مقطع من الاستيعاب لابن عبد البر، المجلد المصوَّر 5، ص 413، يذكر الحلال، والحرام؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from Ibn 'Abd al-Barr's al-Isti'ab, scan volume 5, p. 413, that mentions the lawful, the unlawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab al-Isti'ab karya Ibn Abd al-Barr, jilid 5 bergambar, halaman 413, yang membahas tentang apa yang diperbolehkan dan diharamkan; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/ifmashab, page 413; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/ifmashab, page 413; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

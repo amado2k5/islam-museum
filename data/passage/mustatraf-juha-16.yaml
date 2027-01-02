@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-mustatraf
 ref: "16"
 label: { ar: "المستطرف في كل فن مستظرف، ص 16 — خبر من أخبار الظرفاء والمغفلين", en: "al-Mustatraf fi kull fann mustazraf, p. 16 — a report of the wits and the fools", ur: "المستطرف فی کل فن مستظرف، ص 16 — ظریفوں اور مغفلوں کی ایک خبر", fr: "al-Mustatraf fi kull fann mustazraf, p. 16 — un récit des beaux esprits et des sots", es: "al-Mustatraf fi kull fann mustazraf, p. 16 — un relato de ingeniosos y necios", tr: "Her sanat dalının en ilginç yanı, s. 16 — zekilerin ve aptalların öykülerinden bir hikaye.", id: "Hal yang paling menarik dari setiap seni, hlm. 16 — sebuah cerita dari kisah-kisah orang yang cerdas dan orang yang bodoh" }
-text: "… فى الدمرجمة وأنا نا من الجا زكماراح محرما فهوذوا لحة الذى ماتوقى محرّما وتخاصم بدوى مع حاج عند منصرف الناس فقيل له اتخاصم رجلا من الحجاج فقال يحج لكما يغذر الله ذنبه ويرجع قد حطت عليه ذنوب وقال ابو الشمقمق …"
+text: "… حج في الدهر حجة حج فيها وأحرما وأتانا من الحجاز كما راح محرما فهو ذو الحجة الذي ما توقى محرما وتخاصم بدوي مع حاج عند منصرف الناس فقيل له أتخاصم رجلا من الحجاج فقال يحج لكيما يغفر الله ذنبه ويرجع …"
 summary:
   ar: "مقطع من المستطرف في كل فن مستظرف، ص 16، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Mustatraf fi kull fann mustazraf, p. 16, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Al-Mustatraf fi Kull Fann Mustazraf\" (hlm. 16), berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi yang dipindai dan dapat dibaca mesin. Teks tersebut disarikan sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/al-mustatraf-abshihi-scan-vol1] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/mustatraf/mustatraf_01, page 16; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/mustatraf/mustatraf_01, page 16; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/al-mustatraf-abshihi-scan-vol1]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
