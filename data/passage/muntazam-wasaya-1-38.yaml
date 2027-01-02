@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "1:38"
 label: { ar: "المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 38 — وصية أو عهد أخير، دفن وقبر ومرقد", en: "Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 38 — a testament or parting counsel; a burial, grave or resting place", ur: "المنتظم، ابن الجوزی، اسکین جلد 1، ص 38 — وصیت یا آخری نصیحت، تدفین، قبر اور مرقد", es: "Al-Muntazam de Ibn al-Jawzi, volumen escaneado 1, pág. 38 — un testamento o consejo de despedida; un entierro, tumba o lugar de descanso.", fr: "al-Muntazam d'Ibn al-Jawzi, scan volume 1, p. 38 — un testament ou des dernières paroles; une sépulture, une tombe ou un lieu de repos", tr: "İbn el-Cevzi'nin El-Muntazam adlı eserinin Resimli Cilt 1, s. 38 — Son vasiyetname, defin, mezar ve istirahat yeri.", id: "Al-Muntazam karya Ibn al-Jawzi, Jilid Bergambar 1, hlm. 38 — Surat wasiat terakhir, pemakaman, kuburan, dan tempat peristirahatan." }
-text: "… الآر من هذه السنة وغسله احمد بن شيبة عند زوال الشمس وصلى عليه يوسف بن يعقوب القلضى وحضر الوزير القباسمين عييد اللّه وابوحازم وابو عمر وخواص الخدم وكان اوصى أن يدفن فى دار ابن عبيد اللّه بن طاهر غفر له …"
+text: "… وغسله أحمد بن شيبة عند زوال الشمس وصلى عليه يوسف بن يعقوب القاضي وحضر الوزير القاسم بن عبيد الله وأبو حازم وأبو عمر وخواص الخدم وكان أوصى أن يدفن في دار محمد بن عبيد الله بن طاهر …"
 summary:
   ar: "مقطع من المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 38، يذكر وصية أو عهد أخير، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 38, that mentions a testament or parting counsel, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/muntazam-ibn-al-jawzi] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 38; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 38; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

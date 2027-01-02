@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "2:135"
 label: { ar: "حلية الأولياء لأبي نعيم، المجلد المصوَّر 2، ص 135 — ساعة الاحتضار والوفاة", en: "Abu Nu'aym's Hilyat al-Awliya', scan volume 2, p. 135 — a deathbed and last hours", ur: "حلیۃ الاولیاء، ابو نعیم، اسکین جلد 2، ص 135 — وقتِ وفات اور آخری لمحات", es: "Hilyat al-Awliya' de Abu Nu'aym, volumen escaneado 2, pág. 135 — un lecho de muerte y últimas horas", fr: "Hilyat al-Awliya' d'Abu Nu'aym, volume 2, p. 135 — un lit de mort et les dernières heures", tr: "Abu Nu'aym'ın Hilyat al-Awliya'sı, Resimli Cilt 2, s. 135 — Ölüm Saati ve Vefat", id: "Hilyat al-Awliya' karya Abu Nu'aym, Jilid Bergambar 2, hlm. 135 — Saat-saat Sakaratul Maut dan Kematian" }
-text: "… ونسى بها المبدأ والمعاد. فشغل بهالبده، وذهل فيها عقله، حق زلت عنها قدمه، وجاءته أسر ما كانت له منيته فعظمت ندامته، وكسرت حسرته، واشتدت كربته مع ما عالج من سكرته. واجتمعت عليسه سكرات الموت بأله، وحسرة الموت بغصته، غير موصوف …"
+text: "… ونسي بها المبدأ والمعاد. فشغل بها لبه، وذهل فيها عقله، حتى زلت عنها قدمه … واشتدت كربته مع ما عالج من سكرته. واجتمعت عليه سكرات الموت بألمه، وحسرة الموت بغصته، غير موصوف ما نزل به …"
 summary:
   ar: "مقطع من حلية الأولياء لأبي نعيم، المجلد المصوَّر 2، ص 135، يذكر ساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Abu Nu'aym's Hilyat al-Awliya', scan volume 2, p. 135, that mentions a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Hilyat al-Awliya' karya Abu Nu'aym, jilid 2 bergambar, halaman 135, yang menyebutkan saat kematian dan proses sekarat; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh peneliti wasiat, warisan, barang antik, dan makam suci."
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-02, page 135; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-02, page 135; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

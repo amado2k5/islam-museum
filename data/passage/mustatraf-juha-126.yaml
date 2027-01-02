@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-mustatraf
 ref: "126"
 label: { ar: "المستطرف في كل فن مستظرف، ص 126 — ضحك وتبسم", en: "al-Mustatraf fi kull fann mustazraf, p. 126 — laughter and smiling", ur: "المستطرف فی کل فن مستظرف، ص 126 — ہنسی اور تبسم", fr: "al-Mustatraf fi kull fann mustazraf, p. 126 — rire et sourire", es: "al-Mustatraf fi kull fann mustazraf, p. 126 — risa y sonrisa", tr: "Her sanat dalının en ilginç yanı, s. 126 — kahkaha ve gülümsemelerdir.", id: "Hal yang paling menarik dari setiap seni, hlm. 126 — tawa dan senyuman" }
-text: "يحق كل بلدمن عدله مثل الذى حقنا وبأخذ بقسطهمنه كما أخذنا واذا فعل ذلك لم يصبة منه أكثر من ثلاث سنين فضحك المأمون من قوله وعزله عنهم وقدم المنصور البصرة قبسل انحلافة فنزل بواصل بن عطاء وقال بلغف أبيات عن …"
+text: "يلحق كل بلد من عدله مثل الذي لحقنا ويأخذ بقسطه منه كما أخذنا وإذا فعل ذلك لم يصبنا منه أكثر من ثلاث سنين فضحك المأمون من قوله وعزله عنهم وقدم المنصور البصرة قبل الخلافة فنزل بواصل بن عطاء …"
 summary:
   ar: "مقطع من المستطرف في كل فن مستظرف، ص 126، فيه ضحك وتبسم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Mustatraf fi kull fann mustazraf, p. 126, with laughter and smiling; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Al-Mustatraf fi Kull Fann Mustazraf\" (hlm. 126), berisi tawa dan senyuman; dari versi pindaian yang dapat dibaca mesin. Teks dikutip dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-dahik, sources: [source/al-mustatraf-abshihi-scan-vol1] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/mustatraf/mustatraf_01, page 126; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/mustatraf/mustatraf_01, page 126; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/al-mustatraf-abshihi-scan-vol1]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
