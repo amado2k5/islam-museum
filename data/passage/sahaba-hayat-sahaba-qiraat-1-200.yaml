@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "1:200"
 label: { ar: "حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 200 — القراء", en: "al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 200 — the readers", ur: "حیاۃ الصحابہ، کاندھلوی، اسکین جلد 1، ص 200 — قراء", es: "Hayat al-Sahaba de al-Kandahlawi, escaneo del volumen 1, pág. 200 — los lectores", fr: "Hayat al-Sahaba d'al-Kandahlawi, scan volume 1, p. 200 — les lecteurs", tr: "Kandhlawi'nin \"Sahabelerin Hayatları\" adlı eserinin resimli 1. cildi, s. 200 — Okuyucular", id: "Kehidupan Para Sahabat karya Kandhlawi, Jilid Bergambar 1, hlm. 200 — Pembaca" }
-text: "… الأنصار يقال لهم القراء فيهم حالى حرام كانوا يقرون القرآن ويتدارسون بالليل ويتعلمون و كانوا بالنهار يجيثون بالماء فيضعونه فى المجد ويحتطبون فييعونه و يشترون به الطغام لأهل الصفة والفقراء فبعثهم النبى الهم، فعرضوا لهم فقتلوهم قبل ان يلغوا المكان، …"
+text: "… من الأنصار يقال لهم القراء فيهم خالي حرام كانوا يقرؤن القرآن ويتدارسون بالليل ويتعلمون وكانوا بالنهار يجيئون بالماء فيضعونه في المسجد ويحتطبون فيبيعونه ويشترون به الطعام لأهل الصفة والفقراء …"
 summary:
   ar: "مقطع من حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 200، يذكر القراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 200, that mentions the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari \"Hayat al-Sahaba\" (Kehidupan Para Sahabat) karya Al-Kandahlawi, Jilid 1 Bergambar, hlm. 200, menyebutkan para pembaca; dari versi hasil pemindaian yang dapat dibaca mesin, teks tersebut dikutip dalam sekitar empat puluh kata sesuai dengan kebijakan sumber. Kutipan ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 200; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 200; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

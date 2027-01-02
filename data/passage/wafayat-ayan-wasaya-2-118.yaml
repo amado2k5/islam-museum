@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "2:118"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 118 — وصية أو عهد أخير، دفن وقبر ومرقد", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 118 — a testament or parting counsel; a burial, grave or resting place", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 2، ص 118 — وصیت یا آخری نصیحت، تدفین، قبر اور مرقد", es: "Wafayat al-A'yan de Ibn Khallikan, volumen 2, pág. 118 — un testamento o consejo de despedida; un entierro, tumba o lugar de descanso.", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan tome 2, p. 118 — un testament ou des dernières paroles; une sépulture, une tombe ou un lieu de repos", tr: "İbn Hallikan'ın Wafayat al-A'yan adlı eserinin resimli 2. cildi, s. 118 — Vasiyetname veya Son Vasiyet, Defin, Mezar ve İstirahat Yeri", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid 2 Bergambar, hlm. 118 — Wasiat atau Surat Wasiat Terakhir, Pemakaman, Kuburan, dan Tempat Peristirahatan" }
-text: "… تلاء العظام الفصل اغفر امبدتاب من قرطان • ما كان معه فى الزمان الاول صاحيع ما أوصى ان يكتبا على قبره وهما الهى قدأ صبت ضيفك فى الترى • والضيف حق عند كل كريم فهب لى ذنولى فى قراى فانها …"
+text: "… وذكر أن صاحبهما أوصى أن يكتبا على قبره وهما إلهي قد أصبحت ضيفك في الثرى وللضيف حق عند كل كريم فهب لي ذنوبي في قراي فإنها عظيم ولا يقرى بغير عظيم …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 118، يذكر وصية أو عهد أخير، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 118, that mentions a testament or parting counsel, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/wafayat-ayan] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 118; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 118; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/sifat-al-safwa
 ref: "2:117"
 label: { ar: "صفة الصفوة، المجلد المصوَّر 2، ص 117 — رثاء وثناء على ميت", en: "Sifat al-Safwa, scan volume 2, p. 117 — an elegy or praise of the dead", ur: "صفت الصفوہ، اسکین جلد 2، ص 117 — مرثیہ یا میت کی تعریف", fr: "Sifat al-Safwa, volume numérisé 2, p. 117 — une élégie ou un éloge du défunt", es: "Sifat al-Safwa, volumen escaneado 2, p. 117 — una elegía o elogio del difunto", tr: "Seçkinlerin Özellikleri, Resimli Cilt 2, s. 117 — Ölenler İçin Ağıt ve Övgü", id: "Karakteristik Kaum Elit, Jilid Ilustrasi 2, hlm. 117 — Elegi dan Pujian untuk Orang yang Meninggal" }
-text: "… - قطن بن سعيد قال ما أنطر ابن المبارك ولا رثى نائما قط - على بن الحسن بن شقيق قال سمعت ابن المبارك يقول لأن ارددرهما من شيهة أحب الى من ان أتصدق يمائة الف ومائة الف حتى بلغ متائة …"
+text: "… قطن بن سعيد قال ما أفطر ابن المبارك ولا رئي نائما قط - علي بن الحسن بن شقيق قال سمعت ابن المبارك يقول لأن أرد درهما من شبهة أحب إلي من أن أتصدق بمائة ألف …"
 summary:
   ar: "مقطع من صفة الصفوة، المجلد المصوَّر 2، ص 117، فيه رثاء وثناء على ميت؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from Sifat al-Safwa, scan volume 2, p. 117, that carries an elegy or praise of the dead; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Sifat al-Safwa,\" Volume 2, halaman 117, berisi elegi dan pujian untuk almarhum; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut disarikan sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum dikoreksi. Teks ini disusun oleh mesin pencari elegi dan pujian paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/sifat-al-safwa-tartusi-2012] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-139498, page 117; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-139498, page 117; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/sifat-al-safwa-tartusi-2012]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

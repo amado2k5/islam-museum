@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-tabaqat-al-kubra-ibn-sad
 ref: "4:17"
 label: { ar: "الطبقات الكبرى لابن سعد، المجلد المصوَّر 4، ص 17 — دفن وقبر ومرقد", en: "Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 4, p. 17 — a burial, grave or resting place", ur: "الطبقات الکبریٰ، ابن سعد، اسکین جلد 4، ص 17 — تدفین، قبر اور مرقد", es: "Al-Tabaqat al-Kubra de Ibn Sa'd, escaneo del volumen 4, pág. 17 — un entierro, tumba o lugar de descanso.", fr: "al-Tabaqat al-Kubra d'Ibn Sa'd, scan volume 4, p. 17 — un lieu de sépulture, de tombe ou de repos", tr: "İbn Saad'ın Büyük Sınıfları, Resimli Cilt 4, s. 17 — Defin, mezar ve istirahat yeri", id: "Kitab Agung Ibnu Saad, Jilid 4 Bergambar, hlm. 17 — Pemakaman, kuburan, dan tempat peristirahatan" }
-text: "… قد عرفناك، مرحبًا بك فما حاجتك ؟ قالت : هذا الجسد الذى تلتموه فأذنوا لى فى حمله. قوثب شباب من بكر بن وأئل فوضعوه على بغل وشتوه. وأَقبلت اصرأَته إلى عسكر معاوية فتلقَّاها معاوية بسرير فحمله عليه وحفر له وصلى …"
+text: "… قد عرفناك، مرحبا بك فما حاجتك؟ قالت: هذا الجسد الذي قتلتموه فأذنوا لي في حمله. فوثب شباب من بكر بن وائل فوضعوه على بغل وشدوه. وأقبلت امرأته إلى عسكر معاوية فتلقاها معاوية بسرير فحمله عليه …"
 summary:
   ar: "مقطع من الطبقات الكبرى لابن سعد، المجلد المصوَّر 4، ص 17، يذكر دفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 4, p. 17, that mentions a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari *Al-Tabaqat al-Kubra* karya Ibn Sa'd, Volume 4, halaman 17, menyebutkan sebuah pemakaman, sebuah kuburan, dan sebuah makam; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan makam."
 relations:
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/tabaqat-ibn-sad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144157, page 17; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144157, page 17; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/tabaqat-ibn-sad]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
