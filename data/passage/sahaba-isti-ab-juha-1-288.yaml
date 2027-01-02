@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "1:288"
 label: { ar: "الاستيعاب في معرفة الأصحاب، المجلد المصوَّر 1، ص 288 — خبر من أخبار الظرفاء والمغفلين", en: "al-Istiab fi Ma'rifat al-Ashab, scan volume 1, p. 288 — a report of the wits and the fools", ur: "الاستیعاب فی معرفۃ الاصحاب، اسکین جلد 1، ص 288 — ظریفوں اور مغفلوں کی ایک خبر", fr: "al-Istiab fi Ma'rifat al-Ashab, volume numérisé 1, p. 288 — un récit des beaux esprits et des sots", es: "al-Istiab fi Ma'rifat al-Ashab, volumen escaneado 1, p. 288 — un relato de ingeniosos y necios", tr: "Yoldaşların Bilgisinde Anlama, Resimli Cilt 1, s. 288 — Zeki ve aptalların öykülerinden bir hikaye", id: "Pemahaman dalam Pengetahuan Para Sahabat, Jilid Bergambar 1, hlm. 288 — Sebuah cerita dari kisah-kisah orang yang cerdas dan orang yang bodoh" }
-text: "… امرأة من خزاعة تسمي هنيدة كان من مهاجرة الحبشة ولم يذكره ابن عقبة فيمن هاجراط ارض الحيشسقط له وذكره محمد بن اسماق وغيره وشهدسو يبطرض انّه عنه بدر اوكان مزاحا يفرظ في الدعابة وله قصة ظاريفة مع نعيمان و اني …"
+text: "… امرأة من خزاعة تسمى هنيدة كان من مهاجرة الحبشة ولم يذكره ابن عقبة فيمن هاجر إلى أرض الحبشة سقط له وذكره محمد بن إسحاق وغيره وشهد سويبط رضي الله عنه بدرا وكان مزاحا يفرط في الدعابة وله قصة ظريفة مع …"
 summary:
   ar: "مقطع من الاستيعاب في معرفة الأصحاب، المجلد المصوَّر 1، ص 288، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Istiab fi Ma'rifat al-Ashab, scan volume 1, p. 288, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Al-Isti'ab fi Ma'rifat al-Ashab\" (Kitab Lengkap tentang Pengetahuan Para Sahabat), Jilid Bergambar 1, hlm. 288, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 288; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 288; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
