@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 117, 119 to 122, 124 to 127, 129 to 131, 133 to 138, 140 to 144, 146 and 147. The root index now finds roots the machine reading had missed or misnamed, among them حمى, خفى, جرى, جلا, خبا, حذا, ثنى, بها, تلا and أسا, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
