@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-baghdad-khatib
 ref: "4:366"
 label: { ar: "تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 4، ص 366 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 4, p. 366 — a deathbed and last hours; a burial, grave or resting place", ur: "تاریخ بغداد، خطیب بغدادی، اسکین جلد 4، ص 366 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Tarikh Baghdad de al-Khatib al-Baghdadi, escaneo del volumen 4, pág. 366 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Tarikh Bagdad d'al-Khatib al-Baghdadi, scan volume 4, p. 366 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "El-Hatib El-Bağdadi'nin Bağdat Tarihi, Resimli Cilt 4, s. 366 — Ölüm ve Vefat Saati, Defin, Mezar ve Türbe", id: "Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid 4 Bergambar, hlm. 366 — Saat Kematian dan Wafat, Pemakaman, Kuburan, dan Makam" }
-text: "… لعلماء بنى اسرائيل ما هذا أقالوا نحن تخبرك أن يوسف ا حضره الموت أخذ موائيقنا من الله، أن لا نخرج من مصر حتى نخرج نظامه معنا، فقال موسى وأيكم يدرى أبن قبر يوسف أ قالوا ماندرى، وما ثدرى إلا عجوز …"
+text: "… قالوا نحن نخبرك أن يوسف عليه السلام لما حضره الموت أخذ مواثيقنا من الله، أن لا نخرج من مصر حتى نخرج عظامه معنا، فقال موسى وأيكم يدري أين قبر يوسف؟ قالوا ما ندري …"
 summary:
   ar: "مقطع من تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 4، ص 366، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 4, p. 366, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/tarikh-baghdad-khatib] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/tarikh-baghdad-khatib] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-223771, page 366; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-223771, page 366; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/tarikh-baghdad-khatib]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

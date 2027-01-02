@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-al-rusul-wa-al-muluk
 ref: "1:166"
 label: { ar: "تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 166 — القراء", en: "al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 166 — the readers", ur: "تاریخ الرسل والملوک، طبری، اسکین جلد 1، ص 166 — قراء", es: "Tarikh al-Rusul wa-l-Muluk de al-Tabari, escaneo del volumen 1, pág. 166 — los lectores", fr: "Tarikh al-Rusul wa-l-Muluk d'al-Tabari, scan volume 1, p. 166 — les lecteurs", tr: "Taberi'nin Peygamberler ve Krallar Tarihi, Resimli Cilt 1, s. 166 — Okuyucular", id: "Sejarah Para Nabi dan Raja karya al-Tabari, Jilid Bergambar 1, hlm. 166 — Pembaca" }
-text: "… واصحابه فيها وجدّ فى بنائها ويحوّل الى الحمديدة ليتمّ أمر الماحوزة وامر بنقض، القصر المختارة والبّديع وحمل ساجهما. الى الجعفري وانفق، عليهام فيما قيل اكثر من و الغى الف دينار ا وجمع فيها القراء تقرءوا وحضر اصحاب الملافى فوهب لهم …"
+text: "… وأمر بنقض القصر المختار والبديع وحمل ساجهما إلى الجعفري وأنفق عليها فيما قيل أكثر من ألفي ألف دينار وجمع فيها القراء فقرءوا وحضر أصحاب الملاهي فوهب لهم ألفي ألف درهم …"
 summary:
   ar: "مقطع من تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 166، يذكر القراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 166, that mentions the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari Sejarah Para Nabi dan Raja karya Al-Tabari, Jilid 1 Bergambar, hlm. 166, menyebutkan para pembaca; dari versi hasil pemindaian yang dapat dibaca mesin, teks tersebut dikutip dalam sekitar empat puluh kata sesuai dengan kebijakan sumber. Kutipan ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/tarikh-al-tabari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 166; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 166; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/tarikh-al-tabari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
