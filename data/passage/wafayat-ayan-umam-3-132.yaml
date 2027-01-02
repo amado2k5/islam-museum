@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "3:132"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 3، ص 132 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 3, p. 132 — mentions of non-Muslim nations, religions and peoples", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 3، ص 132 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Wafayat al-A'yan de Ibn Khallikan, escaneo del volumen 3, pág. 132: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 3, p. 132 — mentions de nations, religions et peuples non musulmans", tr: "İbn Hallikan'ın Wafayat al-A'yan adlı eserinin resimli 3. cildinin 132. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid Bergambar 3, hlm. 132 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… المولى ذلك وأمر بصلب اليهودى فقال اشصع السلى فى ذلك سل الراكب الموقى على الجذع هل رأى • لراكبه لجما بداغسير أعود ولوكان نجم مخبرا عن منية • لاخيره من رأسه التصير مرفنا موت الامام كأنه • يعرفتا أنباء كسرى …"
+text: "… وأمر بصلب اليهودي فقال أشجع السلمي في ذلك سل الراكب الموفى على الجذع هل رأى لراكبه نجما بدا غير أعور ولو كان نجم مخبرا عن منية لأخبره عن رأسه المتحير يعرفنا موت الإمام كأنه يعرفنا أنباء كسرى وقيصر …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 3، ص 132، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 3, p. 132, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: group/al-yahud, sources: [source/wafayat-ayan] }
   - { type: mentions, target: person/kisra-abrawiz, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 132; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 132; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

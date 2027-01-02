@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "3:454"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 3، ص 454 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 3, p. 454 — a testament or parting counsel; a deathbed and last hours", ur: "احیاء علوم الدین، غزالی، اسکین جلد 3، ص 454 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo volumen 3, pág. 454 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 3, p. 454 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 3. cildinin 454. sayfasından: Son vasiyet veya ahit, ölüm ve ölme anı.", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid Bergambar 3, hlm. 454 — Wasiat atau perjanjian terakhir, saat kematian dan sekarat" }
-text: "… الأرض وتقطعوا أرخامكم - وأوصيكم بالأنصار خير افائهم الذين تبوء واالدار و الايمان من قبلكم هوله - وما أنزل إلينا- حديث أنه قال لجبريل عند موته من لأمتى بمدى فأوحى اللّٰه تعالى إلى واججع أصل والتفرقة جبريل أن بشر حبيبى …"
+text: "… وإن الأمور تجري بإذن الله فلا يحملنكم استبطاء أمر على استعجاله فإن الله عز وجل لا يعجل لعجلة أحد ومن غالب الله غلبه ومن خادع الله خدعه … وأوصيكم بالأنصار خيرا …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 3، ص 454، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 3, p. 454, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: mentions, target: concept/ihtidar, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/aheaa-olom, page 454; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/aheaa-olom, page 454; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
