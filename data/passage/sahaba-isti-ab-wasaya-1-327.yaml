@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "1:327"
 label: { ar: "الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 327 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 327 — a deathbed and last hours; a burial, grave or resting place", ur: "الاستیعاب، ابن عبد البر، اسکین جلد 1، ص 327 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Al-Isti'ab de Ibn 'Abd al-Barr, volumen escaneado 1, pág. 327 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ibn 'Abd al-Barr, al-Isti'ab, scan volume 1, p. 327 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "İbn Abdülbarr'ın \"İsti'ab\" adlı eserinin resimli 1. cildi, s. 327 — Ölüm Saati, Defin, Mezar ve Dinlenme Yeri", id: "Al-Isti`ab karya Ibn Abd al-Barr, Jilid Bergambar 1, hlm. 327 — Saat-saat Sakaratul Maut dan Kematian, Pemakaman, Kuburan, dan Tempat Beristirahat" }
-text: "… امتضاد افلم اذ كرها لذ لك وروى اللث إن سعد عن عقبل عن ابن شهاب ان سعد بن ابى وقاص لما حضرته الوفاة دعا بخلق جبة له من صوف فقال كفنوني فيها فانى كنت لفيت المشركين فيهابوم بدروهي لي وانما …"
+text: "… وروى الليث بن سعد عن عقيل عن ابن شهاب أن سعد بن أبي وقاص لما حضرته الوفاة دعا بخلق جبة له من صوف فقال كفنوني فيها فإني كنت لقيت المشركين فيها يوم بدر وهي علي …"
 summary:
   ar: "مقطع من الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 327، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 327, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/isti-ab-ibn-abd-al-barr] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 327; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 327; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
