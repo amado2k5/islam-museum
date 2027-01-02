@@ -4,7 +4,7 @@ unit: chapter
 work: work/ansab-al-ashraf
 ref: "1:296"
 label: { ar: "أنساب الأشراف للبلاذري، المجلد المصوَّر 1، ص 296 — ذكر أمم وأديان وشعوب غير مسلمة", en: "al-Baladhuri's Ansab al-Ashraf, scan volume 1, p. 296 — mentions of non-Muslim nations, religions and peoples", ur: "انساب الاشراف، بلاذری، اسکین جلد 1، ص 296 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Ansab al-Ashraf de al-Baladhuri, escaneo del volumen 1, pág. 296: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Ansab al-Ashraf d'al-Baladhuri, scan volume 1, p. 296 — mentions de nations, religions et peuples non musulmans", tr: "Al-Baladhuri'nin \"Soyluların Şecereleri\" adlı eserinin resimli 1. cildinin 296. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Silsilah Para Bangsawan karya Al-Baladhuri, Jilid Bergambar 1, hlm. 296 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… إلى أهل خيبرا ببلدة كسرى أو ببلدة قيصرا بحفر ذراعيها فلم ترض محفرا وقد تلبس الأنباطُ ريطا معصفر ا"
+text: "… وكالرجل الوسنان يحلم أنه ببلدة كسرى أو ببلدة قيصرا فلا تك كالشاة التي كان حتفها بحفر ذراعيها فلم ترض محفرا وتفرح بالكتان لما لبسته وقد تلبس الأنباط ريطا معصفرا"
 summary:
   ar: "مقطع من أنساب الأشراف للبلاذري، المجلد المصوَّر 1، ص 296، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from al-Baladhuri's Ansab al-Ashraf, scan volume 1, p. 296, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -14,9 +14,8 @@ summary:
   tr: "Al-Baladhuri'nin \"Soyluların Şecereleri\" adlı eserinin 1. cildinin 296. sayfasından, Müslüman olmayan milletleri, dinleri ve halkları anlatan bir bölüm; kaynak politikasına göre yaklaşık kırk kelimeyle özetlenmiş, makine tarafından okunabilir taranmış versiyondan alınmıştır. Tarayıcı tarafından Müslüman olmayan milletler, dinler, mezhepler ve halklar için derlenmiştir."
   id: "Kutipan dari \"Silsilah Para Bangsawan\" karya Al-Baladhuri, Volume 1, halaman 296, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari versi pindaian yang dapat dibaca mesin, dengan teks yang diekstrak sekitar empat puluh kata sesuai kebijakan sumber. Disusun oleh peramban untuk bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
-  - { type: mentions, target: group/jews-of-khaybar, sources: [source/ansab-al-ashraf] }
   - { type: mentions, target: group/al-nabt, sources: [source/ansab-al-ashraf] }
   - { type: mentions, target: person/kisra-abrawiz, sources: [source/ansab-al-ashraf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/0132796_202003, page 296; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/0132796_202003, page 296; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/ansab-al-ashraf]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

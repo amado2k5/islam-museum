@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "1:73"
 label: { ar: "حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 73 — وصية أو عهد أخير", en: "al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 73 — a testament or parting counsel", ur: "حیاۃ الصحابہ، کاندھلوی، اسکین جلد 1، ص 73 — وصیت یا آخری نصیحت", es: "Hayat al-Sahaba de al-Kandahlawi, escaneo del volumen 1, pág. 73 — un testamento o consejo de despedida", fr: "Hayat al-Sahaba d'al-Kandahlawi, scan volume 1, p. 73 — un testament ou un conseil d'adieu", tr: "Kandhlawi'nin Sahabelerin Hayatları, Resimli Cilt 1, s. 73 — Son Vasiyetname veya Vasiyet", id: "Kehidupan Para Sahabat oleh Kandhlawi, Jilid Bergambar 1, hlm. 73 — Sebuah Wasiat Terakhir atau Surat Wasiat" }
-text: "… فى المنتخب ج ص. وقد تقدم فى رشبة الصحابة فى القتل فى سيل اللّٰه قول عماز : عهد الىّ رسول اللّٰه ان آخر زادك من الدنيا ضاح من لبن، ومجيثه الى علىّ يوم صفين حين كان يقاتل فلا يقتل، وقوله …"
+text: "… قول عمار: عهد إلي رسول الله صلى الله عليه وسلم أن آخر زادك من الدنيا ضياح من لبن، ومجيئه إلى علي يوم صفين حين كان يقاتل فلا يقتل، وقوله: يا أمير المؤمنين! يوم كذا وكذا …"
 summary:
   ar: "مقطع من حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 73، يذكر وصية أو عهد أخير؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 73, that mentions a testament or parting counsel; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari *Hayat al-Sahaba* karya Kandahlawi, jilid 1 bergambar, halaman 73, menyebutkan wasiat terakhir; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan makam suci."
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 73; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 73; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

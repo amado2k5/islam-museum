@@ -4,7 +4,7 @@ unit: chapter
 work: work/uyun-al-akhbar
 ref: "1294"
 label: { ar: "عيون الأخبار، ص 1294 — خبر من أخبار الظرفاء والمغفلين", en: "'Uyun al-Akhbar, p. 1294 — a report of the wits and the fools", ur: "عیون الاخبار، ص 1294 — ظریفوں اور مغفلوں کی ایک خبر", fr: "'Uyun al-Akhbar, p. 1294 — un récit des beaux esprits et des sots", es: "'Uyun al-Akhbar, p. 1294 — un relato de ingeniosos y necios", tr: "Haberlerin Gözleri, s. 1294 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Eyes of News, hlm. 1294 — Sebuah cerita dari kisah-kisah orang yang cerdas dan bodoh" }
-text: "… لا تلْفِتُنى عنك المطامعُ، فإن قلتَ : قد أحسنتُ بدمًا، فما يُنُكَر لمتلك أن يُحسِن قال آبْنُ أيى عَتِيق: دخلتُ على أشْعبّ وعنده مَتاعُ حسن وأناتٌ، فقلت له : ويحك! أما تستّعى أن تَسأل وعندك ما أرى! فقال : يا …"
+text: "… قال ابن أبي عتيق: دخلت على أشعب وعنده متاع حسن وأثاث، فقلت له: ويحك! أما تستحي أن تسأل وعندك ما أرى! فقال: يا فديتك! معي والله من لطيف السؤال ما لا تطيب نفسي بتركه …"
 summary:
   ar: "مقطع من عيون الأخبار، ص 1294، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from 'Uyun al-Akhbar, p. 1294, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Uyun al-Akhbar,\" halaman 1294, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/uyun-al-akhbar-dar-al-kutub-1996] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 1294; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 1294; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/uyun-al-akhbar-dar-al-kutub-1996]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

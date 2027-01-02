@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "8:132"
 label: { ar: "حلية الأولياء وطبقات الأصفياء، المجلد المصوَّر 8، ص 132 — خبر من أخبار الظرفاء والمغفلين", en: "Hilyat al-Awliya' wa-Tabaqat al-Asfiya', scan volume 8, p. 132 — a report of the wits and the fools", ur: "حلیۃ الاولیاء و طبقات الاصفیاء، اسکین جلد 8، ص 132 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Hilyat al-Awliya' wa-Tabaqat al-Asfiya', volume numérisé 8, p. 132 — un récit des beaux esprits et des sots", es: "Hilyat al-Awliya' wa-Tabaqat al-Asfiya', volumen escaneado 8, p. 132 — un relato de ingeniosos y necios", tr: "Hilyat al-Awliya' wa Tabaqat al-Asfiya', Resimli Cilt 8, s. 132 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Hilyat al-Awliya' wa Tabaqat al-Asfiya', Jilid Bergambar 8, hlm. 132 — Sebuah kisah dari kumpulan cerita tentang orang-orang yang cerdas dan orang-orang yang bodoh" }
-text: "- - من تلك الدنانير صرراً ففرقها فى القرشيين الذين هم بالحضرة ومن هم يمكة حتى مارجع إلى بيته إلا بأقل من مائة دينار. حدثنا عبد الرحمن ثنا. أبو محمد بن أبى عاتم ثنا الربيع بن سليمان قال : تزوجت …"
+text: "من تلك الدنانير صررا ففرقها في القرشيين الذين هم بالحضرة ومن هم بمكة حتى ما رجع إلى بيته إلا بأقل من مائة دينار. حدثنا عبد الرحمن ثنا أبو محمد بن أبي حاتم ثنا الربيع بن سليمان قال: تزوجت …"
 summary:
   ar: "مقطع من حلية الأولياء وطبقات الأصفياء، المجلد المصوَّر 8، ص 132، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Hilyat al-Awliya' wa-Tabaqat al-Asfiya', scan volume 8, p. 132, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Hilyat al-Awliya' wa Tabaqat al-Asfiya', jilid bergambar 8, halaman 132, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-09, page 132; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-09, page 132; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

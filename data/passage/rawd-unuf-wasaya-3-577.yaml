@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-rawd-al-unuf
 ref: "3:577"
 label: { ar: "الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 577 — وصية أو عهد أخير", en: "al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 577 — a testament or parting counsel", ur: "الروض الانف، سہیلی، اسکین جلد 3، ص 577 — وصیت یا آخری نصیحت", es: "Al-Rawd al-Unuf de al-Suhayli, escaneo del volumen 3, pág. 577: un testamento o consejo de despedida.", fr: "al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 577 — un testament ou un conseil d'adieu", tr: "Suhayli'nin \"El-Ravd el-Enf\" adlı eserinin resimli 3. cildi, s. 577 — Son vasiyetname veya ahit.", id: "Al-Rawd al-Anf karya al-Suhayli, Jilid Bergambar 3, hlm. 577 — Wasiat atau perjanjian terakhir" }
-text: "- - قال المؤلف : فحرسَ اللّه أيا أَيُوبَ بهذه الدعوةِ، حتى إن الرومَ لَتَحْرُس. قَبْرَ، ويَسْتَتُقُون به، ويَسْتَصِحُون، وذلك أنه غزا مع يَزِيدَ بن مُعَاوِيَةً سَنَّةَ خمْسين، لما بلقوا القُسْطَنْعِينَةَ مات أبو أَيُوبَ هدالك، وأوصى يزيد أن. يَدفنه فى …"
+text: "قال المؤلف: فحرس الله أبا أيوب بهذه الدعوة، حتى إن الروم لتحرس قبره، ويستسقون به، ويستصحون، وذلك أنه غزا مع يزيد بن معاوية سنة خمسين، فلما بلغوا القسطنطينة مات أبو أيوب هنالك، وأوصى يزيد أن …"
 summary:
   ar: "مقطع من الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 577، يذكر وصية أو عهد أخير؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 577, that mentions a testament or parting counsel; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Al-Rawd al-Unuf karya Al-Suhayli, jilid bergambar 3, halaman 577, yang menyebutkan wasiat atau surat wasiat terakhir; dari versi pindaian yang dapat dibaca mesin, teks dikutip dalam sekitar empat puluh kata sesuai dengan kebijakan sumber. Dikumpulkan oleh peramban wasiat, warisan, barang antik, dan makam suci."
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/al-rawd-al-unf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 577; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 577; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/al-rawd-al-unf]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
