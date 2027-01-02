@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "4:259"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 4، ص 259 — قراءات القرآن، القراء", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 4, p. 259 — the readings of the Qur'an; the readers", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 4، ص 259 — قرآن کی قراءتیں، قراء", es: "Wafayat al-A'yan de Ibn Khallikan, escaneo del volumen 4, pág. 259 — las lecturas del Corán; los lectores", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 4, p. 259 — les lectures du Coran; les lecteurs", tr: "İbn Hallikan'ın Wafayat al-A'yan adlı eserinin resimli 4. cildi, s. 259 — Kur'an Okumaları, Okuyucular", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid Bergambar 4, hlm. 259 — Bacaan Al-Qur'an, Para Qari" }
-text: "كان أحد القراء السبعة والمشار اليه فى القراآت أخذ الغراء عن أبى عبد الرجن السلمى وزرّ بن حديس وأخذعته أبو بكر بن عياش وأبو عمر البزاز واختلفوا اختلافا كثيرا فى حروف كثيرة وقوقى عاصم فى سنة سبع وعشرين ومائبالكوفة رحسه …"
+text: "كان أحد القراء السبعة والمشار إليه في القراآت أخذ القراءة عن أبي عبد الرحمن السلمي وزر بن حبيش وأخذ عنه أبو بكر بن عياش وأبو عمر البزاز واختلفوا اختلافا كثيرا في حروف كثيرة وتوفي عاصم في سنة سبع …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 4، ص 259، يذكر قراءات القرآن، والقراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 4, p. 259, that mentions the readings of the Qur'an, the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/trade-in-islam, sources: [source/wafayat-ayan] }
   - { type: mentions, target: concept/qiraat, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 259; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 259; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

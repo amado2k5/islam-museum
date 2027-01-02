@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "4:306"
 label: { ar: "وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 4، ص 306 — خبر من أخبار الظرفاء والمغفلين", en: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 4, p. 306 — a report of the wits and the fools", ur: "وفایت الاعیان و انبا ابنا الزمان، اسکین جلد 4، ص 306 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volume numérisé 4, p. 306 — un récit des beaux esprits et des sots", es: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volumen escaneado 4, p. 306 — un relato de ingeniosos y necios", tr: "Ünlülerin Ölümleri ve Dönemin İnsanlarından Haberler, Resimli Cilt 4, s. 306 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Kematian Tokoh Terkemuka dan Berita tentang Orang-orang pada Masa Itu, Volume Bergambar 4, hlm. 306 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "… والوادد بعد الألف نوت وهو اسم موضع بالبصرة ومن قصد البحرين من البصرة يخرج الى سقوات تم الى كاظمة ومنها يتوبه إلى هجر وهى مدينة الحرين والبارياه موضع بالبصرة قال أبو العيناء كافى جنازة الاصممى خدئى أيو قلاية قال فهيت …"
+text: "… وهو اسم موضع بالبصرة ومن قصد البحرين من البصرة يخرج إلى سفوان ثم إلى كاظمة ومنها يتوجه إلى هجر وهي مدينة البحرين والبارباه موضع بالبصرة قال أبو العيناء كنا في جنازة الأصمعي فحدثني أبو قلابة حبيش …"
 summary:
   ar: "مقطع من وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 4، ص 306، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 4, p. 306, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Wafayat al-A'yan wa Anba' Abna' al-Zaman\" (Biografi Tokoh Terkemuka dan Berita tentang Orang-orang pada Zamannya), Jilid Bergambar 4, hlm. 306, berisi kisah tentang individu yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 306; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 306; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

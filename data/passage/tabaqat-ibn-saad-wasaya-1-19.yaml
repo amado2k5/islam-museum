@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-tabaqat-al-kubra-ibn-sad
 ref: "1:19"
 label: { ar: "الطبقات الكبرى لابن سعد، المجلد المصوَّر 1، ص 19 — وصية أو عهد أخير", en: "Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 1, p. 19 — a testament or parting counsel", ur: "الطبقات الکبریٰ، ابن سعد، اسکین جلد 1، ص 19 — وصیت یا آخری نصیحت", es: "Al-Tabaqat al-Kubra de Ibn Sa'd, volumen escaneado 1, pág. 19 — un testamento o consejo de despedida", fr: "al-Tabaqat al-Kubra d'Ibn Sa'd, scan volume 1, p. 19 — un testament ou des conseils d'adieu", tr: "İbn Sa'd'ın Büyük Dersleri, Resimli Cilt 1, s. 19 — Son Vasiyetname", id: "Kitab-kitab Agung Ibn Sa'd, Jilid 1 Bergambar, hlm. 19 — Surat Wasiat Terakhir" }
-text: "مرية مؤتسة وهى بادتى البلقاء نجعفر بن أبى طالب، فإن قتل فعبد اللّٰه بن رواحة، فإن قتل فليرتض لمسلمون بينهم رجلًا فيجعلوه عليهم. وعقد لهم رسول اللّٰه، صلّعم، لواء أبيض ودفعه إلى زيد بن حارثة، وأَوصاهم رسول اللّٰه صلعم أَن …"
+text: "… فجعفر بن أبي طالب، فإن قتل فعبد الله بن رواحة، فإن قتل فليرتض المسلمون بينهم رجلا فيجعلوه عليهم. وعقد لهم رسول الله صلى الله عليه وسلم لواء أبيض ودفعه إلى زيد بن حارثة، وأوصاهم …"
 summary:
   ar: "مقطع من الطبقات الكبرى لابن سعد، المجلد المصوَّر 1، ص 19، يذكر وصية أو عهد أخير؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 1, p. 19, that mentions a testament or parting counsel; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab *Al-Tabaqat al-Kubra* karya Ibn Sa'd, Jilid 1, halaman 19, yang menyebutkan wasiat atau surat wasiat terakhir; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan makam suci."
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/tabaqat-ibn-sad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144131, page 19; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144131, page 19; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/tabaqat-ibn-sad]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

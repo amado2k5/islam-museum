@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "2:310"
 label: { ar: "وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 2، ص 310 — نادرة أو طرفة", en: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 2, p. 310 — an anecdote or witty tale", ur: "وفایت الاعیان و انبا ابنا الزمان، اسکین جلد 2، ص 310 — ایک نادرہ یا لطیفہ", fr: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volume numérisé 2, p. 310 — une anecdote ou un trait d'esprit", es: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volumen escaneado 2, p. 310 — una anécdota o agudeza", tr: "Önemli Kişilerin Ölümleri ve Dönemin İnsanlarından Haberler, Resimli Cilt 2, s. 310 — Nadir veya eğlenceli bir anekdot", id: "Kematian Tokoh Terkemuka dan Berita tentang Orang-orang pada Masa Itu, Jilid 2 Bergambar, hlm. 310 — Sebuah anekdot langka atau lucu" }
-text: "… كتاب اللغات وكتاب المصادر فى القرآن وكتاب ابمح والتلمية في وهى كب الفرآن وكتاب الوقف ولابتداء وكتاب المفاخر وكتاب آلة الكتاب وكتاب النوادر نهى اذا استلذذته فهو جاح ركتاب الواو وغير ذلك من المكتب وقال سلة بن عاصم املى القراء …"
+text: "… وله كتاب اللغات وكتاب المصادر في القرآن وكتاب الجمع والتثنية في القرآن وكتاب الوقف والابتداء وكتاب المفاخر وكتاب آلة الكتاب وكتاب النوادر وكتاب الواو وغير ذلك من الكتب وقال سلمة بن عاصم أملى الفراء كتبه كلها حفظا …"
 summary:
   ar: "مقطع من وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 2، ص 310، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 2, p. 310, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Wafayat al-A'yan wa Anba' Abna' al-Zaman\" (Biografi Tokoh-Tokoh Terkemuka dan Berita tentang Orang-orang pada Masanya), Jilid 2 Bergambar, hlm. 310, berisi anekdot cerdas atau cerita lucu; diambil dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 310; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 310; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
