@@ -14,11 +14,11 @@ Iskandarunah es una fortaleza en la costa siria, a cuarenta y cinco millas de An
 Aparece en Nuzhat al-Mushtaq en la descripción de los fuertes fronterizos costeros sirios en la Región Seis; es uno de los fuertes en secuencia a lo largo de la costa entre al-Suwaydiyya, Bayas, al-Tinat, al-Mashqub, el río Jayhan, Adhana y Tarso.
 
 ## En los textos
-Al-Idrisi escribe en un lugar: "Desde Antioquía también hasta Iskandarunah hay cuarenta y cinco millas; es una fortaleza en la costa, y desde la época de Iskandarunah hasta Bayas hay una etapa ligera, y desde Bayas hasta al-Masisa una etapa, así que desde Iskandarunah hasta al-Masisa hay cuarenta millas" {cite:nuzhat-al-mushtaq-2002 p. 646}.
+Al-Idrisi escribe en un lugar: "Desde Antioquía también hasta Iskandarunah hay cuarenta y cinco millas; es una fortaleza a orillas del mar, con palmeras, muchos sembrados, cosechas y abundancia. De Iskandarunah a Bayas hay una etapa ligera, y de Bayas a al-Masisa una etapa, así que de Iskandarunah a al-Masisa hay cuarenta millas" {cite:nuzhat-al-mushtaq-2002 p. 646}.
 En otro lugar entre las distancias fronterizas: «Desde la mencionada Antioquía hasta Iskandarunah hay cuarenta millas» {cite:nuzhat-al-mushtaq-2002 p. 652}, y "entre Hisn Baghras e Iskandarunah hay nueve millas; estos fuertes se extienden a lo largo de la costa: al-Suwaydiyya, luego Iskandarunah, y después Bayas" {cite:nuzhat-al-mushtaq-2002 p. 652}.
 
 ## Notas curatoriales
 - Fuente: Nuzhat al-Mushtaq, edición Maktabat al-Thaqafa al-Diniyya (El Cairo 2002), texto OCR del escaneo; los números de página son índices de escaneo.
-- El pasaje de la p. 646 está muy distorsionado en la OCR; solo se conservan "fortaleza en la costa" y las distancias Bayas/al-Masisa. La afirmación del registro de "un buen puerto desde el que se transportan mercancías a Siria" no pudo verificarse en el texto escaneado y necesita la imagen impresa de la página.
+- La cita de la p. 646 se cotejó con la imagen de la página impresa y se corrigieron los errores del escaneo. La página no menciona ni un puerto ni mercancías llevadas a Siria, por lo que esa afirmación se retiró del resumen del registro.
 - La distancia desde Antioquía se indica como cuarenta y cinco millas en la p. 646 y cuarenta en la p. 652; ambas se citan tal cual y necesitan reconciliación.
 - Las coordenadas del registro (Iskenderun, Turquía) coinciden con el contexto.
