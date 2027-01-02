@@ -4,7 +4,7 @@ unit: chapter
 work: work/dalail-al-nubuwwa-bayhaqi
 ref: "1:3357"
 label: { ar: "دلائل النبوة للبيهقي، المجلد المصوَّر 1، ص 3357 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "al-Bayhaqi's Dala'il al-Nubuwwa, scan volume 1, p. 3357 — a testament or parting counsel; a deathbed and last hours", ur: "دلائل النبوۃ، بیہقی، اسکین جلد 1، ص 3357 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Dala'il al-Nubuwwa de al-Bayhaqi, volumen escaneado 1, pág. 3357 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Dala'il al-Nubuwwa d'al-Bayhaqi, scan volume 1, p. 3357 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "El-Beyhakî'nin Peygamberliğin Alametleri, Resimli Cilt 1, s. 3357 — Son bir vasiyet veya ahit, ölüm anı ve ölüm vakti", id: "Tanda-Tanda Kenabian karya Al-Bayhaqi, Jilid Bergambar 1, hlm. 3357 — Wasiat atau perjanjian terakhir, saat menjelang kematian dan ajal menjemput" }
-text: "… اللّٰه ابن عبد اللّٰه بن عتبة، قال : لم يوص رسول اللّٰه يليم عند موته إلا بثلاث للرُهابيين بجادً ماثة واسق عن خيبر، وللداريين بجاد مائة وسق، وللشانيئين بجاد مائة وسق من خيبر وللأشعريين بجاد مائة وسقٍ من خيبر، وأوصى …"
+text: "… لم يوص رسول الله صلى الله عليه وسلم عند موته إلا بثلاث للرهابيين بجاد مائة واسق عن خيبر، وللداريين بجاد مائة وسق … وأوصى بتنفيذ بعث أسامة بن زيد …"
 summary:
   ar: "مقطع من دلائل النبوة للبيهقي، المجلد المصوَّر 1، ص 3357، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Bayhaqi's Dala'il al-Nubuwwa, scan volume 1, p. 3357, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/dalail-al-nubuwwa-bayhaqi] }
   - { type: mentions, target: concept/ihtidar, sources: [source/dalail-al-nubuwwa-bayhaqi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/dalail-nubuwwa-bayhaqi/311Pdf219, page 3357; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/dalail-nubuwwa-bayhaqi/311Pdf219, page 3357; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/dalail-al-nubuwwa-bayhaqi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/siyar-alam-nubala
 ref: "1:2892"
 label: { ar: "سير أعلام النبلاء، المجلد المصوَّر 1، ص 2892 — رثاء وثناء على ميت", en: "Siyar A'lam al-Nubala', scan volume 1, p. 2892 — an elegy or praise of the dead", ur: "سیر اعلام النبلاء، اسکین جلد 1، ص 2892 — مرثیہ یا میت کی تعریف", fr: "Siyar A'lam al-Nubala', volume numérisé 1, p. 2892 — une élégie ou un éloge du défunt", es: "Siyar A'lam al-Nubala', volumen escaneado 1, p. 2892 — una elegía o elogio del difunto", tr: "Siyar A'lam al-Nubala', Resimli Cilt 1, s. 2892 — Merhum İçin Ağıt ve Övgü", id: "Siyar A'lam al-Nubala', Jilid Bergambar 1, hlm. 2892 — Elegi dan Pujian untuk Almarhum" }
-text: "… ما عدّله أحداً، وذلك أن قاضي دمشق التمسني منه ليعدلني فامتنع بسبب ما جرى من القاضي، فطفق الرسول يتضرع إليه ويسأله حتى أذن، فغدوت معه، فأخرج لي القاضي ملبوساً فاخراً، فلبسته وأشهلني عليه، وحضر راكباً على بغلته، وله ترثي حلب. …"
+text: "… فطفق الرسول يتضرع إليه ويسأله حتى أذن، فغدوت معه، فأخرج لي القاضي ملبوسا فاخرا، فلبسته وأشهدني عليه، وحضر راكبا على بغلته، وله ترثي حلب …"
 summary:
   ar: "مقطع من سير أعلام النبلاء، المجلد المصوَّر 1، ص 2892، فيه رثاء وثناء على ميت؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from Siyar A'lam al-Nubala', scan volume 1, p. 2892, that carries an elegy or praise of the dead; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Siyar A'lam al-Nubala', Jilid Bergambar 1, hlm. 2892, berisi elegi dan pujian untuk almarhum; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut disarikan sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum dikoreksi. Teks ini disusun oleh mesin pencari elegi dan pujian paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/siyar-alam-nubala] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/siyar-alam-nubala/20250923_20250923_0238, page 2892; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/siyar-alam-nubala/20250923_20250923_0238, page 2892; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/siyar-alam-nubala]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

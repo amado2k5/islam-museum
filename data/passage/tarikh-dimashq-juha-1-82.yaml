@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-dimashq
 ref: "1:82"
 label: { ar: "تاريخ مدينة دمشق، المجلد المصوَّر 1، ص 82 — خبر من أخبار الظرفاء والمغفلين", en: "Ta'rikh Madinat Dimashq, scan volume 1, p. 82 — a report of the wits and the fools", ur: "Ta'rikh Madinat Dimashq، اسکین جلد 1، ص 82 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Ta'rikh Madinat Dimashq, volume numérisé 1, p. 82 — un récit des beaux esprits et des sots", es: "Ta'rikh Madinat Dimashq, volumen escaneado 1, p. 82 — un relato de ingeniosos y necios", tr: "Şam Tarihi, Resimli Cilt 1, s. 82 — Zekilerin ve aptalların öykülerinden bir seçki", id: "Sejarah Damaskus, Jilid Bergambar 1, hlm. 82 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "اكلت اليوم جفنة من هريسة فضحك عبد اللّه وجلساؤه واعطانى ووهب لى فلما خرجت اذا سالم بالباب فلما رآنى قال لى ويحك يا اشعب الم تأكل عندى قذت بلى جعلت فدائك فقال سالم والله لقد شككتنى وقال عبد اللّٰه بن …"
+text: "أكلت اليوم جفنة من هريسة فضحك عبد الله وجلساؤه وأعطاني ووهب لي فلما خرجت إذا سالم بالباب فلما رآني قال لي ويحك يا أشعب ألم تأكل عندي قلت بلى جعلت فدائك فقال سالم والله لقد شككتني …"
 summary:
   ar: "مقطع من تاريخ مدينة دمشق، المجلد المصوَّر 1، ص 82، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ta'rikh Madinat Dimashq, scan volume 1, p. 82, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Sejarah Damaskus, Jilid Bergambar 1, halaman 82, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/3_20250209_20250209_2145, page 82; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/3_20250209_20250209_2145, page 82; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

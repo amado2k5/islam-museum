@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-dimashq
 ref: "2:73"
 label: { ar: "تاريخ دمشق لابن عساكر، المجلد المصوَّر 2، ص 73 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn 'Asakir's Tarikh Dimashq, scan volume 2, p. 73 — mentions of non-Muslim nations, religions and peoples", ur: "تاریخ دمشق، ابن عساکر، اسکین جلد 2، ص 73 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Tarikh Dimashq de Ibn 'Asakir, escaneo del volumen 2, pág. 73: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Tarikh Dimashq d'Ibn 'Asakir, scan volume 2, p. 73 — mentions de nations, religions et peuples non musulmans", tr: "İbn Asakir'in Şam Tarihi, Resimli Cilt 2, s. 73 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Sejarah Damaskus karya Ibn Asakir, Jilid Bergambar 2, hlm. 73 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… قال الاعمش لما سمعت ذلك منه قلت فى نفسى والله لأقرأنها على رغم انفك وقال الحجاج على منبر واسط عبد اللّٰه بن مسود رأس المنافقين لو ادركته لأسقيت الارض من دمه وعذيرى من هذه الحمرا ايزعم احدهم انه يرمى بالحجر …"
+text: "… وقال الحجاج على منبر واسط عبد الله بن مسعود رأس المنافقين لو أدركته لأسقيت الأرض من دمه وعذيري من هذه الحمرا أيزعم أحدهم أنه يرمي بالحجر …"
 summary:
   ar: "مقطع من تاريخ دمشق لابن عساكر، المجلد المصوَّر 2، ص 73، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn 'Asakir's Tarikh Dimashq, scan volume 2, p. 73, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -14,9 +14,7 @@ summary:
   tr: "İbn Asakir'in Şam Tarihi, Resimli Cilt 2, sayfa 73'ten, Müslüman olmayan milletler, dinler ve halklardan bahseden bir bölüm; kaynak politikasına göre yaklaşık kırk kelimeyle özetlenmiş metin, makine tarafından okunabilir taranmış baskıdan alınmıştır. Müslüman Olmayan Milletler, Dinler, Mezhepler ve Halklar Tarayıcısı tarafından derlenmiştir."
   id: "Kutipan dari Sejarah Damaskus karya Ibn Asakir, Jilid 2 Bergambar, halaman 73, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari edisi hasil pemindaian yang dapat dibaca mesin, dengan teks yang dikutip sekitar empat puluh kata sesuai kebijakan sumber. Disusun oleh Peramban Bangsa, Agama, Sekte, dan Masyarakat Non-Muslim."
 relations:
-  - { type: mentions, target: group/thamud, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
-  - { type: mentions, target: person/abdullah-ibn-ubayy, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
   - { type: mentions, target: concept/munafiq, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/4_20250209_20250209, page 73; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/4_20250209_20250209, page 73; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }
