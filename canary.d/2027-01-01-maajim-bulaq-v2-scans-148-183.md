@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 148 to 150, 153, 155, 157, 160 to 162, 165, 167, 168, 170, 171 and 173 to 183. The root index now finds roots the machine reading had missed or misnamed, among them وطن, وهن, نتن, مزن, معن, لعن, لون, كهن, كفن and شفه, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
