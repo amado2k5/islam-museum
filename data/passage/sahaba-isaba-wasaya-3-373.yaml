@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-isaba-fi-tamyiz-al-sahaba
 ref: "3:373"
 label: { ar: "الإصابة لابن حجر، المجلد المصوَّر 3، ص 373 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "Ibn Hajar's al-Isaba, scan volume 3, p. 373 — a deathbed and last hours; a burial, grave or resting place", ur: "الاصابہ، ابن حجر، اسکین جلد 3، ص 373 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Al-Isaba de Ibn Hajar, volumen 3, pág. 373 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "al-Isaba d'Ibn Hajar, scan volume 3, p. 373 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "İbn Hacar'ın \"El-İsabe\" adlı eserinin resimli 3. cildi, s. 373 — Ölüm Saati, Defin, Mezar ve Dinlenme Yeri", id: "Al-Isabah karya Ibn Hajar, Jilid Bergambar 3, hlm. 373 — Saat-saat Sakaratul Maut dan Kematian, Pemakaman, Kuburan, dan Tempat Beristirahat" }
-text: "… جبينه عرقًا وهو يقول عودى بدّا. كل شء يُؤدى، لأخرجن منها وجسدى يقدَى '. ولما حضرته الوفاة قال لقومه : إذا أنامتّ فاحفروا قبرى بعد ثلاث فإنسكم ترون عيْراً يطوو بقبرى، وإذا رأيتم ذلك فإنى أخبركم بما فاجتموا، فلما رأوا …"
+text: "… لأخرجن منها وجسدي يندى. فلما حضرته الوفاة قال لقومه: إذا أنا مت فاحفروا قبري بعد ثلاث فإنكم ترون عيرا يطوف بقبري، وإذا رأيتم ذلك فإني أخبركم بما هو كائن إلى يوم القيامة فاجتمعوا …"
 summary:
   ar: "مقطع من الإصابة لابن حجر، المجلد المصوَّر 3، ص 373، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Hajar's al-Isaba, scan volume 3, p. 373, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/isaba] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/isaba] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isaba/AAskZad-1136387, page 373; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isaba/AAskZad-1136387, page 373; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/isaba]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

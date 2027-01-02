@@ -4,7 +4,7 @@ unit: chapter
 work: work/zad-al-maad
 ref: "1:516"
 label: { ar: "زاد المعاد في هدي خير العباد، المجلد المصوَّر 1، ص 516 — مزاح ودعابة", en: "Zad al-Ma'ad fi Hady Khayr al-Ibad, scan volume 1, p. 516 — jesting and playfulness", ur: "زاد المعاد فی حدی خیر العباد، اسکین جلد 1، ص 516 — مزاح اور خوش طبعی", fr: "Zad al-Ma'ad fi Hady Khayr al-Ibad, volume numérisé 1, p. 516 — plaisanterie et badinage", es: "Zad al-Ma'ad fi Hady Khayr al-Ibad, volumen escaneado 1, p. 516 — broma y jovialidad", tr: "Zad al-Ma'ad fi Hadyi Khayr al-'Ibad, Resimli Cilt 1, s. 516 — Mizah ve Şakalar", id: "Zad al-Ma'ad fi Hadyi Khayr al-'Ibad, Jilid Bergambar 1, hlm. 516 — Humor dan Lelucon" }
-text: "… فأمَّره على من تعجَّل، وكانت فيه دُعابة، فنزلوا ببعض الطريق، وأوقدوا ناراً يصطلون عليها، فقال : عزمتُ عليكم إلَّا تواثيتم في هذه النار، فقام بعضُ القوم، فتجهَّزوا حتى ظن أنهم واثبون فيها، فقال: اجلسوا إنما كُنتُ أضحكُ معكم، فذكروا ذلك …"
+text: "… فأمره على من تعجل، وكانت فيه دعابة، فنزلوا ببعض الطريق، وأوقدوا نارا يصطلون عليها، فقال: عزمت عليكم إلا تواثبتم في هذه النار … فقال: اجلسوا إنما كنت أضحك معكم، فذكروا ذلك لرسول الله صلى الله عليه وسلم …"
 summary:
   ar: "مقطع من زاد المعاد في هدي خير العباد، المجلد المصوَّر 1، ص 516، فيه مزاح ودعابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Zad al-Ma'ad fi Hady Khayr al-Ibad, scan volume 1, p. 516, with jesting and playfulness; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Zad al-Ma'ad fi Hadyi Khayr al-'Ibad, Jilid Bergambar 1, hlm. 516, berisi humor dan lelucon; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-muzah, sources: [source/zad-al-maad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/zad-maad/20200822_20200822_1205, page 516; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/zad-maad/20200822_20200822_1205, page 516; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/zad-al-maad]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

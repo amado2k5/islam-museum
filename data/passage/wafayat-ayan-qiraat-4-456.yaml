@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "4:456"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 4، ص 456 — جمع القرآن والمصاحف، الخطوط والكتابة", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 4, p. 456 — the collection of the Qur'an and the codices; the scripts and the craft of writing", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 4، ص 456 — جمعِ قرآن اور مصاحف، خطوط اور کتابت", es: "Wafayat al-A'yan de Ibn Khallikan, escaneo del volumen 4, pág. 456: la colección del Corán y los códices; los manuscritos y el arte de escribir.", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 4, p. 456 — le recueil du Coran et des codex; les écritures et l'art de l'écriture", tr: "İbn Hallikan'ın Wafayat al-A'yan adlı eserinin resimli 4. cildi, s. 456 — Kur'an ve el yazmaları, yazılar ve metinler derlemesi.", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid Bergambar 4, hlm. 456 — Kumpulan Al-Qur'an dan manuskrip, naskah, dan tulisan" }
-text: "… أبو عي سالاغ من دينار البصري وهو من موالى بنى سامة من لؤى القرنى ذاك الإجل و هو يضعك كان عالما واهدا كثير الورع قنوعالاياً كل الامن كسبه وكان يكتب المصاحف بالاحجرة وروى عنه أنه قال فاذا موال جسل الذى …"
+text: "كان عالما زاهدا كثير الورع قنوعا لا يأكل إلا من كسبه وكان يكتب المصاحف بالأجرة وروي عنه أنه قال قرأت في التوراة أن الذي يعمل بيده طوبى لمحياه ومماته …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 4، ص 456، يذكر جمع القرآن والمصاحف، والخطوط والكتابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 4, p. 456, that mentions the collection of the Qur'an and the codices, the scripts and the craft of writing; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/mushaf, sources: [source/wafayat-ayan] }
   - { type: mentions, target: concept/khatt-al-arabi, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 456; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-224013, page 456; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
