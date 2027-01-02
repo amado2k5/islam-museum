@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-kamil-fi-al-tarikh
 ref: "1:43"
 label: { ar: "الكامل في التاريخ لابن الأثير، المجلد المصوَّر 1، ص 43 — أثر من الآثار المحفوظة", en: "Ibn al-Athir's al-Kamil fi al-Tarikh, scan volume 1, p. 43 — a relic kept after its owner", ur: "الکامل فی التاریخ، ابن الاثیر، اسکین جلد 1، ص 43 — محفوظ آثار و تبرکات", es: "Al-Kamil fi al-Tarikh de Ibn al-Athir, escaneo del volumen 1, pág. 43: una reliquia conservada después de su propietario.", fr: "al-Kamil fi al-Tarikh d'Ibn al-Athir, scan volume 1, p. 43 — une relique conservée après son propriétaire", tr: "İbn el-Athir'in \"El-Kamil fi el-Tarikh\" adlı eserinin resimli 1. cildinin 43. sayfasından — Korunmuş bir eser.", id: "Al-Kamil fi al-Tarikh karya Ibn al-Athir, Jilid Bergambar 1, hlm. 43 — Artefak yang terpelihara" }
-text: "… لهنّ فيهنّ امرأة تقول : نَحْنُ بناتُ طارِقْ ونفرُشُ النّمارِقْ إنْ تُقْبِلوا نُعانِقْ أوْ تُدبِروا نُفارِقْ فِراقَ غَيرٍ وامِقْ وتقول أيضاً : إيها نبي عبد الدّارْ إيها حُماةَ الدّيارْ بتارْ ضرباً بكلّ فرفع السيف ليضربها، ثمّ أكرم سيف رسول الله، …"
+text: "… فرفع السيف ليضربها، ثم أكرم سيف رسول الله صلى الله عليه وسلم أن يضرب به امرأة. وكانت المرأة هند، والنساء معها يضربن بالدفوف خلف الرجال يحرضن."
 summary:
   ar: "مقطع من الكامل في التاريخ لابن الأثير، المجلد المصوَّر 1، ص 43، يذكر أثر من الآثار المحفوظة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Athir's al-Kamil fi al-Tarikh, scan volume 1, p. 43, that mentions a relic kept after its owner; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari kitab Al-Kamil fi al-Tarikh karya Ibn al-Athir, Volume 1, halaman 43, menyebutkan sebuah artefak yang terpelihara; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan tempat-tempat suci."
 relations:
   - { type: mentions, target: concept/tabarruk, sources: [source/kamil-ibn-al-athir] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/kamil-tarikh/02-163053, page 43; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/kamil-tarikh/02-163053, page 43; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/kamil-ibn-al-athir]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

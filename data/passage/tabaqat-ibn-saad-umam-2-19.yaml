@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-tabaqat-al-kubra-ibn-sad
 ref: "2:19"
 label: { ar: "الطبقات الكبرى لابن سعد، المجلد المصوَّر 2، ص 19 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 2, p. 19 — mentions of non-Muslim nations, religions and peoples", ur: "الطبقات الکبریٰ، ابن سعد، اسکین جلد 2، ص 19 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Tabaqat al-Kubra de Ibn Sa'd, escaneo del volumen 2, pág. 19: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Tabaqat al-Kubra d'Ibn Sa'd, scan volume 2, p. 19 — mentions de nations, religions et peuples non musulmans", tr: "İbn Sa'd'ın Büyük Sınıfları, Resimli Cilt 2, s. 19 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Kitab Agung Ibnu Sa'd, Jilid 2 Bergambar, hlm. 19 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… بن عبسد العزيز وعبد الملك بن عيمى الثقنى وعبد اللّٰه بن عبد الرحمن بن يعلى بن كعب ومحمد بن يعقوب بن عتبسة عن أبيسه وغيرهم قالوا : قال المغيرة بن شعبة اكنا قوماً من العرب متمسكين بديننا ونحن مسلَّنَة اللات، …"
+text: "… قال المغيرة بن شعبة: كنا قوما من العرب متمسكين بديننا ونحن سدنة اللات، فأراني لو رأيت قومنا قد أسلموا ما تبعتهم، فأجمع نفر من بني مالك الوفود على المقوقس وأهدوا له هدايا …"
 summary:
   ar: "مقطع من الطبقات الكبرى لابن سعد، المجلد المصوَّر 2، ص 19، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 2, p. 19, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari *Al-Tabaqat al-Kubra* karya Ibn Sa'd, Volume 2, halaman 19, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peramban untuk bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
   - { type: mentions, target: concept/shirk, sources: [source/tabaqat-ibn-sad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144140, page 19; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144140, page 19; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/tabaqat-ibn-sad]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

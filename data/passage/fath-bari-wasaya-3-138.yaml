@@ -4,7 +4,7 @@ unit: chapter
 work: work/fath-al-bari
 ref: "3:138"
 label: { ar: "فتح الباري لابن حجر، المجلد المصوَّر 3، ص 138 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "Ibn Hajar's Fath al-Bari, scan volume 3, p. 138 — a testament or parting counsel; a deathbed and last hours", ur: "فتح الباری، ابن حجر، اسکین جلد 3، ص 138 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Fath al-Bari de Ibn Hajar, escaneo del volumen 3, pág. 138 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Fath al-Bari d'Ibn Hajar, scan volume 3, p. 138 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "İbn Hacar'ın Fath al-Bari adlı eserinin resimli 3. cildinin 138. sayfasından: Son vasiyet veya ahit, ölüm anı ve ölüm vakti.", id: "Fath al-Bari karya Ibn Hajar, Jilid Bergambar 3, hlm. 138 — Wasiat atau perjanjian terakhir, saat menjelang kematian." }
-text: "… الواقدى أن أول كلة تكام بها تلاع وهو مسترضع عند حليمة اللّه أكبر وآخر كلبة تكام بهاكما فى حديث عائشة فى الرفيق الأعلى ودوى الحاكم من حديث أنس ان آخر ما تكلم به : جلال ربى الرفيع - حدّثنا محمدٌ …"
+text: "… وجدت في بعض كتب الواقدي أن أول كلمة تكلم بها صلى الله عليه وسلم وهو مسترضع عند حليمة الله أكبر، وآخر كلمة تكلم بها كما في حديث عائشة في الرفيق الأعلى وروى الحاكم من حديث أنس …"
 summary:
   ar: "مقطع من فتح الباري لابن حجر، المجلد المصوَّر 3، ص 138، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Hajar's Fath al-Bari, scan volume 3, p. 138, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/fath-al-bari] }
   - { type: mentions, target: concept/ihtidar, sources: [source/fath-al-bari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 138; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 138; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/fath-al-bari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

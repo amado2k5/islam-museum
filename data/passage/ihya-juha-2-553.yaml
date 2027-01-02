@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "2:553"
 label: { ar: "إحياء علوم الدين، المجلد المصوَّر 2، ص 553 — نادرة أو طرفة", en: "Ihya' 'Ulum al-Din, scan volume 2, p. 553 — an anecdote or witty tale", ur: "احیاء علوم الدین، اسکین جلد 2، ص 553 — ایک نادرہ یا لطیفہ", fr: "Ihya' 'Ulum al-Din, volume numérisé 2, p. 553 — une anecdote ou un trait d'esprit", es: "Ihya' 'Ulum al-Din, volumen escaneado 2, p. 553 — una anécdota o agudeza", tr: "İhya Ulum el-Din, Resimli Cilt 2, s. 553 — Nadir veya eğlenceli bir anekdot", id: "Ihya Ulum al-Din, Jilid Bergambar 2, hlm. 553 — Sebuah anekdot yang langka atau lucu" }
-text: "… للّهُ فَتُعِرَ لَهُ بَكَلِيَةِ الإِخْلاصِ حديث ارقبو اليت عند ثلاث اذارشح جينه وذرفت عيناه - الحديث : الترمذى الحكيم فى نوادر لاصول من حديث سلمان ولا يصح حديث لقنوا موتا كم لا إله إلااقّه: تقدم حديث حذيقة فانها تهدم ما …"
+text: "… حضر ملك الموت رجلا يموت فنظر في قلبه فلم يجد فيه شيئا ففك لحييه فوجد طرف لسانه لاصقا بحنكه يقول لا إله إلا الله فغفر له بكلمة الإخلاص."
 summary:
   ar: "مقطع من إحياء علوم الدين، المجلد المصوَّر 2، ص 553، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ihya' 'Ulum al-Din, scan volume 2, p. 553, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Ihya Ulum al-Din, Jilid Bergambar 2, halaman 553, berisi anekdot cerdas atau cerita lucu; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 553; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 553; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

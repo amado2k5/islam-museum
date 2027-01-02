@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "1:81"
 label: { ar: "المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 81 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 81 — mentions of non-Muslim nations, religions and peoples", ur: "المنتظم، ابن الجوزی، اسکین جلد 1، ص 81 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Muntazam de Ibn al-Jawzi, escaneo del volumen 1, pág. 81: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Muntazam d'Ibn al-Jawzi, scan volume 1, p. 81 — mentions de nations, religions et peuples non musulmans", tr: "İbn el-Cevzi'nin El-Muntazam adlı eserinin resimli 1. cildinin 81. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Al-Muntazam karya Ibn al-Jawzi, Jilid Bergambar 1, hlm. 81 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… المعتضد فكتب المعتضد عهد ا سمعيل على حراسان وبعث اليه الخلع ولما اتهت الخلافة الى المكتفى باللّه كتب عهد اسمعيل وولاه - من الرى الى ماوراء النهر الى بلاد الترك وبنى اسمعيل ربطا فى المفاوزيسع كل رباط منها الف فارس …"
+text: "… وبعث إليه الخلع ولما انتهت الخلافة إلى المكتفي بالله كتب عهد إسمعيل وولاه من الري إلى ما وراء النهر إلى بلاد الترك وبنى إسمعيل ربطا في المفاوز يسع كل رباط منها ألف فارس ووقف عليها وقوفا …"
 summary:
   ar: "مقطع من المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 81، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 81, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -14,8 +14,7 @@ summary:
   tr: "İbn el-Cevzi'nin el-Muntazam adlı eserinin 1. cildinin 81. sayfasından, Müslüman olmayan milletler, dinler ve halklardan bahseden bir bölüm; kaynak politikasına göre yaklaşık kırk kelimeyle özetlenmiş metin, makine tarafından okunabilir taranmış baskıdan alınmıştır. Müslüman olmayan milletler, dinler, mezhepler ve halklar tarayıcısı tarafından derlenmiştir."
   id: "Kutipan dari kitab al-Muntazam karya Ibn al-Jawzi, Volume 1, halaman 81, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari edisi hasil pemindaian yang dapat dibaca mesin, dengan teks yang disarikan sekitar empat puluh kata sesuai kebijakan sumber. Disusun oleh peramban bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
-  - { type: mentions, target: group/persians, sources: [source/muntazam-ibn-al-jawzi] }
   - { type: mentions, target: group/al-turk, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 81; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 81; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

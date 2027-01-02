@@ -4,7 +4,7 @@ unit: chapter
 work: work/zad-al-maad
 ref: "1:411"
 label: { ar: "زاد المعاد لابن القيم، المجلد المصوَّر 1، ص 411 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "Ibn al-Qayyim's Zad al-Ma'ad, scan volume 1, p. 411 — a testament or parting counsel; a deathbed and last hours", ur: "زاد المعاد، ابن القیم، اسکین جلد 1، ص 411 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Zad al-Ma'ad de Ibn al-Qayyim, volumen escaneado 1, pág. 411 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Zad al-Ma'ad d'Ibn al-Qayyim, scan tome 1, p. 411 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "İbn al-Qayyim'in Zad al-Ma'ad adlı eserinin resimli 1. cildinin 411. sayfasından: Son vasiyet veya ahit, ölüm anı ve ölüm vakti.", id: "Zad al-Ma'ad karya Ibn al-Qayyim, Jilid Bergambar 1, hlm. 411 — Wasiat atau perjanjian terakhir, saat menjelang kematian." }
-text: "… بلغهُ أنَّ خالدَ بنَ مبت اليه يج المتل قدد، قل عبدة، مومت بين خلف : وجاءه برأسه، فوضعه بين يديه، فأعطاه عصاً، فقال: هذِهِ آيَةُ بَيْنِي وبَيْنَكَ يَوْمَ القِيَامَةِ، فلما حضرته الوفاةُ أوصى أن تُجعلِ معه في أكفانه، وكانت غيبتُه …"
+text: "… فبعث إليه عبد الله بن أنيس فقتله، قال عبد المؤمن بن خلف: وجاءه برأسه، فوضعه بين يديه، فأعطاه عصا، فقال: هذه آية بيني وبينك يوم القيامة، فلما حضرته الوفاة أوصى أن تجعل معه في أكفانه …"
 summary:
   ar: "مقطع من زاد المعاد لابن القيم، المجلد المصوَّر 1، ص 411، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Qayyim's Zad al-Ma'ad, scan volume 1, p. 411, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/zad-al-maad] }
   - { type: mentions, target: concept/ihtidar, sources: [source/zad-al-maad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/zad-maad/20200822_20200822_1205, page 411; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/zad-maad/20200822_20200822_1205, page 411; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/zad-al-maad]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
