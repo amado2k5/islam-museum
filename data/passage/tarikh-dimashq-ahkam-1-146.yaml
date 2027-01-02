@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-dimashq
 ref: "1:146"
 label: { ar: "تاريخ دمشق لابن عساكر، المجلد المصوَّر 1، ص 146 — الفريضة والفرائض، النافلة والنوافل", en: "Ibn 'Asakir's History of Damascus, scan volume 1, p. 146 — the obligation (farida); the supererogatory (nafila)", ur: "تاریخ دمشق، ابن عساکر، اسکین جلد 1، ص 146 — فریضہ اور فرائض، نفل اور نوافل", fr: "History de Damascus de Ibn 'Asakir, volume numérisé 1, p. 146 — l'obligation (farida) ; le surérogatoire (nafila)", es: "History de Damascus de Ibn 'Asakir, volumen digitalizado 1, p. 146 — la obligación (farida); lo supererogatorio (nafila)", tr: "İbn Asakir'in Şam Tarihi, Resimli Cilt 1, s. 146 — Farz ve farz fiiller, nafile ve nafile fiiller", id: "Sejarah Damaskus karya Ibn Asakir, Jilid Bergambar 1, hlm. 146 — Amalan wajib dan yang wajib, amalan sunnah dan yang sunnah" }
-text: "… ركوعه وسهجوده ويا بنى اذا سجدت فامكن جبهتك وكفيك من الارض ولا تنقر نقر الديك ولا تقع اقماء الكلب او قال الثعلب واياك والالتفات فى الصلاة فان الالتفات فى الصلاة هلكة فان كان ولا بدففى النافلة لا فى الفريضة ويا …"
+text: "… ويا بني إذا سجدت فأمكن جبهتك وكفيك من الأرض ولا تنقر نقر الديك ولا تقع إقعاء الكلب أو قال الثعلب وإياك والالتفات في الصلاة … فإن كان ولا بد ففي النافلة لا في الفريضة …"
 summary:
   ar: "مقطع من تاريخ دمشق لابن عساكر، المجلد المصوَّر 1، ص 146، يرد فيه ذكر الفريضة والفرائض، والنافلة والنوافل؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يُصحَّح. يجمعه متصفح الفروض والواجبات والطاعات والمستحبات والمكروهات والمحرمات وصغائر الذنوب."
   en: "An excerpt from Ibn 'Asakir's History of Damascus, scan volume 1, p. 146, whose wording mentions the obligation (farida), the supererogatory (nafila); from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Rulings Browser (obligations, acts of obedience, recommended, disliked and forbidden acts, and minor sins) lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/fard, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
   - { type: mentions, target: concept/nadb, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/3_20250209_20250209_2145, page 146; a window of at most 40 words chosen by the rulings detector (scripts/ahkam.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ahkam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/3_20250209_20250209_2145, page 146; a window of at most 40 words chosen by the rulings detector (scripts/ahkam.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ahkam-ocr-1" }
 sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words in five languages (machine-written, not read by a person); the excerpt is machine-read and not corrected" }

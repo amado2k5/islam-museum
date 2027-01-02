@@ -4,7 +4,7 @@ unit: chapter
 work: work/usd-al-ghaba
 ref: "1:500"
 label: { ar: "أسد الغابة لابن الأثير، المجلد المصوَّر 1، ص 500 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "Ibn al-Athir's Usd al-Ghaba, scan volume 1, p. 500 — a testament or parting counsel; a deathbed and last hours", ur: "اسد الغابہ، ابن الاثیر، اسکین جلد 1، ص 500 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Usd al-Ghaba de Ibn al-Athir, volumen escaneado 1, pág. 500 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Usd al-Ghaba d'Ibn al-Athir, scan tome 1, p. 500 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "İbn el-Athir'in Usd al-Ghaba adlı eserinin Resimli Cilt 1, s. 500'den alıntı: Son vasiyet veya ahit, ölüm anı ve ölüm vakti.", id: "Usd al-Ghaba karya Ibn al-Athir, Jilid Bergambar 1, hlm. 500 — Wasiat atau perjanjian terakhir, saat menjelang kematian." }
-text: "… بخبره، فزبَرُوني، فدللتهم على ماله فصلبوه، ولم يُغَيَّبُوه ورجموه، وأحَكُّوا مكانه رجلاً فاضلاً في دينه زُهْداً ورغبة في الآخرة وصلاحاً، فألقى اللّٰه حُبَّه في قلبي، حتى حضرته الوفاة، فقلت: أوصني، فذكر رجلاً بالموصل، وكنا على أمر واحد حتى هلك. فأتيت …"
+text: "… فدللتهم على ماله فصلبوه، ولم يغيبوه ورجموه، وأحلوا مكانه رجلا فاضلا في دينه زهدا ورغبة في الآخرة وصلاحا، فألقى الله حبه في قلبي، حتى حضرته الوفاة، فقلت: أوصني، فذكر رجلا بالموصل …"
 summary:
   ar: "مقطع من أسد الغابة لابن الأثير، المجلد المصوَّر 1، ص 500، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Athir's Usd al-Ghaba, scan volume 1, p. 500, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/usd-al-ghaba] }
   - { type: mentions, target: concept/ihtidar, sources: [source/usd-al-ghaba] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/usd-ghaba/20191216_20191216_1124, page 500; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/usd-ghaba/20191216_20191216_1124, page 500; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/usd-al-ghaba]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

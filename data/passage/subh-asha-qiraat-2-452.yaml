@@ -4,7 +4,7 @@ unit: chapter
 work: work/subh-al-asha
 ref: "2:452"
 label: { ar: "صبح الأعشى للقلقشندي، المجلد المصوَّر 2، ص 452 — الخطوط والكتابة", en: "al-Qalqashandi's Subh al-A'sha, scan volume 2, p. 452 — the scripts and the craft of writing", ur: "صبح الاعشیٰ، قلقشندی، اسکین جلد 2، ص 452 — خطوط اور کتابت", es: "Subh al-A'sha de al-Qalqashandi, escaneo del volumen 2, pág. 452: los guiones y el arte de escribir.", fr: "Subh al-A'sha d'al-Qalqashandi, scan volume 2, p. 452 — les écritures et l'art de l'écriture", tr: "El-Kalkaşandi'nin Subh el-A'şa adlı eseri, Resimli Cilt 2, s. 452 — Yazı ve El Yazması", id: "Subh al-A'sha karya al-Qalqashandi, Jilid Bergambar 2, hlm. 452 — Naskah dan Tulisan" }
-text: "… فى تَعاطِى العربية، والنَّسَفى، فى الحَدَل، وجَرِير الشاعر، فى الهجاء الحبيث، وتَجَّاد الراوية، فى شعر العرب، والاحتف بن قيس، فى الحِلْمِ، والمأمون، فى حُبّ العفو، والوليد، فى شُرب الحمر، وعطاء السُّلمىّ، فى الخوف من اللّٰه تعالى، وآبن البوّاب، فى الكتابة، …"
+text: "… وجرير الشاعر، في الهجاء الخبيث، وحماد الراوية، في شعر العرب، والأحنف بن قيس، في الحلم، والمأمون، في حب العفو … وعطاء السلمي، في الخوف من الله تعالى، وابن البواب، في الكتابة …"
 summary:
   ar: "مقطع من صبح الأعشى للقلقشندي، المجلد المصوَّر 2، ص 452، يذكر الخطوط والكتابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Qalqashandi's Subh al-A'sha, scan volume 2, p. 452, that mentions the scripts and the craft of writing; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Subh al-A'sha karya Al-Qalqashandi, Jilid 2 Bergambar, hlm. 452, menyebutkan aksara dan tulisan; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Qur'an, aksara, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/khatt-al-arabi, sources: [source/subh-al-asha-cairo-v1] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/subh-asha/Subhu_Alasha__01-0083, page 452; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/subh-asha/Subhu_Alasha__01-0083, page 452; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/subh-al-asha-cairo-v1]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

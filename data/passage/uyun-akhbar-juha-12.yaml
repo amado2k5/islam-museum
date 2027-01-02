@@ -4,7 +4,7 @@ unit: chapter
 work: work/uyun-al-akhbar
 ref: "12"
 label: { ar: "عيون الأخبار، ص 12 — نادرة أو طرفة", en: "'Uyun al-Akhbar, p. 12 — an anecdote or witty tale", ur: "عیون الاخبار، ص 12 — ایک نادرہ یا لطیفہ", fr: "'Uyun al-Akhbar, p. 12 — une anecdote ou un trait d'esprit", es: "'Uyun al-Akhbar, p. 12 — una anécdota o agudeza", tr: "Haberlerin Gözü, s. 12 — Nadir veya komik bir hikaye", id: "Eyes of News, hlm. 12 — Sebuah cerita langka atau lucu" }
-text: "… من المنكر ولا من الكبائر ولا من الصغائر إن شاء اللّه. وسينتهى بك كتابنا هذا الى باب المزاح والفكاهة وما روى عن الأشراف والأئمة فيبما. فاذا مرّ بك أيها المتزَمّتُ حديث تستخفّه أو تستحسنه أو تعجب منه أو تضحك.. له …"
+text: "… وسينتهي بك كتابنا هذا إلى باب المزاح والفكاهة وما روي عن الأشراف والأئمة فيهما. فإذا مر بك أيها المتزمت حديث تستخفه أو تستحسنه أو تعجب منه أو تضحك له فاعرف المذهب فيه وما أردنا به …"
 summary:
   ar: "مقطع من عيون الأخبار، ص 12، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from 'Uyun al-Akhbar, p. 12, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Uyun al-Akhbar,\" halaman 12, berisi anekdot atau lelucon yang cerdas; dari versi pindaian yang dapat dibaca mesin. Teks tersebut disarikan dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/uyun-al-akhbar-dar-al-kutub-1996] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 12; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 12; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/uyun-al-akhbar-dar-al-kutub-1996]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

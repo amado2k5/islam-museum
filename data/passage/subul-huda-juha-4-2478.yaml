@@ -4,7 +4,7 @@ unit: chapter
 work: work/subul-al-huda-wa-al-rashad
 ref: "4:2478"
 label: { ar: "سبل الهدى والرشاد، المجلد المصوَّر 4، ص 2478 — خبر من أخبار الظرفاء والمغفلين", en: "Subul al-Huda wa-al-Rashad, scan volume 4, p. 2478 — a report of the wits and the fools", ur: "سبل الہدی و الرشاد، اسکین جلد 4، ص 2478 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Subul al-Huda wa-al-Rashad, volume numérisé 4, p. 2478 — un récit des beaux esprits et des sots", es: "Subul al-Huda wa-al-Rashad, volumen escaneado 4, p. 2478 — un relato de ingeniosos y necios", tr: "Doğruluk ve Hidayet Yolları, Resimli Cilt 4, s. 2478 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Jalan Petunjuk dan Kebenaran, Jilid Bergambar 4, hlm. 2478 — Sebuah kisah dari cerita-cerita orang yang cerdas dan orang yang bodoh" }
-text: "… بنات أب. ويِبئْرِ بَدْرٍ إذ يَرُدُّ وجُوهَهم جبريلُ تحت لواتنا ومُحمَّدُ سَبْعُون عُتبةُ منهم والأَسْوَدُ فوق الوَريد لها رَشاشّ مُزْبِدُ عَضْبُ بأَيدى المؤمنين مُهَنَّد والخيل تَثْفِنُهم نَعام شُرَّد ثَتْان مَنْ هو فى جَهنَّمَ ثاويًا أَبدًا ومن هُوَ فى الجِنانِ مُخَلَّد …"
+text: "وببئر بدر إذ يرد وجوههم جبريل تحت لوائنا ومحمد … وأمية الجمحي قوم ميله عضب بأيدي المؤمنين مهند فأتاك فل المشركين كأنهم والخيل تثفنهم نعام شرد شتان من هو في جهنم ثاويا أبدا ومن هو في الجنان مخلد …"
 summary:
   ar: "مقطع من سبل الهدى والرشاد، المجلد المصوَّر 4، ص 2478، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Subul al-Huda wa-al-Rashad, scan volume 4, p. 2478, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Subul al-Huda wa al-Rashad,\" Volume 4, halaman 2478, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/subul-huda-salihi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/subul-huda/20230207_20230207_0113, page 2478; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/subul-huda/20230207_20230207_0113, page 2478; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/subul-huda-salihi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-dimashq
 ref: "2:25"
 label: { ar: "تاريخ مدينة دمشق، المجلد المصوَّر 2، ص 25 — نادرة أو طرفة", en: "Ta'rikh Madinat Dimashq, scan volume 2, p. 25 — an anecdote or witty tale", ur: "Ta'rikh Madinat Dimashq، اسکین جلد 2، ص 25 — ایک نادرہ یا لطیفہ", fr: "Ta'rikh Madinat Dimashq, volume numérisé 2, p. 25 — une anecdote ou un trait d'esprit", es: "Ta'rikh Madinat Dimashq, volumen escaneado 2, p. 25 — una anécdota o agudeza", tr: "Şam Tarihi, Resimli Cilt 2, s. 25 — Nadir veya eğlenceli bir anekdot", id: "Sejarah Damaskus, Jilid Bergambar 2, hlm. 25 — Sebuah anekdot langka atau lucu" }
-text: "… يما رضها قال طرفة تبارى عتاقا ناجيات واتبعت وطيفا لها من فوق مور معبد فذاك معناء خشيتك كما قال النابغة الى حامتنا أو نصفه فقد قالت الا ليتما هذا الحمام انا ومعنى قول ابى تمام فى البيت الاخر اربيت فى …"
+text: "… والعرب تقول فلان يباري الريح أي يعارضها قال طرفة تباري عتاقا ناجيات وأتبعت وظيفا لها من فوق مور معبد فذاك معناه خشيتك كما قال النابغة قالت ألا ليتما هذا الحمام لنا …"
 summary:
   ar: "مقطع من تاريخ مدينة دمشق، المجلد المصوَّر 2، ص 25، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ta'rikh Madinat Dimashq, scan volume 2, p. 25, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Sejarah Damaskus, Jilid 2 Bergambar, halaman 25, berisi anekdot cerdas atau cerita lucu; diambil dari versi pindaian yang dapat dibaca mesin, dengan teks yang dipetik sekitar empat puluh kata sesuai kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/4_20250209_20250209, page 25; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-dimashq/4_20250209_20250209, page 25; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/tarikh-dimashq-ibn-asakir-fikr-1995]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
