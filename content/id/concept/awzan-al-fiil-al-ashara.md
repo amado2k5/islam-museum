@@ -20,7 +20,7 @@ Tabel untuk setiap meter menyajikan bentuk masa lalu dan masa kini, contoh dari 
 | II | faʿʿala / yufaʿʿilu (kata kerja / melakukan) | kattaba / yukattibu (menulis / menulis) | Transitivitas atau perkalian ("buat dia menulis; buat perbedaan") | hlm. 491 | hlm. 31 |
 | III | fāʿala / yufāʿilu (subjek/subjek) | kātaba / yukātibu (penulis/penulis) | Berbagi atau berbalik kepada orang lain ("Messenger") | hlm. 503 | hlm. 32 |
 | IV | afʿala / yufʿilu (Aku / melakukan) | aktaba / yuktibu (Aku menulis / menulis) | Transitivitas ("Aku berharap; membuatnya menulis") | hlm. 515 | hlm. 34 |
-| V | tafaʿʿala / yatafaʿʿalu (tafa'āl' / yatafāʿَّلُ) | takattaba / yatakattabu (تتَتَّ / yāttaktub) | Ketaatan atau refleksi pada yang kedua ("menjadi perbedaan") | hlm. 530 | hlm. 36 |
+| V | tafaʿʿala / yatafaʿʿalu ⁦(تَفَعَّلَ / يَتَفَعَّلُ)⁩ | takattaba / yatakattabu ⁦(تَكَتَّبَ / يَتَكَتَّبُ)⁩ | Ketaatan atau refleksi pada yang kedua ("menjadi perbedaan") | hlm. 530 | hlm. 36 |
 | VI | tafāʿala / yatafāʿalu (berinteraksi / berinteraksi) | takātaba / yatakātabu (berkorespondensi/berkorespondensi) | Pertukaran ("menulis satu sama lain") | hlm. 543 | hlm. 38 |
 | VII | infaʿala / yanfaʿilu (bereaksi / bereaksi) | inkataba / yankatibu (ditulis / ditulis) | Ketaatan semi-pasif pada yang pertama ("menulis; menulis") | hlm. 555 | hlm. 40 |
 | VIII | iftaʿala / yaftaʿilu (menciptakan / membuat) | iktataba / yaktatibu (menulis / menulis) | Refleksi atau semi-pasif ("salin; rekam, langganan") | hlm. 565 | hlm. 41 |
