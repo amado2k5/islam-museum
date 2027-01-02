@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-itqan-fi-ulum-al-quran
 ref: "1:170"
 label: { ar: "الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 170 — قراءات القرآن، القراء", en: "al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 170 — the readings of the Qur'an; the readers", ur: "الاتقان فی علوم القرآن، سیوطی، اسکین جلد 1، ص 170 — قرآن کی قراءتیں، قراء", es: "Al-Itqan fi 'Ulum al-Qur'an de al-Suyuti, escaneo del volumen 1, pág. 170 — las lecturas del Corán; los lectores", fr: "al-Itqan fi 'Ulum al-Qur'an d'al-Suyuti, scan volume 1, p. 170 — les lectures du Coran; les lecteurs", tr: "El-Suyuti'nin \"El-İtkan fi Ulum el-Kur'an\" adlı eserinin resimli 1. cildinin 170. sayfası — Kur'an Okumaları, Okuyucular", id: "Al-Itqan fi Ulum al-Qur'an karya al-Suyuti, Jilid Bergambar 1, hlm. 170 — Bacaan Al-Qur'an, Para Qari" }
-text: "… واخرج هور ابن ابي دائد عن الشعبي قال جمع القرآن في عهد النبي ستة أبي وزيد ومعاذ وابو الدرواء وسعد بن عبيد وابوزيد ومجمع بن جارية قد اخذ، الاسورتين او ثلاثة وقد ذكرابو عبيد في نتاب القراءات القراء من اصحاب …"
+text: "… عن الشعبي قال جمع القرآن في عهد النبي صلى الله عليه وسلم ستة أبي وزيد ومعاذ وأبو الدرداء وسعد بن عبيد وأبو زيد ومجمع بن جارية قد أخذه إلا سورتين أو ثلاثة …"
 summary:
   ar: "مقطع من الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 170، يذكر قراءات القرآن، والقراء، وجمع القرآن والمصاحف؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 170, that mentions the readings of the Qur'an, the readers, the collection of the Qur'an and the codices; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/itqan-suyuti] }
   - { type: mentions, target: concept/mushaf, sources: [source/itqan-suyuti] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 170; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 170; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/itqan-suyuti]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

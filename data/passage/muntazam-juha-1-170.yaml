@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "1:170"
 label: { ar: "المنتظم في تاريخ الملوك والأمم، المجلد المصوَّر 1، ص 170 — خبر من أخبار الظرفاء والمغفلين", en: "al-Muntazam of Ibn al-Jawzi, scan volume 1, p. 170 — a report of the wits and the fools", ur: "المنتظم ابن الجوزی، اسکین جلد 1، ص 170 — ظریفوں اور مغفلوں کی ایک خبر", fr: "al-Muntazam d'Ibn al-Jawzi, volume numérisé 1, p. 170 — un récit des beaux esprits et des sots", es: "al-Muntazam de Ibn al-Jawzi, volumen escaneado 1, p. 170 — un relato de ingeniosos y necios", tr: "Kralların ve Milletlerin Tarihindeki Düzenli Kişi, Resimli Cilt 1, s. 170 — Zekilerin ve Aptalların Öykülerinden Bir Hikaye", id: "Sang Tokoh Biasa dalam Sejarah Raja dan Bangsa, Jilid Bergambar 1, hlm. 170 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "… ما فعلت ذلك الالتنصب عمد بن اساق فى الحلامة! فتمت عليها المكبة. اخبرنا ابو منصور القزاز اخيرنا احمد بن على اخبرنا على بن المحسن اخبرنا طلحة بن تال صرف المقتدر باللّه اباجعفر احمد بن اسماق بن البهلول يوم الحميس لعشر …"
+text: "… أخبرنا طلحة بن محمد قال صرف المقتدر بالله أبا جعفر أحمد بن إسحاق بن البهلول يوم الخميس لعشر بقين من ربيع الآخر سنة عشر وثلثمائة عن القضاء بمدينة أبي جعفر المنصور …"
 summary:
   ar: "مقطع من المنتظم في تاريخ الملوك والأمم، المجلد المصوَّر 1، ص 170، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Muntazam of Ibn al-Jawzi, scan volume 1, p. 170, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Al-Muntazam fi Tarikh al-Muluk wa al-Umam\" (Kitab Sejarah Raja dan Bangsa-Bangsa yang Teratur), Jilid Bergambar 1, hlm. 170, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 170; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 170; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

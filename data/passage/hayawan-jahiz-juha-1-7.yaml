@@ -4,7 +4,7 @@ unit: chapter
 work: work/kitab-al-hayawan
 ref: "1:7"
 label: { ar: "كتاب الحيوان، المجلد المصوَّر 1، ص 7 — نادرة أو طرفة", en: "Kitab al-Hayawan, scan volume 1, p. 7 — an anecdote or witty tale", ur: "کتاب الحیوان، اسکین جلد 1، ص 7 — ایک نادرہ یا لطیفہ", fr: "Kitab al-Hayawan, volume numérisé 1, p. 7 — une anecdote ou un trait d'esprit", es: "Kitab al-Hayawan, volumen escaneado 1, p. 7 — una anécdota o agudeza", tr: "Hayvanlar Kitabı, Resimli Cilt 1, s. 7 — Nadir veya komik bir anekdot", id: "Buku Hewan, Jilid Bergambar 1, hlm. 7 — Sebuah anekdot langka atau lucu" }
-text: "… ثم عَبِتَني بكتاب حيل اللصوص، وكتاب غِشّ الصناعات، وعبتَني بكتاب المُلَحِ والطُّرَف، وما حَرَّ من النوادر وبَرُد، وما عاد بارده حارًا لفَرْط برده حتى أمتَعَ بأكثر من إمتاع الحارّ، وعبتني بكتاب احتجاجات البخلاء، ومناقضَتِهم للسُّمَجاء، والقولِ في الفرق بين الصدق …"
+text: "… ثم عبتني بكتاب حيل اللصوص، وكتاب غش الصناعات، وعبتني بكتاب الملح والطرف، وما حر من النوادر وبرد، وما عاد بارده حارا لفرط برده حتى أمتع بأكثر من إمتاع الحار …"
 summary:
   ar: "مقطع من كتاب الحيوان، المجلد المصوَّر 1، ص 7، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Kitab al-Hayawan, scan volume 1, p. 7, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Kitab Hewan, Jilid Bergambar 1, halaman 7, berisi anekdot atau lelucon yang jenaka; dari edisi bergambar yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/hayawan-jahiz-ilmiyya-2003-v1] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hayawan-jahiz/hayawan-jahid-01, page 7; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hayawan-jahiz/hayawan-jahid-01, page 7; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/hayawan-jahiz-ilmiyya-2003-v1]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

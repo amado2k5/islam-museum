@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "3:426"
 label: { ar: "إحياء علوم الدين، المجلد المصوَّر 3، ص 426 — خبر من أخبار الظرفاء والمغفلين", en: "Ihya' 'Ulum al-Din, scan volume 3, p. 426 — a report of the wits and the fools", ur: "احیاء علوم الدین، اسکین جلد 3، ص 426 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Ihya' 'Ulum al-Din, volume numérisé 3, p. 426 — un récit des beaux esprits et des sots", es: "Ihya' 'Ulum al-Din, volumen escaneado 3, p. 426 — un relato de ingeniosos y necios", tr: "İhya Ulum el-Din, Resimli Cilt 3, s. 426 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Ihya Ulum al-Din, Jilid Bergambar 3, hlm. 426 — Sebuah kisah dari kumpulan cerita tentang orang-orang yang cerdas dan orang-orang yang bodoh" }
-text: "… سابق على خامه إياها نسبحان من الأمور مكشوفة فى علمه من غير تفكر ومن غير تأمل وتدبر ومن غير استمائة بوزير أو مشير فيرو العليم الخبير الحكيم القدير فلقد استخرج بأقلّ القليل مما خاقه صدق الشهادة من قنوب المارفين بتوحيده …"
+text: "… سابق على خلقه إياها فسبحان من الأمور مكشوفة في علمه من غير تفكر ومن غير تأمل وتدبر ومن غير استعانة بوزير أو مشير فهو العليم الخبير الحكيم القدير فلقد استخرج بأقل القليل مما خلقه صدق الشهادة …"
 summary:
   ar: "مقطع من إحياء علوم الدين، المجلد المصوَّر 3، ص 426، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ihya' 'Ulum al-Din, scan volume 3, p. 426, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Ihya Ulum al-Din, Jilid Bergambar 3, hlm. 426, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/aheaa-olom, page 426; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/aheaa-olom, page 426; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
