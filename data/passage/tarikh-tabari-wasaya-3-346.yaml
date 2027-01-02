@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-al-rusul-wa-al-muluk
 ref: "3:346"
 label: { ar: "تاريخ الرسل والملوك للطبري، المجلد المصوَّر 3، ص 346 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 3, p. 346 — a testament or parting counsel; a deathbed and last hours", ur: "تاریخ الرسل والملوک، طبری، اسکین جلد 3، ص 346 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Tarikh al-Rusul wa-l-Muluk de al-Tabari, escaneo del volumen 3, pág. 346 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Tarikh al-Rusul wa-l-Muluk d'al-Tabari, scan volume 3, p. 346 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "Taberi'nin Peygamberler ve Krallar Tarihi, Resimli Cilt 3, s. 346 — Son bir vasiyet veya antlaşma, ölüm anı ve ölüm vakti", id: "Sejarah Para Nabi dan Raja karya al-Tabari, Jilid Bergambar 3, hlm. 346 — Wasiat atau perjanjian terakhir, saat menjelang kematian." }
-text: "سنة هُمُ أَطْمَعُوا خَاقَاتَ فِينا فأَصْبَحَتْ جَلائِبُهُ تَرْجُو أَحْتِوَاءه الْمَغانِمِ قال وكان السّبْل، أوصى عند موته ابن السائجى، حين استخلفه بثلث خصال فقال لا تستطل لا على أهل الخُتَّل استطالتي التى كانت عليهم فانى ملك ولست بملك أنّماء انت رجل …"
+text: "هم أطمعوا خاقان فينا فأصبحت جلائبه ترجو احتواء المغانم قال وكان السبل أوصى عند موته ابن السائجي حين استخلفه بثلاث خصال فقال لا تستطل على أهل الختل استطالتي التي كانت عليهم فإني ملك ولست بملك إنما أنت رجل …"
 summary:
   ar: "مقطع من تاريخ الرسل والملوك للطبري، المجلد المصوَّر 3، ص 346، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 3, p. 346, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/tarikh-al-tabari] }
   - { type: mentions, target: concept/ihtidar, sources: [source/tarikh-al-tabari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-224135, page 346; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-224135, page 346; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/tarikh-al-tabari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
