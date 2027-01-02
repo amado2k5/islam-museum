@@ -18,6 +18,7 @@ import Logo from "../components/Logo.astro";
 import SiteFooter from "../components/SiteFooter.astro";
 import { theoryFor, THEORY_IS_LIVE } from "../lib/theory";
 import { EGYPT, EGYPT_IS_LIVE } from "../lib/egypt";
+import { VIEW_MUSEUM_IS_LIVE, viewFor } from "../lib/view-museum";
 import { liveSisters, sisterUrl } from "../lib/sisters";
 import { faithUrl, liveFaiths } from "../lib/faiths";
 import { COMPARE, COMPARE_IS_LIVE } from "../lib/compare";
@@ -128,7 +129,7 @@ const EXPLORE = exploreGroups(lang);
         {!home && <a class="header-search ui" href={`/${lang}/search/`}>{T.nav.search} <span aria-hidden="true">⌕</span></a>}
         <div class="nav-tools ui">
           <a class="chip programme-link" href={`https://university.islam.museum/${lang}/`}>{T.nav.university}</a>{SCHOOL_LINKS_ARE_LIVE && <a class="chip programme-link" href="https://school.islam.museum/">{T.nav.school}</a>}
-          {THEORY_IS_LIVE && <a class="chip programme-link" href={theoryFor(lang)}>{T.nav.theory}</a>}{EGYPT_IS_LIVE && <a class="chip programme-link" href={EGYPT}>{T.nav.egypt}</a>}{COMPARE_IS_LIVE && <a class="chip programme-link" href={COMPARE} hreflang="en">{T.nav.compare}</a>}
+          {THEORY_IS_LIVE && <a class="chip programme-link" href={theoryFor(lang)}>{T.nav.theory}</a>}{EGYPT_IS_LIVE && <a class="chip programme-link" href={EGYPT}>{T.nav.egypt}</a>}{VIEW_MUSEUM_IS_LIVE && <a class="chip programme-link" href={viewFor(lang)}>{T.nav.view}</a>}{COMPARE_IS_LIVE && <a class="chip programme-link" href={COMPARE} hreflang="en">{T.nav.compare}</a>}
           {multilingual && (
             <details class="language-menu">
               <summary class="chip"><span class="sr-only">{T.museum.language}: </span>{T.lang_name}</summary>
@@ -163,6 +164,7 @@ const EXPLORE = exploreGroups(lang);
                 </>
               ))}
               <li class="dd-group" role="presentation"><span class="ui">{T.explore.groups.more}</span></li>
+              {VIEW_MUSEUM_IS_LIVE && <li><a href={viewFor(lang)}><span class="t">{T.nav.view}</span></a></li>}
               <li><a href={`/${lang}/wander/`}><span class="t">{T.explore.pages.wander.title}</span><span class="d">{T.explore.pages.wander.menu}</span></a></li>
               <li><a href={`/${lang}/time-machine/`}><span class="t">{T.explore.pages.timemachine.title}</span><span class="d">{T.explore.pages.timemachine.menu}</span></a></li>
               <li><a href={`/${lang}/learn/`}><span class="t">{T.nav.learn}</span></a></li>

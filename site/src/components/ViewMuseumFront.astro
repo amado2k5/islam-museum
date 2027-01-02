@@ -8,7 +8,7 @@
 // The styles are written into the landing page only, and the strings are the `view_museum_front` block of i18n/<lang>.yaml.
 import css from "./view-museum-front.css?raw";
 import { ui, type Lang } from "../lib/i18n";
-import { VIEW_MUSEUM } from "../lib/view-museum";
+import { viewFor } from "../lib/view-museum";
 
 interface Props { lang: Lang }
 const { lang } = Astro.props;
@@ -18,7 +18,7 @@ const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replac
 ---
 <section class="vmf" aria-labelledby="vmf-t">
   <style is:inline set:html={min}></style>
-  <a class="vmf-box" href={`${VIEW_MUSEUM}${lang}/`} hreflang={lang} rel="noopener">
+  <a class="vmf-box" href={viewFor(lang)} hreflang={lang} rel="noopener">
     <span class="vmf-scene" aria-hidden="true">
       <img src={pic(1600)} srcset={`${pic(800)} 800w, ${pic(1600)} 1600w`} sizes="(max-width: 720px) 100vw, 70vw" width="1600" height="900" alt="" loading="lazy" decoding="async" />
       <video data-src="/media/view-museum/look-around-1280.mp4" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video>
