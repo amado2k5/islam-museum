@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "1:410"
 label: { ar: "حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 410 — ما لا يحل", en: "al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 410 — what is not lawful", ur: "حیاۃ الصحابہ، کاندھلوی، اسکین جلد 1، ص 410 — جو حلال نہیں", es: "Hayat al-Sahaba de al-Kandahlawi, escaneo del volumen 1, pág. 410: lo que no es lícito", fr: "Hayat al-Sahaba d'al-Kandahlawi, scan volume 1, p. 410 — ce qui n'est pas licite", tr: "Kandahlavi'nin Sahabelerin Hayatları, Resimli Cilt 1, s. 410 — İzin verilmeyen şeyler", id: "Kisah Hidup Para Sahabat karya Kandahlawi, Jilid 1 Bergambar, hlm. 410 — Apa yang tidak diperbolehkan" }
-text: "… قد تركت فيكم ما ان اعتصممم به فلن تضلوا ابدا كتاب اللّه و سنة بيه، ان كل مسلم اخ المسلم، المسلون اخوة ولا يحل لامرى من مال اجيه الا ما اعطاه عن طيب نفس، ولا تظلوا ولا ترجعوا من بعدى …"
+text: "… يا أيها الناس! إني قد تركت فيكم ما إن اعتصمتم به فلن تضلوا أبدا كتاب الله وسنة نبيه صلى الله عليه وسلم، إن كل مسلم أخ المسلم، المسلمون إخوة ولا يحل لامرئ من مال أخيه إلا ما أعطاه …"
 summary:
   ar: "مقطع من حياة الصحابة للكاندهلوي، المجلد المصوَّر 1، ص 410، يذكر ما لا يحل؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from al-Kandahlawi's Hayat al-Sahaba, scan volume 1, p. 410, that mentions what is not lawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari \"Kehidupan Para Sahabat\" karya Kandhlawi, jilid bergambar 1, halaman 410, menyebutkan apa yang tidak diperbolehkan; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam kurang lebih empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 410; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094176, page 410; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

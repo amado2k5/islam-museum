@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-mawsua-al-fiqhiyya-al-kuwaitiyya
 ref: "6:292"
 label: { ar: "الموسوعة الفقهية الكويتية، المجلد المصوَّر 6، ص 292 — وصف المسلم", en: "the Kuwaiti Encyclopaedia of Fiqh, scan volume 6, p. 292 — a description of the Muslim", ur: "موسوعہ فقہیہ کویتیہ، اسکین جلد 6، ص 292 — مسلمان کا وصف", es: "la Enciclopedia Kuwaití de Fiqh, volumen escaneado 6, pág. 292 — una descripción del musulmán", fr: "L'Encyclopédie koweïtienne de Fiqh, volume 6, p. 292 — une description du musulman", tr: "Kuveyt İslam Hukuku Ansiklopedisi, Resimli Cilt 6, s. 292 — Bir Müslümanın Tanımı", id: "Ensiklopedia Yurisprudensi Islam Kuwait, Jilid 6 Bergambar, hlm. 292 — Deskripsi tentang seorang Muslim" }
-text: "… إنسانا معصوما من هلكة، كما روي عن سويد بن حنظلة قال: خرجنا نريد النبي ومعنا وائل بن حجر، فأخذه عدوّ له، فتحرج القوم أن يحلفوا، فحلفت أنا: أنه أخي، فذكرت ذلك للنبي لي قال النبي لللا، صدقت، المسلم أخو المسلم …"
+text: "… عن سويد بن حنظلة قال: خرجنا نريد النبي ﷺ ومعنا وائل بن حجر، فأخذه عدو له، فتحرج القوم أن يحلفوا، فحلفت أنا: أنه أخي، فذكرت ذلك للنبي ﷺ فقال النبي ﷺ، «صدقت، المسلم أخو المسلم» …"
 summary:
   ar: "مقطع من الموسوعة الفقهية الكويتية، المجلد المصوَّر 6، ص 292، يذكر وصف المسلم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن."
   en: "An excerpt from the Kuwaiti Encyclopaedia of Fiqh, scan volume 6, p. 292, that mentions a description of the Muslim; from the machine-read scan, quoted within forty words per the sources policy. The Pillars and Branches of Faith Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari Ensiklopedia Yurisprudensi Islam Kuwait, Jilid 6 Bergambar, halaman 292, menjelaskan karakteristik seorang Muslim. Kutipan ini berasal dari versi pindaian yang dapat dibaca mesin, dan teksnya dibatasi hingga sekitar empat puluh kata sesuai dengan kebijakan sumber. Kutipan ini disusun oleh peramban yang mencakup rukun Islam, rukun iman, cabang-cabang iman, dan sifat-sifat seorang mukmin."
 relations:
   - { type: mentions, target: concept/khisal-al-mumin, sources: [source/fiqh-mawsua-noor-doc] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/fiqh-mawsua-noor-doc/AAlexandrina-299725, page 292; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/fiqh-mawsua-noor-doc/AAlexandrina-299725, page 292; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
 sources: [source/fiqh-mawsua-noor-doc]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

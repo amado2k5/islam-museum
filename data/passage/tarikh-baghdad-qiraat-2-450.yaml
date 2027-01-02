@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-baghdad-khatib
 ref: "2:450"
 label: { ar: "تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 450 — الخطوط والكتابة", en: "al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 450 — the scripts and the craft of writing", ur: "تاریخ بغداد، خطیب بغدادی، اسکین جلد 2، ص 450 — خطوط اور کتابت", es: "Tarikh Baghdad de al-Khatib al-Baghdadi, escaneo del volumen 2, pág. 450: los guiones y el arte de escribir.", fr: "Tarikh Bagdad d'al-Khatib al-Baghdadi, scan volume 2, p. 450 — les écritures et l'art de l'écriture", tr: "El-Hatib El-Bağdadi'nin Bağdat Tarihi, Resimli Cilt 2, s. 450 — Yazı ve El Yazması", id: "Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid 2 Bergambar, hlm. 450 — Naskah dan Tulisan" }
-text: "… قالت لنا طاهرة : ولدت مستهل شعبان من سنة تسع وخمسين وثلاثمائة، ومممت من أبى محمد بن مامى، ومخلد بن جعفر الباقرحى، وأبى الحسن بن لؤلؤ، وأبى بكر بن اسماعيل الوراق، وأبى الحسين ابن البواب وغيرهم إلا أن كنبى ذهبت. …"
+text: "… قالت لنا طاهرة: ولدت مستهل شعبان من سنة تسع وخمسين وثلاثمائة، وسمعت من أبي محمد بن ماسي، ومخلد بن جعفر الباقرحي، وأبي الحسن بن لؤلؤ، وأبي بكر بن إسماعيل الوراق، وأبي الحسين ابن البواب وغيرهم إلا أن كتبي ذهبت …"
 summary:
   ar: "مقطع من تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 450، يذكر الخطوط والكتابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 450, that mentions the scripts and the craft of writing; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid 2 Bergambar, halaman 450, menyebutkan tentang aksara dan tulisan; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan kebijakan sumber. Teks ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/khatt-al-arabi, sources: [source/tarikh-baghdad-khatib] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 450; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 450; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/tarikh-baghdad-khatib]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "8:125"
 label: { ar: "حلية الأولياء لأبي نعيم، المجلد المصوَّر 8، ص 125 — الحلال، الحرام", en: "Abu Nu'aym's Hilyat al-Awliya', scan volume 8, p. 125 — the lawful; the unlawful", ur: "حلیۃ الاولیاء، ابو نعیم، اسکین جلد 8، ص 125 — حلال، حرام", es: "Hilyat al-Awliya' de Abu Nu'aym, escaneo del volumen 8, pág. 125: lo lícito; lo ilícito", fr: "Hilyat al-Awliya' d'Abu Nu'aym, scan volume 8, p. 125 — le licite; l'illicite", tr: "Hilyat el-Evliya, Abu Nu'aym, resimli cilt 8, s. 125 — Helal, Haram", id: "Hilyat al-Awliya karya Abu Nu'aym, ilustrasi volume 8, hal. 125 — Halal, Haram" }
-text: "… غيرهم إلاجاء أولادهم حقى. • حدثنا مبد الرحمن بن محمد بن حمدان ثنا ابن أبى حاتم حدثنى أبى ثنا حرملة قال مممت الشافعى يقول : بذل كلامنا صون كلام غيرنا. قال أبو محمد: يعنى بذله لكلامه فى الحلال والحرام، والرد …"
+text: "… حدثنا عبد الرحمن بن محمد بن حمدان ثنا ابن أبي حاتم حدثني أبي ثنا حرملة قال سمعت الشافعي يقول: بذل كلامنا صون كلام غيرنا. قال أبو محمد: يعني بذله لكلامه في الحلال والحرام، والرد على من خالف …"
 summary:
   ar: "مقطع من حلية الأولياء لأبي نعيم، المجلد المصوَّر 8، ص 125، يذكر الحلال، والحرام؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from Abu Nu'aym's Hilyat al-Awliya', scan volume 8, p. 125, that mentions the lawful, the unlawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Hilyat al-Awliya' karya Abu Nu'aym, jilid bergambar 8, halaman 125, membahas tentang apa yang diperbolehkan dan diharamkan; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-09, page 125; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-09, page 125; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/sira-ibn-ishaq-ibn-hisham
 ref: "521"
 label: { ar: "السيرة النبوية لابن هشام، ص 521 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "Ibn Hisham's Sira, p. 521 — a testament or parting counsel; a deathbed and last hours", ur: "سیرت ابن ہشام، ص 521 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Sira de Ibn Hisham, pág. 521 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Sira d'Ibn Hisham, p. 521 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "İbn Hişam'ın Peygamberin Hayatı adlı eserinden, s. 521 — Son vasiyet veya ahit, ölüm anı ve ölmek", id: "Biografi Nabi karya Ibnu Hisham, hlm. 521 — Wasiat atau perjanjian terakhir, saat kematian dan menjelang kematian" }
-text: "… عفان وعباس وكتب. قال ابن إسحاق: وحدَّثني صالح بن كَيْسَانَ، عن ابن شهاب الزُّهْرِي، عن عُبَيْدِاللهِ بن عَبْدِاللهِ بن عتبة بن مَسْعُود، قال: لم يُوص رسول اللّٰه لللفي عند موته إلا بستّ: أوصى لِلرَّهَاوِيينَ بجادٌ مائَةِ وَسْقٍ من خيبر، وللدَّارِيّين …"
+text: "… قال ابن إسحاق: وحدثني صالح بن كيسان، عن ابن شهاب الزهري، عن عبيد الله بن عبد الله بن عتبة بن مسعود، قال: لم يوص رسول الله ﷺ عند موته إلا بست: أوصى للرهاويين بجاد مائة وسق من خيبر …"
 summary:
   ar: "مقطع من السيرة النبوية لابن هشام، ص 521، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Hisham's Sira, p. 521, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/ibn-hisham-sira] }
   - { type: mentions, target: concept/ihtidar, sources: [source/ibn-hisham-sira] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/sira-ibn-hisham/20251231_20251231_0914, page 521; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/sira-ibn-hisham/20251231_20251231_0914, page 521; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ibn-hisham-sira]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

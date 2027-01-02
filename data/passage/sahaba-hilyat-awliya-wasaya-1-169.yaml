@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "1:169"
 label: { ar: "حلية الأولياء لأبي نعيم، المجلد المصوَّر 1، ص 169 — وصية أو عهد أخير، دفن وقبر ومرقد", en: "Abu Nu'aym's Hilyat al-Awliya', scan volume 1, p. 169 — a testament or parting counsel; a burial, grave or resting place", ur: "حلیۃ الاولیاء، ابو نعیم، اسکین جلد 1، ص 169 — وصیت یا آخری نصیحت، تدفین، قبر اور مرقد", es: "Hilyat al-Awliya' de Abu Nu'aym, volumen escaneado 1, pág. 169 — un testamento o consejo de despedida; un entierro, tumba o lugar de descanso.", fr: "Hilyat al-Awliya' d'Abu Nu'aym, scan volume 1, p. 169 — un testament ou des dernières paroles; une sépulture, une tombe ou un lieu de repos", tr: "Abu Nu'aym'ın Hilyat al-Awliya' adlı eserinin Resimli Cilt 1, s. 169'undan: Son vasiyet veya ahit, defin, mezar ve istirahat yeri.", id: "Hilyat al-Awliya' karya Abu Nu'aym, Jilid Bergambar 1, hlm. 169 — Wasiat atau perjanjian terakhir, pemakaman, kuburan, dan tempat peristirahatan." }
-text: "… بن راهويه أخبرنا وهب بن جرير حدثنى أبى قال ممعت محمد بن إسحاق يقول حدثنى بريدة بن سفيان عن القرضى. قال : خرج أبو ذر إلى الريدة فأصابه قدره، فأوصاهم أن اغسلوني وكفنونى ثم ضحونى طى قارعة الطريق فأول ركب …"
+text: "… سمعت محمد بن إسحاق يقول حدثني بريدة بن سفيان عن القرظي. قال: خرج أبو ذر إلى الربذة فأصابه قدره، فأوصاهم أن اغسلوني وكفنوني ثم ضعوني على قارعة الطريق فأول ركب يمرون بكم فقولوا هذا أبو ذر …"
 summary:
   ar: "مقطع من حلية الأولياء لأبي نعيم، المجلد المصوَّر 1، ص 169، يذكر وصية أو عهد أخير، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Abu Nu'aym's Hilyat al-Awliya', scan volume 1, p. 169, that mentions a testament or parting counsel, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -17,6 +17,6 @@ relations:
   - { type: mentions, target: concept/ilaf, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
   - { type: mentions, target: concept/al-wasiyya, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-01, page 169; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-01, page 169; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
