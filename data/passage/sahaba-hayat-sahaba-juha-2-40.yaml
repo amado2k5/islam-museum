@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "2:40"
 label: { ar: "حياة الصحابية، المجلد المصوَّر 2، ص 40 — مزاح ودعابة", en: "Hayat al-Sahaba, scan volume 2, p. 40 — jesting and playfulness", ur: "حیات الصحابہ، اسکین جلد 2، ص 40 — مزاح اور خوش طبعی", fr: "Hayat al-Sahaba, volume numérisé 2, p. 40 — plaisanterie et badinage", es: "Hayat al-Sahaba, volumen escaneado 2, p. 40 — broma y jovialidad", tr: "Kadın Refakatçinin Hayatı, Resimli Cilt 2, s. 40 — Mizah ve Şakalar", id: "Kehidupan Pendamping Wanita, Jilid 2 Bergambar, hlm. 40 — Humor dan Lelucon" }
-text: "… '، ولا غليظ، ولاسخابْ، ولا لخاش، ولا عياب، ولا مزاح، يتغافل عما لا يشتهى، ولا يوتس منه راجيه، ولا يخيب فيه قدترك، و ترك الناس من ثلاثث: كان لا يذم احداً و لا يعيره، ولا يطلب عورته، ولا يتكلم إلا …"
+text: "… ولا غليظ، ولا سخاب، ولا فحاش، ولا عياب، ولا مزاح، يتغافل عما لا يشتهى، ولا يوئس منه راجيه، ولا يخيب فيه قد ترك، وترك الناس من ثلاث: كان لا يذم أحدا ولا يعيره، ولا يطلب عورته …"
 summary:
   ar: "مقطع من حياة الصحابية، المجلد المصوَّر 2، ص 40، فيه مزاح ودعابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Hayat al-Sahaba, scan volume 2, p. 40, with jesting and playfulness; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari kisah hidup sahabat wanita, jilid 2 bergambar, halaman 40, berisi humor dan lelucon; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-muzah, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094235, page 40; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094235, page 40; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

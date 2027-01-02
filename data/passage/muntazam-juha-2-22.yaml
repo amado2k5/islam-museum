@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "2:22"
 label: { ar: "المنتظم في تاريخ الملوك والأمم، المجلد المصوَّر 2، ص 22 — خبر من أخبار الظرفاء والمغفلين", en: "al-Muntazam of Ibn al-Jawzi, scan volume 2, p. 22 — a report of the wits and the fools", ur: "المنتظم ابن الجوزی، اسکین جلد 2، ص 22 — ظریفوں اور مغفلوں کی ایک خبر", fr: "al-Muntazam d'Ibn al-Jawzi, volume numérisé 2, p. 22 — un récit des beaux esprits et des sots", es: "al-Muntazam de Ibn al-Jawzi, volumen escaneado 2, p. 22 — un relato de ingeniosos y necios", tr: "Kralların ve Milletlerin Tarihindeki Düzenli Olaylar, Resimli Cilt 2, s. 22 — Zekilerin ve Aptalların Öykülerinden Bir Hikaye", id: "Sang Tokoh Biasa dalam Sejarah Raja dan Bangsa, Jilid Ilustrasi 2, hlm. 22 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "… عبد الله بن افضل بن تفرجل تال اذبا ناعمد بن يحيى الصولى تال انبأ نايوت بن الزرع تال جلس الجماز يأكل على مائدة بين يدى جعفر بن النقاسم وجعفر يأكل على مائدة اخرى من القوم وكانت الصحفة رنع من بين …"
+text: "… قال جلس الجماز يأكل على مائدة بين يدي جعفر بن القاسم وجعفر يأكل على مائدة أخرى من القوم وكانت الصحفة ترفع من بين يديه وتوضع بين يدي الجماز ومن معه فربما جاء قليل وربما لم يجئ شيء …"
 summary:
   ar: "مقطع من المنتظم في تاريخ الملوك والأمم، المجلد المصوَّر 2، ص 22، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Muntazam of Ibn al-Jawzi, scan volume 2, p. 22, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Al-Muntazam fi Tarikh al-Muluk wa al-Umam\" (Orang-orang yang Teratur dalam Sejarah Raja dan Bangsa-Bangsa), Jilid Bergambar 2, hlm. 22, berisi kisah tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-140406, page 22; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-140406, page 22; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

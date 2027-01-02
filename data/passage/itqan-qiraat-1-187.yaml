@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-itqan-fi-ulum-al-quran
 ref: "1:187"
 label: { ar: "الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 187 — جمع القرآن والمصاحف، رسم المصحف", en: "al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 187 — the collection of the Qur'an and the codices; the orthography of the mushaf", ur: "الاتقان فی علوم القرآن، سیوطی، اسکین جلد 1، ص 187 — جمعِ قرآن اور مصاحف، رسمِ مصحف", es: "Al-Itqan fi 'Ulum al-Qur'an de al-Suyuti, escaneo del volumen 1, pág. 187: la colección del Corán y los códices; la ortografía del mushaf.", fr: "al-Itqan fi 'Ulum al-Qur'an d'al-Suyuti, scan volume 1, p. 187 — le recueil du Coran et des codex; l'orthographe du mushaf", tr: "El-Suyuti'nin \"El-İtkan fi Ulum el-Kur'an\" adlı eserinin resimli 1. cildinin 187. sayfası — Kur'an ve El-Kodeklerin Derlenmesi, Kur'an Yazısı", id: "Al-Itqan fi Ulum al-Qur'an karya al-Suyuti, Jilid Bergambar 1, hlm. 187 — Kompilasi Al-Qur'an dan Kitab-kitab Suci, Naskah Al-Qur'an" }
-text: "… سورة واخترج البيهقي من وجه ثائث عن ناقع عن أبن عمرانه كان يقرأ فى الصلوة بسم الله الرحمر. الرحيم واذا ختم السورة قراعا ويقول ماكتبت فى المصحف الا لتقرأ واخرج الدار قطني بسند مهيم عن ابي هريرة قال فال رسول …"
+text: "… وأخرج البيهقي من وجه ثالث عن نافع عن ابن عمر أنه كان يقرأ في الصلوة بسم الله الرحمن الرحيم وإذا ختم السورة قرأها ويقول ما كتبت في المصحف إلا لتقرأ وأخرج الدارقطني بسند صحيح عن أبي هريرة …"
 summary:
   ar: "مقطع من الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 187، يذكر جمع القرآن والمصاحف، ورسم المصحف؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 187, that mentions the collection of the Qur'an and the codices, the orthography of the mushaf; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/mushaf, sources: [source/itqan-suyuti] }
   - { type: mentions, target: concept/rasm-al-quran, sources: [source/itqan-suyuti] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 187; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 187; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/itqan-suyuti]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

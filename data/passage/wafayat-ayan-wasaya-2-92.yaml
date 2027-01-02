@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "2:92"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 92 — دفن وقبر ومرقد", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 92 — a burial, grave or resting place", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 2، ص 92 — تدفین، قبر اور مرقد", es: "Wafayat al-A'yan de Ibn Khallikan, volumen 2, pág. 92 — un entierro, tumba o lugar de descanso.", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 2, p. 92 — un lieu de sépulture, de tombe ou de repos", tr: "İbn Hallikan'ın Wafayat al-A'yan adlı eserinin resimli 2. cildi, s. 92 — Defin, mezar ve istirahat yeri", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid Bergambar 2, hlm. 92 — Pemakaman, kuburan, dan tempat peristirahatan" }
-text: "… الى أن توف فى موضعه يوم الاحد عاشر شوّال --نة تمان وعشرين وتلممائة ودفن فى مكانه ثم نبش به زمان و لم الى أهل وكانت ولادته يوم الاميس إمد العصم تسع يقين من شوال سنة اننتيزوسهيزوماتميز بيفدادر + ماله تعالى …"
+text: "… إلى أن توفي في موضعه يوم الأحد عاشر شوال سنة ثمان وعشرين وثلثمائة ودفن في مكانه ثم نبش بعد زمان وسلم إلى أهله وكانت ولادته يوم الخميس بعد العصر لتسع بقين من شوال سنة اثنتين وسبعين ومائتين …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 92، يذكر دفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 92, that mentions a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari \"Wafayat al-A'yan\" (Kamus Biografi Tokoh Terkemuka) karya Ibn Khallikan, Jilid 2, halaman 92, menyebutkan sebuah pemakaman, sebuah kuburan, dan sebuah makam; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini dikompilasi oleh bagian \"Wasiat, Warisan, Barang Antik, dan Makam\"."
 relations:
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 92; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 92; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
