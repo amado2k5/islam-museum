@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "2:284"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 284 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 284 — mentions of non-Muslim nations, religions and peoples", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 2، ص 284 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Wafayat al-A'yan de Ibn Khallikan, escaneo del volumen 2, pág. 284: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 2, p. 284 — mentions de nations, religions et peuples non musulmans", tr: "İbn Hallikan'ın Vefayat el-A'yan'ı, Resimli Cilt 2, s. 284 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi.", id: "Wafayat al-A'yan karya Ibn Khallikan, Jilid Bergambar 2, hlm. 284 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… قول عدى بن زيد العبادى من ولة د تتبعت ذاك كثير افلم أجدما يشفى الغلبل حتى ظفرت بكتاب قديم اسمه الأفيف ولم يكتب عليه اسم مؤاهه فنقلت منه ماصورته عن العداس عن أبيه قال النخرم ملك الروم فى الزمان ! …"
+text: "… ولقد تتبعت ذلك كثيرا فلم أجد ما يشفي الغليل حتى ظفرت بكتاب قديم اسمه اللفيف ولم يكتب عليه اسم مؤلفه فنقلت منه ما صورته عن العباس عن أبيه قال انخرم ملك الروم في الزمان الأول فبقيت منه امرأة …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 284، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 284, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: group/al-rum, sources: [source/wafayat-ayan] }
   - { type: mentions, target: person/heraclius, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 284; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 284; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }
