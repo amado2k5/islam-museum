@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "3:246"
 label: { ar: "وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 3، ص 246 — نادرة أو طرفة", en: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 3, p. 246 — an anecdote or witty tale", ur: "وفایت الاعیان و انبا ابنا الزمان، اسکین جلد 3، ص 246 — ایک نادرہ یا لطیفہ", fr: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volume numérisé 3, p. 246 — une anecdote ou un trait d'esprit", es: "Wafayat al-A'yan wa-Anba' Abna' al-Zaman, volumen escaneado 3, p. 246 — una anécdota o agudeza", tr: "Önemli Kişilerin Ölümleri ve Dönemin İnsanlarından Haberler, Resimli Cilt 3, s. 246 — Nadir veya eğlenceli bir anekdot", id: "Kematian Tokoh Terkemuka dan Berita tentang Orang-orang pada Masa Itu, Jilid Bergambar 3, hlm. 246 — Sebuah anekdot langka atau lucu" }
-text: "… لسانه في مع بين عليك باحرانها ولا يحمل المصلحمين ضمل الغرم من ماله ونوادره كثر لك منها انخير ويناهمافى أبو الجود عماد الدير زمكى بن آق سنقر بن عبد الله الماقب بالملك المصور ذلك الكلام ظهر من إميذ المعروف والده …"
+text: "… وشهادتك مقبولة ثم غرم المبلغ من عنده وأطلق اليهودي وما أمكنه أن يرد شهادتهما خوفا من لسانه فجمع بين المصلحتين بتحمل الغرم من ماله ونوادره كثيرة …"
 summary:
   ar: "مقطع من وفيات الأعيان وأنباء أبناء الزمان، المجلد المصوَّر 3، ص 246، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Wafayat al-A'yan wa-Anba' Abna' al-Zaman, scan volume 3, p. 246, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Wafayat al-A'yan wa Anba' Abna' al-Zaman\" (Biografi Tokoh Terkemuka dan Berita tentang Orang-orang pada Masanya), Jilid Bergambar 3, hlm. 246, berisi anekdot langka atau lucu; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 246; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-154776, page 246; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
