@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "1:200"
 label: { ar: "المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 200 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 200 — mentions of non-Muslim nations, religions and peoples", ur: "المنتظم، ابن الجوزی، اسکین جلد 1، ص 200 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Muntazam de Ibn al-Jawzi, escaneo del volumen 1, pág. 200: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Muntazam d'Ibn al-Jawzi, scan volume 1, p. 200 — mentions de nations, religions et peuples non musulmans", tr: "İbn el-Cevzi'nin El-Muntazam adlı eserinin resimli 1. cildinin 200. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Al-Muntazam karya Ibn al-Jawzi, Jilid Bergambar 1, hlm. 200 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… الفداء بيلاد الروم قتم الفداء لحمس بقين من رجب. وكان الحاج تدخرجوا من بنداد فى ذى القعدة نخرج جعفر بن ورتاء وهو والى طريق مكة والكوفة تتقدم الحاج خونا من أبى طاهر الجنابى وكان معه اف : فارس من بى …"
+text: "… خرج مفلح الأسود لإيقاع الفداء ببلاد الروم فتم الفداء لخمس بقين من رجب. وكان الحاج قد خرجوا من بغداد في ذي القعدة فخرج جعفر بن ورقاء وهو والي طريق مكة والكوفة …"
 summary:
   ar: "مقطع من المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 200، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 200, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: group/al-rum, sources: [source/muntazam-ibn-al-jawzi] }
   - { type: mentions, target: group/persians, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 200; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 200; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

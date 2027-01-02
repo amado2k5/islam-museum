@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-mudawwana-al-kubra
 ref: "3:27"
 label: { ar: "المدونة الكبرى، المجلد المصوَّر 3، ص 27 — الحلال، استحلال الشيء", en: "al-Mudawwana al-Kubra, scan volume 3, p. 27 — the lawful; treating a thing as lawful", ur: "المدونۃ الکبریٰ، اسکین جلد 3، ص 27 — حلال، کسی چیز کو حلال ٹھہرانا", es: "al-Mudawwana al-Kubra, escaneo volumen 3, pág. 27 — lo lícito; tratar algo como lícito", fr: "al-Mudawwana al-Kubra, scan volume 3, p. 27 — le licite; considérer une chose comme licite", tr: "Büyük Blog, Resimli Cilt 3, s. 27 — Helal, bir şeyi caiz saymak.", id: "Blog Besar, Volume 3 Bergambar, hlm. 27 — Halal, menganggap sesuatu diperbolehkan" }
-text: "… بها الذى أفضى اليهاحتى استوجبت مهرها تاما واستوجبت ما تستوجب المحصنة فى نكاح الحلال ولو اختصما قبل أن يدخل بها كأن أحقهما فيما نرى الناكح الاول ولكنهما اختصما بعد ما استحل الفرج بشكاح حلال لا يعلم قبله نكاح ه ابن …"
+text: "… فترى أولاهما بها الذي أفضى إليها حتى استوجبت مهرها تاما واستوجبت ما تستوجب المحصنة في نكاح الحلال ولو اختصما قبل أن يدخل بها كان أحقهما فيما نرى الناكح الأول …"
 summary:
   ar: "مقطع من المدونة الكبرى، المجلد المصوَّر 3، ص 27، يذكر الحلال، واستحلال الشيء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from al-Mudawwana al-Kubra, scan volume 3, p. 27, that mentions the lawful, treating a thing as lawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari Great Blog, Illustrated Volume 3, halaman 27, menyebutkan apa yang diperbolehkan (halal) dan kebolehan sesuatu; dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam kurang lebih empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/al-mudawwana-al-kubra] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/mudawwana/AAlexandrina-224181, page 27; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/mudawwana/AAlexandrina-224181, page 27; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/al-mudawwana-al-kubra]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

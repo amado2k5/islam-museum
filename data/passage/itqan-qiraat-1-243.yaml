@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-itqan-fi-ulum-al-quran
 ref: "1:243"
 label: { ar: "الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 243 — قراءات القرآن، القراء", en: "al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 243 — the readings of the Qur'an; the readers", ur: "الاتقان فی علوم القرآن، سیوطی، اسکین جلد 1، ص 243 — قرآن کی قراءتیں، قراء", es: "Al-Itqan fi 'Ulum al-Qur'an de al-Suyuti, escaneo del volumen 1, pág. 243 — las lecturas del Corán; los lectores", fr: "al-Itqan fi 'Ulum al-Qur'an d'al-Suyuti, scan volume 1, p. 243 — les lectures du Coran; les lecteurs", tr: "El-Suyuti'nin \"El-İtkan fi Ulum el-Kur'an\" adlı eserinin resimli 1. cildinin 243. sayfası — Kur'an Okumaları, Okuyucular", id: "Al-Itqan fi Ulum al-Qur'an karya al-Suyuti, Jilid Bergambar 1, hlm. 243 — Bacaan Al-Qur'an, Para Qari" }
-text: "… مريد تحقيق القراآت واحكام تلاوة الحروف ان يحفظ كتابا كام لا يستحضو به اختلاف القراء و تمديز الخلاف الواجب من الخلاف الجائز فائدة اخرى قال ابى الصلاح في فقاواه قراءة القرآن كرامة اكرم الله بها البشر فقد ورد ان الملائعة …"
+text: "… على مريد تحقيق القراآت وأحكام تلاوة الحروف أن يحفظ كتابا كاملا يستحضر به اختلاف القراء وتمييز الخلاف الواجب من الخلاف الجائز فائدة أخرى قال ابن الصلاح في فتاواه قراءة القرآن كرامة أكرم الله بها البشر …"
 summary:
   ar: "مقطع من الإتقان في علوم القرآن للسيوطي، المجلد المصوَّر 1، ص 243، يذكر قراءات القرآن، والقراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Suyuti's al-Itqan fi 'Ulum al-Qur'an, scan volume 1, p. 243, that mentions the readings of the Qur'an, the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab Al-Itqan fi Ulum al-Qur'an karya Al-Suyuti, Volume 1, halaman 243, yang menyebutkan bacaan dan para qari Al-Qur'an; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan pedoman sumber. Disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Qur'an, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/itqan-suyuti] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 243; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/itqan/1852840, page 243; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/itqan-suyuti]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
