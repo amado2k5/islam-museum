@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 439 to 441, 443 to 447, 449 to 452, 454 to 457, 460, 462 to 467, 469 and 470. The root index now finds roots the machine reading had missed or misnamed, among them همك, هدك, ملك, كرك, لحك, فكك, فلك, شوك, سفك and سكك, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
