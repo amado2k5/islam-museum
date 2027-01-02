@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-rawd-al-unuf
 ref: "3:526"
 label: { ar: "الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 526 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 526 — a testament or parting counsel; a deathbed and last hours", ur: "الروض الانف، سہیلی، اسکین جلد 3، ص 526 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Al-Rawd al-Unuf de al-Suhayli, volumen escaneado 3, pág. 526 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "al-Suhayli, al-Rawd al-Unuf, scan volume 3, p. 526 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "Suhayli'nin \"El-Ravd el-Enf\" adlı eserinin resimli 3. cildi, s. 526 — Son vasiyet veya ahit, ölüm anı ve ölüm vakti.", id: "Al-Rawd al-Anf karya al-Suhayli, Jilid Bergambar 3, hlm. 526 — Wasiat atau perjanjian terakhir, saat menjelang kematian." }
-text: "… خمةً وثمانين وَبنْا، ولأُسامة ين زيد أربسين وَسْقًا، وللِقْداد بن الأسود خمسةَ عَشْر وَسْبقًا، ولأمّ رُمَيْئَةُ خسةَ أَوْسُقُ. :. شهد رحمانُ بن عَفَان وعباس وكتبٍ. وصاة الرسول عند موته قال ابن إسحاق : وحدتنى صالح بن كيسان، عن ابن شهاب …"
+text: "… ولأسامة بن زيد أربعين وسقا، وللمقداد بن الأسود خمسة عشر وسقا، ولأم رميثة خمسة أوسق. شهد عثمان بن عفان وعباس وكتب. وصاة الرسول عند موته قال ابن إسحاق: وحدثني صالح بن كيسان، عن ابن شهاب …"
 summary:
   ar: "مقطع من الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 526، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 526, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/al-rawd-al-unf] }
   - { type: mentions, target: concept/ihtidar, sources: [source/al-rawd-al-unf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 526; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 526; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/al-rawd-al-unf]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

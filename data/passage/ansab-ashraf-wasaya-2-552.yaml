@@ -4,7 +4,7 @@ unit: chapter
 work: work/ansab-al-ashraf
 ref: "2:552"
 label: { ar: "أنساب الأشراف للبلاذري، المجلد المصوَّر 2، ص 552 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "al-Baladhuri's Ansab al-Ashraf, scan volume 2, p. 552 — a deathbed and last hours; a burial, grave or resting place", ur: "انساب الاشراف، بلاذری، اسکین جلد 2، ص 552 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Ansab al-Ashraf de al-Baladhuri, volumen escaneado 2, pág. 552 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ansab al-Ashraf d'al-Baladhuri, scan volume 2, p. 552 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "Al-Baladhuri'nin Soyluların Şecereleri, Resimli Cilt 2, s. 552 — Ölüm ve Vefat Saati, Defin, Mezar ve Dinlenme Yeri", id: "Silsilah Para Bangsawan karya Al-Baladhuri, Jilid 2 Bergambar, hlm. 552 — Saat Kematian dan Kepergian, Pemakaman, Kuburan, dan Tempat Peristirahatan" }
-text: "… قال فى مرضه الذى توفى فيه : لعن اللّٰه اليهود والنصارى اتخذوا قبور ر أنبياتهم مساجد حدثنا هوذة بن خليقة، ثنا عوف، عن الحسن، قال : بلغنى أنه لما قبض رسول اللّه، التمروا أين يدفنونه، فأزمعوا أن يدفنوه فى المسجد، …"
+text: "… أن رسول الله صلى الله عليه وسلم قال في مرضه الذي توفي فيه: لعن الله اليهود والنصارى اتخذوا قبور أنبيائهم مساجد …"
 summary:
   ar: "مقطع من أنساب الأشراف للبلاذري، المجلد المصوَّر 2، ص 552، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Baladhuri's Ansab al-Ashraf, scan volume 2, p. 552, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/ansab-al-ashraf] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/ansab-al-ashraf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/1_20200312_20200312_1859, page 552; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/1_20200312_20200312_1859, page 552; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ansab-al-ashraf]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

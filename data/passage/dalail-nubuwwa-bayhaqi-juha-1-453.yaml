@@ -4,7 +4,7 @@ unit: chapter
 work: work/dalail-al-nubuwwa-bayhaqi
 ref: "1:453"
 label: { ar: "دلائل النبوة، المجلد المصوَّر 1، ص 453 — مزاح ودعابة", en: "Dalail al-Nubuwwa, scan volume 1, p. 453 — jesting and playfulness", ur: "دلائل النبوۃ، اسکین جلد 1، ص 453 — مزاح اور خوش طبعی", fr: "Dalail al-Nubuwwa, volume numérisé 1, p. 453 — plaisanterie et badinage", es: "Dalail al-Nubuwwa, volumen escaneado 1, p. 453 — broma y jovialidad", tr: "Peygamberliğin Alametleri, Resimli Cilt 1, s. 453 — Mizah ve Şakalar", id: "Tanda-Tanda Kenabian, Jilid Bergambar 1, hlm. 453 — Humor dan Lelucon" }
-text: "… علا الإناءِ بهاء اللبن، وهو وَبِيصُ رِغْوَتِهِ. يريد أنه مَلاها. قوله : فشربوا حتى أراضُوا يريد شربوا حتى رَوَوْا فَنَقِعُوا بالريِّ. وقوله تَشَارَكْنَ هُزْلا أي عَمَّهُنَّ الهزال، فليس فيهن مُنْقِيّة ولا ذات طرْقٍ، وهو من الاشتراك. في ص : شن. …"
+text: "… يريد علا الإناء بهاء اللبن، وهو وبيص رغوته. يريد أنه ملأها. قوله: «فشربوا حتى أراضوا» يريد شربوا حتى رووا فنقعوا بالري. وقوله «تشاركن هزلا» أي عمهن الهزال، فليس فيهن منقية ولا ذات طرق …"
 summary:
   ar: "مقطع من دلائل النبوة، المجلد المصوَّر 1، ص 453، فيه مزاح ودعابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Dalail al-Nubuwwa, scan volume 1, p. 453, with jesting and playfulness; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Tanda-Tanda Kenabian, Jilid Bergambar 1, halaman 453, berisi humor dan lelucon; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-muzah, sources: [source/dalail-al-nubuwwa-bayhaqi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/dalail-nubuwwa-bayhaqi/311Pdf219, page 453; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/dalail-nubuwwa-bayhaqi/311Pdf219, page 453; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/dalail-al-nubuwwa-bayhaqi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
