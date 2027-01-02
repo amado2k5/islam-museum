@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "2:217"
 label: { ar: "حياة الصحابة للكاندهلوي، المجلد المصوَّر 2، ص 217 — ذكر أمم وأديان وشعوب غير مسلمة", en: "al-Kandahlawi's Hayat al-Sahaba, scan volume 2, p. 217 — mentions of non-Muslim nations, religions and peoples", ur: "حیاۃ الصحابہ، کاندھلوی، اسکین جلد 2، ص 217 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Hayat al-Sahaba de al-Kandahlawi, escaneo del volumen 2, pág. 217: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Hayat al-Sahaba d'al-Kandahlawi, scan volume 2, p. 217 — mentions de nations, religions et peuples non musulmans", tr: "Kandahlavi'nin Sahabelerin Hayatları, Resimli Cilt 2, s. 217 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Kehidupan Para Sahabat oleh Kandahlawi, Jilid 2 Bergambar, hlm. 217 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… وأقرر بالجزية وإلا فلا تلومن إلا نفسك، فقد جثتك بقوم يحبون الموت كما تحبون الحياة و ذكر ابن جرير ايضنا ج ص باسناده ان خالدا لما غلب على جانى السواد دعا من أهل الحيرة برجل وكتب معه الى اهل فارس …"
+text: "… وأقرر بالجزية وإلا فلا تلومن إلا نفسك، فقد جئتك بقوم يحبون الموت كما تحبون الحياة. وذكر ابن جرير أيضا بإسناده أن خالدا لما غلب على جانبي السواد دعا من أهل الحيرة برجل وكتب معه إلى أهل فارس …"
 summary:
   ar: "مقطع من حياة الصحابة للكاندهلوي، المجلد المصوَّر 2، ص 217، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from al-Kandahlawi's Hayat al-Sahaba, scan volume 2, p. 217, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -17,6 +17,6 @@ relations:
   - { type: mentions, target: group/banu-lakhm, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
   - { type: mentions, target: group/persians, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
   - { type: mentions, target: concept/jizya, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094235, page 217; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-094235, page 217; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

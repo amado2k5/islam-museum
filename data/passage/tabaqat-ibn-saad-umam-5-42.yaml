@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-tabaqat-al-kubra-ibn-sad
 ref: "5:42"
 label: { ar: "الطبقات الكبرى لابن سعد، المجلد المصوَّر 5، ص 42 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 5, p. 42 — mentions of non-Muslim nations, religions and peoples", ur: "الطبقات الکبریٰ، ابن سعد، اسکین جلد 5، ص 42 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Tabaqat al-Kubra de Ibn Sa'd, escaneo del volumen 5, pág. 42: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Tabaqat al-Kubra d'Ibn Sa'd, scan volume 5, p. 42 — mentions de nations, religions et peuples non musulmans", tr: "İbn Sa'd'ın Büyük Sınıfları, Resimli Cilt 5, s. 42 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Kitab Agung Ibnu Sa'd, Jilid 5 Bergambar, hlm. 42 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… كأَنَّ على عننى جبسالَ رَضْوَى، وأَجدل كأنَّ فى جوفى شوك السّلَّاء، وأَجسدك كأَنَّ نفّسى يخرج من ثَقْبِ إبْرَة. قال : أَخبرنا محمد بن حمر قال ! حدثنا عبد اللّٰه بن أَبى يحيى هن عمرو. بن شُعيب قال ! توظَّى حمرو …"
+text: "… أجدني كأن على عنقي جبال رضوى، وأجدني كأن في جوفي شوك السلاء، وأجدني كأن نفسي يخرج من ثقب إبرة. قال: أخبرنا محمد بن عمر قال: حدثنا عبد الله بن أبي يحيى عن عمرو بن شعيب …"
 summary:
   ar: "مقطع من الطبقات الكبرى لابن سعد، المجلد المصوَّر 5، ص 42، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 5, p. 42, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari *Al-Tabaqat al-Kubra* karya Ibn Sa'd, Volume 5, halaman 42, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peramban untuk bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
   - { type: mentions, target: person/abdullah-ibn-ubayy, sources: [source/tabaqat-ibn-sad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144171, page 42; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144171, page 42; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/tabaqat-ibn-sad]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-baghdad-khatib
 ref: "1:96"
 label: { ar: "تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 1، ص 96 — دفن وقبر ومرقد", en: "al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 1, p. 96 — a burial, grave or resting place", ur: "تاریخ بغداد، خطیب بغدادی، اسکین جلد 1، ص 96 — تدفین، قبر اور مرقد", es: "Tarikh Baghdad de al-Khatib al-Baghdadi, escaneo del volumen 1, pág. 96 — un entierro, tumba o lugar de descanso.", fr: "Tarikh Bagdad d'al-Khatib al-Baghdadi, scan volume 1, p. 96 — un lieu de sépulture, de tombe ou de repos", tr: "El-Hatib El-Bağdadi'nin Bağdat Tarihi, Resimli Cilt 1, s. 96 — Defin, Türbe ve Kutsal Mekan", id: "Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid Bergambar 1, hlm. 96 — Pemakaman, Makam, dan Tempat Suci" }
-text: "… : مات سعيد اين يحي الأموى للنصف من ذى القعدة سنة تسع وأربمين وماثنين. وأخبرنا السمسار أخيرتا الصفار حدثنا ابن قائع : أن سعيد بن يحيى الأموى مات فى سنة تسع وأربعين ومائتين. • قلت. ودفن فى متبرة باب البردان. …"
+text: "… مات سعيد بن يحيى الأموي للنصف من ذي القعدة سنة تسع وأربعين ومائتين. وأخبرنا السمسار أخبرنا الصفار حدثنا ابن قانع: أن سعيد بن يحيى الأموي مات في سنة تسع وأربعين ومائتين. قلت: ودفن في مقبرة باب البردان …"
 summary:
   ar: "مقطع من تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 1، ص 96، يذكر دفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 1, p. 96, that mentions a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -14,8 +14,7 @@ summary:
   tr: "Al-Khatib Al-Baghdadi'nin Bağdat Tarihi, Resimli Cilt 1, sayfa 96'dan bir alıntı, bir mezar ve bir türbeden bahsetmektedir; bu alıntı, makine tarafından okunabilir taranmış versiyondan alınmıştır. Metin, kaynak politikasına uygun olarak yaklaşık kırk kelimeden oluşmaktadır. Vasiyetnameler, miraslar, antik eserler ve türbeler araştırmacısı tarafından derlenmiştir."
   id: "Sebuah kutipan dari Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid Bergambar 1, hlm. 96, menyebutkan sebuah pemakaman, sebuah kuburan, dan sebuah tempat suci; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan tempat suci."
 relations:
-  - { type: mentions, target: concept/trade-in-islam, sources: [source/tarikh-baghdad-khatib] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/tarikh-baghdad-khatib] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-027967, page 96; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-027967, page 96; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/tarikh-baghdad-khatib]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

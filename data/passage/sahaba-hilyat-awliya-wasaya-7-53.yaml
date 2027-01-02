@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "7:53"
 label: { ar: "حلية الأولياء لأبي نعيم، المجلد المصوَّر 7، ص 53 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "Abu Nu'aym's Hilyat al-Awliya', scan volume 7, p. 53 — a deathbed and last hours; a burial, grave or resting place", ur: "حلیۃ الاولیاء، ابو نعیم، اسکین جلد 7، ص 53 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Hilyat al-Awliya' de Abu Nu'aym, volumen escaneado 7, pág. 53 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Hilyat al-Awliya' d'Abu Nu'aym, scan volume 7, p. 53 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "Ebu Nuaym'ın Hilyat al-Awliya adlı eserinin resimli 7. cildinin 53. sayfası — Ölüm ve Vefat Saati, Defin, Mezar ve Dinlenme Yeri", id: "Hilyat al-Awliya karya Abu Nu'aym, Jilid Bergambar 7, hlm. 53 — Saat Kematian dan Wafat, Pemakaman, Kuburan, dan Tempat Peristirahatan" }
-text: "- - ابن سميد إضعة عشر سنة، فلما كان عند موته قالوا أين نذهب بك ؟ قال: اغسلونى وكفنونى وضعونى على السرير واحلوا فيما بينكم السرير، ففعلوا فوضعوه بباب مسجد الجامع، فجاء الساطان فكشف عن وجهه فغاصه فى المكافور، وكتب …"
+text: "… فلما كان عند موته قالوا أين نذهب بك؟ قال: اغسلوني وكفنوني وضعوني على السرير واحملوا فيما بينكم السرير، ففعلوا فوضعوه بباب مسجد الجامع، فجاء السلطان فكشف عن وجهه فغاصه في الكافور …"
 summary:
   ar: "مقطع من حلية الأولياء لأبي نعيم، المجلد المصوَّر 7، ص 53، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Abu Nu'aym's Hilyat al-Awliya', scan volume 7, p. 53, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-07, page 53; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-07, page 53; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
