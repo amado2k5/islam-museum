@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-bayan-wa-al-tabyin
 ref: "1234"
 label: { ar: "البيان والتبيين، ص 1234 — نادرة أو طرفة", en: "al-Bayan wa-l-Tabyin, p. 1234 — an anecdote or witty tale", ur: "البیان والتبیین، ص 1234 — ایک نادرہ یا لطیفہ", fr: "al-Bayan wa-l-Tabyin, p. 1234 — une anecdote ou un trait d'esprit", es: "al-Bayan wa-l-Tabyin, p. 1234 — una anécdota o agudeza", tr: "Al-Bayan wa al-Tabyeen, s. 1234 — Nadir veya eğlenceli bir anekdot", id: "Al-Bayan wa al-Tabyeen, hlm. 1234 — Sebuah anekdot yang langka atau lucu" }
-text: "… هَمْدَانَ فى خالدٍ بن عتَّابِ بن وَرقاء : تُمنِّينِى إمارَتَها ثَميم وكان أبُو سُليمانٍ خَلِيلى أتيناً أصبَهانَ فَهزَّلَتْنا اتَذْكُرُنا ومُرّةَ إذْ غَزونا ويركَبُ رأسَهُ فى كُلٍّ وحلٍ وليسَ عليكَ إلا طَيلَسانٌ طرفة : من يَعاسيبَ ذكور وقح كل نجار إبل …"
+text: "… وكان أبو سليمان خليلي ولكن الشراك من الأديم أتينا أصبهان فهزلتنا وكنا قبل ذلك في نعيم أتذكرنا ومرة إذ غزونا وأنت على بغيلك ذي الوسوم …"
 summary:
   ar: "مقطع من البيان والتبيين، ص 1234، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Bayan wa-l-Tabyin, p. 1234, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Al-Bayan wa Al-Tabyeen, halaman 1234, berisi anekdot atau lelucon yang cerdas; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/bayan-tabyin-harun-khanji-1998] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/bayan-tabyin-jahiz/al-Jahiz, page 1234; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/bayan-tabyin-jahiz/al-Jahiz, page 1234; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/bayan-tabyin-harun-khanji-1998]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-burhan-fi-ulum-al-quran-zarkashi
 ref: "2:868"
 label: { ar: "البرهان في علوم القرآن للزركشي، المجلد المصوَّر 2، ص 868 — جمع القرآن والمصاحف، الخطوط والكتابة", en: "al-Zarkashi's al-Burhan fi 'Ulum al-Qur'an, scan volume 2, p. 868 — the collection of the Qur'an and the codices; the scripts and the craft of writing", ur: "البرہان فی علوم القرآن، زرکشی، اسکین جلد 2، ص 868 — جمعِ قرآن اور مصاحف، خطوط اور کتابت", es: "Al-Burhan fi 'Ulum al-Qur'an de al-Zarkashi, escaneo del volumen 2, pág. 868: la colección del Corán y los códices; los manuscritos y el arte de escribir.", fr: "al-Zarkashi's al-Burhan fi 'Ulum al-Qur'an, scan volume 2, p. 868 — le recueil du Coran et des codex; les écritures et l'art de l'écriture", tr: "El-Zarkashi'nin \"El-Burhan fi Ulum al-Qur'an\" adlı eserinin resimli 2. cildinin 868. sayfası — Kur'an'ın Derlenmesi ve Kur'an Kopyaları, Yazı ve El Yazmaları", id: "Al-Burhan fi Ulum al-Qur'an karya al-Zarkashi, Jilid 2 Bergambar, hlm. 868 — Kompilasi Al-Qur'an dan Salinan Al-Qur'an, Naskah dan Tulisan" }
-text: "… فارس، وحقيقته أن يؤتّى باللفظ على وزن الآخر لأجل انضمامه إليه وإن كان لا يجوز فيه ذلك لو استعمل منفردًا، كقولهم: أتيته الغدايا والعشايا. فقالوا : الغدايا لانضمامها إلى العشايا. قيل: ومن هذا كتابة المصحف، كتبوا : وَالَّيْلِ إِذَا سَجَىٰ …"
+text: "ذكره ابن فارس، وحقيقته أن يؤتى باللفظ على وزن الآخر لأجل انضمامه إليه وإن كان لا يجوز فيه ذلك لو استعمل منفردا، كقولهم: أتيته الغدايا والعشايا. فقالوا: الغدايا لانضمامها إلى العشايا …"
 summary:
   ar: "مقطع من البرهان في علوم القرآن للزركشي، المجلد المصوَّر 2، ص 868، يذكر جمع القرآن والمصاحف، والخطوط والكتابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Zarkashi's al-Burhan fi 'Ulum al-Qur'an, scan volume 2, p. 868, that mentions the collection of the Qur'an and the codices, the scripts and the craft of writing; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/mushaf, sources: [source/burhan-dar-al-hadith-2006] }
   - { type: mentions, target: concept/khatt-al-arabi, sources: [source/burhan-dar-al-hadith-2006] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/burhan-zarkashi/20200118_20200118_1147, page 868; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/burhan-zarkashi/20200118_20200118_1147, page 868; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/burhan-dar-al-hadith-2006]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

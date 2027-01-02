@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-rawd-al-unuf
 ref: "3:171"
 label: { ar: "الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 171 — ذكر أمم وأديان وشعوب غير مسلمة", en: "al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 171 — mentions of non-Muslim nations, religions and peoples", ur: "الروض الانف، سہیلی، اسکین جلد 3، ص 171 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Rawd al-Unuf de al-Suhayli, escaneo del volumen 3, pág. 171: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 171 — mentions de nations, religions et peuples non musulmans", tr: "Suhayli'nin \"El-Ravd el-Enf\" adlı eserinin resimli 3. cildinin 171. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Al-Rawd al-Anf karya al-Suhayli, Jilid Bergambar 3, hlm. 171 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… النّماش الأسدى، وكان جليقاً. لبنى نَوْفل بن عبد مناف. من اجتمعوا لقتل خبيب قال ابن إسحاق : وكان الذين أجلبوا على خُبَيب فى قَتْله حين قُتل من قُريش : عِكْرمة بن أبى جهل، وتسعيد بن عبد اللّٰه بن أبى قَيْس …"
+text: "… ويقال الأعشى بن زرارة بن النباش الأسدي، وكان حليفا لبني نوفل بن عبد مناف. من اجتمعوا لقتل خبيب قال ابن إسحاق: وكان الذين أجلبوا على خبيب في قتله حين قتل من قريش: عكرمة بن أبي جهل …"
 summary:
   ar: "مقطع من الروض الأنف للسهيلي، المجلد المصوَّر 3، ص 171، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from al-Suhayli's al-Rawd al-Unuf, scan volume 3, p. 171, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -15,7 +15,6 @@ summary:
   id: "Kutipan dari Al-Rawd al-Unuf karya Al-Suhayli, Jilid Bergambar 3, hlm. 171, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; dari versi pindaian yang dapat dibaca mesin. Teks tersebut disarikan dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Dikompilasi oleh peramban bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
   - { type: mentions, target: group/quraysh, sources: [source/al-rawd-al-unf] }
-  - { type: mentions, target: person/abdullah-ibn-ubayy, sources: [source/al-rawd-al-unf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 171; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 171; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/al-rawd-al-unf]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

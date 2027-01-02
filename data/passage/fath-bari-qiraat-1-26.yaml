@@ -4,7 +4,7 @@ unit: chapter
 work: work/fath-al-bari
 ref: "1:26"
 label: { ar: "فتح الباري لابن حجر، المجلد المصوَّر 1، ص 26 — قراءات القرآن", en: "Ibn Hajar's Fath al-Bari, scan volume 1, p. 26 — the readings of the Qur'an", ur: "فتح الباری، ابن حجر، اسکین جلد 1، ص 26 — قرآن کی قراءتیں", es: "Fath al-Bari de Ibn Hajar, escaneo del volumen 1, pág. 26 — las lecturas del Corán", fr: "Fath al-Bari d'Ibn Hajar, scan volume 1, p. 26 — les lectures du Coran", tr: "İbn Hacar'ın Fath al-Bari adlı eserinin resimli 1. cildinin 26. sayfası — Kur'an Okumaları", id: "Fath al-Bari karya Ibn Hajar, Jilid Bergambar 1, hlm. 26 — Bacaan Al-Qur'an" }
-text: "… تعالى : لَفِى زُيُرِ الْأَوَّلِينَ أي كتب الأولين واحدها زبور، وقال الكسائي: زبور بمعنى مزبور، تقول زبرته فهو مزبور مثل كتبته فهو مكتوب، وقرئ بضم أوله وهو جمع زبر. قلت: الضم قراءة حمزة. من طريق مجاهد مثله، قوله : أَوِّبِي …"
+text: "… أي كتب الأولين واحدها زبور، وقال الكسائي: زبور بمعنى مزبور، تقول زبرته فهو مزبور مثل كتبته فهو مكتوب، وقرئ بضم أوله وهو جمع زبر. قلت: الضم قراءة حمزة …"
 summary:
   ar: "مقطع من فتح الباري لابن حجر، المجلد المصوَّر 1، ص 26، يذكر قراءات القرآن؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Hajar's Fath al-Bari, scan volume 1, p. 26, that mentions the readings of the Qur'an; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Fath al-Bari karya Ibn Hajar, jilid 1 bergambar, halaman 26, yang menyebutkan bacaan Al-Qur'an; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh peramban yang khusus dalam bacaan Al-Qur'an, aksara, kaligrafi, dan diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/fath-al-bari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FETULBRerhSahElBur08IbnHaderElAsqlan34073948, page 26; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FETULBRerhSahElBur08IbnHaderElAsqlan34073948, page 26; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/fath-al-bari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
