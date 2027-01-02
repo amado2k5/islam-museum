@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 473, 476, 478 to 483, 485, 487, 489, 490, 492, 493, 495 to 503, 505 and 506. The root index now finds roots the machine reading had missed or misnamed, among them عمق, صعفق, شقرق, سعسلق, سوق, زنق and زبق, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
