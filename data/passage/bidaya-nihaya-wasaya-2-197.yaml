@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-bidaya-wal-nihaya
 ref: "2:197"
 label: { ar: "البداية والنهاية لابن كثير، المجلد المصوَّر 2، ص 197 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "Ibn Kathir's al-Bidaya wa-l-Nihaya, scan volume 2, p. 197 — a testament or parting counsel; a deathbed and last hours", ur: "البدایہ والنہایہ، ابن کثیر، اسکین جلد 2، ص 197 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Al-Bidaya wa-l-Nihaya de Ibn Kathir, volumen escaneado 2, pág. 197 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "al-Bidaya wa-l-Nihaya d'Ibn Kathir, scan tome 2, p. 197 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "İbn Kathir'in \"El-Bidaya ve'l-Nihaya\" adlı eserinin resimli 2. cildinin 197. sayfasında şöyle deniyor: Son vasiyet veya ahit, ölüm anı ve ölüm vakti.", id: "Al-Bidaya wa'l-Nihaya karya Ibn Kathir, Jilid Bergambar 2, hlm. 197 — Wasiat atau perjanjian terakhir, saat menjelang kematian dan ajal menjemput" }
-text: "… المتقدم ذكرم. وكذبوا فى تأويلهم ذلك وكان اسماعيل رسولا الى أهل تلك الناحية وما والاها من قبائل جرهم والماليق وأهل الميز صاوات اللّه وسلامه عليه ولما حضرته الوفاة أوصى الى أخيه اسحق وزوج ابنته نسمة من ابن أخية الميص بن …"
+text: "… وكان إسماعيل عليه السلام رسولا إلى أهل تلك الناحية وما والاها من قبائل جرهم والعماليق وأهل اليمن صلوات الله وسلامه عليه ولما حضرته الوفاة أوصى إلى أخيه إسحق وزوج ابنته نسمة من ابن أخيه العيص …"
 summary:
   ar: "مقطع من البداية والنهاية لابن كثير، المجلد المصوَّر 2، ص 197، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn Kathir's al-Bidaya wa-l-Nihaya, scan volume 2, p. 197, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/al-bidaya-wal-nihaya] }
   - { type: mentions, target: concept/ihtidar, sources: [source/al-bidaya-wal-nihaya] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 197; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 197; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/al-bidaya-wal-nihaya]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

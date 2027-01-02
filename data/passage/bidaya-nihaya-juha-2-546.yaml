@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-bidaya-wal-nihaya
 ref: "2:546"
 label: { ar: "البداية والنهاية، المجلد المصوَّر 2، ص 546 — خبر من أخبار الظرفاء والمغفلين", en: "al-Bidaya wa-l-Nihaya, scan volume 2, p. 546 — a report of the wits and the fools", ur: "البدایہ والنہایہ، اسکین جلد 2، ص 546 — ظریفوں اور مغفلوں کی ایک خبر", fr: "al-Bidaya wa-l-Nihaya, volume numérisé 2, p. 546 — un récit des beaux esprits et des sots", es: "al-Bidaya wa-l-Nihaya, volumen escaneado 2, p. 546 — un relato de ingeniosos y necios", tr: "Başlangıç ve Son, Resimli Cilt 2, s. 546 — Zekilerin ve aptalların öykülerinden bir derleme", id: "Awal dan Akhir, Jilid Ilustrasi 2, hlm. 546 — Sebuah kisah dari cerita-cerita tentang orang-orang yang cerdas dan bodoh" }
-text: "… وإياه. أصول رفت عرل الجماز الى اعدنان وذلك لأن عدنان ولد له ولدان ممدوعك. قال السهيلى: واعدنان أيضاً ابن اسمه الحادث وآخر يقال له المذهب. قال وقد ذكر أيضا فى بنيه الضحاك. وقيل إن الضحاك ابن لمعد لا ابن عدنان. …"
+text: "… أصول أنساب عرب الحجاز إلى عدنان وذلك لأن عدنان ولد له ولدان معد وعك. قال السهيلي: ولعدنان أيضا ابن اسمه الحارث وآخر يقال له المذهب. قال وقد ذكر أيضا في بنيه الضحاك …"
 summary:
   ar: "مقطع من البداية والنهاية، المجلد المصوَّر 2، ص 546، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from al-Bidaya wa-l-Nihaya, scan volume 2, p. 546, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Awal dan Akhir,\" Jilid Bergambar 2, halaman 546, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/al-bidaya-wal-nihaya] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 546; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 546; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/al-bidaya-wal-nihaya]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

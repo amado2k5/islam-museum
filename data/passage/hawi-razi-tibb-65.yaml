@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-hawi-fi-al-tibb
 ref: "65"
 label: { ar: "الحاوي في الطب للرازي، ص 65 — الحجامة، اللدود والسعوط", en: "al-Razi's al-Hawi fi al-Tibb, p. 65 — cupping; medicine given by the mouth-side or the nose", ur: "الحاوی فی الطب، رازی، ص 65 — حجامہ، لدود اور سعوط", es: "Al-Hawi fi al-Tibb de al-Razi, pág. 65 — Ventosaterapia; administración de medicamentos por vía oral o nasal.", fr: "al-Razi, al-Hawi fi al-Tibb, p. 65 — ventouses; médecine administrée par voie buccale ou nasale", tr: "El-Razi'nin \"El-Havi fi el-Tibb\" adlı eserinden, s. 65 — Hacamat, lavman ve enfiye", id: "Al-Hawi fi al-Tibb karya al-Razi, hlm. 65 — Bekam, enema, dan tembakau bubuk" }
-text: "… والاسترخاء ليس في اللحى المائل لكن في الذي يحاذيه. الإسكندر قال: علاج اللقوة بالمضوغ والغرور والعطوس والسعوط والحجامة في القفاء بلا شرط لأن هذه المحجمة يجذب الداء من النخاع، وادلك الرأس وأجعل عليه الأدوية المحمرة، وأجود ما يعطس به الجندبادستر …"
+text: "… الإسكندر قال: علاج اللقوة بالمضوغ والغرور والعطوس والسعوط والحجامة في القفاء بلا شرط لأن هذه المحجمة يجذب الداء من النخاع، وادلك الرأس واجعل عليه الأدوية المحمرة، وأجود ما يعطس به الجندبادستر والفربيون والكندس …"
 summary:
   ar: "مقطع من الحاوي في الطب للرازي، ص 65، يذكر الحجامة، واللدود والسعوط، وأسماء الأمراض، وأعضاء البدن، والدواء، والداء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر."
   en: "An excerpt from al-Razi's al-Hawi fi al-Tibb, p. 65, that mentions cupping, medicine given by the mouth-side or the nose, named diseases, the organs of the body, the drug, the disease and its remedy; from the machine-read scan, quoted within forty words per the sources policy."
@@ -18,6 +18,6 @@ relations:
   - { type: mentions, target: concept/medicine, sources: [source/hawi-razi-dar-kutub-ilmiyya] }
   - { type: mentions, target: concept/anatomy, sources: [source/hawi-razi-dar-kutub-ilmiyya] }
   - { type: mentions, target: concept/al-adwiya-al-mufrada, sources: [source/hawi-razi-dar-kutub-ilmiyya] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan medicine-science/hawi-razi/hawi-razi, page 65; a window of at most 40 words chosen by the medicine detector (scripts/tibb.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "tibb-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan medicine-science/hawi-razi/hawi-razi, page 65; a window of at most 40 words chosen by the medicine detector (scripts/tibb.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "tibb-ocr-1" }
 sources: [source/hawi-razi-dar-kutub-ilmiyya]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

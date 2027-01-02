@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-taysir-fi-al-qiraat-al-sab
 ref: "1:207"
 label: { ar: "التيسير في القراءات السبع للداني، المجلد المصوَّر 1، ص 207 — قراءات القرآن", en: "al-Dani's al-Taysir fi al-Qira'at al-Sab', scan volume 1, p. 207 — the readings of the Qur'an", ur: "التیسیر فی القراءات السبع، دانی، اسکین جلد 1، ص 207 — قرآن کی قراءتیں", es: "Al-Taysir fi al-Qira'at al-Sab' de al-Dani, escaneo del volumen 1, pág. 207 — las lecturas del Corán", fr: "al-Taysir fi al-Qira'at al-Sab' d'al-Dani, scan volume 1, p. 207 — les lectures du Coran", tr: "Al-Taysir fi al-Qira'at al-Sab' lil-Dani, Resimli Cilt 1, s. 207 — Kur'an Okumaları", id: "Al-Taysir fi al-Qira'at al-Sab' lil-Dani, Jilid Bergambar 1, hlm. 207 — Bacaan Al-Qur'an" }
-text: "س - - الزمر سورة الزمر قد ذكرت فى يطون امهنتكم، قرأ نافع وعاصم وحزة وهشام بخلاف عنه يرضه لكم باختلاس ضمة الهاء وهشام من قراءتى على ابى الفتح وابو شعيب وابو عمرو وغيرهما عن اليزيدى باسكانها وقرأت على الفارسى …"
+text: "… سورة الزمر … قرأ نافع وعاصم وحمزة وهشام بخلاف عنه … باختلاس ضمة الهاء وهشام من قراءتي على أبي الفتح وأبو شعيب وأبو عمرو وغيرهما عن اليزيدي بإسكانها وقرأت على الفارسي …"
 summary:
   ar: "مقطع من التيسير في القراءات السبع للداني، المجلد المصوَّر 1، ص 207، يذكر قراءات القرآن؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Dani's al-Taysir fi al-Qira'at al-Sab', scan volume 1, p. 207, that mentions the readings of the Qur'an; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari \"Al-Taysir fi al-Qira'at al-Sab'a\" (Kemudahan Tujuh Bacaan) karya Al-Dani, Jilid 1, halaman 207, yang menyebutkan bacaan-bacaan Al-Quran; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/taysir-pretzl-istanbul-1930] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/taysir-dani/AAlexandrina-223598, page 207; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan quran-sciences/taysir-dani/AAlexandrina-223598, page 207; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/taysir-pretzl-istanbul-1930]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
