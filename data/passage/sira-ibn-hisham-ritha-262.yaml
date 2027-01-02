@@ -4,7 +4,7 @@ unit: chapter
 work: work/sira-ibn-ishaq-ibn-hisham
 ref: "262"
 label: { ar: "سيرة ابن إسحاق برواية ابن هشام، ص 262 — رثاء وثناء على ميت", en: "The Sira of Ibn Ishaq in Ibn Hisham's recension, p. 262 — an elegy or praise of the dead", ur: "ابن ہشام کی تجدید میں ابن اسحاق کی سیرت، ص 262 — مرثیہ یا میت کی تعریف", fr: "La Sira d'Ibn Ishaq selon la recension d'Ibn Hisham, p. 262 — une élégie ou un éloge du défunt", es: "La Sira de Ibn Ishaq en la recensión de Ibn Hisham, p. 262 — una elegía o elogio del difunto", tr: "İbn İshak'ın biyografisi, İbn Hişam'ın rivayetine göre, s. 262 — Merhum için ağıt ve övgü", id: "Biografi Ibnu Ishaq, sebagaimana diriwayatkan oleh Ibnu Hisham, hlm. 262 — Elegi dan pujian untuk orang yang telah meninggal" }
-text: "… وَهُمْ يَسْجُدُونَ آل عمران:. قال ابن هشام: آناء الليل: ساعات الليل، وواحدها إِنّيّ؛ قال الْمُتَنَخِّلُ الْهُذَلِيُّ - واسمه مالكُ بْنُ عُوَيْمِرِ - يَرْثِي أَثَيْلَةَ ابنه : حُلْوٌ وَمُرٌ كَعِطْفِ الْقِدْحِ شِيمَتُهُ فِي كُلِّ إِنْيٍ قَضَاهُ اللَّيْلُ يَنْتَعِلُ وهذا البيت في …"
+text: "… قال المتنخل الهذلي - واسمه مالك بن عويمر - يرثي أثيلة ابنه: حلو ومر كعطف القدح شيمته في كل إني قضاه الليل ينتعل وهذا البيت في قصيدة له …"
 summary:
   ar: "مقطع من سيرة ابن إسحاق برواية ابن هشام، ص 262، فيه رثاء وثناء على ميت؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from The Sira of Ibn Ishaq in Ibn Hisham's recension, p. 262, that carries an elegy or praise of the dead; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari biografi Ibnu Ishaq, sebagaimana diriwayatkan oleh Ibnu Hisham, hlm. 262, berisi elegi dan pujian untuk almarhum; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut disarikan dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum dikoreksi. Teks ini disusun oleh peramban elegi dan pujian paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/ibn-hisham-sira] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/sira-ibn-hisham/20251231_20251231_0914, page 262; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/sira-ibn-hisham/20251231_20251231_0914, page 262; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/ibn-hisham-sira]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

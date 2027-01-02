@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-baghdad-khatib
 ref: "2:151"
 label: { ar: "تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 151 — القراء", en: "al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 151 — the readers", ur: "تاریخ بغداد، خطیب بغدادی، اسکین جلد 2، ص 151 — قراء", es: "Tarikh Baghdad de al-Khatib al-Baghdadi, escaneo del volumen 2, pág. 151 — los lectores", fr: "Tarikh Bagdad d'al-Khatib al-Baghdadi, scan volume 2, p. 151 — les lecteurs", tr: "El-Hatib El-Bağdadi'nin Bağdat Tarihi, Resimli Cilt 2, s. 151 — Okuyucular", id: "Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid 2 Bergambar, hlm. 151 — Pembaca" }
-text: "… أبى عمرو بن العلاء البصري، سكن بنداد وحدت بها عز أبى عمرز بن العلاء، وأين جريح. روى عنه أبنه محمد، وأْبو تعيب صالح بن زرد السوسى، وأبو دبيد القاسم س سلام، وأسحاق بن ابراهيم الموصلى، وأبو عمر الدورى،"
+text: "… صاحب أبي عمرو بن العلاء البصري، سكن بغداد وحدث بها عن أبي عمرو بن العلاء، وابن جريج. روى عنه ابنه محمد، وأبو شعيب صالح بن زياد السوسي، وأبو عبيد القاسم بن سلام …"
 summary:
   ar: "مقطع من تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 151، يذكر القراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 151, that mentions the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari \"Sejarah Baghdad\" karya Al-Khatib Al-Baghdadi, Jilid 2, halaman 151, menyebutkan bacaan-bacaan berikut; dari versi hasil pemindaian yang dapat dibaca mesin, teks tersebut dikutip dalam kurang lebih empat puluh kata sesuai dengan kebijakan sumber. Teks ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/tarikh-baghdad-khatib] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 151; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 151; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/tarikh-baghdad-khatib]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
