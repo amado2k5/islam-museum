@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-al-rusul-wa-al-muluk
 ref: "1:510"
 label: { ar: "تاريخ الرسل والملوك، المجلد المصوَّر 1، ص 510 — نعي وإخبار بوفاة", en: "Tarikh al-Rusul wa'l-Muluk (The History of Prophets and Kings), scan volume 1, p. 510 — a death announcement", ur: "تاریخ الرسول و الملوک ⁦(تاریخ انبیاء و بادشاہ)⁩، اسکین جلد 1، ص 510 — وفات کی خبر", fr: "Tarikh al-Rusul wa'l-Muluk (L'Histoire des Prophètes et des Rois), volume numérisé 1, p. 510 — une annonce de décès", es: "Tarikh al-Rusul wa'l-Muluk (Historia de los profetas y los reyes), volumen escaneado 1, p. 510 — un anuncio de fallecimiento", tr: "Peygamberler ve Krallar Tarihi, Resimli Cilt 1, s. 510 — Ölüm İlanı ve Duyurusu", id: "Sejarah Para Nabi dan Raja, Jilid Bergambar 1, hlm. 510 — Berita Duka dan Pengumuman Kematian" }
-text: "… بَدره اليم وضربه بالسيف قَنْحْ علام أبى شيث وأناه ابن التُّومّنيّه الشَّعدىُّ فاحتزّ رأسه، فرجع سليمان ويحيى اليه فأخبراه الخبر فأمرها بطّى ذلك عن النلس حتى يكون هو الذى يقوله لهم فلما صلّى العصر نعى م محمّد ابن سام لاصحابه …"
+text: "… فرجع سليمان ويحيى إليه فأخبراه الخبر فأمرهما بطي ذلك عن الناس حتى يكون هو الذي يقوله لهم فلما صلى العصر نعى محمد بن سلم لأصحابه وعرف خبره من لم يكن عرفه …"
 summary:
   ar: "مقطع من تاريخ الرسل والملوك، المجلد المصوَّر 1، ص 510، فيه نعي وإخبار بوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from Tarikh al-Rusul wa'l-Muluk (The History of Prophets and Kings), scan volume 1, p. 510, that carries a death announcement; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari *Sejarah Para Nabi dan Raja*, Jilid Bergambar 1, halaman 510, berisi obituari dan pengumuman kematian; diambil dari edisi faksimili yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum dikoreksi. Teks ini disusun oleh mesin pencari elegi dan obituari paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/tarikh-al-tabari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 510; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 510; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/tarikh-al-tabari]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

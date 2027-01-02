@@ -4,7 +4,7 @@ unit: chapter
 work: work/sifat-al-safwa
 ref: "2:309"
 label: { ar: "صفة الصفوة لابن الجوزي، المجلد المصوَّر 2، ص 309 — وصية أو عهد أخير، دفن وقبر ومرقد", en: "Ibn al-Jawzi's Sifat al-Safwa, scan volume 2, p. 309 — a testament or parting counsel; a burial, grave or resting place", ur: "صفۃ الصفوہ، ابن الجوزی، اسکین جلد 2، ص 309 — وصیت یا آخری نصیحت، تدفین، قبر اور مرقد", es: "Sifat al-Safwa de Ibn al-Jawzi, volumen 2, pág. 309 — un testamento o consejo de despedida; un entierro, tumba o lugar de descanso.", fr: "Sifat al-Safwa d'Ibn al-Jawzi, scan tome 2, p. 309 — un testament ou des dernières volontés; une sépulture, une tombe ou un lieu de repos", tr: "İbn el-Cevzi'nin Seçkinlerin Özellikleri adlı eserinin resimli 2. cildi, s. 309 — Son vasiyet veya antlaşma, defin, mezar ve istirahat yeri", id: "Ciri-Ciri Kaum Elit menurut Ibn al-Jawzi, Jilid 2 Bergambar, hlm. 309 — Wasiat atau perjanjian terakhir, pemakaman, kuburan, dan tempat peristirahatan." }
-text: "… اعظم الناس ذلا فقير داهن غنيا وتواضع له - امند أبو عبد الله المغربى الحديث عن عمر وبن أبى غيلان وتوفى على جبل الطود فى سنة تمع وتسعين وقيل تسع وسبعين وما تتين وأوصى ان يدفن الى جانب استاذه على …"
+text: "… أسند أبو عبد الله المغربي الحديث عن عمرو بن أبي غيلان وتوفي على جبل الطور في سنة تسع وتسعين وقيل تسع وسبعين ومائتين وأوصى أن يدفن إلى جانب أستاذه علي بن رزين …"
 summary:
   ar: "مقطع من صفة الصفوة لابن الجوزي، المجلد المصوَّر 2، ص 309، يذكر وصية أو عهد أخير، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Jawzi's Sifat al-Safwa, scan volume 2, p. 309, that mentions a testament or parting counsel, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/sifat-al-safwa-tartusi-2012] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/sifat-al-safwa-tartusi-2012] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-139498, page 309; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-139498, page 309; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/sifat-al-safwa-tartusi-2012]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

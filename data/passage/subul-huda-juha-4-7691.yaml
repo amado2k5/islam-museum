@@ -4,7 +4,7 @@ unit: chapter
 work: work/subul-al-huda-wa-al-rashad
 ref: "4:7691"
 label: { ar: "سبل الهدى والرشاد، المجلد المصوَّر 4، ص 7691 — ذكر جحا", en: "Subul al-Huda wa-al-Rashad, scan volume 4, p. 7691 — a mention of Juha", ur: "سبل الہدی و الرشاد، اسکین جلد 4، ص 7691 — جحا کا ذکر", fr: "Subul al-Huda wa-al-Rashad, volume numérisé 4, p. 7691 — une mention de Juha", es: "Subul al-Huda wa-al-Rashad, volumen escaneado 4, p. 7691 — una mención de Juha", tr: "Hidayet ve Doğruluk Yolları, Resimli Cilt 4, s. 7691 — Cuha'dan Bahsedilmesi", id: "Jalan Petunjuk dan Kebenaran, Jilid Bergambar 4, hlm. 7691 — Penyebutan Juha" }
-text: "سادُوا علَى رغم العدوّ الناسَا والقرمَ غيْدَاقاً تَعُدِّ جَحَا جحَ 'أَيامَ نَازَعَهُ الهُمَامُ الكاسَا والحارثَ الفَيَّاض وَلَّى ماجداً خيراً وَلَا كأَناسينَا. أُنّاسَا ما فى الأنامِ. عُمَومةٌ كعمومتِى عَائِكَةُ شَقِيقَةُ عَبْدِ المطلبِ، وعبْد اللّٰه. قال أبُو عَيْدِ اللّه : الأكثرُ عَلَى …"
+text: "والقرم غيداقا تعد جحاجحا سادوا على رغم العدو الناسا والحارث الفياض ولى ماجدا أيام نازعه الهمام الكاسا ما في الأنام عمومة كعمومتي خيرا ولا كأناسنا أناسا …"
 summary:
   ar: "مقطع من سبل الهدى والرشاد، المجلد المصوَّر 4، ص 7691، فيه ذكر جحا؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Subul al-Huda wa-al-Rashad, scan volume 4, p. 7691, with a mention of Juha; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Subul al-Huda wa al-Rashad,\" Volume 4, halaman 7691, yang menyebutkan Juha; dari versi pindaian yang dapat dibaca mesin. Teks tersebut disarikan dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: person/juha-abu-al-ghusn, sources: [source/subul-huda-salihi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/subul-huda/20230207_20230207_0113, page 7691; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/subul-huda/20230207_20230207_0113, page 7691; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/subul-huda-salihi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

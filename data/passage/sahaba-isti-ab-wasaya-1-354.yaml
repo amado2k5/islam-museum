@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "1:354"
 label: { ar: "الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 354 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 354 — a deathbed and last hours; a burial, grave or resting place", ur: "الاستیعاب، ابن عبد البر، اسکین جلد 1، ص 354 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Al-Isti'ab de Ibn 'Abd al-Barr, volumen escaneado 1, pág. 354 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ibn 'Abd al-Barr, al-Isti'ab, scan volume 1, p. 354 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "İbn Abdülbarr'ın \"İsti'ab\" adlı eserinin resimli 1. cildi, s. 354 — Ölüm Saati, Defin, Mezar ve Dinlenme Yeri", id: "Al-Isti`ab karya Ibn Abd al-Barr, Jilid Bergambar 1, hlm. 354 — Saat-saat Sakaratul Maut dan Kematian, Pemakaman, Kuburan, dan Tempat Beristirahat" }
-text: "… ثم انتقل الى الشام وسكن دمشق وبنى بهاداراو كان فيها قاضيالمعاوية ومات بها وقبره بهامعروف الى اليوم وكان معاوية استقضاه فى جين خروجه الى صفين وذلك ان ابا الدردا ه لما حضرته الوفاة قال له معاوية من ترى لهذا الامر …"
+text: "… ثم انتقل إلى الشام وسكن دمشق وبنى بها دارا وكان فيها قاضيا لمعاوية ومات بها وقبره بها معروف إلى اليوم وكان معاوية استقضاه في حين خروجه إلى صفين وذلك أن أبا الدرداء لما حضرته الوفاة …"
 summary:
   ar: "مقطع من الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 354، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 354, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/isti-ab-ibn-abd-al-barr] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 354; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 354; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

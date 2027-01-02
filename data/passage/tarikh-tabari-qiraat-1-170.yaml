@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-al-rusul-wa-al-muluk
 ref: "1:170"
 label: { ar: "تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 170 — الخطوط والكتابة", en: "al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 170 — the scripts and the craft of writing", ur: "تاریخ الرسل والملوک، طبری، اسکین جلد 1، ص 170 — خطوط اور کتابت", es: "Tarikh al-Rusul wa-l-Muluk de al-Tabari, escaneo del volumen 1, pág. 170: los guiones y el arte de escribir.", fr: "Tarikh al-Rusul wa-l-Muluk d'al-Tabari, scan volume 1, p. 170 — les écritures et l'art de l'écriture", tr: "Taberi'nin Peygamberler ve Krallar Tarihi, Resimli Cilt 1, s. 170 — Yazı ve Metinler", id: "Sejarah Para Nabi dan Raja karya al-Tabari, Jilid Bergambar 1, hlm. 170 — Naskah dan Tulisan" }
-text: "… الى ابنيه الى الغرج والى محمّد فأخذ أبو الفرج وهرب ابو محمّدم ابن بنت و حسن بن شنيف واخذ كانبه اسحاق بن سعد بن مسعود القطر بلى وعبد الله بن مخلد المعروف بابن البواب: وكان انقطاعه الى نجاح فاقر لهما …"
+text: "… فأخذ أبو الفرج وهرب أبو محمد ابن بنت حسن بن شنيف وأخذ كاتبه إسحاق بن سعد بن مسعود القطربلي وعبد الله بن مخلد المعروف بابن البواب وكان انقطاعه إلى نجاح …"
 summary:
   ar: "مقطع من تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 170، يذكر الخطوط والكتابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 170, that mentions the scripts and the craft of writing; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Sejarah Para Nabi dan Raja karya Al-Tabari, Jilid 1 Bergambar, hlm. 170, menyebutkan tentang aksara dan tulisan; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Qur'an, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/khatt-al-arabi, sources: [source/tarikh-al-tabari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 170; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 170; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/tarikh-al-tabari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

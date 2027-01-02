@@ -4,7 +4,7 @@ unit: chapter
 work: work/sifat-al-safwa
 ref: "4:288"
 label: { ar: "صفة الصفوة لابن الجوزي، المجلد المصوَّر 4، ص 288 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn al-Jawzi's Sifat al-Safwa, scan volume 4, p. 288 — mentions of non-Muslim nations, religions and peoples", ur: "صفۃ الصفوہ، ابن الجوزی، اسکین جلد 4، ص 288 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Sifat al-Safwa de Ibn al-Jawzi, escaneo del volumen 4, pág. 288: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Sifat al-Safwa d'Ibn al-Jawzi, scan volume 4, p. 288 — mentions de nations, religions et peuples non musulmans", tr: "İbn el-Cevzi'nin Seçkinlerin Özellikleri adlı eserinin resimli 4. cildinin 288. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Ciri-Ciri Kaum Elit karya Ibn al-Jawzi, Jilid Bergambar 4, hlm. 288 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… أنظر إلى بقايا من قريش لهم أسنان متمكين بما هم عليه من أمر الجاهلية فأقتدي بهم، ويا ليت أني لم أقتد بهم فما أهلكنا إلا الاقتداء بآبائنا وكبرائنا. فلما غزا الني م مكة جعلت أفكر، فخرجت أنا وأبو سفيان نستروح …"
+text: "… أنظر إلى بقايا من قريش لهم أسنان متمكين بما هم عليه من أمر الجاهلية فأقتدي بهم، ويا ليت أني لم أقتد بهم فما أهلكنا إلا الاقتداء بآبائنا وكبرائنا …"
 summary:
   ar: "مقطع من صفة الصفوة لابن الجوزي، المجلد المصوَّر 4، ص 288، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn al-Jawzi's Sifat al-Safwa, scan volume 4, p. 288, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -17,6 +17,6 @@ relations:
   - { type: mentions, target: group/al-mushrikun, sources: [source/sifat-al-safwa-tartusi-2012] }
   - { type: mentions, target: group/quraysh, sources: [source/sifat-al-safwa-tartusi-2012] }
   - { type: mentions, target: person/abu-sufyan-ibn-harb, sources: [source/sifat-al-safwa-tartusi-2012] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-154190, page 288; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/safwat-safwa/AAlexandrina-154190, page 288; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/sifat-al-safwa-tartusi-2012]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

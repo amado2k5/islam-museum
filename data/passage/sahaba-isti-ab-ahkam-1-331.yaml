@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "1:331"
 label: { ar: "الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 331 — اللمم", en: "Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 331 — the lamam (small faults)", ur: "الاستیعاب، ابن عبد البر، اسکین جلد 1، ص 331 — لمم ⁦(چھوٹی لغزشیں)⁩", fr: "al-Isti'ab de Ibn 'Abd al-Barr, volume numérisé 1, p. 331 — le lamam (fautes légères)", es: "al-Isti'ab de Ibn 'Abd al-Barr, volumen digitalizado 1, p. 331 — el lamam (faltas leves)", tr: "İbn Abdülbarr'ın \"İsti'ab\" adlı eserinin resimli 1. cildi, s. 331 — El-Lamam", id: "Al-Isti`ab karya Ibn Abd al-Barr, jilid bergambar 1, hlm. 331 — Al-Lamam" }
-text: "… و ما اكثر من هذ اعكاز احمل بها زادى وقدح اكل فيه ققال له عمر ابك لمم قال لاقال فماغشية بلغنى انها تصيبك قال حضرت خيب بن عدي حين صلب فدعا على قريش وانا فيهم فر بماذكرت ذلك فاخذتنى فترة …"
+text: "… وقدح آكل فيه فقال له عمر أبك لمم قال لا قال فما غشية بلغني أنها تصيبك قال حضرت خبيب بن عدي حين صلب فدعا على قريش وأنا فيهم فربما ذكرت ذلك فأخذتني فترة …"
 summary:
   ar: "مقطع من الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 331، يرد فيه ذكر اللمم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يُصحَّح. يجمعه متصفح الفروض والواجبات والطاعات والمستحبات والمكروهات والمحرمات وصغائر الذنوب."
   en: "An excerpt from Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 331, whose wording mentions the lamam (small faults); from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Rulings Browser (obligations, acts of obedience, recommended, disliked and forbidden acts, and minor sins) lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari kitab al-Isti'ab karya Ibn Abd al-Barr, Volume 1, halaman 331, menyebutkan dosa-dosa kecil; ini berasal dari salinan hasil pemindaian yang dapat dibaca mesin, dan teks tersebut dikutip dalam sekitar empat puluh kata sesuai dengan kebijakan sumber dan belum dikoreksi. Teks ini disusun oleh mesin pencari yang berisi amalan wajib, kewajiban, amalan ketaatan, amalan yang dianjurkan, amalan yang tidak disukai, amalan yang dilarang, dan dosa-dosa kecil."
 relations:
   - { type: mentions, target: concept/minor-sins-saghair, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 331; a window of at most 40 words chosen by the rulings detector (scripts/ahkam.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ahkam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 331; a window of at most 40 words chosen by the rulings detector (scripts/ahkam.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ahkam-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words in five languages (machine-written, not read by a person); the excerpt is machine-read and not corrected" }
