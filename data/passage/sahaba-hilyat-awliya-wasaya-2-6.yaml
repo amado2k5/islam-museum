@@ -4,7 +4,7 @@ unit: chapter
 work: work/hilyat-al-awliya
 ref: "2:6"
 label: { ar: "حلية الأولياء لأبي نعيم، المجلد المصوَّر 2، ص 6 — دفن وقبر ومرقد", en: "Abu Nu'aym's Hilyat al-Awliya', scan volume 2, p. 6 — a burial, grave or resting place", ur: "حلیۃ الاولیاء، ابو نعیم، اسکین جلد 2، ص 6 — تدفین، قبر اور مرقد", es: "Hilyat al-Awliya' de Abu Nu'aym, escaneo del volumen 2, pág. 6 — un entierro, tumba o lugar de descanso.", fr: "Hilyat al-Awliya' d'Abu Nu'aym, scan volume 2, p. 6 — un lieu de sépulture, une tombe ou un lieu de repos", tr: "Abu Nu'aym'ın Hilyat al-Awliya adlı eserinin resimli 2. cildi, s. 6 — Defin, mezar ve türbe", id: "Hilyat al-Awliya karya Abu Nu'aym, Jilid Bergambar 2, hlm. 6 — Pemakaman, kuburan, dan tempat suci" }
-text: "- بها يوم الفيامة وأقل الناس المتخصرون قال محمد بن كعب : فلما توفى عبد اللّٰه ابن أنيس أمر بها فوضعت على بطنه وكمن ودفن ودفنت معه. - عبد اللّه بن زيد الجهنى وذكر عبد الله بن زيد الجهف فى …"
+text: "… قال محمد بن كعب: فلما توفي عبد الله ابن أنيس أمر بها فوضعت على بطنه وكفن ودفن ودفنت معه …"
 summary:
   ar: "مقطع من حلية الأولياء لأبي نعيم، المجلد المصوَّر 2، ص 6، يذكر دفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Abu Nu'aym's Hilyat al-Awliya', scan volume 2, p. 6, that mentions a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari Hilyat al-Awliya' karya Abu Nu'aym, jilid 2 bergambar, halaman 6, menyebutkan sebuah pemakaman, sebuah kuburan, dan sebuah makam; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peneliti wasiat, warisan, barang antik, dan makam."
 relations:
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-02, page 6; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hilyat-awliya/hilyah-02, page 6; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/hilyat-al-awliya-dar-al-kutub-al-ilmiyya-1988]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/hayat-al-sahaba
 ref: "3:282"
 label: { ar: "حياة الصحابة للكاندهلوي، المجلد المصوَّر 3، ص 282 — ذكر أمم وأديان وشعوب غير مسلمة", en: "al-Kandahlawi's Hayat al-Sahaba, scan volume 3, p. 282 — mentions of non-Muslim nations, religions and peoples", ur: "حیاۃ الصحابہ، کاندھلوی، اسکین جلد 3، ص 282 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Hayat al-Sahaba de al-Kandahlawi, escaneo del volumen 3, pág. 282: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Hayat al-Sahaba d'al-Kandahlawi, scan volume 3, p. 282 — mentions de nations, religions et peuples non musulmans", tr: "Kandalevi'nin Sahabelerin Hayatları, Resimli Cilt 3, s. 282 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Kehidupan Para Sahabat oleh Kandhlawi, Jilid Bergambar 3, hlm. 282 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… قال : لقد رأيت هذا عند أبويه بمكا يكرمانه وينعمانه، وما فتى من فتيان قريش مثله ؛ ثم خرج من ذلك ابتغاه مرضاة اللّٰه ونصرة رسوله، اما انه لا يأتى عليكم إلا كذا وكذا حتى يفتح عليكم فارس و الروم …"
+text: "… وما فتى من فتيان قريش مثله؛ ثم خرج من ذلك ابتغاء مرضاة الله ونصرة رسوله، أما إنه لا يأتي عليكم إلا كذا وكذا حتى يفتح عليكم فارس والروم …"
 summary:
   ar: "مقطع من حياة الصحابة للكاندهلوي، المجلد المصوَّر 3، ص 282، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from al-Kandahlawi's Hayat al-Sahaba, scan volume 3, p. 282, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -17,6 +17,6 @@ relations:
   - { type: mentions, target: group/al-rum, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
   - { type: mentions, target: group/persians, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
   - { type: mentions, target: group/quraysh, sources: [source/hayat-al-sahaba-kandahlawi-sabbani] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-097841, page 282; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/hayat-sahaba/AAlexandrina-097841, page 282; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/hayat-al-sahaba-kandahlawi-sabbani]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }
