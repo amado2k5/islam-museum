@@ -4,7 +4,7 @@ unit: chapter
 work: work/nawadir-juha-al-kubra
 ref: "131:273"
 label: { ar: "نوادر جحا الكبرى، ص 131 — «لا يهشم ولا يغمس»", en: "Nawadir Juha al-Kubra, p. 131 — 'He Neither Crumbles Nor Dips'", ur: "نوادر جحا الکبریٰ، ص 131 — «نہ چورا کرتا ہے نہ ڈبوتا ہے»", fr: "Nawadir Juha al-Kubra, p. 131 — « Il n'émiette pas et ne trempe pas »", es: "Nawadir Juha al-Kubra, p. 131 — «No desmenuza ni moja»", tr: "Juha'nın Büyük Fıkraları, s. 131 — “Ne ezer ne de batırır”", id: "Anekdot Hebat Juha, hlm. 131 — “Dia tidak menghancurkan atau mencelupkan”" }
-text: "… لا يهشم ولا يغمس كان يأكل حليباً لبناً مع رفاقٍ له ثلاثة، وكان كلَّما هشم الشيخ ورفيقه خبزاً في اللبن، وهما مشغولان في الحديث. يتناول الثالث ما هشماه رغماً عن هَشَمَ: فتّت الخبر ومزجه باللبن."
+text: "… لا يهشم ولا يغمس كان يأكل حليبا ⁦(لبنا)⁩ مع رفاق له ثلاثة، وكان كلما هشم الشيخ ورفيقه خبزا في اللبن، وهما مشغولان في الحديث. يتناول الثالث ما هشماه رغما عن …"
 summary:
   ar: "أكل جحا وصديق خبزاً في لبن بينما اختطف رفيق ثالث ما يفتتانه، فضربه جحا بمغرفة فأغمي عليه، وقال إن الرجل لا يفتت ولا يغمس ولا يرفع يده عن الصحن، وإذا ضُرب تظاهر بالموت. {cite:juha-nawadir-kubra-djuwaydi p. 131}"
   en: "Juha and a friend eat bread in milk while a third companion grabs what they crumble. Juha hits him with a ladle and the man faints. Juha says the man does not crumble, dip, or lift his hand from the dish, and when struck he pretends to be dead. {cite:juha-nawadir-kubra-djuwaydi p. 131}"
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: person/juha-abu-al-ghusn, sources: [source/juha-nawadir-kubra-djuwaydi] }
   - { type: mentions, target: concept/al-nawadir, sources: [source/juha-nawadir-kubra-djuwaydi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/civ-3027, page 131, anecdote 273; an excerpt of at most 40 words from the anecdote's opening; the retelling is the museum's own words from the OCR reading, translated by Claude (claude-sonnet-5-5); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/civ-3027, page 131, anecdote 273; an excerpt of at most 40 words from the anecdote's opening; the retelling is the museum's own words from the OCR reading, translated by Claude (claude-sonnet-5-5); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/juha-nawadir-kubra-djuwaydi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; retelling and translations by Claude (claude-sonnet-5-5), machine translation not read by a human" }
