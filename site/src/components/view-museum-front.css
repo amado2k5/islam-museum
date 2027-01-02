@@ -1,0 +1,45 @@
+/* "Stand inside the story of Islam": the full-width banner right below the doors on the landing page
+   (ViewMuseumFront.astro). Written into the landing page only, never into the shared stylesheet. It keeps the measures of the
+   banner of the future museum below it; its ground is the deep blue green of Islam View. The film lies over the still picture
+   and fades in once it is playing. */
+.vmf { width: min(100vw - 64px, 92rem); margin: 1.6rem calc(50% - min(50vw - 32px, 46rem)) 0; text-align: start; }
+.vmf-box { position: relative; display: block; overflow: hidden; isolation: isolate; border-radius: 18px; min-height: clamp(300px, 27vw, 420px); color: #f7f3e8; text-decoration: none; background: linear-gradient(160deg, #0f4450, #06202a 75%); box-shadow: 0 1px 0 rgba(10, 37, 51, .12), 0 20px 44px -26px rgba(10, 37, 51, .6); transition: transform .35s cubic-bezier(.2, .7, .2, 1), box-shadow .35s; }
+.vmf-scene { position: absolute; inset-block: 0; inset-inline-end: 0; z-index: -2; display: block; width: 70%; height: 100%; overflow: hidden; mask-image: linear-gradient(90deg, transparent 4%, rgba(0, 0, 0, .3) 32%, #000 58%); }
+.vmf-scene img, .vmf-scene video { position: absolute; inset: 0; display: block; width: 100%; height: 100%; object-fit: cover; object-position: 50% 42%; }
+.vmf-scene video { opacity: 0; transition: opacity .5s; }
+.is-moving .vmf-scene video { opacity: 1; }
+[dir="rtl"] .vmf-scene { mask-image: linear-gradient(270deg, transparent 4%, rgba(0, 0, 0, .3) 32%, #000 58%); }
+.vmf-text { display: flex; flex-direction: column; align-items: flex-start; justify-content: center; gap: .55rem; box-sizing: border-box; min-height: inherit; max-width: min(41rem, 54%); padding: 1.8rem clamp(1.3rem, 4.6vw, 4.6rem); }
+.vmf-eyebrow { color: #f2c078; font-size: .78rem; font-weight: 600; letter-spacing: .18em; text-transform: uppercase; }
+html:is([lang="ar"], [lang="ur"]) .vmf-eyebrow { font-size: 1rem; letter-spacing: 0; text-transform: none; }
+.vmf-title { margin: 0; color: #fffaf0; font-size: clamp(1.9rem, 3.7vw, 3.2rem); font-weight: 500; line-height: 1.1; letter-spacing: -.01em; text-wrap: balance; }
+html:is([lang="ar"], [lang="ur"]) .vmf-title { font-size: clamp(1.8rem, 3.4vw, 2.9rem); line-height: 1.4; letter-spacing: 0; }
+.vmf-lede { max-width: 32rem; color: #d9eae8; font-family: var(--serif); font-size: clamp(1.02rem, 1.5vw, 1.25rem); line-height: 1.4; }
+html:is([lang="ar"], [lang="ur"]) .vmf-lede { font-family: var(--ar-body); line-height: 1.7; }
+.vmf-go { display: inline-flex; align-items: center; gap: .6rem; min-height: 46px; margin-top: .8rem; padding: 0 1.5rem; border: 1.5px solid #f2c078; border-radius: 999px; background: #f2c078; color: #06202a; font-size: 1.08rem; font-weight: 600; }
+.vmf-go .flip { display: inline-block; transition: translate .35s cubic-bezier(.2, .7, .2, 1); }
+.vmf-box:hover, .vmf-box:focus-visible { transform: translateY(-3px); box-shadow: 0 1px 0 rgba(10, 37, 51, .16), 0 28px 54px -24px rgba(10, 37, 51, .7); }
+.vmf-box:hover .vmf-go, .vmf-box:focus-visible .vmf-go { background: #ffe6c4; }
+.vmf-box:hover .vmf-go .flip, .vmf-box:focus-visible .vmf-go .flip { translate: 5px 0; }
+[dir="rtl"] .vmf-box:hover .vmf-go .flip, [dir="rtl"] .vmf-box:focus-visible .vmf-go .flip { translate: -5px 0; }
+.vmf-box:focus-visible { outline: 3px solid var(--focus); outline-offset: 3px; }
+.vmf-note { margin: .6rem 0 0; color: var(--muted); font-size: .84rem; text-align: center; }
+@media (max-width: 720px) {
+  /* On a phone the words stand above and the picture below them, at one height, so a longer translation makes the box
+     taller and never runs into the picture. */
+  .vmf { width: auto; margin: 1.4rem 0 0; }
+  .vmf-box { min-height: 0; border-radius: 14px; }
+  .vmf-scene { inset: auto 0 0; width: 100%; height: 230px; }
+  .vmf-scene, [dir="rtl"] .vmf-scene { mask-image: linear-gradient(180deg, transparent, #000 22%); }
+  .vmf-text { max-width: none; min-height: 0; justify-content: flex-start; padding-bottom: 226px; }
+}
+@media (prefers-reduced-motion: reduce) {
+  .vmf-box, .vmf-go .flip { transition: none; }
+  .vmf-box:hover, .vmf-box:focus-visible { transform: none; }
+  .vmf-box:hover .vmf-go .flip, .vmf-box:focus-visible .vmf-go .flip, [dir="rtl"] .vmf-box:hover .vmf-go .flip, [dir="rtl"] .vmf-box:focus-visible .vmf-go .flip { translate: none; }
+}
+html[data-motion="reduce"] :is(.vmf-box, .vmf-go .flip) { transition: none; }
+html[data-motion="reduce"] .vmf-box:hover, html[data-motion="reduce"] .vmf-box:focus-visible { transform: none; }
+html[data-motion="reduce"] .vmf-box:hover .vmf-go .flip, html[data-motion="reduce"] .vmf-box:focus-visible .vmf-go .flip { translate: none; }
+@media (forced-colors: active) { .vmf-box { border: 1px solid CanvasText; } .vmf-scene { display: none; } .vmf-go { border-color: LinkText; } }
+@media print { .vmf { display: none; } }
