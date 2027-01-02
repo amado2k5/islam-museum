@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 507 to 515, 517, 518, 520 to 524, 526 to 529, 531, 534, 535, 538 and 540. The root index now finds roots the machine reading had missed or misnamed, among them خرنق, حملق, جرمق, بقق, هوف, هيف, هتف, وجف, عيف and عزف, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
