@@ -56,6 +56,6 @@ Di langit, planet-planet kadang-kadang berdekatan dalam adegan yang tampak penti
 
 ## Referensi
 - Carl Alfred Nallino, Al-Battānī sive Albatenii opus astronomicum, Roma 1899–1907 — edisi Latin yang diedit dan diterjemahkan untuk Zij, dengan pengantar dan penelitian bab, termasuk bab LIV tentang jumlah aplikasi.
-- Farَرّوح مفتي أوغلو، «البطاي», TDV Islamic Encyclopedia vol. 6.
+- Ferruh Müftüoğlu, "BETTÂNÎ", TDV İslâm Ansiklopedisi vol. 6.
 - MacTutor History of Mathematics biography of al-Battani.
 - Berkas tersebut ada di Commons: File:TrigonometryTriangle.svg (lisensi PD).
