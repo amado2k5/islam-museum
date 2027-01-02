@@ -57,7 +57,7 @@ describe("the Islam View banner on the landing page", () => {
   });
 
   it("keeps still when asked, by the system, by the site's own switch or to save data", () => {
-    for (const ask of ["prefers-reduced-motion: reduce", 'dataset.motion === "reduce"', "saveData"]) expect(script).toContain(ask);
+    for (const ask of ["prefers-reduced-motion: reduce", 'site.motion === "reduce"', 'site.effects === "reduced"', "saveData", '"Escape"'])expect(script).toContain(ask);
     for (const ask of ["prefers-reduced-motion: reduce", 'html[data-motion="reduce"]', "forced-colors: active"]) expect(css).toContain(ask);
   });
 
