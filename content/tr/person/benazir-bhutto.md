@@ -119,4 +119,4 @@ Urduca makale, oğluna Bilawal Bhutto Zardari adını vererek ailesinin babasın
 Zardari bu yılların uzun sürelerini hapiste geçirdi ve Muserref'in iyi niyet jesti olarak nitelendirdiği bir hareketle Kasım 2004'te serbest bırakıldı. {cite:wikipedia-benazir-bhutto-en}
 
 ## Kaynaklar
-Bu kaydın kaynakları, İngilizce Wikipedia makalesi "Benazir Bhutto" (1380696680 incelemesi), Arapça Wikipedia makalesi "Benazir Bhutto" (76509706 incelemesi), Urduca Wikipedia makalesi "بببهرت بوت" (10017655 inceleme), Encyclopaedia Britannica "Benazir Bhutto" girişi (son güncelleme: 23 Ekim 2026) ve Wikidata maddesi Q34413; hepsi müzenin verilerinde kaynak varlık olarak kayıtlı ve 25 Ekim 2026'da doğrulanmıştır.
+Bu kaydın kaynakları, İngilizce Wikipedia makalesi "Benazir Bhutto" (1380696680 incelemesi), Arapça Wikipedia makalesi "Benazir Bhutto" (76509706 incelemesi), Urduca Wikipedia makalesi "بے نظیر بھٹو" (10017655 inceleme), Encyclopaedia Britannica "Benazir Bhutto" girişi (son güncelleme: 23 Ekim 2026) ve Wikidata maddesi Q34413; hepsi müzenin verilerinde kaynak varlık olarak kayıtlı ve 25 Ekim 2026'da doğrulanmıştır.

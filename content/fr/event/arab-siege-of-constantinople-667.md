@@ -6,7 +6,7 @@ translators: ['TranslateGemma 27B (translategemma-27b-it-4bit (MLX), run locally
 provenance: {generated_by: 'scripts/local-mt/translate.py (spanish lane, local machine translation, managed by Claude Code)', model: translategemma-27b-it-4bit (MLX), run: local-mt-fr-2026-11-18, source: content/en/event/arab-siege-of-constantinople-667.md}
 ---
 ## Vue d'ensemble
-Dans la section intitulée «Les sièges arabes de Constantinople», Shakib Arslan présente le premier siège que les musulmans ont mené contre la ville, sous le califat de Mu’awiya. C’est ce que l’auteur rapporte, en s’appuyant sur plusieurs sources dont les dates diffèrent. {cite:umayyad-birth-to-fall-2006}
+Dans la section intitulée «Les sièges arabes de Constantinople», Shakib Arslan présente le premier siège que les musulmans ont mené contre la ville, sous le califat de Mu’awiya. C’est ce que l’auteur rapporte, en s’appuyant sur plusieurs sources dont les dates diffèrent. {cite:umayyad-birth-to-fall-2006}
 
 ## Ce qu’Arslan rapporte
 - Une flotte arabe fut équipée en 653 apr. J.-C. à Tripoli, en Syrie, sous le commandement de Busr ibn Abi Artat.
@@ -18,4 +18,4 @@ Dans la section intitulée «Les sièges arabes de Constantinople», Shakib 
 {cite:umayyad-birth-to-fall-2006}
 
 ## Avertissement
-Ces dates proviennent d’une seule source: le commentaire d’Arslan. Elles ne doivent pas être utilisées sans avoir été vérifiées à l’aide de sources byzantines et d’études récentes. Une source supplémentaire est nécessaire.
+Ces dates proviennent d’une seule source: le commentaire d’Arslan. Elles ne doivent pas être utilisées sans avoir été vérifiées à l’aide de sources byzantines et d’études récentes. Une source supplémentaire est nécessaire.

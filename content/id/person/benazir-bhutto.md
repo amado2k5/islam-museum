@@ -119,4 +119,4 @@ Artikel berbahasa Urdu menceritakan kisah penamaan putranya Bilawal Bhutto Zarda
 Zardari menghabiskan waktu lama selama bertahun-tahun di penjara dan dibebaskan pada November 2004, dalam apa yang digambarkan Musharraf sebagai sebuah gestur itikad baik. {cite:wikipedia-benazir-bhutto-en}
 
 ## Referensi
-Sumber untuk catatan ini adalah artikel Wikipedia bahasa Inggris "Benazir Bhutto" (ulasan 1380696680), artikel Wikipedia Arab "Benazir Bhutto" (ulasan 76509706), artikel Wikipedia Urdu "بببهرت بوت" (ulasan 10017655), entri Encyclopaedia Britannica "Benazir Bhutto" (terakhir diperbarui 23 Oktober 2026), dan item Wikidata Q34413, semuanya terdaftar sebagai entitas sumber dalam data museum dan diverifikasi pada 25 Oktober 2026.
+Sumber untuk catatan ini adalah artikel Wikipedia bahasa Inggris "Benazir Bhutto" (ulasan 1380696680), artikel Wikipedia Arab "Benazir Bhutto" (ulasan 76509706), artikel Wikipedia Urdu "بے نظیر بھٹو" (ulasan 10017655), entri Encyclopaedia Britannica "Benazir Bhutto" (terakhir diperbarui 23 Oktober 2026), dan item Wikidata Q34413, semuanya terdaftar sebagai entitas sumber dalam data museum dan diverifikasi pada 25 Oktober 2026.
