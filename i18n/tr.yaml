@@ -9,6 +9,7 @@ nav:
   school: Okul
   theory: Kuram
   egypt: Mısır
+  view: Islam View
   sisters: Ülke müzeleri
   faiths: Din müzeleri
   wings_menu: Süitler
@@ -13219,6 +13220,14 @@ egypt_front:
   lede: "Nil Vadisi’ndeki ilk insanlardan bugüne Mısır’ın bütün tarihini anlatan bir müze: dönemleri, valilikleri, şehirleri ve köyleri."
   go: "Mısır müzesini gezin"
   note: "islam.museum’un ayrı bir sitede yer alan müzesi; sayfaları yalnızca İngilizcedir. Yapay zekâ modelleri tarafından hazırlanmıştır ve her kayıt kaynaklarını belirtir."
+
+# The banner of view.islam.museum on the landing page (ViewMuseumFront.astro).
+view_museum_front:
+  eyebrow: "Ücretsiz · Herkese açık · Yedi dilde"
+  title: "İslam’ın hikâyesinin içinde durun"
+  lede: "Sizi dört yandan saran sahneler: görkemli camiler, canlı çarşılar, yolculuklar ve dönüm noktaları; Hira Mağarası’ndan bugün Mekke’de kılınan namaza kadar. Haritada bir yer seçin ve oraya inin."
+  go: "Islam View’a girin"
+  note: "islam.museum’un yedi dildeki sitesi; hikâyeleri İngilizce ve Arapça sesli olarak da dinlenebilir. Görselleri ve sesleri yapay zekâ araçlarıyla yapılmıştır: yerlerin nasıl görünmüş olabileceğini canlandırır, fotoğraf değildir."
 
 # The banner of the future museum (future.islam.museum) on the landing page, right below the doors (FutureMuseumFront.astro).
 three_d_museum_front:

@@ -1,0 +1,35 @@
+---
+// "Stand inside the story of Islam": the full-width banner on the landing page right below the doors, above the banner of the
+// future museum (founder's instruction, 2 January 2027). It leads to view.islam.museum, a site of its own. A plain link,
+// usable without a script. At rest it shows one still picture: coloured light in the Nasir al-Mulk Mosque of Shiraz, a scene
+// of that site, made with an AI image tool. When the pointer or the keyboard comes to the banner, a silent film of the site
+// fades in over it: the map, the fall into a scene, and looking around (/shell/view-front.js). The film is not requested
+// before that, and never for a reader who asks for less motion or less data. Both are decoration and are served by this site.
+// The styles are written into the landing page only, and the strings are the `view_museum_front` block of i18n/<lang>.yaml.
+import css from "./view-museum-front.css?raw";
+import { ui, type Lang } from "../lib/i18n";
+import { viewFor } from "../lib/view-museum";
+
+interface Props { lang: Lang }
+const { lang } = Astro.props;
+const S = ui(lang).view_museum_front;
+const pic = (width: number) => `/media/view-museum/stained-glass-${width}.webp`;
+const min = css.replace(/\/\*[\s\S]*?\*\//g, "").replace(/\s*\n\s*/g, "").replace(/\s*([{};,>])\s*/g, "$1").replace(/;}/g, "}");
+---
+<section class="vmf" aria-labelledby="vmf-t">
+  <style is:inline set:html={min}></style>
+  <a class="vmf-box" href={viewFor(lang)} hreflang={lang} rel="noopener">
+    <span class="vmf-scene" aria-hidden="true">
+      <img src={pic(1600)} srcset={`${pic(800)} 800w, ${pic(1600)} 1600w`} sizes="(max-width: 720px) 100vw, 70vw" width="1600" height="900" alt="" loading="lazy" decoding="async" />
+      <video data-src="/media/view-museum/look-around-1280.mp4" width="1280" height="720" muted loop playsinline preload="none" disablepictureinpicture tabindex="-1"></video>
+    </span>
+    <span class="vmf-text">
+      <span class="vmf-eyebrow ui">{S.eyebrow}</span>
+      <h2 id="vmf-t" class="vmf-title display">{S.title}</h2>
+      <span class="vmf-lede">{S.lede}</span>
+      <span class="vmf-go ui">{S.go} <span class="flip" aria-hidden="true">→</span></span>
+    </span>
+  </a>
+  <p class="vmf-note ui">{S.note}</p>
+  <script is:inline src="/shell/view-front.js" defer></script>
+</section>
