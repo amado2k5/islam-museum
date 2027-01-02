@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 346 to 353, 356, 358 to 362, 365 to 369, 371, 373, 376, 377, 380 and 381. The root index now finds roots the machine reading had missed or misnamed, among them مسل, كمل, كحل, قرمل, فلل, عقل, عثكل and ظلل, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
