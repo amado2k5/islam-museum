@@ -1,0 +1,2 @@
+### Fixed
+- Corrected 25 more pages of volume 2 of al-Sihah against the Bulaq page images: scans 542 to 545, 550, 551, 554, 555, 557 to 560, 562, 564, 566, 569, 572, 573, 577 to 582 and 584. The root index now finds roots the machine reading had missed or misnamed, among them أسف, ريف, سوف, دنف, خفف, رغف, ولغ, نشغ and أكف, and marginal notes stand apart from the dictionary text. Updated the reading notice in all seven languages.
