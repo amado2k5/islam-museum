@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-bidaya-wal-nihaya
 ref: "2:387"
 label: { ar: "البداية والنهاية لابن كثير، المجلد المصوَّر 2، ص 387 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Kathir's al-Bidaya wa-l-Nihaya, scan volume 2, p. 387 — mentions of non-Muslim nations, religions and peoples", ur: "البدایہ والنہایہ، ابن کثیر، اسکین جلد 2، ص 387 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Bidaya wa-l-Nihaya de Ibn Kathir, escaneo del volumen 2, pág. 387: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Bidaya wa-l-Nihaya d'Ibn Kathir, scan volume 2, p. 387 — mentions de nations, religions et peuples non musulmans", tr: "İbn Kathir'in \"El-Bidaya ve'l-Nihaya\" adlı eserinin resimli 2. cildinin 387. sayfasında, Müslüman olmayan milletler, dinler ve halklardan bahsedilmesi yer almaktadır.", id: "Al-Bidaya wa'l-Nihaya karya Ibn Kathir, Jilid Bergambar 2, hlm. 387 — Penyebutan bangsa, agama, dan kaum non-Muslim" }
-text: "… هشام بن محمد بن السائب الكابى كان بخت نصر أصفهبذا لا بين الاهواز الى الروم الملك على الفرس وهو لمراسب وكان قد بنى مدينة بلخ التى تاقب بالحناء وقاتل الترك والجأم الى أضيق الاماكن وبعث بخت نعر لقتال بنى إسرائيل …"
+text: "… كان بخت نصر أصفهبذا لما بين الأهواز إلى الروم للملك على الفرس وهو لهراسب وكان قد بنى مدينة بلخ التي تلقب بالخنساء وقاتل الترك وألجأهم إلى أضيق الأماكن وبعث بخت نصر لقتال بني إسرائيل بالشام …"
 summary:
   ar: "مقطع من البداية والنهاية لابن كثير، المجلد المصوَّر 2، ص 387، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Kathir's al-Bidaya wa-l-Nihaya, scan volume 2, p. 387, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -18,6 +18,6 @@ relations:
   - { type: mentions, target: group/al-rum, sources: [source/al-bidaya-wal-nihaya] }
   - { type: mentions, target: group/persians, sources: [source/al-bidaya-wal-nihaya] }
   - { type: mentions, target: group/al-turk, sources: [source/al-bidaya-wal-nihaya] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 387; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/bidaya-nihaya/AAlexandrina-074627, page 387; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/al-bidaya-wal-nihaya]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }

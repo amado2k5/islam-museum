@@ -4,7 +4,7 @@ unit: chapter
 work: work/uyun-al-akhbar
 ref: "1659"
 label: { ar: "عيون الأخبار، ص 1659 — مزاح ودعابة", en: "'Uyun al-Akhbar, p. 1659 — jesting and playfulness", ur: "عیون الاخبار، ص 1659 — مزاح اور خوش طبعی", fr: "'Uyun al-Akhbar, p. 1659 — plaisanterie et badinage", es: "'Uyun al-Akhbar, p. 1659 — broma y jovialidad", tr: "Haberlerin Gözü, s. 1659 — Mizah ve Şakalar", id: "Eyes of News, hlm. 1659 — Humor dan Lelucon" }
-text: "… المسك فى الوردِ ساهِمةُ الأسطر مصروفةٌ ← عن مُلَح الهَزْل الى الحد يا كاتبا أسلمنى عَتْبُهُ إليه حسى منك ما عندى وقال جريرٌ : أتجَعُ قلبا بالمراق فريقُه • ومنه بأظلال الأراكِ فريقُ أوايسُ أمّا مَنْ أردن عناءه ضانٍ ومَنْ …"
+text: "… نبذ سواد في بياض كما ذر فتيت المسك في الورد ساهمة الأسطر مصروفة عن ملح الهزل إلى الجد يا كاتبا أسلمني عتبه إليه حسبي منك ما عندي …"
 summary:
   ar: "مقطع من عيون الأخبار، ص 1659، فيه مزاح ودعابة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from 'Uyun al-Akhbar, p. 1659, with jesting and playfulness; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari \"Uyun al-Akhbar,\" halaman 1659, berisi humor dan kecerdasan; dari versi pindaian yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-muzah, sources: [source/uyun-al-akhbar-dar-al-kutub-1996] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 1659; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/uyun-akhbar/Ouyoun_Alakhbar, page 1659; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/uyun-al-akhbar-dar-al-kutub-1996]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

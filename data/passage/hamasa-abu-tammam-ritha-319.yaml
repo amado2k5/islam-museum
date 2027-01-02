@@ -4,7 +4,7 @@ unit: chapter
 work: work/hamasa-abu-tammam
 ref: "319"
 label: { ar: "حماسة أبي تمام، ص 319 — بكاء على ميت أو نياحة وحدودها", en: "Hamasa of Abu Tammam, p. 319 — weeping over the dead, or wailing and its limits", ur: "ابو تمام کی حماسہ، ص 319 — میت پر رونا، یا نوحہ اور اس کی حدود", fr: "Hamasa d'Abu Tammam, p. 319 — des pleurs sur un défunt, ou la lamentation et ses limites", es: "Hamasa de Abu Tammam, p. 319 — llanto por un difunto, o el lamento y sus límites", tr: "Abu Tammam'ın Hamasa'sı, s. 319 — Ölüler için ağıt yakmak veya feryat etmek ve bunun sınırları", id: "Hamasa karya Abu Tammam, hlm. 319 — Meratapi orang mati atau menangis dan batasannya" }
-text: "… يَوْمُ بَدْرِ كَمْ يَسُودُوا وقال رجل من بنى أسد منهم لا تفعلوا فيباغ ذلك محمداً وأصحابه فيشمتوا بكم وكان الاسود يحب أن يبكى على بنيه فينما هو كذلك اذ سمع نائحة فى الليل فقال لعلام وكان قد ذهب بصره انظر …"
+text: "… وكان الأسود يحب أن يبكي على بنيه فبينما هو كذلك إذ سمع نائحة في الليل فقال لغلام وكان قد ذهب بصره انظر هل أحل النحيب أو هل بكت قريش قتلاها لعلي أبكي على أبي حكيمة …"
 summary:
   ar: "مقطع من حماسة أبي تمام، ص 319، فيه بكاء على ميت أو نياحة وحدودها؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from Hamasa of Abu Tammam, p. 319, that carries weeping over the dead, or wailing and its limits; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Hamasa karya Abu Tammam, halaman 319, berisi ratapan untuk orang mati dan batasannya; dari versi pindaian yang dapat dibaca mesin. Teks tersebut disarikan dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum dikoreksi. Teks ini disusun oleh peramban elegi dan eulogi paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/hamasa-abu-tammam-ed-1916] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hamasa-abu-tammam-1916/AAlexandrina-206563, page 319; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hamasa-abu-tammam-1916/AAlexandrina-206563, page 319; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/hamasa-abu-tammam-ed-1916]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }
