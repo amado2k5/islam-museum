@@ -4,7 +4,7 @@ unit: chapter
 work: work/riyad-al-salihin
 ref: "3:75"
 label: { ar: "رياض الصالحين للنووي، المجلد المصوَّر 3، ص 75 — وصف المسلم", en: "al-Nawawi's Riyad al-Salihin, scan volume 3, p. 75 — a description of the Muslim", ur: "ریاض الصالحین، نووی، اسکین جلد 3، ص 75 — مسلمان کا وصف", es: "Riyad al-Salihin de al-Nawawi, escaneo del volumen 3, pág. 75: una descripción del musulmán", fr: "Riyad al-Salihin d'al-Nawawi, scan volume 3, p. 75 — une description du musulman", tr: "Riyad es-Salihin, An-Nawawi, Resimli Cilt 3, s. 75 — Bir Müslümanın Açıklaması", id: "Riyad as-Salihin karya an-Nawawi, Ilustrasi Jilid 3, hal. 75 — Deskripsi seorang Muslim" }
-text: "… صَلاةَ الصِّيحِ ذَهُوَ فِي ذِمَةِ اللَّهِ لَا يطلُبنَكُمْ اللَّهُ مِنْ ذِنَّه بِشَيْءٍ، فَإِنَّهُ منْ يَطلُهُ مِنْ فِعَّهِ شَيْءٍ يُدرِكْه، ثُمَّ يَكُبَّهُ عَلَى وجْهِهِ فى نَارِ جَهَنّم رواه مسلم. - ومن ابن عمرما أنَّ رسول اللَّه م قال: المُسْلِمُ أَخُو المُسْلِم، …"
+text: "… من صلى صلاة الصبح فهو في ذمة الله فلا يطلبنكم الله من ذمته بشيء، فإنه من يطلبه من ذمته بشيء يدركه، ثم يكبه على وجهه في نار جهنم. رواه مسلم …"
 summary:
   ar: "مقطع من رياض الصالحين للنووي، المجلد المصوَّر 3، ص 75، يذكر وصف المسلم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن."
   en: "An excerpt from al-Nawawi's Riyad al-Salihin, scan volume 3, p. 75, that mentions a description of the Muslim; from the machine-read scan, quoted within forty words per the sources policy. The Pillars and Branches of Faith Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari Riyad as-Salihin karya an-Nawawi, Volume 3, halaman 75, yang menjelaskan karakteristik seorang Muslim; dari versi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Teks ini disusun oleh peramban yang khusus mempelajari rukun Islam, rukun iman, cabang-cabang iman, dan sifat-sifat seorang mukmin."
 relations:
   - { type: mentions, target: concept/khisal-al-mumin, sources: [source/riyad-al-salihin] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/riyad-salihin/AAlexandrina-021516, page 75; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/riyad-salihin/AAlexandrina-021516, page 75; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
 sources: [source/riyad-al-salihin]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

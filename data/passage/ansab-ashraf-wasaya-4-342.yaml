@@ -4,7 +4,7 @@ unit: chapter
 work: work/ansab-al-ashraf
 ref: "4:342"
 label: { ar: "أنساب الأشراف للبلاذري، المجلد المصوَّر 4، ص 342 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "al-Baladhuri's Ansab al-Ashraf, scan volume 4, p. 342 — a deathbed and last hours; a burial, grave or resting place", ur: "انساب الاشراف، بلاذری، اسکین جلد 4، ص 342 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Ansab al-Ashraf de al-Baladhuri, volumen escaneado 4, pág. 342 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ansab al-Ashraf d'al-Baladhuri, scan volume 4, p. 342 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "Al-Baladhuri'nin Soyluların Şecereleri, Resimli Cilt 4, s. 342 — Ölüm ve Vefat Saati, Defin, Mezar ve Dinlenme Yeri", id: "Silsilah Para Bangsawan karya Al-Baladhuri, Jilid 4 Bergambar, hlm. 342 — Saat Kematian dan Kepergian, Pemakaman, Kuburan, dan Tempat Peristirahatan" }
-text: "… صالح عن أبي زبيد عبثر أن الأحنف دخل الكوفة فاستطابها وقال : اللهم إن حضر أجلي فاجعله بالكوفة، فإن تربتها كالكافور، فمات بها ودفن، ومات في دار ابن أبي عصيفير. قالوا : ولما حضرت الأحنف الوفاة قال : لا تندبني …"
+text: "… أن الأحنف دخل الكوفة فاستطابها وقال: اللهم إن حضر أجلي فاجعله بالكوفة، فإن تربتها كالكافور، فمات بها ودفن … قالوا: ولما حضرت الأحنف الوفاة قال: لا تندبني نادب، ولا تبكني باكية، وعجلوا إخراجي …"
 summary:
   ar: "مقطع من أنساب الأشراف للبلاذري، المجلد المصوَّر 4، ص 342، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Baladhuri's Ansab al-Ashraf, scan volume 4, p. 342, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/ansab-al-ashraf] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/ansab-al-ashraf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/BBib-Alex-07711, page 342; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/ansab-ashraf/BBib-Alex-07711, page 342; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ansab-al-ashraf]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

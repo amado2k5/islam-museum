@@ -4,7 +4,7 @@ unit: chapter
 work: work/jami-al-tirmidhi
 ref: "1:486"
 label: { ar: "جامع الترمذي، المجلد المصوَّر 1، ص 486 — وصية أو عهد أخير، ما خلّفه من تركة وميراث", en: "Jami' al-Tirmidhi, scan volume 1, p. 486 — a testament or parting counsel; what was left behind: estate and inheritance", ur: "جامع ترمذی، اسکین جلد 1، ص 486 — وصیت یا آخری نصیحت، ترکہ اور میراث", es: "Jami' al-Tirmidhi, escaneo del volumen 1, pág. 486 — un testamento o consejo de despedida; lo que se dejó atrás: patrimonio y herencia", fr: "Jami' al-Tirmidhi, scan volume 1, p. 486 — un testament ou des dernières volontés; ce qui a été laissé: biens et héritage", tr: "Cami' el-Tirmizi, Resimli Cilt 1, s. 486 — Son vasiyetname, geride bıraktığı miras ve vasiyetname.", id: "Jami' al-Tirmidhi, Jilid Bergambar 1, hlm. 486 — Surat wasiat terakhir, apa yang ditinggalkannya berupa warisan dan harta pusaka" }
-text: "… حَدَّثَنَا هَنَّادٌ وعَلِيُّ بْنُ حُجْرٍ قَالَا : سَلِ الحَلَاعِ عْ ي أماعَةَ الَّلِ قَالّن سَمِعْتُ رَسُولَ اللهِ وَلِلخِ يَقُولُ في خُطْبَتِهِ عَامَ حَجَّةِ الوَدَاع: إِنَّ اللهَ تَبَارَكَ وَتَعَالَى قَدْ أَعْطَى لكُلِّ ذِي حَقٍّ حَقَّهُ فَلَا وَصِيَّةَ لِوَارِثٍ، الْوَلَدُ لِلْفِرَاشِ ولِلْعَاهِرِ …"
+text: "… سمعت رسول الله صلى الله عليه وسلم يقول في خطبته عام حجة الوداع: «إن الله تبارك وتعالى قد أعطى لكل ذي حق حقه فلا وصية لوارث، الولد للفراش وللعاهر الحجر وحسابهم على الله تعالى …"
 summary:
   ar: "مقطع من جامع الترمذي، المجلد المصوَّر 1، ص 486، يذكر وصية أو عهد أخير، وما خلّفه من تركة وميراث؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Jami' al-Tirmidhi, scan volume 1, p. 486, that mentions a testament or parting counsel, what was left behind: estate and inheritance; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/jami-al-tirmidhi] }
   - { type: mentions, target: concept/tarika-estate, sources: [source/jami-al-tirmidhi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/jami-tirmidhi/144449_202310, page 486; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/jami-tirmidhi/144449_202310, page 486; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/jami-al-tirmidhi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

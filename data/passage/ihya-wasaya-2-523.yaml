@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "2:523"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 523 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 523 — a deathbed and last hours; a burial, grave or resting place", ur: "احیاء علوم الدین، غزالی، اسکین جلد 2، ص 523 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 2, pág. 523 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan tome 2, p. 523 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 2. cildi, s. 523 — Ölüm Saati, Defin, Mezar ve Dinlenme Yeri", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid Bergambar 2, hlm. 523 — Saat-saat Sakaratul Maut dan Kematian, Pemakaman, Kuburan, dan Tempat Beristirahat" }
-text: "… وشدته وما يستحب من الأحوال عند الموت الباب الرابع : فى وفاة رسول اللّٰه وانخلفاء الراشدين من بعده الباب الحامس : فى كلام المجتضرين من الخلفاء والأمراء والصالحين الباب السادس : فى أقاويل العارفين على الجنائز والمقابر وحكم زيارة القبود …"
+text: "… وما يستحب من الأحوال عند الموت الباب الرابع: في وفاة رسول الله صلى الله عليه وسلم والخلفاء الراشدين من بعده الباب الخامس: في كلام المحتضرين من الخلفاء والأمراء والصالحين الباب السادس: في أقاويل العارفين على الجنائز والمقابر …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 523، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 523, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 523; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 523; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/kitab-al-hayawan
 ref: "3:118"
 label: { ar: "كتاب الحيوان، المجلد المصوَّر 3، ص 118 — خبر من أخبار الظرفاء والمغفلين", en: "Kitab al-Hayawan, scan volume 3, p. 118 — a report of the wits and the fools", ur: "کتاب الحیوان، اسکین جلد 3، ص 118 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Kitab al-Hayawan, volume numérisé 3, p. 118 — un récit des beaux esprits et des sots", es: "Kitab al-Hayawan, volumen escaneado 3, p. 118 — un relato de ingeniosos y necios", tr: "Hayvanlar Kitabı, Resimli Cilt 3, s. 118 — Zeki ve aptal insanların öyküsü", id: "Buku Hewan, Jilid 3 Bergambar, hlm. 118 — Kisah tentang orang-orang yang cerdas dan bodoh" }
-text: "… : من الهزج وقُصْرَى شَنجِ الأنسا عِ نبَّاحٍ من الشَّعْبِ ظبيّ أَشعب : إِذا كان بعيد ما بين القرنين. ولا يسمع له نُباح. وإِذا أراد العَدْو، فإِنما هو النَّقْز والوثب، ورفع القوائم معاً. ومن ذلك الأسد فإنه يمشي كأنه رَهِيص، …"
+text: "… وقصرى شنج الأنساء نباح من الشعب ظبي أشعب: إذا كان بعيد ما بين القرنين. ولا يسمع له نباح. وإذا أراد العدو، فإنما هو النقز والوثب، ورفع القوائم معا …"
 summary:
   ar: "مقطع من كتاب الحيوان، المجلد المصوَّر 3، ص 118، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Kitab al-Hayawan, scan volume 3, p. 118, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Kitab Hewan, Jilid Bergambar 3, halaman 118, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari edisi bergambar yang dapat dibaca mesin. Teks dikutip dalam kurang lebih empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Peramban Cerita Rakyat Islam."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/hayawan-jahiz-ilmiyya-2003-v3] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hayawan-jahiz/hayawan-jahid-03, page 118; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/hayawan-jahiz/hayawan-jahid-03, page 118; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/hayawan-jahiz-ilmiyya-2003-v3]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
