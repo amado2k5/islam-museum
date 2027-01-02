@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "1:134"
 label: { ar: "إحياء علوم الدين، المجلد المصوَّر 1، ص 134 — خبر من أخبار الظرفاء والمغفلين", en: "Ihya' 'Ulum al-Din, scan volume 1, p. 134 — a report of the wits and the fools", ur: "احیاء علوم الدین، اسکین جلد 1، ص 134 — ظریفوں اور مغفلوں کی ایک خبر", fr: "Ihya' 'Ulum al-Din, volume numérisé 1, p. 134 — un récit des beaux esprits et des sots", es: "Ihya' 'Ulum al-Din, volumen escaneado 1, p. 134 — un relato de ingeniosos y necios", tr: "İhya Ulum el-Din, Resimli Cilt 1, s. 134 — Zekilerin ve aptalların öykülerinden bir hikaye", id: "Ihya Ulum al-Din, Jilid Bergambar 1, hlm. 134 — Sebuah kisah dari kumpulan cerita tentang orang-orang yang cerdas dan orang-orang yang bodoh" }
-text: "… محسن إسلامه وهداه اللّٰه وكان نعيمان الانصارى رجلا مزاحافكان يشرب الخمر فى المدينة فيؤتى به إلى الني فيضربه بتعله ويأمر أصحابه فيضربونه بنعالهم، فلباكثر ذلك منه حديث عائته : ى لطخ وجه سودة بحريرة واطح سودة وجه عانشة جمل يضحك. …"
+text: "… فحسن إسلامه وهداه الله وكان نعيمان الأنصاري رجلا مزاحا فكان يشرب الخمر في المدينة فيؤتى به إلى النبي صلى الله عليه وسلم فيضربه بنعله ويأمر أصحابه فيضربونه بنعالهم، فلما كثر ذلك منه …"
 summary:
   ar: "مقطع من إحياء علوم الدين، المجلد المصوَّر 1، ص 134، فيه خبر من أخبار الظرفاء والمغفلين؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Ihya' 'Ulum al-Din, scan volume 1, p. 134, with a report of the wits and the fools; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Ihya Ulum al-Din, Jilid Bergambar 1, halaman 134, berisi cerita tentang orang-orang yang cerdas dan bodoh; dari versi pindaian yang dapat dibaca mesin. Teks dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha dan Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-zurafa-wa-al-mughaffalun, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-000467, page 134; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-000467, page 134; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

@@ -4,7 +4,7 @@ unit: chapter
 work: work/fath-al-bari
 ref: "3:162"
 label: { ar: "فتح الباري لابن حجر، المجلد المصوَّر 3، ص 162 — قراءات القرآن، جمع القرآن والمصاحف", en: "Ibn Hajar's Fath al-Bari, scan volume 3, p. 162 — the readings of the Qur'an; the collection of the Qur'an and the codices", ur: "فتح الباری، ابن حجر، اسکین جلد 3، ص 162 — قرآن کی قراءتیں، جمعِ قرآن اور مصاحف", es: "Fath al-Bari de Ibn Hajar, escaneo del volumen 3, pág. 162: las lecturas del Corán; la colección del Corán y los códices.", fr: "Fath al-Bari d'Ibn Hajar, scan volume 3, p. 162 — les lectures du Coran; le recueil du Coran et les codex", tr: "İbn Hacar'ın Fath al-Bari adlı eserinin resimli 3. cildi, s. 162 — Kur'an Okumaları, Kur'an Derlemeleri ve Kopyaları", id: "Fath al-Bari karya Ibn Hajar, Jilid Bergambar 3, hlm. 162 — Bacaan Al-Qur'an, Kompilasi Al-Qur'an dan Salinan" }
-text: "… نهام للّه أن يسخروا من محمد. ومحتمل أن يضمن القول القسمية أى لا تسموا نبيكم راعنا. الرأءن الأحق والأرعن مبالغة فيه، وفى قراءة أبى بن كعب لا تقولوا راعونا وهى بلفظ الجع، وكذا فى مصحف أبن متعود وفيه أيضا أدهونا …"
+text: "… نهاهم الله أن يسخروا من محمد. ويحتمل أن يضمن القول التسمية أي لا تسموا نبيكم راعنا. الراعن الأحمق والأرعن مبالغة فيه، وفي قراءة أبي بن كعب لا تقولوا راعونا وهي بلفظ الجمع، وكذا في مصحف ابن مسعود وفيه أيضا أرعونا …"
 summary:
   ar: "مقطع من فتح الباري لابن حجر، المجلد المصوَّر 3، ص 162، يذكر قراءات القرآن، وجمع القرآن والمصاحف؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Hajar's Fath al-Bari, scan volume 3, p. 162, that mentions the readings of the Qur'an, the collection of the Qur'an and the codices; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/fath-al-bari] }
   - { type: mentions, target: concept/mushaf, sources: [source/fath-al-bari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 162; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 162; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/fath-al-bari]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }

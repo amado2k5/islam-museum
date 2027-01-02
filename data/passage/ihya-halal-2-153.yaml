@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "2:153"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 153 — الحلال، ما حُرّم", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 153 — the lawful; what was made unlawful", ur: "احیاء علوم الدین، غزالی، اسکین جلد 2، ص 153 — حلال، جو حرام کیا گیا", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 2, pág. 153: lo lícito; lo que se hizo ilícito.", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 2, p. 153 — le licite; ce qui a été rendu illicite", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 2. cildi, s. 153 — İzin verilenler, yasak olanlar", id: "Ihya Ulum al-Din karya al-Ghazali, Jilid 2 Bergambar, hlm. 153 — Yang diperbolehkan, yang dilarang" }
-text: "… أزهد منكم فيما حرم اللّه عليكم. وفى لفظ آخر.كانوا بالبلاء أشدفر حامنكم بالحصب والرخاء، لورأ يتموم قلتم مجانين. ولورأواخياركم قالواما لهؤلاء من خارق: ولوراً واشراركم قالوا ما يؤمن هؤلاء بيوم الحساب وكان أحدهم يعرض له المال الحلال فلا يأخذهو يقول …"
+text: "… وفي لفظ آخر كانوا بالبلاء أشد فرحا منكم بالخصب والرخاء، لو رأيتموهم قلتم مجانين. ولو رأوا خياركم قالوا ما لهؤلاء من خلاق؛ ولو رأوا شراركم قالوا ما يؤمن هؤلاء بيوم الحساب وكان أحدهم يعرض له المال الحلال …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 153، يذكر الحلال، وما حُرّم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 153, that mentions the lawful, what was made unlawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab Ihya Ulum al-Din karya Al-Ghazali, Volume 2, halaman 153, yang membahas tentang apa yang diperbolehkan dan apa yang diharamkan; diambil dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 153; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 153; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

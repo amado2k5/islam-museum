@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-tabaqat-al-kubra-ibn-sad
 ref: "4:40"
 label: { ar: "الطبقات الكبرى لابن سعد، المجلد المصوَّر 4، ص 40 — ذكر أمم وأديان وشعوب غير مسلمة", en: "Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 4, p. 40 — mentions of non-Muslim nations, religions and peoples", ur: "الطبقات الکبریٰ، ابن سعد، اسکین جلد 4، ص 40 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Al-Tabaqat al-Kubra de Ibn Sa'd, escaneo del volumen 4, pág. 40: menciones de naciones, religiones y pueblos no musulmanes.", fr: "al-Tabaqat al-Kubra d'Ibn Sa'd, scan volume 4, p. 40 — mentions de nations, religions et peuples non musulmans", tr: "İbn Sa'd'ın Büyük Sınıfları, Resimli Cilt 4, s. 40 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Kitab Agung Ibnu Sa'd, Jilid 4 Bergambar, hlm. 40 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "… وأَجرى إليها العين وصنى الناس اله، خذلك جارٍ إلى اليوم. ظلتا استحتب صمان من متّاله كان فيما شرطوا عليه أن يُقسر أبن حامر بالبصرة لتحبّبه إليهم وصلته هذا الحىّ من قريش. فلمًا عصب الناس فى أمر همان، دها ابن عامر …"
+text: "… وأجرى إليها العين وسقى الناس الماء، فذلك جار إلى اليوم. فلما استعتب عثمان من عماله كان فيما شرطوا عليه أن يقر ابن عامر بالبصرة لتحببه إليهم وصلته هذا الحي من قريش. فلما نشب الناس في أمر عثمان، دعا ابن عامر …"
 summary:
   ar: "مقطع من الطبقات الكبرى لابن سعد، المجلد المصوَّر 4، ص 40، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from Ibn Sa'd's al-Tabaqat al-Kubra, scan volume 4, p. 40, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari *Al-Tabaqat al-Kubra* karya Ibn Sa'd, Volume 4, halaman 40, yang menyebutkan bangsa, agama, dan masyarakat non-Muslim; diambil dari versi pindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan kebijakan sumber. Teks ini disusun oleh peramban untuk bangsa, agama, sekte, dan masyarakat non-Muslim."
 relations:
   - { type: mentions, target: group/quraysh, sources: [source/tabaqat-ibn-sad] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144157, page 40; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tabaqat/tabaqat-ibn-saad/AAlexandrina-144157, page 40; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/tabaqat-ibn-sad]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }
