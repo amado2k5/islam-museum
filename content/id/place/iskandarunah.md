@@ -14,11 +14,11 @@ Iskenderun adalah sebuah benteng di pesisir Levant, berjarak empat puluh lima mi
 Benteng ini muncul di Nuzhat Al-Mushtaq sebagai bagian dari deskripsi perbatasan pesisir Levant di wilayah keenam; ini adalah salah satu benteng berturut-turut di sepanjang pantai antara Al-Suwaidia, Beas, Tinat, Al-Mashqab, Sungai Al-Masisa, Adhana, dan Tarsous.
 
 ## Dalam teks-teks
-Al-Idrisi berkata di suatu tempat: "Dan dari Antiokhia juga ke Iskenderun ada empat puluh lima mil, dan itu adalah benteng di tepi Razbah dengan pohon palem dengan banyak lantai aspal. Waktu dari Iskenderun ke Beas adalah tahap yang curam, dan dari Beas ke Al-Masisa adalah tahap, jadi dari Iskenderun ke Al-Masisa adalah empat puluh mil." {cite:nuzhat-al-mushtaq-2002 p. 646}.
-Di tempat lain dari wilayah perbatasan: "Dan dari Antiokhia yang disebutkan tadi ke Alexandria, empat puluh mil." {cite:nuzhat-al-mushtaq-2002 p. 652}, dan "dan di antara benteng Grass dan Iskenderun terdapat sembilan mil, dan benteng-benteng di pesisir ini disebut Tatla, lalu ke Iskenderun dan kemudian ke Pias." {cite:nuzhat-al-mushtaq-2002 p. 652}.
+Al-Idrisi berkata di suatu tempat: "Dari Antiokhia juga ke Iskenderun ada empat puluh lima mil; itu adalah benteng di pesisir laut, dengan pohon kurma, banyak ladang, hasil panen dan kesuburan. Dari Iskenderun ke Bayas satu tahap ringan, dan dari Bayas ke Al-Masisa satu tahap, jadi dari Iskenderun ke Al-Masisa empat puluh mil." {cite:nuzhat-al-mushtaq-2002 p. 646}.
+Di tempat lain di antara jarak-jarak perbatasan: "Dari Antiokhia yang disebutkan tadi ke Iskenderun empat puluh mil." {cite:nuzhat-al-mushtaq-2002 p. 652}, dan "antara benteng Baghras dan Iskenderun sembilan mil; benteng-benteng di pesisir ini menyusul Al-Suwaidia, lalu Iskenderun, kemudian Bayas." {cite:nuzhat-al-mushtaq-2002 p. 652}.
 
 ## Catatan untuk Penyidik
 - Sumber yang dapat dibaca: Nuzhat Al-Mushtaq, edisi Kairo 2002, teks OCR untuk pemindaian; indeks pemindaian nomor halaman.
-- Teks pada halaman 646 sangat terdistorsi dalam survei; tetap menjadi "benteng di pantai" dan jarak Bias dan Al-Masisa. Klaim catatan "Marsa Hassan dan mengangkut barang ke Damaskus" tidak dikonfirmasi dalam teks yang dapat dibaca dan memerlukan gambar halaman.
+- Kutipan dari halaman 646 telah dicocokkan dengan gambar halaman cetak dan kesalahan pemindaian diperbaiki. Halaman itu tidak menyebut pelabuhan maupun barang yang diangkut ke Syam, sehingga pernyataan itu dihapus dari ringkasan catatan.
 - Jarak dari Antiokhia tercantum sebagai 'empat puluh lima' pada halaman 646 dan 'empat puluh' pada halaman 652; keduanya dikutip seperti dalam aslinya dan perlu rekonsiliasi.
 - Koordinat dalam catatan (Iskenderun, Turki) sesuai dengan konteks.
