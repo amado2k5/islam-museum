@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-muntazam-ibn-al-jawzi
 ref: "1:26"
 label: { ar: "المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 26 — ما خلّفه من تركة وميراث", en: "Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 26 — what was left behind: estate and inheritance", ur: "المنتظم، ابن الجوزی، اسکین جلد 1، ص 26 — ترکہ اور میراث", es: "Al-Muntazam de Ibn al-Jawzi, volumen escaneado 1, pág. 26 — lo que quedó: patrimonio y herencia", fr: "al-Muntazam d'Ibn al-Jawzi, scan tome 1, p. 26 — ce qui a été laissé derrière: biens et héritage", tr: "İbn el-Cevzi'nin \"El-Muntazam\" adlı eserinin resimli 1. cildinin 26. sayfası — Miras ve vasiyet olarak geride bıraktıkları", id: "Al-Muntazam karya Ibn al-Jawzi, Jilid Bergambar 1, hlm. 26 — Apa yang ditinggalkannya berupa warisan dan harta pusaka" }
-text: "… مقد ما فى الحديث حتى اكثر روايات الغرائب والمناكير فتوقف اذذاك بعض الناس عنه ولم ينشطوا للسماع منه، فانبأنى ابو بكر احمد بن على اليزدى اخبرنا ابو احمد بن الحافظ قال بن يونس ذاهب الحديث تركه يحيي بن صاعد واحمد …"
+text: "… معروفا عند أهل العلم بالحفظ مشهورا بالطلب مقدما في الحديث حتى أكثر روايات الغرائب والمناكير فتوقف إذ ذاك بعض الناس عنه ولم ينشطوا للسماع منه …"
 summary:
   ar: "مقطع من المنتظم لابن الجوزي، المجلد المصوَّر 1، ص 26، يذكر ما خلّفه من تركة وميراث؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn al-Jawzi's al-Muntazam, scan volume 1, p. 26, that mentions what was left behind: estate and inheritance; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab al-Muntazam karya Ibn al-Jawzi, Volume 1, halaman 26, yang menyebutkan harta dan warisannya; dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh peneliti wasiat, warisan, barang antik, dan makam suci."
 relations:
   - { type: mentions, target: concept/tarika-estate, sources: [source/muntazam-ibn-al-jawzi] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 26; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/muntazam/AAlexandrina-011148, page 26; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/muntazam-ibn-al-jawzi]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

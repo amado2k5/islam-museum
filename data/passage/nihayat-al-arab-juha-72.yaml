@@ -4,7 +4,7 @@ unit: chapter
 work: work/nihayat-al-arab-fi-funun-al-adab
 ref: "72"
 label: { ar: "نهاية الأرب في فنون الأدب، ص 72 — نادرة أو طرفة", en: "Nihayat al-Arab fi Funun al-Adab, p. 72 — an anecdote or witty tale", ur: "نہایۃ الارب فی فنون الادب، ص 72 — ایک نادرہ یا لطیفہ", fr: "Nihayat al-Arab fi Funun al-Adab, p. 72 — une anecdote ou un trait d'esprit", es: "Nihayat al-Arab fi Funun al-Adab, p. 72 — una anécdota o agudeza", tr: "Edebiyat Sanatlarında Arzunun Sonu, s. 72 — Nadir veya komik bir anekdot", id: "Akhir Hasrat dalam Seni Sastra, hlm. 72 — Sebuah anekdot langka atau lucu" }
-text: "… الخ فهذه نبذة مما قيل في الفكاهات والمجون، يفرح لها قلب المحزون، وتزول عنه الشجون، فلنذكر ما قيل مما يناسب هذا الباب من أشعار المزَّاحين. ذِكْر شيء من الشعر المناسب لهذا الباب والداخِل فيه وسنورد في هذا الفصل من أشعار …"
+text: "… فلنذكر ما قيل مما يناسب هذا الباب من أشعار المزاحين … وسنورد في هذا الفصل من أشعار هذا الفن، ما رفلت معانيه في حلل أنفاسها … يضحك سامعه وإن كان ثكلا، ويستوفيه وإن كان عجلا …"
 summary:
   ar: "مقطع من نهاية الأرب في فنون الأدب، ص 72، فيه نادرة أو طرفة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح جحا والفلكلور الإسلامي."
   en: "An excerpt from Nihayat al-Arab fi Funun al-Adab, p. 72, with an anecdote or witty tale; from the machine-read scan, quoted within forty words per the sources policy. The Juha and Islamic Folklore Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Nihayat al-Arab fi Funun al-Adab, hlm. 72, berisi anekdot atau lelucon yang jenaka; dari versi pindaian yang dapat dibaca mesin. Teks tersebut diringkas dengan sekitar empat puluh kata, sesuai dengan kebijakan sumber. Disusun oleh Juha and Islamic Folklore Browser."
 relations:
   - { type: mentions, target: concept/al-nawadir, sources: [source/nihayat-al-arab-nuwayri-vol4-scan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/nihayat-al-arab/nefa04, page 72; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/nihayat-al-arab/nefa04, page 72; a window of at most 40 words chosen by the Juha browser's detector (scripts/juha.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "juha-ocr-1" }
 sources: [source/nihayat-al-arab-nuwayri-vol4-scan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

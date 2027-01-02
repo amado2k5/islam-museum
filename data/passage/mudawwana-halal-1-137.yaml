@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-mudawwana-al-kubra
 ref: "1:137"
 label: { ar: "المدونة الكبرى، المجلد المصوَّر 1، ص 137 — ما لا يحل", en: "al-Mudawwana al-Kubra, scan volume 1, p. 137 — what is not lawful", ur: "المدونۃ الکبریٰ، اسکین جلد 1، ص 137 — جو حلال نہیں", es: "al-Mudawwana al-Kubra, escaneo del volumen 1, pág. 137 — lo que no es lícito", fr: "al-Mudawwana al-Kubra, scan volume 1, p. 137 — ce qui n'est pas licite", tr: "Büyük Blog, Resimli Cilt 1, s. 137 — İzin verilmeyen şeyler", id: "Blog Besar, Bergambar Volume 1, hlm. 137 — Apa yang tidak diperbolehkan" }
-text: "… ذلك واسع هوقات لابن القاسيم أرأيت الحصر بمرض فى حجته من أين يقطاع انتابية اذا فاته الحج قال ابن القاسم قال مالك لا يقطع التلبية حتى يدخل أول الحرم قال وقال مالك ولا يحله بن احرامه الا البيت وان تطاول …"
+text: "… لابن القاسم أرأيت المحصر بمرض في حجته من أين يقطع التلبية إذا فاته الحج قال ابن القاسم قال مالك لا يقطع التلبية حتى يدخل أول الحرم قال وقال مالك ولا يحله من إحرامه إلا البيت …"
 summary:
   ar: "مقطع من المدونة الكبرى، المجلد المصوَّر 1، ص 137، يذكر ما لا يحل؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الحلال والحرام."
   en: "An excerpt from al-Mudawwana al-Kubra, scan volume 1, p. 137, that mentions what is not lawful; from the machine-read scan, quoted within forty words per the sources policy. The Halal and Haram Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari blog utama, volume bergambar 1, halaman 137, menyebutkan apa yang tidak diperbolehkan; dari versi hasil pemindaian yang dapat dibaca mesin, teks tersebut dikutip dalam kurang lebih empat puluh kata sesuai dengan kebijakan sumber. Disusun oleh Halal and Haram Browser."
 relations:
   - { type: mentions, target: concept/halal-haram, sources: [source/al-mudawwana-al-kubra] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/mudawwana/AAlexandrina-224179, page 137; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan fiqh/mudawwana/AAlexandrina-224179, page 137; a window of at most 40 words chosen by the halal and haram detector (scripts/halal.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "halal-ocr-1" }
 sources: [source/al-mudawwana-al-kubra]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

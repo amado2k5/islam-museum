@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-istiab
 ref: "1:267"
 label: { ar: "الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 267 — ساعة الاحتضار والوفاة، دفن وقبر ومرقد", en: "Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 267 — a deathbed and last hours; a burial, grave or resting place", ur: "الاستیعاب، ابن عبد البر، اسکین جلد 1، ص 267 — وقتِ وفات اور آخری لمحات، تدفین، قبر اور مرقد", es: "Al-Isti'ab de Ibn 'Abd al-Barr, volumen escaneado 1, pág. 267 — lecho de muerte y últimas horas; entierro, tumba o lugar de descanso.", fr: "Ibn 'Abd al-Barr, al-Isti'ab, scan volume 1, p. 267 — un lit de mort et les dernières heures; un enterrement, une tombe ou un lieu de repos", tr: "İbn Abdülbarr'ın \"İsti'ab\" adlı eserinin resimli 1. cildi, s. 267 — Ölüm Saati, Defin, Mezar ve Dinlenme Yeri", id: "Al-Isti`ab karya Ibn Abd al-Barr, Jilid Bergambar 1, hlm. 267 — Saat-saat Sakaratul Maut dan Kematian, Pemakaman, Kuburan, dan Tempat Beristirahat" }
-text: "… الكتاب هو من ولد حرام اين غفار نزل البصرة وله بهادار محضرة باب الاصبهاني سمع من الذى اذا كانت الفتنة فاتخذ سيفامن خشب ولم يقائل مع علي لهذا الحديث فلما حضره الموت قال كفنوني فى أو بين قالت اينته عديسة …"
+text: "… سمع من النبي صلى الله عليه وسلم إذا كانت الفتنة فاتخذ سيفا من خشب ولم يقاتل مع علي لهذا الحديث فلما حضره الموت قال كفنوني في ثوبين قالت ابنته عديسة فزدنا ثوبا ثالثا قميصا ودفناه …"
 summary:
   ar: "مقطع من الاستيعاب لابن عبد البر، المجلد المصوَّر 1، ص 267، يذكر ساعة الاحتضار والوفاة، ودفن وقبر ومرقد؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from Ibn 'Abd al-Barr's al-Isti'ab, scan volume 1, p. 267, that mentions a deathbed and last hours, a burial, grave or resting place; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/ihtidar, sources: [source/isti-ab-ibn-abd-al-barr] }
   - { type: mentions, target: concept/ziyarat-al-qubur, sources: [source/isti-ab-ibn-abd-al-barr] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 267; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan sahaba/isti-ab/011813191901pdf236, page 267; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/isti-ab-ibn-abd-al-barr]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }
