@@ -4,7 +4,7 @@ unit: chapter
 work: work/al-rawd-al-unuf
 ref: "3:21"
 label: { ar: "الروض الأنف في شرح السيرة النبوية، المجلد المصوَّر 3، ص 21 — نعي وإخبار بوفاة", en: "al-Rawd al-Unuf fi Sharh al-Sira al-Nabawiyya, scan volume 3, p. 21 — a death announcement", ur: "الروض الانف فی شرح السیرۃ النبویہ، اسکین جلد 3، ص 21 — وفات کی خبر", fr: "al-Rawd al-Unuf fi Sharh al-Sira al-Nabawiyya, volume numérisé 3, p. 21 — une annonce de décès", es: "al-Rawd al-Unuf fi Sharh al-Sira al-Nabawiyya, volumen escaneado 3, p. 21 — un anuncio de fallecimiento", tr: "Al-Rawd al-Anf fi Sharh al-Sirah al-Nabawiyyah, Resimli Cilt 3, s. 21 — Ölüm İlanı ve İhbarı", id: "Al-Rawd al-Anf fi Sharh al-Sirah al-Nabawiyyah, Illustrated Volume 3, hal. 21 — Pengumuman dan Laporan Kematian" }
-text: "… ين ممرو بن حَرام، فإنهما كانا مُتصافيين فى الدنيا، تاجعلوها فى قبر واحد.... حزن حمنة على حمزة قالَ ابن إسحاف : ثم انعرف رسولُ الله راجماً إلى المدينة، فلقِيتْهُ مْنَةُ بنتُ جحش، كما ذُكر لى، فلما لقيت النَاس نُعِى إليهَا …"
+text: "… فإنهما كانا متصافيين في الدنيا، فاجعلوهما في قبر واحد. حزن حمنة على حمزة قال ابن إسحاق: ثم انصرف رسول الله صلى الله عليه وسلم راجعا إلى المدينة، فلقيته حمنة بنت جحش، كما ذكر لي …"
 summary:
   ar: "مقطع من الروض الأنف في شرح السيرة النبوية، المجلد المصوَّر 3، ص 21، فيه نعي وإخبار بوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from al-Rawd al-Unuf fi Sharh al-Sira al-Nabawiyya, scan volume 3, p. 21, that carries a death announcement; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Al-Rawd Al-Unuf fi Sharh Al-Sirah Al-Nabawiyyah, Jilid Bergambar 3, hlm. 21, berisi eulogi dan pengumuman kematian; dari versi pindaian yang dapat dibaca mesin. Teks tersebut disarikan sekitar empat puluh kata sesuai kebijakan sumber dan belum dikoreksi. Teks ini disusun oleh peramban yang mengumpulkan eulogi dan ratapan paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/al-rawd-al-unf] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 21; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan seerah/rawd-unuf/Rawd_Al_Enf_Siheili, page 21; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/al-rawd-al-unf]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

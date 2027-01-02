@@ -4,7 +4,7 @@ unit: chapter
 work: work/kitab-al-zuhd-ahmad-ibn-hanbal
 ref: "3:475"
 label: { ar: "الزهد لأحمد بن حنبل، المجلد المصوَّر 3، ص 475 — وصف المؤمن، وصف المسلم", en: "Ahmad ibn Hanbal's Kitab al-Zuhd, scan volume 3, p. 475 — a description of the believer; a description of the Muslim", ur: "کتاب الزہد، احمد بن حنبل، اسکین جلد 3، ص 475 — مومن کا وصف، مسلمان کا وصف", es: "Kitab al-Zuhd de Ahmad ibn Hanbal, escaneo del volumen 3, pág. 475: una descripción del creyente; una descripción del musulmán.", fr: "Kitab al-Zuhd d'Ahmad ibn Hanbal, scan volume 3, p. 475 — une description du croyant; une description du musulman", tr: "Ahmed ibn Hanbal'ın \"Zilecilik\" adlı eserinin resimli 3. cildi, s. 475 — Müminin Tanımı, Müslümanın Tanımı", id: "Askestisme oleh Ahmad ibn Hanbal, Jilid Bergambar 3, hlm. 475 — Deskripsi Orang Beriman, Deskripsi Muslim" }
-text: "… الثياب يتشدقون بالقول اولئك شرار أمني. حدثنا عبدالله حدثنا أبي حدثنا اسماعيل بن ابراديم انبأنا يوأس حن الحسن قال قال رسول اللّٰه علاع المؤمن من أمنه الناس ألا ان المهاجر من هجر السوء الا ان المسلم من سلم منه جاره …"
+text: "… حدثنا إسماعيل بن إبراهيم أنبأنا يونس عن الحسن قال قال رسول الله صلى الله عليه وسلم المؤمن من أمنه الناس ألا إن المهاجر من هجر السوء ألا إن المسلم من سلم منه جاره …"
 summary:
   ar: "مقطع من الزهد لأحمد بن حنبل، المجلد المصوَّر 3، ص 475، يذكر وصف المؤمن، ووصف المسلم؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح أركان الإسلام وأركان الإيمان وشعب الإيمان وخصال المؤمن."
   en: "An excerpt from Ahmad ibn Hanbal's Kitab al-Zuhd, scan volume 3, p. 475, that mentions a description of the believer, a description of the Muslim; from the machine-read scan, quoted within forty words per the sources policy. The Pillars and Branches of Faith Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Kutipan dari kitab \"Al-Zuhd\" (Asketisme) karya Ahmad ibn Hanbal, Jilid 3, halaman 475, yang menjelaskan tentang orang beriman dan seorang Muslim; dari edisi hasil pemindaian yang dapat dibaca mesin. Teks tersebut disarikan dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Teks ini disusun oleh peramban yang mencakup bagian-bagian tentang rukun Islam, rukun iman, cabang-cabang iman, dan karakteristik orang beriman."
 relations:
   - { type: mentions, target: concept/khisal-al-mumin, sources: [source/zuhd-ahmad-dkim-1983] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/zuhd-ahmad/880Pdf, page 475; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/zuhd-ahmad/880Pdf, page 475; a window of at most 40 words chosen by the pillars and branches of faith detector (scripts/arkan.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "arkan-ocr-1" }
 sources: [source/zuhd-ahmad-dkim-1983]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }

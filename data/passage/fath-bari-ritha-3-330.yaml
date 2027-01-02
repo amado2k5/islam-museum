@@ -4,7 +4,7 @@ unit: chapter
 work: work/fath-al-bari
 ref: "3:330"
 label: { ar: "فتح الباري شرح صحيح البخاري، المجلد المصوَّر 3، ص 330 — رثاء وثناء على ميت", en: "Fath al-Bari, commentary on Sahih al-Bukhari, scan volume 3, p. 330 — an elegy or praise of the dead", ur: "فتح الباری، تفسیر صحیح البخاری، اسکین جلد 3، ص 330 — مرثیہ یا میت کی تعریف", fr: "Fath al-Bari, commentaire sur Sahih al-Bukhari, volume numérisé 3, p. 330 — une élégie ou un éloge du défunt", es: "Fath al-Bari, comentario sobre Sahih al-Bukhari, volumen escaneado 3, p. 330 — una elegía o elogio del difunto", tr: "Feth el-Bari, Sahih el-Buhari Tefsiri, Resimli Cilt 3, s. 330 — Merhum İçin Övgü ve Övgü", id: "Fath al-Bari, Komentar atas Sahih al-Bukhari, Jilid Bergambar 3, hlm. 330 — Pujian dan Sanjungan untuk Almarhum" }
-text: "… سُلمانَ عن أبى وائلٍ من أَبى مسودِ قال لا أُمرْنا بالصدكةِ كنا تَتَعاملُ، فجاء أبو حَقهلٍ بنصف صاع وجاء إنسانٌ أكثر مله، فقال المنافقون : إنَّ اللهَ انَىّ ءن صدَقةٍ هذا، وما فعلَ هذا الآخرُ إا رِثاء، فنزلَت الذين يَلِزْنَ …"
+text: "… لما أمرنا بالصدقة كنا نتحامل، فجاء أبو عقيل بنصف صاع وجاء إنسان بأكثر منه، فقال المنافقون: إن الله لغني عن صدقة هذا، وما فعل هذا الآخر إلا رئاء …"
 summary:
   ar: "مقطع من فتح الباري شرح صحيح البخاري، المجلد المصوَّر 3، ص 330، فيه رثاء وثناء على ميت؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر ولم يصحَّح. يجمعه متصفح أشهر ما قيل في الرثاء والنعي."
   en: "An excerpt from Fath al-Bari, commentary on Sahih al-Bukhari, scan volume 3, p. 330, that carries an elegy or praise of the dead; from the machine-read scan, quoted within forty words per the sources policy and not corrected. The Elegy and Death-Announcement Browser lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Cuplikan dari Fath al-Bari, Tafsir Sahih al-Bukhari, Jilid 3, halaman 330, berisi elegi dan pujian untuk almarhum; diambil dari versi pindaian yang dapat dibaca mesin. Teks ini merupakan cuplikan sekitar empat puluh kata, sesuai dengan kebijakan sumber, dan belum diedit. Teks ini disusun dari kumpulan elegi dan pujian paling terkenal."
 relations:
   - { type: mentions, target: concept/ritha-wal-nay, sources: [source/fath-al-bari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 330; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); OCR text not corrected; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan hadith/fath-bari/FathAlBariTaliqBinBaz, page 330; a window of at most 40 words chosen by the elegy and death-announcement detector (scripts/ritha.ts); text then corrected against the page image; label and summary in five languages written from fixed wording per kind", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "ritha-ocr-1" }
 sources: [source/fath-al-bari]
 status: { review: published, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words; the excerpt is machine-read and not corrected" }
