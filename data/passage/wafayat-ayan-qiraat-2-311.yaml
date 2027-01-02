@@ -4,7 +4,7 @@ unit: chapter
 work: work/wafayat-al-ayan
 ref: "2:311"
 label: { ar: "وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 311 — قراءات القرآن", en: "Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 311 — the readings of the Qur'an", ur: "وفیات الاعیان، ابن خلکان، اسکین جلد 2، ص 311 — قرآن کی قراءتیں", es: "Wafayat al-A'yan de Ibn Khallikan, volumen 2, pág. 311 — las lecturas del Corán", fr: "Wafayat al-A'yan d'Ibn Khallikan, scan volume 2, p. 311 — les lectures du Coran", tr: "Vefayat el-A'yan, İbn Hallikan, Resimli Cilt 2, s. 311 — Kur'an Okumaları", id: "Wafayat al-A'yan karya Ibnu Khallikan, Illustrated Volume 2, hal. 311 — Bacaan Al-Qur'an" }
-text: "… وقال الخدوم محمد من المولى صاحب الي عمرو بن العلاه المقرى البصرى وهو الذى خلقه فى القيام بالقراة بمد. وسكن بستان فى تصيدة طويلة بغادو حدث بهما عن الب عمروبن العلاء وابن جريج وغيرهما وروء عند محم داينه وابوميد نسيم …"
+text: "… صاحب أبي عمرو بن العلاء المقرئ البصري وهو الذي خلفه في القيام بالقراءة بعده وسكن بغداد وحدث بها عن أبي عمرو بن العلاء وابن جريج وغيرهما وروى عنه محمد ابنه وأبو عبيد القاسم بن سلام …"
 summary:
   ar: "مقطع من وفيات الأعيان لابن خلكان، المجلد المصوَّر 2، ص 311، يذكر قراءات القرآن؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from Ibn Khallikan's Wafayat al-A'yan, scan volume 2, p. 311, that mentions the readings of the Qur'an; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -14,8 +14,7 @@ summary:
   tr: "İbn Hallikan'ın \"Vafayat el-A'yan\" (Önemli Şahsiyetlerin Biyografik Sözlüğü) adlı eserinin 2. cildinin 311. sayfasında Kur'an okunuşlarından bahsediliyor; bu metin, makine tarafından okunabilir taranmış bir kopyadan alınmıştır. Metin, kaynak yönergelerine uygun olarak yaklaşık kırk kelimeden oluşmaktadır. Kur'an okunuşları, yazı, hat sanatı ve diyakritikler konusunda uzmanlaşmış bir araştırmacı tarafından derlenmiştir."
   id: "Sebuah kutipan dari \"Wafayat al-A'yan\" (Kamus Biografi Tokoh-Tokoh Terkemuka) karya Ibn Khallikan, Jilid 2, halaman 311, menyebutkan bacaan Al-Quran; diambil dari salinan hasil pemindaian yang dapat dibaca mesin. Teks tersebut dikutip dalam sekitar empat puluh kata, sesuai dengan pedoman sumber. Teks ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
-  - { type: mentions, target: concept/trade-in-islam, sources: [source/wafayat-ayan] }
   - { type: mentions, target: concept/qiraat, sources: [source/wafayat-ayan] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 311; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/wafayat-ayan/AAlexandrina-147125, page 311; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/wafayat-ayan]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
