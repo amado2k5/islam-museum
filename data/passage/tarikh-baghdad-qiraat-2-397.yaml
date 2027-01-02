@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-baghdad-khatib
 ref: "2:397"
 label: { ar: "تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 397 — القراء", en: "al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 397 — the readers", ur: "تاریخ بغداد، خطیب بغدادی، اسکین جلد 2، ص 397 — قراء", es: "Tarikh Baghdad de al-Khatib al-Baghdadi, volumen escaneado 2, pág. 397 — los lectores", fr: "Tarikh Bagdad d'al-Khatib al-Baghdadi, scan volume 2, p. 397 — les lecteurs", tr: "El-Hatib El-Bağdadi'nin Bağdat Tarihi, Resimli Cilt 2, s. 397 — Okuyucular", id: "Sejarah Baghdad karya Al-Khatib Al-Baghdadi, Jilid 2 Bergambar, hlm. 397 — Pembaca" }
-text: "… تسبقكم همومكم، ولا تتآخر. قال أبو الحسن السيروانى: فجيع لنا العلم كله فى هذه الكلمة. أخبرنى الحسن بن غالب المقرئ قال مممت أبا القاسم عيسى بن على بن عيسى الوزير يقول : كان ابن مجاهد يوما عند أبى، فقيل له …"
+text: "… قال أبو الحسن السيرواني: فجمع لنا العلم كله في هذه الكلمة. أخبرني الحسن بن غالب المقرئ قال سمعت أبا القاسم عيسى بن علي بن عيسى الوزير يقول: كان ابن مجاهد يوما عند أبي، فقيل له الشبلي؟ فقال يدخل …"
 summary:
   ar: "مقطع من تاريخ بغداد للخطيب البغدادي، المجلد المصوَّر 2، ص 397، يذكر القراء؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح قراءات القرآن والرسم والخطوط والضبط."
   en: "An excerpt from al-Khatib al-Baghdadi's Tarikh Baghdad, scan volume 2, p. 397, that mentions the readers; from the machine-read scan, quoted within forty words per the sources policy. The browser of the museum for how the Qur'an was read and written lists it."
@@ -15,6 +15,6 @@ summary:
   id: "Sebuah kutipan dari \"Sejarah Baghdad\" karya Al-Khatib Al-Baghdadi, Jilid 2, halaman 397, menyebutkan para qari; dari versi hasil pemindaian yang dapat dibaca mesin, teks tersebut dikutip dalam sekitar empat puluh kata sesuai dengan kebijakan sumber. Kutipan ini disusun oleh seorang peneliti yang berspesialisasi dalam bacaan Al-Quran, aksara, kaligrafi, dan tanda diakritik."
 relations:
   - { type: mentions, target: concept/qiraat, sources: [source/tarikh-baghdad-khatib] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 397; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); OCR text not corrected", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-baghdad/AAlexandrina-065329, page 397; a window of at most 40 words chosen by the qira'at detector (scripts/qiraat.ts); text then corrected against the page image", generated_by: "Claude (claude-sonnet-5-5)", model: "claude-sonnet-5-5", run: "qiraat-ocr-1" }
 sources: [source/tarikh-baghdad-khatib]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-sonnet-5-5) from the OCR'd book; label and summary are the museum's own words" }
