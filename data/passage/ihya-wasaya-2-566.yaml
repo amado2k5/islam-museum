@@ -4,7 +4,7 @@ unit: chapter
 work: work/ihya-ulum-al-din
 ref: "2:566"
 label: { ar: "إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 566 — وصية أو عهد أخير، ساعة الاحتضار والوفاة", en: "al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 566 — a testament or parting counsel; a deathbed and last hours", ur: "احیاء علوم الدین، غزالی، اسکین جلد 2، ص 566 — وصیت یا آخری نصیحت، وقتِ وفات اور آخری لمحات", es: "Ihya' 'Ulum al-Din de al-Ghazali, escaneo del volumen 2, pág. 566 — un testamento o consejo de despedida; un lecho de muerte y últimas horas", fr: "Ihya' 'Ulum al-Din d'al-Ghazali, scan volume 2, p. 566 — un testament ou des adieux; un lit de mort et les dernières heures", tr: "Gazali'nin İhya Ulum el-Din adlı eserinin resimli 2. cildi, s. 566 — Son bir vasiyet veya ahit, ölüm anı ve ölmek", id: "Ihya Ulum al-Din karya Al-Ghazali, Jilid 2 Bergambar, hlm. 566 — Wasiat atau perjanjian terakhir, saat kematian dan sekarat" }
-text: "… اللّٰه هنه لأنه ولاه جبريل وميكائيل، وجعل إذا أغمي عليه قالء بلِ الرَّفِيقَ الْأَعْلَى كأن الحيرة تماد عليه. فإذا أطاق الكلام قال د الصَّلاَةَ الصَّلاَةَ إِنَّكُمْ لاتَزَالُونَ مُتَسِكِينَ مَاصَلّيْتُمْ جَمِيعًا الصَّلاَةَ الصَّلاَةَ ؛ كان يوصى بها حتى مات وهو يقول …"
+text: "… وجعل إذا أغمي عليه قال بل الرفيق الأعلى كأن الخيرة تعاد عليه. فإذا أطاق الكلام قال الصلاة الصلاة إنكم لا تزالون متماسكين ما صليتم جميعا الصلاة الصلاة كان يوصي بها حتى مات وهو يقول الصلاة الصلاة …"
 summary:
   ar: "مقطع من إحياء علوم الدين للغزالي، المجلد المصوَّر 2، ص 566، يذكر وصية أو عهد أخير، وساعة الاحتضار والوفاة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الوصايا والمواريث والآثار والمراقد."
   en: "An excerpt from al-Ghazali's Ihya' 'Ulum al-Din, scan volume 2, p. 566, that mentions a testament or parting counsel, a deathbed and last hours; from the machine-read scan, quoted within forty words per the sources policy. The Testaments Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: concept/al-wasiyya, sources: [source/ihya-shamela-dar-al-marifa] }
   - { type: mentions, target: concept/ihtidar, sources: [source/ihya-shamela-dar-al-marifa] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 566; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); OCR text not corrected", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan adab-zuhd/ihya-ulum-din/AAlexandrina-019110, page 566; a window of at most 40 words chosen by the testaments detector (scripts/wasaya.ts); text then corrected against the page image", generated_by: "Claude (claude-fable-5-2)", model: "claude-fable-5-2", run: "wasaya-ocr-1" }
 sources: [source/ihya-shamela-dar-al-marifa]
 status: { review: draft, completeness: 1, generated_by: "Claude (claude-fable-5-2) from the OCR'd book; label and summary are the museum's own words" }

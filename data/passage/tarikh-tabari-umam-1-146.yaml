@@ -4,7 +4,7 @@ unit: chapter
 work: work/tarikh-al-rusul-wa-al-muluk
 ref: "1:146"
 label: { ar: "تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 146 — ذكر أمم وأديان وشعوب غير مسلمة", en: "al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 146 — mentions of non-Muslim nations, religions and peoples", ur: "تاریخ الرسل والملوک، طبری، اسکین جلد 1، ص 146 — غیر مسلم امتوں، ادیان اور اقوام کا ذکر", es: "Tarikh al-Rusul wa-l-Muluk de al-Tabari, escaneo del volumen 1, pág. 146: menciones de naciones, religiones y pueblos no musulmanes.", fr: "Tarikh al-Rusul wa-l-Muluk d'al-Tabari, scan volume 1, p. 146 — mentions de nations, religions et peuples non musulmans", tr: "Taberi'nin Peygamberler ve Krallar Tarihi, Resimli Cilt 1, s. 146 — Müslüman olmayan milletlerin, dinlerin ve halkların bahsi", id: "Sejarah Para Nabi dan Raja karya al-Tabari, Jilid Bergambar 1, hlm. 146 — Penyebutan bangsa, agama, dan masyarakat non-Muslim" }
-text: "سنة الرجال واخذوا من الامتعد والقَنْده والكتّان ا ما كان عُبى، ليحمل الى العراق وسبوا من المسلمات والقبطيّات نحوًا من ستماثة امرأه ويقال، ان المسلمات منهن مائة وخمس وعشرون امرأة والبلق من نسء القبط ويقال ان الروم الذين كانوا فى …"
+text: "… وسبوا من المسلمات والقبطيات نحوا من ستمائة امرأة ويقال إن المسلمات منهن مائة وخمس وعشرون امرأة والباقي من نساء القبط ويقال إن الروم الذين كانوا في الشلنديات التي أناخت بدمياط كانوا نحوا من خمسة آلاف رجل …"
 summary:
   ar: "مقطع من تاريخ الرسل والملوك للطبري، المجلد المصوَّر 1، ص 146، فيه ذكر أمم وأديان وشعوب غير مسلمة؛ من النسخة المصورة المقروءة آليا، والنص مقتبس بحدود أربعين كلمة وفق سياسة المصادر. يجمعه متصفح الأمم والأديان والطوائف والشعوب غير المسلمة."
   en: "An excerpt from al-Tabari's Tarikh al-Rusul wa-l-Muluk, scan volume 1, p. 146, with mentions of non-Muslim nations, religions and peoples; from the machine-read scan, quoted within forty words per the sources policy. The Umam Browser lists it."
@@ -16,6 +16,6 @@ summary:
 relations:
   - { type: mentions, target: group/al-rum, sources: [source/tarikh-al-tabari] }
   - { type: mentions, target: group/al-qibt, sources: [source/tarikh-al-tabari] }
-provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 146; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); OCR text not corrected", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
+provenance: { layer: own-research, source: "Apple Vision OCR of the scan tareekh/tarikh-tabari/AAlexandrina-223581, page 146; a window of at most 40 words chosen by the umam detector (scripts/umam.ts); text then corrected against the page image", generated_by: "Devin (SWE-2 Medium)", model: "swe-2-medium", run: "umam-ocr-1" }
 sources: [source/tarikh-al-tabari]
 status: { review: draft, completeness: 1, generated_by: "Devin (SWE-2 Medium) from the OCR'd book; label and summary are the museum's own words" }
